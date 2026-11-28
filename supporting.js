@@ -1,13 +1,20 @@
-// Supporting info — per-topic tab (NREMT site only).
-// Data: supporting-info.json keyed by file -> topic -> sections
-// {what, details[], history, economics, science} (missing sections stay out).
-// Two comment channels, kept clearly separate and in different places:
+// Supporting info — per-topic pamphlet with per-question sections (NREMT only).
+// Data: supporting-info.json keyed by file -> topic -> entry.
+// Entry: {what, details[], history, economics, science} (missing sections
+// stay out) plus optional perQuestion: {exact question text -> same section
+// shape}. The panel shows the WHOLE pamphlet (general sections, then every
+// per-question section, magazine style); opening it from a question
+// scrolls to that question's section.
+// Comment channels, kept clearly separate and in different places:
 //  - "supporting-info": comment to Edison about the supporting info itself,
 //    sent from inside the supporting info panel (QA on the info).
 //  - "cogpsych": comment to the Cognitive Psychology Bot, sent from its own
 //    button + panel on the EXAM page, beside Quality review / Further
 //    research at question level. It is NOT part of the supporting panel.
-// Both ride examSync.sendReport. Panels are inline section toggles:
+//  - "nomenclature": the "What I don't know" button on the exam page —
+//    each term he adds saves to his synced 'nomenclatureList' and also
+//    rides the outbox as its own report type.
+// All ride examSync.sendReport. Panels are inline section toggles:
 // opening one never navigates, so an exam in progress keeps its place.
 (function () {
   var DATA = null;
@@ -74,6 +81,8 @@
       '.sup-channel{border-top:1px solid #cbd5e1;margin-top:14px;padding-top:10px}' +
       '.sup-channel h4{color:#0f172a}' +
       '.sup-bot-note{font-size:13px;color:#475569;margin:0 0 6px}' +
+      '.sup-pq{border-top:1px solid #cbd5e1;margin-top:14px;padding-top:6px}' +
+      '.sup-pq-q{font-size:13px;color:#475569}' +
       '.tp-sup-btn{margin-left:8px;font-size:13px}';
     document.head.appendChild(st);
 
@@ -124,7 +133,7 @@
     sendReport(report, edStatus, edText);
   }
 
-  function renderSections(e) {
+  function sectionsHtml(e) {
     var h = '';
     if (e.what) h += '<h4>What it is</h4><p>' + esc(e.what) + '</p>';
     if (e.details && e.details.length) {
@@ -133,18 +142,37 @@
     if (e.history) h += '<h4>History</h4><p>' + esc(e.history) + '</p>';
     if (e.economics) h += '<h4>Economics</h4><p>' + esc(e.economics) + '</p>';
     if (e.science) h += '<h4>Science beside it</h4><p>' + esc(e.science) + '</p>';
+    return h;
+  }
+
+  // Magazine style (Damoni, Nov 28, 2026): the whole topic pamphlet stays
+  // visible in one scrollable panel; each question can carry its own
+  // tailored section (entry.perQuestion, keyed by exact question text),
+  // rendered after the general sections. Opening from a question scrolls
+  // to that question's section.
+  function renderSections(e, currentQuestion) {
+    var h = sectionsHtml(e);
+    if (e.perQuestion) {
+      Object.keys(e.perQuestion).forEach(function (q) {
+        var pq = e.perQuestion[q] || {};
+        var mark = (currentQuestion && q === currentQuestion) ? ' id="sup-pq-current"' : '';
+        h += '<div class="sup-pq"' + mark + '><h4>For this question</h4>' +
+          '<p class="sup-pq-q">' + esc(q) + '</p>' + sectionsHtml(pq) + '</div>';
+      });
+    }
     return h || '<p>No supporting info for this topic yet.</p>';
   }
 
-  window.openSupporting = function (file, topic) {
+  window.openSupporting = function (file, topic, question) {
     buildPanel();
     load(function () {
       cur = { file: file, topic: topic };
       titleEl.textContent = topic || '';
-      bodyEl.innerHTML = renderSections(entryFor(file, topic) || {});
+      bodyEl.innerHTML = renderSections(entryFor(file, topic) || {}, question || null);
       edStatus.textContent = '';
       panel.hidden = false;
-      panel.scrollIntoView({ block: 'nearest' });
+      var target = question ? panel.querySelector('#sup-pq-current') : null;
+      (target || panel).scrollIntoView({ block: 'nearest' });
     });
   };
 
@@ -207,6 +235,105 @@
     sendReport(report, cgStatus, cgText);
   }
 
+  // ---------- "What I don't know" — nomenclature list (exam page) ----------
+  // Damoni, Nov 28, 2026: a button to list terms/names he doesn't know
+  // instead of writing notes. The list saves to localStorage key
+  // 'nomenclatureList' (synced via sync.js EXACT_KEYS, nremt copy only)
+  // and each added entry also rides the outbox as type 'nomenclature'
+  // with the current file/topic/question as context.
+  var NOM_KEY = 'nomenclatureList';
+  var nomPanel, nomInput, nomListEl, nomStatus, nomCtx;
+
+  function nomRead() {
+    try {
+      var v = JSON.parse(localStorage.getItem(NOM_KEY) || '[]');
+      return Array.isArray(v) ? v : [];
+    } catch (e) { return []; }
+  }
+  function nomWrite(list) {
+    try { localStorage.setItem(NOM_KEY, JSON.stringify(list)); } catch (e) {}
+  }
+  function nomRender() {
+    var list = nomRead();
+    nomListEl.innerHTML = '';
+    if (!list.length) {
+      nomListEl.innerHTML = '<p class="sup-bot-note">Nothing listed yet.</p>';
+      return;
+    }
+    list.slice().reverse().forEach(function (en) {
+      var row = document.createElement('div');
+      row.className = 'nom-row';
+      var left = document.createElement('span');
+      left.textContent = en.term;
+      if (en.topic) {
+        var ctx = document.createElement('span');
+        ctx.className = 'nom-ctx';
+        ctx.textContent = ' \u2014 ' + en.topic;
+        left.appendChild(ctx);
+      }
+      var del = document.createElement('button');
+      del.type = 'button';
+      del.textContent = 'Delete';
+      del.addEventListener('click', function () {
+        nomWrite(nomRead().filter(function (x) { return x.id !== en.id; }));
+        nomRender();
+      });
+      row.appendChild(left);
+      row.appendChild(del);
+      nomListEl.appendChild(row);
+    });
+  }
+  function buildNomPanel(anchorPanel) {
+    if (nomPanel) return;
+    var st = document.createElement('style');
+    st.textContent =
+      '.nom-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:4px 0}' +
+      '.nom-ctx{color:#475569;font-size:13px}' +
+      '#nom-input{width:70%;padding:4px 6px;margin-right:6px}';
+    document.head.appendChild(st);
+    nomPanel = document.createElement('section');
+    nomPanel.id = 'nomenclature-panel';
+    nomPanel.className = 'note-card';
+    nomPanel.hidden = true;
+    nomPanel.innerHTML =
+      '<h3>What I don&#8217;t know &#8212; nomenclature list</h3>' +
+      '<p class="sup-bot-note">Terms or names to overhaul. Each entry saves to your list and is sent to Edison.</p>' +
+      '<p id="nom-ctx" class="sup-bot-note"></p>' +
+      '<input id="nom-input" type="text" placeholder="Term or name I don&#8217;t know&#8230;">' +
+      '<button id="nom-add" type="button">Add</button>' +
+      '<div id="nom-list"></div>' +
+      '<p><button id="nom-close" type="button">Close</button></p>' +
+      '<p id="nom-status" role="status"></p>';
+    anchorPanel.parentNode.insertBefore(nomPanel, anchorPanel.nextSibling);
+    nomInput = nomPanel.querySelector('#nom-input');
+    nomListEl = nomPanel.querySelector('#nom-list');
+    nomStatus = nomPanel.querySelector('#nom-status');
+    nomCtx = nomPanel.querySelector('#nom-ctx');
+    nomPanel.querySelector('#nom-close').addEventListener('click', function () { nomPanel.hidden = true; });
+    nomPanel.querySelector('#nom-add').addEventListener('click', nomAdd);
+    nomInput.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') nomAdd(); });
+  }
+  function nomAdd() {
+    var term = nomInput.value.trim();
+    if (!term) { nomStatus.textContent = 'Type the term first.'; return; }
+    var f = examFile(), t = examTopic(), q = examQuestion();
+    var entry = { id: 'n' + Date.now(), term: term, file: f, topic: t, question: q, ts: new Date().toISOString() };
+    var list = nomRead();
+    list.push(entry);
+    nomWrite(list);
+    nomRender();
+    var item = { topic: t, section: 'Nomenclature', comment: term, question: q };
+    var report = {
+      id: 'nom' + Date.now(),
+      ts: new Date().toISOString(),
+      page: 'nomenclature',
+      type: 'nomenclature',
+      file: f,
+      groups: [{ title: f + ' \u2014 ' + t + ' (nomenclature)', items: [item] }]
+    };
+    sendReport(report, nomStatus, nomInput);
+  }
+
   function wireExam() {
     var anchor = document.getElementById('research-btn');
     if (!anchor) return false;
@@ -218,7 +345,7 @@
     anchor.parentNode.insertBefore(btn, anchor.nextSibling);
     btn.addEventListener('click', function () {
       var f = examFile(), t = examTopic();
-      if (f && t) window.openSupporting(f, t);
+      if (f && t) window.openSupporting(f, t, examQuestion());
     });
 
     var cgBtn = document.createElement('button');
@@ -233,6 +360,21 @@
       cgStatus.textContent = '';
       cgPanel.hidden = false;
       cgPanel.scrollIntoView({ block: 'nearest' });
+    });
+
+    var nomBtn = document.createElement('button');
+    nomBtn.id = 'nom-btn';
+    nomBtn.type = 'button';
+    nomBtn.textContent = 'What I don\u2019t know';
+    cgBtn.parentNode.insertBefore(nomBtn, cgBtn.nextSibling);
+    buildNomPanel(cgPanel);
+    nomBtn.addEventListener('click', function () {
+      var t = examTopic();
+      nomCtx.textContent = t ? ('Adding from: ' + t) : '';
+      nomStatus.textContent = '';
+      nomRender();
+      nomPanel.hidden = false;
+      nomPanel.scrollIntoView({ block: 'nearest' });
     });
 
     load(function () {

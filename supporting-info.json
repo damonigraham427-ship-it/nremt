@@ -10,7 +10,17 @@
    "economics": "Many states have passed presumption laws: a first responder's PTSD is presumed to be work-related for workers' compensation. That shifts the cost of treatment to the employer and insurer, instead of the responder having to prove which single call caused it.",
    "history": "The pattern is old; the name is new. Civil War doctors wrote of 'soldier's heart'; the World Wars called it shell shock and combat fatigue, and it was often treated as weakness. Vietnam veterans' advocacy pushed it into the DSM-III in 1980 as post-traumatic stress disorder — the first time the diagnosis named the event, not the person, as the cause. That shift turned it from a character verdict into a treatable injury.",
    "science": "Three structures run the pattern. The amygdala is the threat detector — in PTSD it is hyperreactive, firing on cues that resemble the trauma (a tone pitch, a smell, a street). The hippocampus normally stamps a memory with its time and place ('that was then, this is now'); in PTSD it underworks, so a memory arrives without its time stamp and a flashback feels present, not past. The medial prefrontal cortex is the brake that appraises the alarm and calms it — in PTSD it under-fires, so the alarm runs unchecked. The chemistry: norepinephrine stays elevated (hypervigilance, exaggerated startle, broken sleep), while cortisol is often LOW, not high — the HPA loop (hypothalamus, pituitary, adrenal glands) over-corrected after chronic activation. The common guess, 'stress hormones are just high,' catches only half the system.",
-   "what": "PTSD is a lasting stress disorder after a traumatic event: the alarm system keeps firing as if the event were still happening — intrusive memories and nightmares, avoidance, negative mood, and hyperarousal that do not settle with time."
+   "what": "PTSD is a lasting stress disorder after a traumatic event: the alarm system keeps firing as if the event were still happening — intrusive memories and nightmares, avoidance, negative mood, and hyperarousal that do not settle with time.",
+   "perQuestion": {
+    "Eight months after working a fatal apartment fire where two children died, an EMT still has nightmares about the scene, avoids driving past the building, and startles badly at the sound of a smoke alarm. What stress disorder best fits this picture?": {
+     "what": "This question turns on timing. The symptoms are eight months out and still active — past the one-month line, a trauma reaction with re-experiencing, avoidance, and startle is PTSD, not an acute stress reaction.",
+     "details": [
+      "The stem shows three of the four symptom clusters plainly: nightmares (re-experiencing), avoiding the building (avoidance), and startling at the smoke alarm (hyperarousal).",
+      "The trap answers are the short-window reactions — acute stress reactions settle in days to weeks; this one is measured in months.",
+      "The trigger is specific — a smoke alarm — which is why the startle counts as a symptom, not a personality trait."
+     ]
+    }
+   }
   },
   "compassion fatigue": {
    "what": "Compassion fatigue is the gradual loss of the ability to feel compassion for patients, worn away by repeated exposure to other people's suffering over months and years of caregiving.",
@@ -3706,7 +3716,16 @@
     "EMS Agenda 2050 is the national vision for people-centered EMS: comprehensive, quality, evidence-based care that is convenient and efficient, with preventive care and patient records that are easy to access."
    ],
    "history": "Modern EMS in the United States grew out of the highway death toll of the 1960s. A 1966 national report on accidental death and disability pushed the federal government to build organized EMS systems, and that work landed in the Department of Transportation, which is why NHTSA, a traffic safety agency, still leads EMS nationally. The ADA followed in 1990, extending disability access rights to public services.",
-   "economics": "EMS is paid for mostly at the local level, through a mix of taxes, billing for transports, and grants. Insurers have traditionally paid for the ride to the hospital rather than for care given on scene, so the money in the system has long pushed toward transporting everyone. Agenda 2050's push toward preventive, people-centered care is partly an attempt to change what the system rewards."
+   "economics": "EMS is paid for mostly at the local level, through a mix of taxes, billing for transports, and grants. Insurers have traditionally paid for the ride to the hospital rather than for care given on scene, so the money in the system has long pushed toward transporting everyone. Agenda 2050's push toward preventive, people-centered care is partly an attempt to change what the system rewards.",
+   "perQuestion": {
+    "You're teaching a National Registry review course, and a student asks where the model EMT scope of practice and the national EMT education standards come from at the federal level. What do you tell her?": {
+     "what": "This question asks who writes the national template, not who licenses you. The model scope of practice and the national education standards are federal products — NHTSA, inside the US Department of Transportation.",
+     "details": [
+      "Licensing and certification sit with the state; the federal role is the model documents the states adapt.",
+      "EMS sits in Transportation rather than Health and Human Services because the modern system grew out of highway crash deaths — the 1966 white paper and the Highway Safety Act."
+     ]
+    }
+   }
   },
   "EMT roles and responsibilities": {
    "what": "The EMT's roles are to be prepared for the call, keep yourself and the scene safe, assess and treat the patient, protect the patient's privacy, and keep reassessing through transport. Personal safety comes before patient care: an EMT who gets hurt cannot help anyone.",

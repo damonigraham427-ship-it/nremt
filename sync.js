@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -134,6 +134,14 @@
     (Array.isArray(R) ? R : []).forEach(function (x) { add(x, null); });
     return out;
   }
+  function mergeNomenclature(L, R) { // nomenclatureList: union by entry id, oldest first
+    var seen = {}, out = [];
+    (R || []).concat(L || []).forEach(function (x) {
+      if (x && x.id && !seen[x.id]) { seen[x.id] = 1; out.push(x); }
+    });
+    out.sort(function (a, b) { return String(a.ts || '') < String(b.ts || '') ? -1 : 1; });
+    return out;
+  }
   function mergeState(local, remote) {
     var out = {};
     var keys = {};
@@ -148,6 +156,7 @@
       else if (k === 'notepadCleared' || k === 'qualityCleared') out[k] = mergeCleared(L, R);
       else if (k === 'backdoorLog') out[k] = mergeLog(L, R);
       else if (k === 'frontChecklist') out[k] = mergeChecklist(L, R);
+      else if (k === 'nomenclatureList') out[k] = mergeNomenclature(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
