@@ -19,12 +19,26 @@
     });
   }
 
+  var loadWaiters = null;
   function load(cb) {
     if (DATA) return cb(DATA);
-    fetch('supporting-info.json', { cache: 'no-store' })
-      .then(function (r) { return r.json(); })
-      .then(function (j) { DATA = j || {}; cb(DATA); })
-      .catch(function () { DATA = {}; cb(DATA); });
+    if (loadWaiters) { loadWaiters.push(cb); return; }
+    loadWaiters = [cb];
+    var tries = 0;
+    (function attempt() {
+      fetch('supporting-info.json', { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+        .then(function (j) { finish(j || {}); })
+        .catch(function () {
+          if (++tries < 4) { setTimeout(attempt, 1500); return; }
+          finish({});
+        });
+    })();
+    function finish(j) {
+      DATA = j;
+      var ws = loadWaiters; loadWaiters = null;
+      ws.forEach(function (w) { w(DATA); });
+    }
   }
 
   function entryFor(file, topic) {
@@ -243,7 +257,7 @@
       var ticks = 0;
       var iv = setInterval(function () {
         decorate(box);
-        if (++ticks >= 8) clearInterval(iv);
+        if (++ticks >= 30) clearInterval(iv);
       }, 400);
     });
     return true;
