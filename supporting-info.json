@@ -3696,5 +3696,683 @@
    ],
    "science": "Strong emotion is a brain alarm state, and alarm narrows thinking and speeds reactions. Recognizing and naming what you feel — angry, but not actually threatened — engages deliberate control and slows the reactive response. That pause is what lets a provider answer a snapping partner, or a panicking patient, with a measured response instead of a matching outburst."
   }
+ },
+ "nremt-ch1-cases.json": {
+  "EMS system foundations": {
+   "what": "The EMS system is the organized chain of dispatchers, responders, ambulances, and hospitals that brings emergency care to a patient and then to a hospital. At the federal level, the National Highway Traffic Safety Administration (NHTSA) publishes the model EMT scope of practice and the national EMT education standards that states build their systems on.",
+   "details": [
+    "NHTSA, part of the US Department of Transportation, is the federal source for the model scope of practice and the national education standards for EMTs.",
+    "The Americans with Disabilities Act (ADA) protects people with disabilities from being denied access to programs and services run by state or local governments, including public EMS.",
+    "EMS Agenda 2050 is the national vision for people-centered EMS: comprehensive, quality, evidence-based care that is convenient and efficient, with preventive care and patient records that are easy to access."
+   ],
+   "history": "Modern EMS in the United States grew out of the highway death toll of the 1960s. A 1966 national report on accidental death and disability pushed the federal government to build organized EMS systems, and that work landed in the Department of Transportation, which is why NHTSA, a traffic safety agency, still leads EMS nationally. The ADA followed in 1990, extending disability access rights to public services.",
+   "economics": "EMS is paid for mostly at the local level, through a mix of taxes, billing for transports, and grants. Insurers have traditionally paid for the ride to the hospital rather than for care given on scene, so the money in the system has long pushed toward transporting everyone. Agenda 2050's push toward preventive, people-centered care is partly an attempt to change what the system rewards."
+  },
+  "EMT roles and responsibilities": {
+   "what": "The EMT's roles are to be prepared for the call, keep yourself and the scene safe, assess and treat the patient, protect the patient's privacy, and keep reassessing through transport. Personal safety comes before patient care: an EMT who gets hurt cannot help anyone.",
+   "details": [
+    "Scene and personal safety outrank everything else on a call, including starting care.",
+    "The role includes preparation, patient assessment and care, scene safety, privacy, and upholding medical and legal standards. Giving patients legal advice is not part of it.",
+    "A returning pulse does not end a cardiac arrest call: reassess consciousness, airway, breathing, and oxygen needs, monitor vital signs, and stay ready to resume CPR.",
+    "Transport is not a pause in care. Reassess frequently and check that ongoing treatments are working and were given correctly."
+   ],
+   "history": "The EMT role was formalized in the 1970s, when the first national EMT curriculum turned ambulance driving into a trained medical job with a defined scope of practice. Before that, many ambulances were run by funeral homes and staffed with little or no medical training. The roles in this chapter (assessment, care, safety, privacy) are the direct descendants of that first national standard.",
+   "science": "After a shock restarts the heart, the body is unstable. The heart muscle has been starved of oxygen and the brain has gone without full blood flow, so rhythm and breathing can fail again without warning. That is why a patient who regains a pulse still gets continuous reassessment and oxygen support, and why the crew stays ready to resume CPR: a second arrest in the first minutes is a real risk."
+  },
+  "Professionalism and teamwork": {
+   "what": "Professionalism is the behavior expected of an EMT on every call: honest conduct, a clean and well-groomed appearance, and respect for others. Teamwork is what lets a police officer, a firefighter, an EMT, and a paramedic from different agencies work one call as one team.",
+   "details": [
+    "Continuing medical education is the one phase of being a provider that never stops; it runs for your entire career.",
+    "Teamwork and diplomacy come down to communicating clearly while treating the person you are speaking to with respect.",
+    "Professional attributes include honest behavior and respect for others; blaming others, lying, and ignoring team members are the opposite.",
+    "With an upset family member, be honest and empathetic, explain in plain language what you are doing, and do not speculate about how the patient will do."
+   ]
+  },
+  "Injury prevention": {
+   "what": "Injury prevention means stopping injuries before they happen, or stopping them from happening again. Primary prevention acts before any injury (vaccines, school safety lessons). Secondary prevention acts after an injury, teaching the people involved so the same injury does not repeat.",
+   "details": [
+    "Teaching pool safety at the scene after treating a man who fell by the pool is secondary prevention: the injury already happened, and the teaching aims at the people involved.",
+    "Vaccines and school safety lessons are primary prevention because they come before any injury.",
+    "EMTs see injury patterns first (the same intersections, pools, and stairways), which puts them in position to teach prevention where it counts."
+   ],
+   "history": "In the 1960s and 1970s, William Haddon, the first head of NHTSA, reframed injuries as preventable events rather than random accidents. His work treated injury as the result of energy hitting the body faster than the body can handle, and it gave prevention its structure: stop the energy, separate it from people, or protect the body from it. Modern injury prevention programs still run on that frame.",
+   "economics": "Prevention is the cheapest care in the system. A pool fence, a vaccine, or a five-minute safety talk costs a fraction of one ambulance ride, emergency department visit, and hospital stay, and the injury that never happens also never takes a crew out of service for an hour.",
+   "science": "An injury is physics before it is medicine: kinetic energy from a fall or crash, heat from a fire, or electricity does damage when it reaches tissue faster than the tissue can absorb it. Prevention works by shrinking that energy, slowing its release, or putting a barrier (a helmet, a pool fence, a handrail) between the energy and the body."
+  },
+  "Quality improvement and research": {
+   "what": "Continuous quality improvement (CQI) is the ongoing review of an EMS system (audits of calls, charts, and outcomes) used to find problems and fix them through remediation and training rather than punishment. Research is the other half: it generates the data that show which treatments actually help patients and which do not.",
+   "details": [
+    "CQI is a circular system of continuous internal and external reviews of all aspects of an EMS system.",
+    "Problems found by CQI are resolved through remediation and training, not punitive measures.",
+    "Research identifies which treatments are beneficial or lifesaving and which are not, so care can keep improving.",
+    "EMTs who participate in research help shape the future of care, not just deliver today's version of it."
+   ],
+   "history": "Quality improvement methods came into health care from manufacturing, where post-war Japanese industry, guided by statisticians like W. Edwards Deming, proved that inspecting a whole process beats blaming individual workers for defects. EMS adopted the same idea: review the system, fix the process, and retrain, instead of only disciplining the last person who touched the call.",
+   "economics": "The run reviews in this chapter kept finding the same documentation problem, and documentation is where quality meets money: the chart is what insurers pay from and what gets read if care is ever questioned. Fixing one system-wide charting habit through training pays back on every call that follows, in cleaner claims and a defensible record."
+  }
+ },
+ "nremt-ch2-cases.json": {
+  "Infection control and exposure": {
+   "what": "Infection control is the set of precautions that keep disease from moving between patients and providers. Tuberculosis spreads through the air, so care of a coughing TB patient means gloves plus a HEPA respirator mask (a plain surgical mask is not enough), and any exposure is reported to the agency's infection control officer.",
+   "details": [
+    "TB is carried on airborne particles the patient coughs out; infection from such a patient comes through the air the provider breathes.",
+    "Standard precautions for an airborne disease mean gloves and a HEPA respirator mask, fitted to filter the small particles that carry TB.",
+    "Any possible exposure gets reported to the infection control officer so it can be documented and followed up.",
+    "An exposure does not stop with the provider: an infected responder can pass the disease to coworkers, future patients, and his own family."
+   ],
+   "history": "Tuberculosis, once called consumption, was one of the leading causes of death in the 1800s, and patients were sent to sanatoriums for rest and fresh air because there was no cure. In 1882 Robert Koch identified the bacterium that causes it. Antibiotics in the mid-1900s finally made TB curable, but the disease never disappeared, which is why airborne precautions are still a routine part of EMS.",
+   "economics": "The cheap end of an exposure is the mask and gloves worn on the call. The expensive end is testing, follow-up visits, time off work, and a contact investigation if a provider turns up infected, and the cost multiplies if the disease spreads to patients or family. That is why agencies supply the equipment and track every reported exposure.",
+   "science": "TB bacteria ride on droplet nuclei, particles so small they can float in room air for hours after a cough. Breathed deep into the lungs, the bacteria usually settle there. A healthy immune system often walls them off instead of killing them, which is latent TB: no symptoms and not contagious, but able to wake up years later when the immune system weakens."
+  },
+  "Recognizing stress reactions": {
+   "what": "A stress reaction is the body's and mind's response to the demands of the job. A cumulative stress reaction builds gradually over weeks of repeated stress (the pattern here is disinterest in the work, showing up late, taking unnecessary risks, and withdrawing from the crew) rather than erupting after a single incident.",
+   "details": [
+    "Recognized warning signs of stress include headaches, risk taking, and isolating yourself from others.",
+    "Stress that is not handled well also shows up as disturbed sleep, lost appetite, constant fatigue, loss of interest in normal activities, and irritability.",
+    "Night sweats are not a stress sign; in this chapter they were the tuberculosis patient's symptom. Keep the patient's symptoms and the provider's stress signs separate.",
+    "Watch your partner, not just yourself: stress changes are often visible to a coworker before the person feels them."
+   ],
+   "science": "Stress is the sympathetic nervous system doing its job too long. Adrenaline and cortisol speed the heart, tense muscles, and sharpen attention for a short emergency, which is useful on one call. When the alarm never fully switches off between calls, the same chemistry disturbs sleep, appetite, and mood, and starts to look like the warning signs in this topic."
+  },
+  "Managing stress": {
+   "what": "Managing stress means building daily habits that discharge it before it builds up: regular physical activity away from the workplace, a proper diet, steady sleep, and a social life and interests outside of work. When those are not enough, the next step is professional help: a mental health counselor or an employee assistance program (EAP) consultant.",
+   "details": [
+    "Regular exercise away from work is a proven stress reducer; time off alone does not build a coping habit.",
+    "Alcohol is not a stress-management tool. Drinking to unwind disrupts sleep and adds to the problem.",
+    "Extra caffeine and bottled-up feelings also work against you; talking with a supportive friend is a proven outlet.",
+    "If exercise, relaxation techniques, and talking it out still leave you sleepless and exhausted, move to a counselor or EAP. That is the advisable next step, not a failure."
+   ],
+   "economics": "Employee assistance programs are paid for by the employer and are free and confidential for the responder who uses them. Agencies fund them because untreated stress shows up as sick days, errors, injuries, and turnover; helping one responder early costs far less than replacing one who burns out.",
+   "science": "Exercise works on stress chemistry directly: physical activity burns off circulating adrenaline and cortisol and makes the body ready for deep sleep afterward. Alcohol does the opposite. It may feel relaxing, but it fragments sleep, so the brain never finishes the recovery that sleep is supposed to deliver, and the next shift starts with a deficit."
+  },
+  "Long-term effects of stress": {
+   "what": "Stress that drags on for months takes a measurable toll. Its long-term physical effects include changes in appetite, stomach and bowel problems, backache, headaches, and fatigue. Its long-term psychological effects include fear, depression, guilt, oversensitivity, anger, and irritability.",
+   "details": [
+    "Keep the two lists separate: backache and headaches are physical effects; fear, depression, and guilt are psychological ones.",
+    "Poorly managed stress erodes concentration and focus on calls, so patients get less-efficient care.",
+    "The wear on body and mind can shorten a responder's health and career."
+   ],
+   "economics": "Burnout is expensive for an agency. A responder whose health and concentration are gone takes more sick time, makes more errors, and often leaves the job early, and replacing an experienced EMT means paying to recruit and train a new one while losing years of judgment. Prevention and early help cost less than turnover.",
+   "science": "Long-running stress keeps cortisol and adrenaline elevated, a state researchers call allostatic load: the wear from adapting too often. Over months it raises blood pressure, suppresses the immune system, irritates the gut, and tightens back and neck muscles, which is the machinery behind the appetite changes, bowel problems, backaches, and headaches in this topic."
+  },
+  "Patient reactions and high-stress calls": {
+   "what": "Patients and families under the stress of an illness or injury react very differently (one family calm and cooperative, the next angry and agitated), and the reaction is shaped by the person's life, not by the call's logistics. Some calls also hit responders hardest: multiple-patient incidents, critically injured children, and scenes with overpowering sights, smells, and sounds.",
+   "details": [
+    "Factors that shape a patient's or family's reaction include age, socioeconomic background, chronic disease, substance use, and past experiences with illness or injury.",
+    "Feelings matter too: guilt and fear of medical personnel can drive an angry or agitated reaction.",
+    "Expect the hardest hit on dangerous, high-demand calls: multiple patients, critically ill or dying patients, and overwhelming sensory input."
+   ],
+   "science": "A frightened patient's anger is often the fight-or-flight response talking. Adrenaline prepares the body to fight or run, and when neither is possible on a gurney or in a wrecked car, that energy can come out as shouting, refusal, or agitation. Reading the reaction as stress chemistry rather than a personal attack helps the provider stay calm and keep gathering information."
+  }
+ },
+ "nremt-ch3-cases.json": {
+  "consent": {
+   "what": "Consent is the patient's permission, obtained before you assess or treat. Expressed consent is given actively, by words or a gesture like a nod. Informed consent means the patient also understands the planned treatments, their risks and benefits, the alternatives, and the consequences of refusing. Implied consent covers a patient who is mentally incompetent: the law assumes he would accept lifesaving care if he could decide.",
+   "details": [
+    "With an alert patient who can decide for himself, care starts with talking to him and getting consent, not with hands-on assessment.",
+    "A competent patient who is not told the risks, benefits, and alternatives has a legal right to refuse, and honoring that right matters.",
+    "In this chapter, a blood glucose of 20 mg/dL left the patient mentally incompetent, so implied consent (the emergency doctrine) allowed treatment and transport over his objection.",
+    "If a patient is a danger to himself or others, a law enforcement officer on scene can authorize treatment and transport."
+   ],
+   "history": "Consent law grows out of an old legal idea: touching someone without permission is battery, even with good intentions. Courts in the 1900s built the modern doctrine of informed consent on top of it, and a 1972 federal appeals case, Canterbury v. Spence, set the standard still used today: the patient must be told what a reasonable person would want to know before deciding.",
+   "science": "The Walnut Lane case turns on brain fuel. The brain runs almost entirely on glucose, and at 20 mg/dL there is not enough to think with: confusion, agitation, and combativeness follow. That is why a patient that hypoglycemic is legally incompetent (the organ that makes decisions is starved), and why his refusal does not count until the glucose, and his competence, come back."
+  },
+  "refusal of care": {
+   "what": "A competent patient may refuse care or transport, even when refusing is dangerous. The EMT's job is to make the refusal a good decision: explain the risks clearly and honestly, do your best to persuade the patient to accept care, and then complete the refusal properly (risks explained again, understanding confirmed, the form signed by the patient and a witness, and the whole sequence documented).",
+   "details": [
+    "A signature on a refusal form is not a substitute for the effort to convince a patient with a potentially serious problem to accept transport.",
+    "Laying out the risk honestly so a competent patient can decide is serving the patient's best interest.",
+    "Implied consent lasts only while the patient is incompetent. Once his glucose normalized, the Walnut Lane patient was legally competent again: he could refuse, and the crew could no longer restrain or transport him.",
+    "A proper refusal also includes prevention advice (how to keep the problem from coming back) and clear instructions to call EMS again if symptoms return.",
+    "If the patient will not sign, a witness signs alone; document everything either way."
+   ]
+  },
+  "duty to act and abandonment": {
+   "what": "Duty to act is the legal obligation to respond and begin care once your unit is dispatched to an emergency. Abandonment is leaving a patient whose care you have begun before that care is transferred to someone with equal or higher training.",
+   "details": [
+    "The duty begins at dispatch: from that moment the law expects your ambulance to respond and provide care.",
+    "Promising to send another ambulance later does not cure abandonment; the crew in this chapter abandoned their chest-pain patient by leaving for the drowning call without a proper transfer.",
+    "A mentally incompetent patient cannot make a valid refusal, so walking away from one can bring charges of negligence or abandonment."
+   ]
+  },
+  "confidentiality and disclosure": {
+   "what": "What you learn about a patient on a call is confidential, protected by the patient's right to privacy. Sharing it with people who are not part of the patient's care can bring liability for breach of confidentiality and HIPAA violations, including civil or criminal lawsuits. Information that matters for treatment is the exception: it goes to the clinician who takes over the patient's care.",
+   "details": [
+    "Telling a friend details of a patient's condition and treatment, even a week later, is inappropriate disclosure.",
+    "Pass treatment-relevant information, like recent heroin use, to the nurse, physician assistant, or physician who accepts the patient at the hospital.",
+    "Drug addiction is treated as an illness, not a crime; law enforcement is not notified unless there are extenuating circumstances."
+   ],
+   "history": "Patient privacy in the United States got its federal teeth with HIPAA, the Health Insurance Portability and Accountability Act of 1996. Its privacy rule set national standards for who may see, use, and share protected health information, and it applies to EMS agencies and their crews just as it does to hospitals. The casual retelling of a call to friends is exactly the habit the law targets."
+  }
+ },
+ "nremt-ch4-cases.json": {
+  "Therapeutic communication": {
+   "what": "Therapeutic communication is the set of techniques that draw a full history out of a patient: facilitation, reflection, clarification, and interpretation, backed by empathy and pauses that let the patient answer.",
+   "details": [
+    "Facilitation encourages the patient to keep talking: open prompts like 'tell me more,' nodding, and eye contact without interrupting.",
+    "Reflection, clarification, and interpretation work with what the patient has already said; facilitation is the one that draws more out.",
+    "In a crisis, start by considering the other person's perspective; people hear and respond through their own fear and stress.",
+    "Leading or confrontational approaches and one-sided talking shut information down instead of gathering it."
+   ],
+   "science": "Acute stress narrows the mind's working space. A frightened patient's brain is running its alarm system, which leaves less capacity to form answers, remember details, or process fast speech. Pauses, short prompts, and one question at a time work because they fit inside that narrowed capacity instead of overwhelming it."
+  },
+  "Interviewing and refusals": {
+   "what": "Interviewing, EMT-style, means asking open, neutral questions that let the patient describe events in his own words. A leading question, one that hands the patient a version of events to agree with, contaminates his account. When a patient refuses transport, the next step is to contact medical control so a physician is involved in the refusal.",
+   "details": [
+    "Avoid questions like 'He shot you because of his sister, didn't he?' They push the patient to confirm your theory instead of telling his own.",
+    "A refusal is not a cue to abandon the patient or hand him to police or bystanders.",
+    "Medical control involvement protects the patient and guides what the crew does next."
+   ]
+  },
+  "Radio reports and the receiving hospital": {
+   "what": "A radio report is a clinical handoff to the receiving hospital. It stays objective and impartial (the patient's condition, your treatment, and your estimated time of arrival) so the hospital can prepare equipment or specialized help before you arrive. It never replaces the written report.",
+   "details": [
+    "The initial report includes the patient's presentation and your ETA. Names, the scene address, and personal opinions do not belong in it.",
+    "Report the wound, the vitals, and your treatment, not your theory of how the injury happened or who caused it.",
+    "A shared mental model between crew and hospital starts with one question: what got us to this point in care?",
+    "Anticipate the ED's questions about the gaps in your report, such as whether the patient lost consciousness and her pain level now.",
+    "Communicate anything that changes how findings are read: this patient's diabetes could have contributed to her fall, and diabetes can blunt or heighten pain perception."
+   ],
+   "science": "Diabetes changes pain itself. Years of high blood glucose damage the small nerve fibers that carry pain signals (diabetic neuropathy), so one patient's pain may be blunted while another's is amplified. That is why the bathtub patient's pain ratings had to be interpreted with her diabetes in mind and passed on to the hospital."
+  },
+  "Documentation and patient privacy": {
+   "what": "Documentation is the written record of the call. Check boxes capture vitals and demographics quickly and consistently, but the narrative carries the story: the events leading up to the call, the scene, the progression of symptoms, and the response to treatment. Errors in a submitted report are corrected through the agency's amendment process, which preserves the original entry.",
+   "details": [
+    "The narrative documents your physical assessment findings (the wound, vitals, and skin signs). Opinions about a crime do not belong in a patient care document.",
+    "Never delete a submitted report or silently change it: amend it the way your agency directs, so the change itself is documented.",
+    "Photos of an identifiable patient are protected health information. Posting them online is a HIPAA violation."
+   ],
+   "economics": "The patient care report is also the bill. Insurers reimburse from what the chart shows, and incomplete or checkbox-only documentation gets claims denied or underpaid. A clear narrative that shows what was found and what was done supports the charge, and it is the same document that defends the crew if the care is ever questioned."
+  },
+  "Honesty and the anxious patient": {
+   "what": "Honesty with patients means direct questions get truthful answers, including 'I don't know,' and never a false promise made just to calm someone. With a patient who is anxious, elderly, or hard to understand, slow down: speak slowly, clearly, and distinctly, allow time to comprehend and respond, and make sure her eyeglasses or hearing aids are in place.",
+   "details": [
+    "Deception destroys trust: when the promised 'five minutes' proves false, the patient's trust in you, and in the next crew, is damaged.",
+    "'I don't know' is an acceptable answer when it is the truth, paired with what will determine the answer (here, how long the hospital needs to assess her injuries).",
+    "As the sender, you adjust to the receiver. Volume, speed, and jargon all increase the chance of being misunderstood; an interpreter is used when needed."
+   ],
+   "science": "Age-related hearing loss usually takes the high frequencies first, the consonants that make speech distinct, so an older patient may hear that you spoke without catching the words. Speaking slowly and clearly, facing the patient, and getting her hearing aids in place does more than shouting, which mostly raises volume in the frequencies she hears worst."
+  }
+ },
+ "nremt-ch5-cases.json": {
+  "word roots": {
+   "what": "A word root is the core of a medical term: the part that names the body part, substance, or process the term is about. Learn the root and you can decode terms you have never seen: cardi/o means heart, pulmon/o means lung, nephr/o means kidney.",
+   "details": [
+    "cardi/o (heart) + -megaly (enlargement) = cardiomegaly, an enlarged heart.",
+    "pulmon/o (lung) + -logist (specialist) = pulmonologist, a lung specialist; nephr/o (kidney) builds nephrologist the same way.",
+    "arterio (artery) + scler (hard) + -osis (condition) = arteriosclerosis, hardening of the arteries.",
+    "erythr/o (red) + -cyte (cell) = erythrocyte, a red blood cell.",
+    "alges is the root for pain."
+   ],
+   "history": "Most medical roots come from Greek and Latin, the languages of the physicians who first named the body's parts and diseases. Because the roots were borrowed whole, the same pieces recur across all of medicine: once you know cardi/o in cardiomegaly, you also own part of cardiology, tachycardia, and electrocardiogram. The vocabulary is large, but the parts bin is small."
+  },
+  "prefixes": {
+   "what": "A prefix attaches to the front of a medical term and modifies its meaning: position, amount, or speed. Supra- means above, tachy- means fast, hypo- means low, and hyper- means high.",
+   "details": [
+    "Supraventricular tachycardia is a fast heart rhythm whose electrical activity starts above (supra-) the ventricles.",
+    "Hypoxia is hypo- (low) oxygen: too little oxygen reaching the tissues.",
+    "Hypo- and hyper- are a matched pair: the same patient's pressure can be low now against a long-standing problem of high pressure (hypertension)."
+   ]
+  },
+  "suffixes": {
+   "what": "A suffix attaches to the end of a medical term and usually names what is happening: a record, a condition, or an action. The suffix -gram means a record, so an electrocardiogram is the record of the heart's electrical activity.",
+   "details": [
+    "-gram (a record): an electrocardiogram records the heart's electricity; an echocardiogram records the heart using sound waves (echo-).",
+    "-ptysis (spitting): hemoptysis is coughing or spitting up blood. Vomiting blood is a different term, hematemesis.",
+    "-opia (vision condition): diplopia, from dipl- (double), is double vision."
+   ]
+  },
+  "positions and directional terms": {
+   "what": "Position and directional terms describe the body the same way for every provider, so a finding charted by one crew means the same thing to the next. Prone is face down and supine is face up; bilateral means both sides and unilateral means one side.",
+   "details": [
+    "bi- means two and uni- means one: cyanosis on both hands is bilateral; weakness on the left side only is unilateral.",
+    "The antecubital area (ante-, front, + cubit, elbow) is the front of the elbow, the usual place to start an IV.",
+    "Directional terms assume the standard anatomic position, so they stay fixed no matter how the patient is actually lying."
+   ]
+  },
+  "abbreviations": {
+   "what": "Abbreviations shorten common phrases in charts and radio reports: ASHD is arteriosclerotic heart disease, PMH is past medical history, and NKA is no known allergies. Their weakness is ambiguity: the same abbreviation can mean different things to different agencies.",
+   "details": [
+    "ASHD is built from the condition itself: arteriosclerosis (hardened arteries) plus heart disease.",
+    "PMH heads the part of the report covering conditions and events from before this call, such as a 2019 heart attack and diabetes.",
+    "NKA is the accepted entry for the allergy field when the patient reports no allergies to medications or foods.",
+    "The same abbreviation can carry different meanings in different contexts, which is how misreadings happen, as when two agencies on a transfer read one abbreviation two ways and mistimed a treatment."
+   ]
+  }
+ },
+ "nremt-ch5-terminology.json": {
+  "Prefixes": {
+   "what": "The front end of a medical term sets its direction. Prefixes and opening word parts tell you how much, how fast, and where: hyper- means high, hypo- means low, supra- means above, tachy- means rapid, and intra- means inside.",
+   "details": [
+    "cardi(o)- means heart: a cardiologist is a heart specialist. nephro- means kidney: a nephrologist treats kidneys.",
+    "hem(o)- and its combining form hemat(o)- both mean blood: hemoptysis is coughing up blood, and hematology is the study of blood.",
+    "cyano- means blue: cyanosis is the blue tint skin takes in hypoxia or poor perfusion. erythr/o- means red: erythrocytes are red blood cells.",
+    "latero- points away from the midline: lateral structures are the outer ones, farther from the body's center line."
+   ]
+  },
+  "Suffixes": {
+   "what": "A suffix closes a medical term and names its condition or structure. Two suffixes carry this set: -megaly means enlargement, and -cyte means cell.",
+   "details": [
+    "cardiomegaly = cardi/o (heart) + -megaly (enlargement): an enlarged heart, here in a patient with long-standing high blood pressure.",
+    "erythrocyte = erythr/o (red) + -cyte (cell): the red blood cell examined on a blood smear."
+   ]
+  },
+  "Conditions": {
+   "what": "These condition names are built from the chapter's word parts, and each one describes something you can see or measure on a call: dyspnea is difficulty breathing, hypoxia is low oxygen, tachycardia is a rapid heart rate, and hypertension and hypotension are high and low blood pressure.",
+   "details": [
+    "Hemoptysis is coughing up blood from the airway: hem/o (blood) + -ptysis (spitting).",
+    "Hypertension and hypotension are the hyper-/hypo- pair applied to blood pressure: 188/110 is high; 82/48 after blood loss is low.",
+    "The dyspnea patient in the case study breathed more easily sitting bolt upright; position is part of the finding, not just the word."
+   ],
+   "science": "Hypoxia is the condition underneath several of these terms. Every cell burns oxygen to make energy, and the red blood cells are the delivery fleet. When oxygen delivery falls (the pulse oximeter read 88% in the case study), tissues starve, the skin can turn blue (cyanosis), and the heart speeds up to compensate, which is one road into tachycardia."
+  },
+  "Anatomical directions": {
+   "what": "Anatomical directions describe the body from the standard anatomic position, so they never change with how the patient is lying. The paired terms are anterior/posterior (front/back), superior/inferior (above/below), medial/lateral (toward or away from the midline), and proximal/distal (closer to or farther from the trunk).",
+   "details": [
+    "Anterior is the front surface and posterior is the back surface; you check the posterior for hidden injuries before transport.",
+    "Proximal is closer to the trunk and distal is farther from it, nearer the free end of the limb: the proximal humerus is at the shoulder, and a distal forearm fracture is near the wrist.",
+    "Bilateral means on both sides of the midline and unilateral on one side; prone is face down and supine is face up."
+   ]
+  },
+  "Abbreviations": {
+   "what": "These abbreviations carry vital signs, history, and exam findings in shorthand: BP is blood pressure, HR is heart rate, HTN is hypertension, NRB is a nonrebreathing mask, and PERRLA describes pupils that are equal, round, and reactive to light and accommodation.",
+   "details": [
+    "The abdomen is charted in four quadrants divided at the umbilicus: RUQ, LUQ, RLQ, and LLQ (right and left, upper and lower).",
+    "RLQ pain is the classic chart entry for a patient being evaluated for appendicitis.",
+    "The NRB in the case delivered oxygen at 12 L/min; the abbreviation names the device, and the flow rate rides with it."
+   ]
+  }
+ },
+ "nremt-ch6-cases.json": {
+  "Planes and assessment landmarks": {
+   "what": "Anatomy uses standard planes and directional terms so every provider describes the same body the same way. The coronal plane splits front from back, the transverse plane splits top from bottom, and sagittal planes split left from right.",
+   "details": [
+    "Directional terms are based on the anatomic position: standing, facing forward, arms at the sides, with palms, head, and feet facing forward.",
+    "Topographic anatomy means working from surface landmarks — like the nipple line and the umbilicus (navel) — to the structures underneath them.",
+    "Inferior means below: a bruise documented as 'just inferior to the umbilicus' is just below the navel.",
+    "The carotid pulse is felt on the side of the neck, just beside the trachea.",
+    "The xiphoid process is the narrow, cartilaginous lower tip of the sternum — keep compression hands off it, because pressure there can cause injury."
+   ],
+   "history": "The shared vocabulary of anatomy was standardized during the Renaissance, when dissection-based atlases — most famously Andreas Vesalius's 1543 atlas of the human body — fixed one reference position and one set of Latin-based terms. The point then is the point now: a description should mean the same thing no matter how the patient happens to be lying or who is reading the report.",
+   "science": "The same three planes organize medical imaging. A CT slice across the waist is a transverse cut, and an MRI that shows only the right half of the head is a sagittal cut. Because the scanner, the surgeon, and the EMT all name the planes identically, a finding located on an image can be matched to the same spot on the patient's body."
+  },
+  "Skeletal system": {
+   "what": "The skeletal system is the body's frame of bones, cartilage, and joints. It supports the body, protects the organs, and works with the muscles to produce movement.",
+   "details": [
+    "The axial skeleton is the skull, vertebral column, and rib cage; the appendicular skeleton is the arms, legs, pelvis, and shoulder girdle.",
+    "The vertebral column is 33 vertebrae separated by tough, elastic intervertebral disks: 7 cervical, 12 thoracic, and 5 lumbar, ending in the fused sacrum and the coccyx (tailbone).",
+    "Calcium is the mineral bone cells rely on most to build bone that is hard and resilient.",
+    "Tendons attach muscle to bone; ligaments connect bone to bone and strengthen a joint — the tissue injured in a sprain.",
+    "Bone ends in a joint are covered by articular cartilage, and the joint capsule's synovial membrane secretes the synovial fluid that lubricates the joint."
+   ],
+   "science": "Bone is living tissue, not rock: bone cells continually deposit calcium salts into a fibrous frame, which is what makes bone hard yet slightly resilient instead of brittle. Joints trade stability for range — a hinge joint like the elbow moves in one plane only, while a ball-and-socket joint like the shoulder or the hip — a ball seated in a socket such as the acetabulum — moves in many directions."
+  },
+  "Respiratory compromise and metabolism": {
+   "what": "Respiratory compromise is the body's inability to move gas effectively. When oxygen delivery falls, cells are forced from aerobic to anaerobic metabolism, lactic acid builds up, blood pH drops, and cells begin to die.",
+   "details": [
+    "Perfusion is the flow of blood through the body tissues; shock (hypoperfusion) is the circulatory system failing to provide enough circulation to maintain normal cellular function.",
+    "Minute volume is tidal volume multiplied by respiratory rate: 500 mL per breath times 12 breaths equals 6,000 mL per minute.",
+    "Dead space is air sitting in the trachea and bronchi that never reaches the alveoli, so it cannot take part in gas exchange.",
+    "The V/Q ratio compares how much gas is being moved with how much blood flows around the alveoli; when they mismatch — as in a pulmonary embolism — gas exchange suffers.",
+    "Hypercapnia is an abnormally high level of carbon dioxide in the blood; hypoxia is a deficient oxygen concentration in the tissues."
+   ],
+   "science": "Gas moves by diffusion, from higher concentration to lower, which is why oxygen crosses from alveoli into blood without any pump. Cells cash nutrients in for ATP, the nucleotide that stores their energy; with oxygen they make it efficiently, and without oxygen they fall back on anaerobic metabolism, whose by-product is lactic acid. In the capillaries, hydrostatic pressure pushes fluid out while oncotic pressure — the pull of plasma proteins — draws it back in."
+  },
+  "Brain and nervous system control": {
+   "what": "The nervous system controls virtually all body activity. The central nervous system is the brain and spinal cord, and the brainstem — midbrain, pons, and medulla — is the control center for consciousness and the vital signs.",
+   "details": [
+    "The reticular activating system, in the upper brainstem, maintains consciousness and one's level of arousal.",
+    "The cerebrum is the largest division of the brain and handles perception and thought; the cerebellum coordinates voluntary movement of large and small muscle groups.",
+    "The sympathetic division drives the stress response, raising heart rate and breathing; the parasympathetic division runs rest, digestion, and relaxation. The somatic system governs voluntary movement.",
+    "Sensory nerves carry touch, heat, cold, and pain to the central nervous system; motor nerves carry commands out to the muscles. Axons carry impulses away from the neuron's cell body.",
+    "Beta-adrenergic receptors, when stimulated, increase heart rate and the force of contraction; alpha receptors constrict blood vessels. Epinephrine raises rate and pressure and eases breathing; norepinephrine constricts vessels."
+   ],
+   "science": "Neurons pass impulses from axon to the dendrites of the next cell using chemical messengers — norepinephrine is one of them, which is why drugs that mimic it move heart rate and blood pressure. The brain and cord also float in cerebrospinal fluid, produced in the brain's ventricles and flowing through the subarachnoid space, where it bathes and cushions them against the skull and spinal canal."
+  },
+  "Urinary system anatomy": {
+   "what": "The urinary system filters blood and removes waste as urine. The kidneys, its topmost organs, produce urine, which travels through the ureters to the bladder and leaves the body through the urethra.",
+   "details": [
+    "The kidneys are retroperitoneal — behind the abdominal cavity, above the level of the umbilicus — which is why kidney pain shows up in the flank and back. The adrenal glands sit on top of them, and the pancreas is retroperitoneal too.",
+    "The renal pelvis is the cone-shaped area inside the kidney that collects urine and funnels it into the ureter.",
+    "The urinary bladder is a smooth-muscle sac behind the pubic symphysis that collects and stores urine until it is released.",
+    "A kidney stone classically presents with sudden onset, wave-like flank pain, restlessness, pain spreading toward the groin, blood in the urine, and nausea or vomiting.",
+    "Beyond waste removal, the system controls fluid balance and helps control blood pH."
+   ],
+   "science": "A stone hurts in waves because of where it travels: the ureter is a muscular tube that squeezes in peristaltic waves to push urine downward, and when a stone blocks it, each squeeze against the obstruction spikes the pressure — and the pain — then eases off. The same irritation tears the lining enough to put blood in the urine, and the shared nerve pathways refer the pain toward the groin."
+  },
+  "Anatomy in assessment and communication": {
+   "what": "Anatomy knowledge directs the assessment: knowing which structures lie under a painful area tells you where to palpate, what to ask, and what to treat. Shared anatomic terms then carry those findings exactly to the next provider.",
+   "details": [
+    "Back pain can come from trauma, a muscle pull, a slipped disc, or a kidney stone — onset, character, and movement findings separate them.",
+    "Treating the wrong cause does real harm: immobilizing a kidney-stone patient can increase his pain, and it delays the position of comfort and pain management he actually needs.",
+    "A common terminology with hospital providers makes communication clearer, supports continuity of care, and builds trust and respect for the prehospital provider.",
+    "Documentation paints an accurate picture for providers who were never on scene; precise anatomic terms, the treatment given, and changes in vital signs let them move straight to focused care instead of restarting the assessment."
+   ]
+  },
+  "Cardiovascular system and blood": {
+   "what": "The cardiovascular system moves blood in two loops — pulmonary circulation between heart and lungs, and systemic circulation to the rest of the body. The heart's muscular wall, the myocardium, does the pumping.",
+   "details": [
+    "Blood enters the two upper chambers (atria) first, then passes to the lower chambers (ventricles) that pump it out. Systole is contraction; diastole is relaxation.",
+    "Cardiac output is stroke volume multiplied by heart rate: 70 mL per beat times 80 beats per minute equals 5,600 mL per minute.",
+    "The pulmonary artery is the exception among arteries — it carries oxygen-poor blood from the right ventricle to the lungs; the four pulmonary veins return oxygenated blood to the left atrium.",
+    "Capillaries, between the arterioles and venules, are where oxygen, carbon dioxide, nutrients, and waste actually pass between blood and tissues. The tunica media, the vessel wall's smooth-muscle layer, lets vessels constrict and dilate.",
+    "Plasma is the fluid that carries the cells: erythrocytes carry oxygen on hemoglobin, leukocytes defend against infection, and platelets start clot formation."
+   ],
+   "history": "Blood was once thought to ebb and flow like a tide. In 1628 the English physician William Harvey demonstrated that the heart is a pump driving blood in a one-way circuit — out through the arteries, back through the veins — which is the loop every pulse check and blood pressure reading still measures today.",
+   "science": "Each ventricular contraction launches a pressure wave down the arteries — that wave is the pulse your fingers feel at the wrist, neck, or foot. Flow through the circuit depends on pressure against resistance: systemic vascular resistance rises when the tunica media's smooth muscle constricts the vessels and falls when they dilate, which is one of the main levers the body uses to control blood pressure."
+  },
+  "Airway and respiratory anatomy": {
+   "what": "The respiratory system is every structure that contributes to breathing: the upper airway and pharynx, the larynx, the trachea, the bronchi, and the lungs, where gas exchange happens in the alveoli.",
+   "details": [
+    "The epiglottis is the thin, leaf-shaped valve that lets air pass into the trachea but keeps food and liquid out of it during swallowing.",
+    "The thyroid cartilage forms the upper larynx (the Adam's apple) and the cricoid cartilage forms the lower part; the cricothyroid membrane is the sheet of fascia connecting the two.",
+    "The pleura are the membranes covering the lungs and lining the chest; the pleural space between them is only a potential space under normal conditions.",
+    "The diaphragm is the muscular dome separating the thorax from the abdominal cavity, and its contraction drives inhalation.",
+    "The thorax is the chest cavity containing the heart, lungs, esophagus, and great vessels, protected by the thoracic cage."
+   ],
+   "science": "Breathing is a pressure trick: the diaphragm contracts and flattens, the chest cavity gets bigger, pressure inside drops below the air outside, and air flows in. Deep in the lungs that air reaches the alveoli — tiny sacs wrapped in capillaries, with walls so thin that oxygen and carbon dioxide cross by diffusion. Anything that stiffens the diaphragm, narrows the tubes, or floods the sacs breaks the trick at a predictable step."
+  },
+  "Digestive system": {
+   "what": "The digestive system processes food to nourish the body's cells. Food travels from the pharynx through the esophagus to the stomach, then through the small and large intestines in the abdomen, below the diaphragm.",
+   "details": [
+    "Peristalsis — wavelike contractions of smooth muscle — propels contents through the esophagus and the rest of the digestive tube.",
+    "The small intestine (duodenum, jejunum, and ileum) runs from the stomach to the cecum. Food mixed with stomach secretions that leaves the stomach is called chyme.",
+    "The appendix is the small tubular structure attached to the lower border of the cecum, in the right lower quadrant, and it often becomes inflamed.",
+    "The liver, the large solid organ in the right upper quadrant, produces bile; the gallbladder, a sac on its undersurface, collects the bile and discharges it into the duodenum.",
+    "The pancreas, lying below the liver and stomach in the retroperitoneal space, is a major source of digestive enzymes and also produces insulin."
+   ],
+   "science": "Digestion is chemistry run at body temperature, and enzymes are what make it fast enough — each one speeds a specific reaction, breaking food into pieces small enough to absorb. Bile does physical work instead: it breaks fat into tiny droplets so enzymes can get at it. The pancreas sits on both sides of the process, releasing most of the digestive enzymes into the intestine and the hormone insulin into the blood."
+  },
+  "Skin, endocrine, and reproductive systems": {
+   "what": "The skin is the body's watertight protective covering — an outer epidermis over a dermis holding follicles, glands, nerve endings, and blood vessels. The endocrine system is the gland-and-hormone message system that regulates activity in organs throughout the body.",
+   "details": [
+    "New skin cells are formed in the germinal layer, the deepest layer of the epidermis; the outermost layer is dead cells.",
+    "Subcutaneous tissue lies directly under the dermis, is largely fat, and insulates the body.",
+    "Mucous membranes line body cavities and passages that communicate with the environment, and mucus is the watery secretion that lubricates them.",
+    "Hormones are formed in specialized glands and carried in the blood to another organ or group of cells, where they regulate activity; enzymes speed up the rate of specific biochemical reactions.",
+    "The ovaries produce the ovum (egg), and fertilization usually occurs in the fallopian tubes; in the male, the prostate gland surrounds the urethra where it leaves the bladder and secretes part of the semen."
+   ],
+   "science": "The skin is a working organ, not wrapping paper. Its sealed epidermis keeps water in and germs out, the dermis senses touch, pressure, and temperature through its nerve endings, sweat glands dump heat by evaporation, and the fat layer underneath slows heat loss. That is why large skin losses — burns, for example — become whole-body problems of fluid loss, infection, and temperature control, not just surface wounds."
+  }
+ },
+ "nremt-ch7-cases.json": {
+  "Aging changes and falls": {
+   "what": "Aging changes every body system — slower reflexes, weaker muscles and balance, disturbed sleep — and the medications older adults take add side effects like dizziness and low blood pressure. Together, these make falls a central problem of older adulthood.",
+   "details": [
+    "Common reasons an older adult falls: balance problems, muscle weakness, and low blood pressure. High blood pressure by itself is not a typical cause of a fall.",
+    "The medication list matters: side effects from some medications can cause weakness, dizziness, or a drop in blood pressure, any of which can bring on a fall.",
+    "Expect a slower pupillary reaction to light in an older adult. Fixed, dilated, or unequal pupils would point to something else going on.",
+    "Changes in sleep patterns can follow age-related illness in the nervous system."
+   ],
+   "science": "The fall risk is several small declines adding up. Aging slows the nervous system's responses — the pupil reacting to light is one visible example — while muscle mass and balance fade, so a trip that a younger adult catches becomes a fall. Blood pressure control also gets less forgiving, and a medication that drops pressure at the wrong moment can take away the margin entirely."
+  },
+  "Communication and psychosocial issues": {
+   "what": "Older adults may answer questions more slowly without understanding any less, and late adulthood carries its own set of burdens: losing friends, isolation, depression, and the rising cost of health care.",
+   "details": [
+    "Give the older patient extra time to respond. Slower answers are normal; shouting or talking around her works worse.",
+    "Issues people commonly deal with in late adulthood: isolation, depression, grief over losing friends and loved ones, and rising health care costs."
+   ]
+  },
+  "Life expectancy and care of older adults": {
+   "what": "Life expectancy is shaped by the year and country a person is born into — with that era's public health advances, diet, and access to medical care — and by the person's own health. In the United States, family members provide most of the care older adults receive.",
+   "details": [
+    "Of the factors affecting vital signs in older adults, the patient's overall health is the one that can be maintained or changed over time.",
+    "Despite all the professional care options, family members provide the most care for older adults in the United States.",
+    "The large baby boom generation, born in the 1940s through the 1960s, has aged into older adulthood, increasing the need for extended care facilities."
+   ],
+   "economics": "Care for older adults runs mostly on unpaid family labor, not facilities — relatives provide the majority of it in the United States. The paid side is growing fast because the baby boom generation has reached older adulthood all at once, which is why assisted-living and extended care facilities keep opening: the demand is a demographic wave, not a trend, and it lands on families and public programs together."
+  },
+  "Infant assessment": {
+   "what": "Infant assessment runs on age-specific numbers and behavior: normal respirations of 25–50 and a heart rate of 100–160, diaphragm-driven belly breathing, and reflexes and social responses that tell you how the baby's brain and body are doing.",
+   "details": [
+    "A respiratory rate of 60 is above the normal infant range even when the heart rate is still within limits, and even a modest fever is significant in an infant whose immune system is not fully developed.",
+    "Belly breathing is normal for an infant — a less rigid, more horizontal rib cage and dependence on the diaphragm — unless it comes with retractions, poor color, or other distress signs.",
+    "By about 9 months a baby should react to strangers and show separation anxiety when his mother leaves; a flat response suggests altered mental status, possibly from hypoxia or dehydration.",
+    "The fontanelles are the soft spots where the infant's skull has not yet fused; they are a normal finding and usually disappear at approximately 18 months of age.",
+    "The Moro reflex is the startle response — arms thrown wide, fingers spread, then grabbing at the air. The palmar grasp reflex is gripping an object placed in the palm."
+   ],
+   "science": "Infants breathe with their bellies because of how they are built: the rib cage is soft and nearly horizontal, so it cannot lift and expand the way an adult's does, and the diaphragm does almost all the work. That makes the diaphragm a single point of failure — anything that tires it or blocks the small airways shows up fast, which is why respiratory rates climb early and infants tire sooner than older children."
+  },
+  "Toddler and adolescent assessment": {
+   "what": "Each age group has its own normal. Toddlers run respirations of 20–30 and a heart rate of 90–150 and are commonly shy with strangers; adolescents add the changes of puberty and a real need for privacy during the exam.",
+   "details": [
+    "A toddler's vital signs can be entirely normal while she cries and hides; being held by her mother, a quiet voice, and letting her hold the stethoscope often settle her.",
+    "Breast development, menstruation, a growth spurt, and acne are normal puberty changes for an adolescent, not abnormal findings.",
+    "A slightly fast respiratory rate and a fever in an adolescent fit a respiratory infection such as the flu.",
+    "When vital signs, lung findings, and mental status are all appropriate for the age group, that patient can wait while sicker patients are transported."
+   ]
+  },
+  "Older adult respiratory illness": {
+   "what": "Pneumonia hits older adults harder than younger people because aging weakens both the immune defenses and the breathing machinery itself — weaker respiratory muscles and cough, fewer cilia, and less lung surface for gas exchange.",
+   "details": [
+    "Confusion in an older adult with an oxygen saturation of 88% most likely reflects hypoxia; expect fast breathing and a fast heart rate alongside it.",
+    "A blood pressure that looks high may be near normal for the patient — many older adults live with hypertension.",
+    "Aging lungs lose respiratory muscle mass and strength, alveolar surface area, and chest-wall flexibility, so vital capacity falls.",
+    "Fewer cilia and weaker cough and gag reflexes make it harder to clear the airway and raise the risk of aspiration."
+   ],
+   "science": "The immune system ages along with everything else: white blood cells become less aggressive at fighting infection, so a flu that a younger household member shakes off can seed pneumonia in a grandparent. The lungs compound the problem — with less surface area for gas exchange and weaker muscles to move air, an infection that costs lung capacity costs an older adult far more of her reserve."
+  },
+  "Life span stages and development": {
+   "what": "Life span development divides life into stages with set age ranges, each carrying its own physical growth and mental milestones — from the neonate in the first month of life to the older adult at 61 years and beyond.",
+   "details": [
+    "Pediatric stages: neonate, birth to 1 month; infant, 1 month to 1 year; toddler, 1 to 3 years; preschooler, 3 to 6 years; school age, 6 to 12 years; adolescent, 12 to 18 years.",
+    "Adult stages: early adult, 19 to 40 years; middle adult, 41 to 60 years; older adult, 61 years and older.",
+    "From birth to about 18 months, infants work through trust versus mistrust: a planned, routine world with steady caregivers teaches them to trust.",
+    "Moral reasoning develops in levels: preconventional (act to avoid punishment or get what you want), conventional (seek the approval of peers and society), and postconventional (act on your own conscience)."
+   ],
+   "history": "The stage names come from two mid-1900s frameworks still used in training today. Erik Erikson described psychosocial stages that pair a task with a crisis at each age — trust versus mistrust is the first. Lawrence Kohlberg mapped moral reasoning into the preconventional, conventional, and postconventional levels. The textbook's stage questions are those two maps applied to patients."
+  },
+  "Body systems and injury terms": {
+   "what": "Three terms that cut across body systems: atherosclerosis, the plaque buildup that narrows arteries; nephrons, the kidney's tiny filtering units; and barotrauma, injury caused by pressure on enclosed body surfaces.",
+   "details": [
+    "Atherosclerosis is cholesterol and calcium building up inside the walls of arteries, forming plaque that eventually causes a partial or complete blockage of blood flow.",
+    "The nephrons are the basic filtering units of the kidneys — millions of them do all the filtering work.",
+    "Barotrauma is a risk whenever a patient is ventilated with excessive pressure, especially a small child."
+   ],
+   "science": "Plaque narrows an artery from the inside, and flow through a tube falls fast as the opening shrinks — so a vessel can look only partly blocked while delivering far less blood than the tissue needs. That is the same perfusion problem seen everywhere in assessment: the heart may beat normally while narrowed vessels quietly starve what is downstream."
+  }
+ },
+ "nremt-ch8-cases.json": {
+  "Emergency moves and drags": {
+   "what": "An emergency move drags or pulls a patient to safety before any assessment or care, because the scene itself is the immediate threat — fire, worsening smoke, or a load about to shift.",
+   "details": [
+    "The clothes drag pulls a patient clear by his clothing when he has to move the moment a load is lifted off him, with no time to position a board or lift him.",
+    "The defining feature is sequence: the patient is dragged or pulled to safety first, and assessment and care begin only once he is out of danger."
+   ]
+  },
+  "Body mechanics and team lifting": {
+   "what": "Body mechanics is lifting with a straight, locked back so the legs do the work and the load stays off the spine. Team lifts work only when the crew communicates — one plan, one count, everyone moving together.",
+   "details": [
+    "The one rule you cannot break: keep your back straight. Bending forward at the hips or rounding your back is exactly how providers get hurt.",
+    "In a body drag, your elbows should extend only just beyond the front of your torso; reaching farther pulls the load away from your center of gravity and strains your back and shoulders.",
+    "The power lift gets a backboard up: back upright, legs bent, and the lift done by straightening your legs. The power grip is how you hold the handle — palm up, thumb extended, the handle resting on your curved palm.",
+    "Before any lift, ask: Am I physically strong enough for this lift? Is there room to get into a proper stance? Do I need additional personnel? Fix a wrong answer before you lift.",
+    "Constant communication coordinates everyone's movements so the team moves as one — nobody twists, jerks, or takes a sudden uneven share of the load."
+   ],
+   "science": "Your spine works like a lever, and the load's distance from your body is the multiplier. The same patient held close is a manageable weight; held at arm's length, the leverage multiplies the force your lower back must resist. A straight, locked back keeps the force traveling down through the legs — the strongest muscles you have — instead of concentrating it on the small muscles and discs of the back."
+  },
+  "Lifts and carries": {
+   "what": "Three standard ways to move a patient by hand: the extremity lift, the direct ground lift, and the diamond carry. Each fits a specific patient position and injury picture.",
+   "details": [
+    "Extremity lift: lift by the arms and legs, for a patient who is supine or sitting with no suspected extremity or spinal injuries.",
+    "Direct ground lift: providers kneel along the sides of a supine patient, slide their arms under his back and legs, and lift straight up in one motion — only with no suspected spinal injury.",
+    "Diamond carry: four providers — one at the head, one at the foot, one on each side using one hand — so everyone faces forward. It is the standard way to hand-carry a board when the stretcher cannot reach the patient."
+   ]
+  },
+  "Spinal protection and extrication": {
+   "what": "When the mechanism or the symptoms suggest a spinal injury, the goal is to remove the patient with the least spinal movement possible: cervical collar, a short backboard or vest-type device, a long backboard, and manual stabilization until she is fully secured.",
+   "details": [
+    "A significant mechanism of injury alone is reason to consider spinal immobilization. A lack of neck or back pain does not clear the patient — pain and tingling can begin only after the initial shock wears off.",
+    "A stable patient with no life threats gets a careful removal that minimizes spinal movement. Rapid extrication is reserved for hazards or a deteriorating patient, and done properly it takes three knowledgeable and practiced providers.",
+    "The resource that matters most is sufficient personnel — including firefighters if needed — to control the move and keep the patient balanced and aligned. Equipment cannot substitute for hands.",
+    "New pain with tingling in the hands points to a possible cervical spine injury: produce as little neck motion as possible, and keep the manual hold even with a collar on, because a collar alone cannot totally stabilize the neck during a transfer.",
+    "Do not remove a collar for discomfort. It comes off only for an airway problem — and if it must come off, manual stabilization replaces it."
+   ],
+   "history": "For decades, nearly every trauma patient was strapped flat to a long backboard as a routine. Field practice has since become selective: providers now weigh mechanism, pain, and neurologic findings and use spinal motion restriction for the patients who need it, because boards themselves cause pain, pressure injury, and breathing difficulty on long transports. The cases in this set follow the selective approach — significant mechanism still earns protection.",
+   "science": "The spinal cord carries virtually all nerve messages between the brain and the body, packed into a cord about the width of a finger. That is why a neck injury announces itself in the hands: tingling or weakness far below the injury means the cord itself is being affected, and every unnecessary movement during extrication risks turning a partial cord injury into a complete one."
+  },
+  "Scoop stretcher": {
+   "what": "The scoop stretcher — also called the orthopaedic stretcher — separates into two sections that slide under a patient from either side and fasten at the head and foot, so the patient can be lifted without being log rolled.",
+   "details": [
+    "It is fitted around the patient where he lies, which makes it the choice for a possible spine or pelvic injury after a significant mechanism.",
+    "It fits situations with very little working room around the patient, where a log roll onto a backboard is not practical.",
+    "Once the patient is on the gurney, the sections separate and come away."
+   ]
+  },
+  "Stretchers, boards, and devices": {
+   "what": "Each carrying device fits a job: the wheeled ambulance stretcher does the everyday work, the backboard gives full-body support, and specialty devices — the stair chair, basket stretcher, and portable and flexible stretchers — cover stairs, rescues, and tight spaces.",
+   "details": [
+    "Wheeled ambulance stretcher: wheels plus a collapsible undercarriage, made for rolling beside the patient and loading into the ambulance.",
+    "Backboard — also called a spine board, trauma board, or longboard: the long, flat, rigid board for suspected hip, pelvic, spinal, or lower extremity injuries.",
+    "Stair chair: a lightweight folding device for carrying a conscious patient who can sit up, up or down narrow, turning stairs.",
+    "Basket stretcher, also called a Stokes litter: the rigid rescue stretcher that surrounds and supports the patient and lets water drain through holes in the bottom.",
+    "Portable stretcher: rigid fabric stretched across a strong rectangular tubular metal frame. Flexible stretcher: rigid and supportive once secured around the patient, but folds or rolls up for storage."
+   ]
+  },
+  "Bariatrics": {
+   "what": "Bariatrics is the branch of medicine concerned with the management — prevention or control — of obesity and the diseases that come with it.",
+   "details": [
+    "The word names a medical specialty, not a lifting technique or an age group.",
+    "In a care plan, a bariatric service is the dedicated team managing a patient's obesity and its allied diseases over the long term."
+   ]
+  }
+ },
+ "nremt-ch9-cases.json": {
+  "Team leadership and role assignments": {
+   "what": "On a multi-provider scene, the highest-level provider present serves as team leader: she directs the team's work and assigns the roles, even while she is performing a procedure herself.",
+   "details": [
+    "Leadership follows certification level, not arrival order — when an ALS crew arrives, the paramedic directs the team's work from that point.",
+    "After you give your report, do not pick your own task. Ask the team leader which role she needs you to fill, so work is coordinated instead of duplicated."
+   ]
+  },
+  "Handoff and transfer of care": {
+   "what": "A transfer of care hands both the patient and the information to the next provider — face to face, in a common standardized format, with as little interruption to treatment as possible.",
+   "details": [
+    "Give the verbal report directly to the crew taking over, face to face at the patient's side, so information and care transfer together without delay.",
+    "A complete report covers how the patient presented on your first assessment with his vital signs, the treatments given so far, and his current status now.",
+    "Anything relevant you find — a medication list, medical history paperwork — goes to the team leader, who is coordinating care.",
+    "Good eye contact, a standardized format, and a chance for questions or a summary read-back keep the information accurate."
+   ],
+   "history": "Structured handoffs were formalized in hospital care after patient-safety research identified the transfer of care as one of the most error-prone moments in medicine — information dropped between providers caused real harm. Standard formats and read-backs were the fix, and EMS adopted the same pattern: the report at the patient's side is a safety procedure, not a courtesy."
+  },
+  "Assisting ALS and monitoring care": {
+   "what": "Assisting ALS means keeping the basics running while the paramedic works: ventilate without pause, position the patient so she can place the tube, set up the IV cleanly, and then watch the equipment and report changes the moment they appear.",
+   "details": [
+    "Ventilation never pauses while intubation equipment is prepared. Preparing the patient — by continuing to ventilate — comes first.",
+    "Padding under the patient's shoulders helps align the airway so the paramedic can visualize it to place the tube.",
+    "A sudden increase in bag resistance while ventilating through a tube can signal an airway or tube problem. Alert the team leader right away, not after it becomes a crisis.",
+    "Once an IV line is running, watch whether the fluid is flowing and check the insertion site for swelling, bleeding, leaking, or discoloration."
+   ]
+  },
+  "Conflict, communication, and team growth": {
+   "what": "Team conflict runs in two gears. If a breakdown is disrupting critical patient care, speak up and fix it on the spot. If the patient is stable, let the moment pass and work the problem out calmly after the call.",
+   "details": [
+    "Do not argue at the patient's side over a refused offer of help while the patient is stable and being cared for — speak with the provider about it after the call.",
+    "When a disagreement stops critical care — ventilation falling off rate during packaging — intervene immediately, even if that means taking over the task yourself.",
+    "Crews that train and practice together frequently and realistically learn to work as a true team instead of independent providers working in parallel."
+   ]
+  },
+  "Recognizing and escalating a deteriorating patient": {
+   "what": "Escalation is recognizing when a patient is sliding beyond your level of care and getting a higher-level provider involved immediately — while you keep doing the jobs that cannot wait, like protecting the airway and starting cooling.",
+   "details": [
+    "In extreme heat and humidity, flushed skin and confusion point to a heat-related illness; a limp points to a leg problem such as a sprain, muscle pull, or blisters. Expect both.",
+    "With the ABCs stable, a full set of vital signs — including a temperature in these conditions — tells you how serious the condition is.",
+    "Respirations 28, pulse 124, blood pressure 94/60, and a temperature of 104°F with worsening confusion: notify the paramedic or physician assistant at once, maintain the airway, and start cooling while you wait.",
+    "Better numbers do not mean a safe patient: after cooling and fluids, a pulse of 116, borderline pressure, and persistent confusion read as compensated shock from dehydration and possible heatstroke — improved, but still seriously ill."
+   ],
+   "science": "The body cools itself mainly by sweating and evaporation, and high humidity defeats the evaporation half — sweat drips instead of cooling. Core temperature then climbs past the point where the brain works properly, which is why confusion is the danger sign in heat illness: the organ failing first is the one doing the assessing. Cooling from the outside is the treatment because the inside mechanism is already overwhelmed."
+  },
+  "Continuum of care": {
+   "what": "The continuum of care is connected, consistent care from first contact to discharge: each provider in the chain shares information and builds on the last one's work instead of starting over.",
+   "details": [
+    "Every link — first crew, ALS crew, transport crew, hospital staff — either carries the findings forward or loses them.",
+    "Good communication at each step improves team performance, safety, and the patient's outcome."
+   ]
+  },
+  "Team concepts and community health care models": {
+   "what": "Newer EMS models move care out into the community. Mobile integrated health care delivers health care where patients live rather than at an office or hospital, and community paramedicine gives experienced paramedics advanced training to evaluate patients at home, monitor chronic illness, and advocate for their patients.",
+   "details": [
+    "A team is not a group: team members hold assigned roles, work interdependently in a coordinated manner, and follow a designated leader. Providers each picking their own task are just a group.",
+    "Crew resource management is a set of procedures borrowed from high-consequence fields: anyone on the crew is empowered to speak up, communication is structured, and the team works to maintain shared situational awareness.",
+    "Situational awareness is knowledge and understanding of your surroundings — noticing the crowd, the blocked exit, the unstable equipment — and recognizing risks before anyone gets hurt."
+   ],
+   "history": "Crew resource management grew out of aviation in the late 1970s, after crash investigations — the 1978 crash of United Airlines Flight 173 is the classic case — showed that crews had the information to prevent disaster but failed to communicate it, with junior members afraid to challenge the captain. Aviation rebuilt its training around speaking up and structured communication; medicine and EMS later adopted the same system.",
+   "economics": "Community paramedicine and mobile integrated health care exist partly because of where the money goes: an emergency department visit and an ambulance transport are among the most expensive ways to handle a problem that a trained paramedic could evaluate or monitor at home. Programs aim to catch chronic illness and minor problems in the community, between doctor visits, instead of paying for the crisis version later."
+  }
+ },
+ "nremt-ch10-cases.json": {
+  "Scene size-up and safety": {
+   "what": "Scene size-up starts before you touch the patient: make sure the scene is safe, read what the surroundings already tell you about the call, and put on the protective equipment the scene calls for.",
+   "details": [
+    "Scene safety is the first concern on any call, before assessment or vital signs. You cannot help the patient if you or your crew get hurt walking in.",
+    "If a hazard can be made safe without endangering anyone, make it safe. If it cannot, back out to a safe area and call for the appropriate resources to handle it.",
+    "The scene itself is information: a patient found beside a road raises the possibility of trauma, and the traffic is a hazard you will have to guard against.",
+    "Personal protective equipment — gloves, masks, and other gear designed to block exposure to a pathogen or hazardous material — goes on before contact when the scene warns of disease, as with a tuberculosis outbreak and a HEPA mask.",
+    "Standard precautions are the routine measures behind using that equipment on every call."
+   ],
+   "history": "Barrier protection became routine during the AIDS epidemic of the 1980s, when the CDC introduced universal precautions — treating every patient's blood and body fluids as potentially infectious. The approach was later broadened into standard precautions, which apply to all patient care, and it is why gloves and masks are now staged on every ambulance rather than fetched for special calls."
+  },
+  "Primary assessment and life threats": {
+   "what": "The primary assessment is the first-minute step whose whole purpose is to find and start treating immediate life threats. It begins with the general impression you form as you walk up to the patient.",
+   "details": [
+    "The general impression — the overall picture from the surroundings, mechanism of injury, signs and symptoms, and chief complaint — determines the priority for patient care.",
+    "AVPU grades level of consciousness: Alert, responds to Verbal stimuli, responds to Pain, or Unresponsive.",
+    "A patient who can talk may still not know about hypoxia, low blood sugar, internal bleeding, or a brain injury — conversation alone cannot rule out life threats, and a nonverbal patient cannot answer at all.",
+    "A careful assessment gives clues about what is causing the problem and how stable the patient is, and it guides both your treatment and the hospital's decisions."
+   ]
+  },
+  "History taking and the chief complaint": {
+   "what": "History taking fills in the details behind the chief complaint — the reason the patient called, in the patient's own terms. SAMPLE organizes the general history, OPQRST organizes pain, and the step ends in your field impression.",
+   "details": [
+    "SAMPLE: Signs and symptoms, Allergies, Medications, Pertinent past history, Last oral intake, and Events leading up to the call. It lets you resume a history after an interruption without missing a piece.",
+    "OPQRST for pain: Onset, Provocation and palliation, Quality, Region and radiation, Severity, and Timing.",
+    "Pertinent negatives are negative findings — things the patient does not have — that warrant no care or intervention. Documenting them still narrows the picture.",
+    "Orientation is mental status measured by memory of person, place, time, and event.",
+    "The field impression is your conclusion about the cause of the patient's condition, reached after considering the situation, history, and scene. The general impression came earlier, at first contact."
+   ]
+  },
+  "Secondary assessment and reassessment": {
+   "what": "The secondary assessment is the detailed examination after life threats are handled — focused on the area of complaint for a responsive medical patient, systematic for trauma — and reassessment repeats the vital signs and key checks through the transport.",
+   "details": [
+    "Repeat vital signs at least every 15 minutes during transport, and every 5 minutes if they start to destabilize, or as often as the situation allows.",
+    "DCAP-BTLS is the checklist for each area of the body in a trauma exam: Deformities, Contusions, Abrasions, Punctures and penetrations, Burns, Tenderness, Lacerations, and Swelling.",
+    "When the patient cannot give a history, the only information available is the scene survey, the physical exam, and the vital signs — those clues drive your judgment.",
+    "High-value rechecks in an unresponsive patient: a repeat Glasgow Coma Scale score to track mental status over time, and a blood glucose reading, since hypoglycemia or hyperglycemia can cause unresponsiveness.",
+    "Document vital signs exactly as you measured them, along with changes such as a new response to pain. 'No change' without numbers is not a record."
+   ]
+  },
+  "Vital signs and perfusion": {
+   "what": "Vital signs are the key measurements used to evaluate a patient's overall condition — respirations, pulse, blood pressure, level of consciousness, and skin color, temperature, and condition. Underneath them all is perfusion: blood flowing through the tissues.",
+   "details": [
+    "Systolic pressure, the top number, is the increased pressure in an artery with each contraction of the ventricles; diastolic, the bottom number, is the resting pressure. Mean arterial pressure averages the pressure across one full cardiac cycle.",
+    "Tachycardia is a heart rate over 100 beats/min; bradycardia is under 60. Hypotension is pressure below the normal range and hypertension is above it — rate words and pressure words are not interchangeable.",
+    "Capillary refill evaluates distal circulatory function: blanch the blood from a nail bed and watch how quickly color returns after you release the pressure.",
+    "Pulse oximetry measures the oxygen saturation of hemoglobin in the capillary beds. Capnography, an ALS tool, noninvasively and continuously reports ventilatory status, arterial circulation, and tissue perfusion.",
+    "Vasoconstriction — the narrowing of a blood vessel — is one way a cold or stressed body keeps more blood near its core."
+   ],
+   "science": "Perfusion is the delivery step the whole system exists for: the heart can beat and the lungs can breathe, but tissues live only on what actually flows through them. That is why the simple signs cluster together — rate, pressure, skin, and capillary refill are four windows on the same flow. A pulse is the pressure wave of each contraction arriving at your fingers; capillary refill is that same circulation watched at the far end, in the smallest vessels."
+  },
+  "Breathing and airway findings": {
+   "what": "Breath sounds and breathing patterns locate the problem. Wheezing comes from narrowed lower airways, stridor from a partial blockage high in the airway, crackles from fluid in the air spaces, and rhonchi from mucus in the upper airways.",
+   "details": [
+    "Wheezing is high-pitched and whistling, most prominent on expiration, as in asthma. Stridor is harsh and high-pitched, heard on inspiration, and may be audible without a stethoscope.",
+    "Retractions (skin pulling in around the ribs), nasal flaring (widening of the nostrils), and labored breathing — using the neck, chest, back, and abdominal muscles to move air — are visible signs of increased breathing effort.",
+    "Tidal volume is the amount of air, in milliliters, moved into or out of the lungs in one breath; shallow respirations mean that volume has dropped, with poor chest excursion.",
+    "Two- to three-word dyspnea is a quick gauge of severity: the patient can speak only two or three words at a time before stopping to breathe. The tripod position — upright, leaning forward onto both arms, chin thrust forward — is the posture of hard breathing work.",
+    "The sniffing position, head and chin thrust slightly forward, helps keep the airway open. Spontaneous respirations are breathing that occurs without assistance."
+   ],
+   "science": "Each sound is physics you can hear. Air forced through a narrowed tube whistles — pitch rises as the opening shrinks, which is wheezing in small lower airways and stridor in the upper airway. Crackles are different: air bubbling through fluid in the air spaces pops the tiny sacs open. Reading the sound tells you the location — tube versus air space, upper versus lower — before any machine confirms it."
+  },
+  "Exam findings and assessment terms": {
+   "what": "Assessment language separates signs — objective findings you can see, hear, feel, or measure — from symptoms, the subjective findings only the patient can report. The cases build the vocabulary for what your hands and eyes find: crepitus, cyanosis, guarding, jaundice, and the rest.",
+   "details": [
+    "A blood pressure of 100/60 is a sign; chills the patient reports are a symptom. Both belong in the record, understood for what they are.",
+    "Crepitus is the grating sensation of fractured bone ends rubbing together. Subcutaneous emphysema feels similar — a crackling under the skin — but the cause is air trapped in the soft tissues, not bone.",
+    "Cyanosis is blue discoloration from a reduced level of oxygen in the blood. Jaundice is yellow skin and sclera from liver disease or dysfunction. A patient sweating profusely is diaphoretic.",
+    "Guarding is involuntary spasm of the abdominal wall to keep a sore area from moving, a sign of peritonitis. Paradoxical motion is the detached segment of a flail chest moving opposite to the rest of the chest wall.",
+    "A distracting injury — like a badly broken femur — can keep a patient from noticing other, even severe, injuries. That is why the exam does not stop at the patient's complaints."
+   ],
+   "history": "Two terms in this set come from organized trauma care. Triage — sorting patients by severity when there are more patients than crews — was developed in battlefield medicine and is now run through the incident command system at large disasters. The Golden Hour, the idea that definitive care for shock and traumatic injury should begin as fast as possible with on-scene time held to 10 minutes or less for critical patients, was popularized by trauma surgeon R Adams Cowley in the 1970s."
+  }
  }
 }
