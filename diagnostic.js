@@ -9,6 +9,11 @@
 // unanswered, by design — nothing here reads or writes attempt history,
 // and the diagnostic file is not in the site index, so no status page,
 // pie, or list ever reads it.
+// Each slice panel also carries a Done button (Damoni, Nov 28, 2026):
+// a diagnostic-local toggle in localStorage 'diagDone' ({topic:
+// {done, ts}}), synced by the NREMT copy of sync.js with newest-ts-wins
+// merging. Nothing else reads that key — the regular Chapter 1 pie,
+// attempts, and the Population list are untouched by it.
 (function () {
   var PALETTE = ['#2563eb', '#0891b2', '#059669', '#65a30d', '#d97706', '#dc2626', '#7c3aed', '#db2777', '#0d9488', '#475569', '#9333ea'];
   function esc(s) {
@@ -42,6 +47,17 @@
     });
     topics.sort(function (a, b) { return a.n - b.n; });
     var total = all.length;
+
+    // Done marks for diagnostic slices (see header): keyed by topic,
+    // one small record per slice.
+    var DONE_KEY = 'diagDone';
+    function loadDone() { try { return JSON.parse(localStorage.getItem(DONE_KEY) || '{}') || {}; } catch (e) { return {}; } }
+    function sliceIsDone(topic) { var r = loadDone()[topic]; return !!(r && r.done); }
+    function setSliceDone(topic, done) {
+      var all = loadDone();
+      all[topic] = { done: !!done, ts: Date.now() };
+      try { localStorage.setItem(DONE_KEY, JSON.stringify(all)); } catch (e) {}
+    }
 
     var svg = document.getElementById('dg-pie');
     var detail = document.getElementById('dg-detail');
@@ -88,9 +104,15 @@
       detail.innerHTML =
         '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[ai % PALETTE.length] + '"></span> ' + esc(s.topic) + '</p>' +
         '<p class="tp-detail-counts">Topic ' + (ai + 1) + ' of 33 \u00B7 ' + s.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(s.fromTest) + '</p>' +
-        '<p><a class="tp-practice" href="' + openHref(s.topic) + '">Open this slice</a></p>' +
+        '<p><a class="tp-practice" href="' + openHref(s.topic) + '">Open this slice</a> <button type="button" class="dg-done-btn">' + (sliceIsDone(s.topic) ? '\u2713 Done \u2014 tap to undo' : 'Done') + '</button></p>' +
         '<p class="tp-detail-hint">Inside, page through the questions and tap \u201CComment sheet\u201D on the ones that pertain to you. Leaving questions unanswered is by design.</p>' +
         qlist;
+      var dBtn = detail.querySelector('.dg-done-btn');
+      if (dBtn) dBtn.addEventListener('click', function () {
+        setSliceDone(s.topic, !sliceIsDone(s.topic));
+        draw();
+        renderList();
+      });
     }
     function sliceFromEvent(ev) {
       var t = ev.target;
@@ -111,11 +133,14 @@
     });
 
     var list = document.getElementById('dg-list');
-    list.innerHTML = topics.map(function (t, i) {
-      return '<div class="tp-topic-row"><span class="tp-topic-name">' + (i + 1) + '. ' + esc(t.topic) + '</span>' +
-        '<span class="tp-topic-meta">' + esc(t.fromTest) + ' \u00B7 ' + t.questions.length + ' questions</span>' +
-        '<a class="tp-practice" href="' + openHref(t.topic) + '">Open</a></div>';
-    }).join('');
+    function renderList() {
+      list.innerHTML = topics.map(function (t, i) {
+        return '<div class="tp-topic-row"><span class="tp-topic-name">' + (i + 1) + '. ' + esc(t.topic) + (sliceIsDone(t.topic) ? ' \u00B7 \u2713 Done' : '') + '</span>' +
+          '<span class="tp-topic-meta">' + esc(t.fromTest) + ' \u00B7 ' + t.questions.length + ' questions</span>' +
+          '<a class="tp-practice" href="' + openHref(t.topic) + '">Open</a></div>';
+      }).join('');
+    }
+    renderList();
     draw();
   }).catch(function () {
     document.getElementById('dg-detail').textContent = 'Could not load the diagnostic questions.';
