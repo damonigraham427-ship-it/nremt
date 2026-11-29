@@ -68,6 +68,12 @@
     entries.forEach(function (e) { if (chapters.indexOf(e.chapter) === -1) chapters.push(e.chapter); });
     chapters.sort(function (a, b) { return a - b; });
     if (!chParam) return renderCards(entries, chapters);
+    // Chapter 1's original pie is REMOVED (Damoni, Nov 29, 2026): the
+    // diagnostic is Chapter 1's pie now, so the Ch 1 topics page sends
+    // him straight there. His Ch 1 attempt history and the set files
+    // stay in storage untouched — only this display/entrance is gone.
+    // Other chapters render as before; Macro and Case Study pies too.
+    if (String(chParam) === '1') { location.replace('diagnostic.html'); return; }
     var macro = allNremt.filter(function (e) { return /macro/.test(e.file) && String(e.chapter) === String(chParam); })[0] || null;
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {

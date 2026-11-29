@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -166,6 +166,18 @@
     add(R); add(L);
     return out;
   }
+  function mergeDiagCommented(L, R) { // diagCommented: {topic: {ts}} presence records for diagnostic slices he has commented on; newest ts wins, same rule as diagDone. Read only by the diagnostic page.
+    var out = {};
+    function add(src) {
+      Object.keys(src || {}).forEach(function (f) {
+        var r = src[f];
+        if (!r || typeof r.ts !== 'number') return;
+        if (!out[f] || r.ts >= out[f].ts) out[f] = { ts: r.ts };
+      });
+    }
+    add(R); add(L);
+    return out;
+  }
   function mergeState(local, remote) {
     var out = {};
     var keys = {};
@@ -183,6 +195,7 @@
       else if (k === 'nomenclatureList') out[k] = mergeNomenclature(L, R);
       else if (k === 'sliceDone') out[k] = mergeSliceDone(L, R);
       else if (k === 'diagDone') out[k] = mergeDiagDone(L, R);
+      else if (k === 'diagCommented') out[k] = mergeDiagCommented(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;

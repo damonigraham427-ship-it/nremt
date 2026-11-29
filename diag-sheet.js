@@ -143,6 +143,13 @@
       if (window.examSync && window.examSync.sendReport) {
         clearInterval(wait);
         window.examSync.sendReport(report).then(function () {
+          // Record the comment for the diagnostic pie (Damoni,
+          // Nov 29, 2026): this slice now counts as commented.
+          try {
+            var dc = JSON.parse(localStorage.getItem('diagCommented') || '{}') || {};
+            dc[ctx.topic] = { ts: Date.now() };
+            localStorage.setItem('diagCommented', JSON.stringify(dc));
+          } catch (e) {}
           statusEl.textContent = 'Sent \u2713 \u2014 Edison will discuss it with you.';
           sendBtn.disabled = false;
         }).catch(function () {
