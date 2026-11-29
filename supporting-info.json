@@ -65,6 +65,54 @@
    "history": "In 1993, E. coli O157:H7 in undercooked Jack in the Box hamburgers sickened 732 people across four states; four children died and 178 were left with permanent injury. In 2011, Listeria on Jensen Farms cantaloupes infected 147 people in 28 states and killed 33, most of them elderly — the CDC called it the deadliest US foodborne outbreak in decades. One contaminated item, shipped nationally, can seed cases everywhere before anyone connects them.",
    "science": "Speed tells you the cargo. A preformed toxin — made by bacteria such as Staphylococcus aureus multiplying in food left sitting warm — is already finished when eaten, so vomiting and cramps hit within a few hours. A live infection swallowed with food takes much longer, because the organism must invade and multiply first. That is why dozens of people falling ill at the same time, a few hours after one shared dish, points to toxin rather than infection.",
    "perQuestion": {
+    "Your crew is dispatched to a nursing home where 14 residents developed vomiting and diarrhea a day after the same catered lunch. The suspected route of spread is a contaminated meal. What type of transmission is this?": {
+     "what": "A shared contaminated meal is the classic foodborne setup — one dish, many patients, all falling ill on the same clock.",
+     "details": [
+      "Fourteen residents ill a day after the same catered lunch: when a group falls ill together after one meal, the meal is the route — foodborne transmission.",
+      "In a nursing home the patients are elderly, so vomiting and diarrhea dehydrate fast. The patient count and what was served are facts worth reporting."
+     ],
+     "science": "A day's delay fits a live infection swallowed with food — the organism needs time to invade and multiply. A preformed toxin, by contrast, hits within hours."
+    },
+    "At a summer camp, dozens of children become ill with bloody diarrhea after eating undercooked burgers at a cookout. Investigators trace the bacteria to the ground beef. How was the organism transmitted?": {
+     "what": "Undercooked ground beef is a classic vehicle: grinding mixes surface bacteria through the meat, so the inside has to be cooked through to kill them.",
+     "details": [
+      "Bloody diarrhea in children after a cookout points at the burgers — investigators traced the bacteria to the ground beef.",
+      "Clusters are the clue: several children, the same food, the same illness. Report the pattern early."
+     ],
+     "science": "The burger-outbreak strain in this set's 1993 case, E. coli O157:H7, damages the gut lining — which is why the diarrhea is bloody rather than watery."
+    },
+    "A city issues a boil-water order after E. coli is found in the municipal supply, and your station begins running calls for dehydrated elderly patients with gastroenteritis. What transmission route is involved?": {
+     "what": "Foodborne transmission covers contaminated water as well as food — the route is what the patient ate or drank.",
+     "details": [
+      "A boil-water order means the municipal supply itself is the vehicle; the calls cluster around dehydrated elderly patients with gastroenteritis.",
+      "Ask what patients drank, not just what they ate."
+     ],
+     "science": "Boiling kills the bacteria in the water, and the order stays in place until testing shows the supply is clear. Elderly patients dehydrate fastest from gastroenteritis, which is why they dominate the call volume."
+    },
+    "At a church picnic, trays of chicken salad sandwiches are made in the morning and left sitting out, covered, for about five hours before anyone eats. The chicken was fully cooked when the salad was mixed. Within about three hours of the meal, dozens of guests are vomiting and cramping. What best explains how this food made people sick so fast?": {
+     "what": "This illness was poisoning by a toxin already in the food — not an infection that grew after the meal.",
+     "details": [
+      "The chicken was fully cooked; the danger came after. Five warm hours let bacteria such as Staphylococcus aureus multiply in the salad and release toxin into it.",
+      "Speed is the tell: vomiting and cramps within about three hours of the meal means a preformed toxin. A swallowed live infection takes much longer to show up."
+     ],
+     "science": "The toxin is already finished when the food is eaten, so the body reacts to the poison itself — heavy vomiting, fast onset — rather than to invading bacteria."
+    },
+    "After flooding, your county issues a boil-water order because the water supply may be contaminated. On a call for a family with vomiting and diarrhea, which change best reflects how this illness spreads?": {
+     "what": "After flooding, treat drinking water and food as the likely source — the history targets what the family took in over the past day.",
+     "details": [
+      "Flooding can push sewage and runoff into wells and water systems, which is why the county issues the boil-water order.",
+      "The wrong trails here are airborne, vector, and contact spread — none of them fit a contaminated water supply."
+     ],
+     "science": "Floodwater carries whatever it crossed — soil, sewage, chemicals — into wells and treatment systems, so contamination after a flood is the expectation, not the exception."
+    },
+    "In 1993, E. coli O157:H7 in undercooked hamburger patties from Jack in the Box restaurants sickened 732 people across four western states. Four children died and 178 people were left with permanent injury, including kidney and brain damage. What is the key lesson for EMTs from this outbreak?": {
+     "what": "The 1993 Jack in the Box outbreak: E. coli O157:H7 in undercooked hamburger patties — 732 people sickened across four western states, four children dead, 178 left with permanent injury.",
+     "details": [
+      "The EMT lesson: clusters of bloody diarrhea in children after eating out should be reported quickly — early recognition of foodborne transmission is how outbreaks get stopped.",
+      "The permanent injuries were kidney and brain damage — this strain's complications go well past diarrhea."
+     ],
+     "history": "The outbreak changed US food safety: E. coli O157:H7 was declared an adulterant in ground beef, and tougher federal meat-inspection rules (HACCP) followed in the years after."
+    },
     "In 2011, Listeria monocytogenes on whole cantaloupes from Jensen Farms in Colorado infected 147 people in 28 states. Thirty-three people died, most of them elderly, and one pregnant patient miscarriage. CDC called it the deadliest US foodborne outbreak in decades. What should EMTs keep in mind from this case?": {
      "what": "Listeria monocytogenes is the bacterium behind listeriosis, a foodborne infection carried here by contaminated whole cantaloupes.",
      "details": [
@@ -1483,6 +1531,54 @@
    "history": "In 1993, E. coli O157:H7 in undercooked Jack in the Box hamburgers sickened 732 people across four states; four children died and 178 were left with permanent injury. In 2011, Listeria on Jensen Farms cantaloupes infected 147 people in 28 states and killed 33, most of them elderly — the CDC called it the deadliest US foodborne outbreak in decades. One contaminated item, shipped nationally, can seed cases everywhere before anyone connects them.",
    "science": "Speed tells you the cargo. A preformed toxin — made by bacteria such as Staphylococcus aureus multiplying in food left sitting warm — is already finished when eaten, so vomiting and cramps hit within a few hours. A live infection swallowed with food takes much longer, because the organism must invade and multiply first. That is why dozens of people falling ill at the same time, a few hours after one shared dish, points to toxin rather than infection.",
    "perQuestion": {
+    "Your crew is dispatched to a nursing home where 14 residents developed vomiting and diarrhea a day after the same catered lunch. The suspected route of spread is a contaminated meal. What type of transmission is this?": {
+     "what": "A shared contaminated meal is the classic foodborne setup — one dish, many patients, all falling ill on the same clock.",
+     "details": [
+      "Fourteen residents ill a day after the same catered lunch: when a group falls ill together after one meal, the meal is the route — foodborne transmission.",
+      "In a nursing home the patients are elderly, so vomiting and diarrhea dehydrate fast. The patient count and what was served are facts worth reporting."
+     ],
+     "science": "A day's delay fits a live infection swallowed with food — the organism needs time to invade and multiply. A preformed toxin, by contrast, hits within hours."
+    },
+    "At a summer camp, dozens of children become ill with bloody diarrhea after eating undercooked burgers at a cookout. Investigators trace the bacteria to the ground beef. How was the organism transmitted?": {
+     "what": "Undercooked ground beef is a classic vehicle: grinding mixes surface bacteria through the meat, so the inside has to be cooked through to kill them.",
+     "details": [
+      "Bloody diarrhea in children after a cookout points at the burgers — investigators traced the bacteria to the ground beef.",
+      "Clusters are the clue: several children, the same food, the same illness. Report the pattern early."
+     ],
+     "science": "The burger-outbreak strain in this set's 1993 case, E. coli O157:H7, damages the gut lining — which is why the diarrhea is bloody rather than watery."
+    },
+    "A city issues a boil-water order after E. coli is found in the municipal supply, and your station begins running calls for dehydrated elderly patients with gastroenteritis. What transmission route is involved?": {
+     "what": "Foodborne transmission covers contaminated water as well as food — the route is what the patient ate or drank.",
+     "details": [
+      "A boil-water order means the municipal supply itself is the vehicle; the calls cluster around dehydrated elderly patients with gastroenteritis.",
+      "Ask what patients drank, not just what they ate."
+     ],
+     "science": "Boiling kills the bacteria in the water, and the order stays in place until testing shows the supply is clear. Elderly patients dehydrate fastest from gastroenteritis, which is why they dominate the call volume."
+    },
+    "At a church picnic, trays of chicken salad sandwiches are made in the morning and left sitting out, covered, for about five hours before anyone eats. The chicken was fully cooked when the salad was mixed. Within about three hours of the meal, dozens of guests are vomiting and cramping. What best explains how this food made people sick so fast?": {
+     "what": "This illness was poisoning by a toxin already in the food — not an infection that grew after the meal.",
+     "details": [
+      "The chicken was fully cooked; the danger came after. Five warm hours let bacteria such as Staphylococcus aureus multiply in the salad and release toxin into it.",
+      "Speed is the tell: vomiting and cramps within about three hours of the meal means a preformed toxin. A swallowed live infection takes much longer to show up."
+     ],
+     "science": "The toxin is already finished when the food is eaten, so the body reacts to the poison itself — heavy vomiting, fast onset — rather than to invading bacteria."
+    },
+    "After flooding, your county issues a boil-water order because the water supply may be contaminated. On a call for a family with vomiting and diarrhea, which change best reflects how this illness spreads?": {
+     "what": "After flooding, treat drinking water and food as the likely source — the history targets what the family took in over the past day.",
+     "details": [
+      "Flooding can push sewage and runoff into wells and water systems, which is why the county issues the boil-water order.",
+      "The wrong trails here are airborne, vector, and contact spread — none of them fit a contaminated water supply."
+     ],
+     "science": "Floodwater carries whatever it crossed — soil, sewage, chemicals — into wells and treatment systems, so contamination after a flood is the expectation, not the exception."
+    },
+    "In 1993, E. coli O157:H7 in undercooked hamburger patties from Jack in the Box restaurants sickened 732 people across four western states. Four children died and 178 people were left with permanent injury, including kidney and brain damage. What is the key lesson for EMTs from this outbreak?": {
+     "what": "The 1993 Jack in the Box outbreak: E. coli O157:H7 in undercooked hamburger patties — 732 people sickened across four western states, four children dead, 178 left with permanent injury.",
+     "details": [
+      "The EMT lesson: clusters of bloody diarrhea in children after eating out should be reported quickly — early recognition of foodborne transmission is how outbreaks get stopped.",
+      "The permanent injuries were kidney and brain damage — this strain's complications go well past diarrhea."
+     ],
+     "history": "The outbreak changed US food safety: E. coli O157:H7 was declared an adulterant in ground beef, and tougher federal meat-inspection rules (HACCP) followed in the years after."
+    },
     "In 2011, Listeria monocytogenes on whole cantaloupes from Jensen Farms in Colorado infected 147 people in 28 states. Thirty-three people died, most of them elderly, and one pregnant patient miscarriage. CDC called it the deadliest US foodborne outbreak in decades. What should EMTs keep in mind from this case?": {
      "what": "Listeria monocytogenes is the bacterium behind listeriosis, a foodborne infection carried here by contaminated whole cantaloupes.",
      "details": [

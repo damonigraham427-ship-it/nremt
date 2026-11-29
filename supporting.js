@@ -1,10 +1,15 @@
-// Supporting info — per-topic pamphlet with per-question sections (NREMT only).
+// Supporting info — per-topic pamphlet, PAGED by question (NREMT only).
 // Data: supporting-info.json keyed by file -> topic -> entry.
 // Entry: {what, details[], history, economics, science} (missing sections
-// stay out) plus optional perQuestion: {exact question text -> same section
-// shape}. The panel shows the WHOLE pamphlet (general sections, then every
-// per-question section, magazine style); opening it from a question
-// scrolls to that question's section.
+// stay out) plus optional perQuestion: {exact question text -> same
+// section shape}. Pamphlet shape (Damoni, Nov 28, 2026): pressing
+// Supporting info opens the pamphlet; page 1 is the topic Overview (the
+// general sections); each following page is ONE specific question in
+// the slice, in the slice's question order, holding that question's
+// supporting information; the ◀ ▶ arrows page through them with a
+// position readout ("Question X of N"). Opening from an exam question
+// lands on that question's page. Topics with no question pages show
+// the Overview alone, as before.
 // Comment channels, kept clearly separate and in different places:
 //  - "supporting-info": comment to Edison about the supporting info itself,
 //    sent from inside the supporting info panel (QA on the info).
@@ -81,8 +86,12 @@
       '.sup-channel{border-top:1px solid #cbd5e1;margin-top:14px;padding-top:10px}' +
       '.sup-channel h4{color:#0f172a}' +
       '.sup-bot-note{font-size:13px;color:#475569;margin:0 0 6px}' +
-      '.sup-pq{border-top:1px solid #cbd5e1;margin-top:14px;padding-top:6px}' +
+      '.sup-pq{border-top:1px solid #cbd5e1;margin-top:14px;padding-top:6px;scroll-margin-top:64px}' +
       '.sup-pq-q{font-size:13px;color:#475569}' +
+      '.sup-pager{position:sticky;top:8px;background:#fff;border:1px solid #0f766e;border-radius:8px;padding:6px 10px;display:flex;align-items:center;gap:10px;z-index:5;margin-top:14px}' +
+      '.sup-pager button{font-size:16px;padding:2px 12px}' +
+      '.sup-pager button:disabled{opacity:0.35}' +
+      '.sup-pg-label{font-size:13px;color:#475569}' +
       '.tp-sup-btn{margin-left:8px;font-size:13px}';
     document.head.appendChild(st);
 
@@ -145,22 +154,60 @@
     return h;
   }
 
-  // Magazine style (Damoni, Nov 28, 2026): the whole topic pamphlet stays
-  // visible in one scrollable panel; each question can carry its own
-  // tailored section (entry.perQuestion, keyed by exact question text),
-  // rendered after the general sections. Opening from a question scrolls
-  // to that question's section.
-  function renderSections(e, currentQuestion) {
-    var h = sectionsHtml(e);
+  // Paged pamphlet (Damoni, Nov 28, 2026): pages[0] is the Overview
+  // (general sections); pages[1..N] are one page per question section,
+  // in stored order. pageIdx = the page showing now.
+  var pages = [];
+  var pageIdx = 0;
+
+  function buildPages(e, currentQuestion) {
+    pages = [{ label: 'Overview', html: sectionsHtml(e) || '<p>No supporting info for this topic yet.</p>' }];
+    pageIdx = 0;
     if (e.perQuestion) {
-      Object.keys(e.perQuestion).forEach(function (q) {
+      Object.keys(e.perQuestion).forEach(function (q, i) {
         var pq = e.perQuestion[q] || {};
-        var mark = (currentQuestion && q === currentQuestion) ? ' id="sup-pq-current"' : '';
-        h += '<div class="sup-pq"' + mark + '><h4>For this question</h4>' +
-          '<p class="sup-pq-q">' + esc(q) + '</p>' + sectionsHtml(pq) + '</div>';
+        pages.push({ label: q, html: '<p class="sup-pq-q">' + esc(q) + '</p>' + sectionsHtml(pq) });
+        if (currentQuestion && q === currentQuestion) pageIdx = i + 1;
       });
     }
-    return h || '<p>No supporting info for this topic yet.</p>';
+  }
+
+  function pagerHtml() {
+    if (pages.length < 2) return '';
+    return '<div class="sup-pager" id="sup-pager">' +
+      '<button type="button" id="sup-pg-prev" aria-label="Previous page">&#9664;</button>' +
+      '<span class="sup-pg-label" id="sup-pg-label"></span>' +
+      '<button type="button" id="sup-pg-next" aria-label="Next page">&#9654;</button>' +
+      '</div><div id="sup-page"></div>';
+  }
+
+  function showPage(i) {
+    if (i < 0 || i >= pages.length) return;
+    pageIdx = i;
+    var pageEl = panel.querySelector('#sup-page');
+    var label = panel.querySelector('#sup-pg-label');
+    if (pages.length < 2) {
+      bodyEl.innerHTML = pages[0].html;
+      return;
+    }
+    if (pageEl) pageEl.innerHTML = pages[i].html;
+    if (label) {
+      var nQ = pages.length - 1;
+      label.textContent = i === 0
+        ? 'Overview \u00B7 ' + nQ + ' question page' + (nQ === 1 ? '' : 's')
+        : 'Question ' + i + ' of ' + nQ;
+    }
+    var prev = panel.querySelector('#sup-pg-prev');
+    var next = panel.querySelector('#sup-pg-next');
+    if (prev) prev.disabled = pageIdx <= 0;
+    if (next) next.disabled = pageIdx >= pages.length - 1;
+  }
+
+  function goPage(i) {
+    if (i < 0 || i >= pages.length || i === pageIdx) return;
+    showPage(i);
+    var bar = panel.querySelector('#sup-pager');
+    if (bar) bar.scrollIntoView({ block: 'start' });
   }
 
   window.openSupporting = function (file, topic, question) {
@@ -168,11 +215,16 @@
     load(function () {
       cur = { file: file, topic: topic };
       titleEl.textContent = topic || '';
-      bodyEl.innerHTML = renderSections(entryFor(file, topic) || {}, question || null);
+      buildPages(entryFor(file, topic) || {}, question || null);
+      bodyEl.innerHTML = pages.length < 2 ? pages[0].html : pagerHtml();
       edStatus.textContent = '';
       panel.hidden = false;
-      var target = question ? panel.querySelector('#sup-pq-current') : null;
-      (target || panel).scrollIntoView({ block: 'nearest' });
+      var prev = panel.querySelector('#sup-pg-prev');
+      var next = panel.querySelector('#sup-pg-next');
+      if (prev) prev.addEventListener('click', function () { goPage(pageIdx - 1); });
+      if (next) next.addEventListener('click', function () { goPage(pageIdx + 1); });
+      showPage(pageIdx);
+      panel.scrollIntoView({ block: 'nearest' });
     });
   };
 
