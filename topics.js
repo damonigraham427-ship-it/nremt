@@ -14,6 +14,21 @@
   var hist = {};
   try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { hist = {}; }
 
+  // "Done with this slice" (Damoni, Nov 28, 2026): a manual completion mark
+  // per set file, stored in the sliceDone key and synced like everything
+  // else. Record shape: { done: bool, ts: ms }. While done, every topic in
+  // the set shows Mastered. The mark STANDS over attempts — a later
+  // unfinished attempt does not un-complete it; tapping the button again
+  // (done:false with a newer ts) is the undo, and the slice falls back to
+  // its attempt-based status.
+  var sliceDone = {};
+  try { sliceDone = JSON.parse(localStorage.getItem('sliceDone') || '{}'); } catch (e) { sliceDone = {}; }
+  function sliceIsDone(f) { var r = sliceDone[f]; return !!(r && r.done); }
+  function setSliceDone(f, done) {
+    sliceDone[f] = { done: !!done, ts: Date.now() };
+    try { localStorage.setItem('sliceDone', JSON.stringify(sliceDone)); } catch (e) {}
+  }
+
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
@@ -118,7 +133,7 @@
 
   function renderChapter(es, ch, macro) {
     document.getElementById('tp-title').textContent = 'Chapter ' + ch + ' \u2014 Topics';
-    document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share.';
+    document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share. A set\u2019s panel has a \u201CDone with this slice\u201D button: it marks the whole set complete, and it stands until you tap it again.';
     document.getElementById('tp-main').hidden = false;
     if (macro) {
       var mb = document.createElement('p');
@@ -135,6 +150,20 @@
   }
 
   function buildChapter(groups, ch) {
+    // Recompute a group's counts / done / pct from its topics' current
+    // statuses. Used at build time and again when "Done with this slice"
+    // is tapped (the manual mark forces pct to 100).
+    function recount(g) {
+      g.counts = { 'Mastered': 0, 'Learning': 0, 'Ready to Learn': 0 };
+      g.topics.forEach(function (t) { g.counts[t.status]++; });
+      g.done = g.counts['Mastered'];
+      g.pct = g.topics.length ? Math.round(100 * g.done / g.topics.length) : 0;
+      if (g.isTextbook) {
+        var tb = (hist[g.entry.file] || [])[0];
+        g.pct = (tb && tb.total) ? Math.round(100 * (tb.score || 0) / tb.total) : 0;
+      }
+      if (g.manualDone) g.pct = 100;
+    }
     groups.forEach(function (g, gi) {
       g.color = PALETTE[gi % PALETTE.length];
       g.name = shortTitle(g.entry);
@@ -159,56 +188,68 @@
         var attempted = (hist[g.entry.file] || []).length > 0;
         g.topics = [{ name: 'All textbook case questions', n: g.questions.length, topic_n: 0, status: attempted ? 'Learning' : 'Ready to Learn', flagged: 0, all: true }];
       }
-      g.counts = { 'Mastered': 0, 'Learning': 0, 'Ready to Learn': 0 };
-      g.topics.forEach(function (t) { g.counts[t.status]++; });
-      g.done = g.counts['Mastered'];
-      g.pct = g.topics.length ? Math.round(100 * g.done / g.topics.length) : 0;
-      if (g.isTextbook) {
-        var tb = (hist[g.entry.file] || [])[0];
-        g.pct = (tb && tb.total) ? Math.round(100 * (tb.score || 0) / tb.total) : 0;
-      }
+      // Snapshot the attempt-based status of every topic (the undo target),
+      // then apply the manual "Done with this slice" mark if one is set.
+      g.topics.forEach(function (t) { t._auto = t.status; });
+      g.manualDone = sliceIsDone(g.entry.file);
+      if (g.manualDone) g.topics.forEach(function (t) { t.status = 'Mastered'; });
+      recount(g);
     });
 
     var totalTopics = groups.reduce(function (s, g) { return s + g.topics.length; }, 0);
     var realTopics = groups.reduce(function (s, g) { return s + (g.isTextbook ? 0 : g.topics.length); }, 0);
     var masteredTopics = 0;
-    groups.forEach(function (g) { if (g.isTextbook) return; masteredTopics += g.counts['Mastered']; });
-    var doneTopics = masteredTopics;
+    var doneTopics = 0;
+    function refreshTotals() {
+      masteredTopics = 0;
+      groups.forEach(function (g) { if (g.isTextbook) return; masteredTopics += g.counts['Mastered']; });
+      doneTopics = masteredTopics;
+    }
+    refreshTotals();
 
     // Up next: first Learning topic, else first Ready topic
-    var up = null;
-    ['Learning', 'Ready to Learn'].forEach(function (want) {
-      if (up) return;
-      groups.forEach(function (g) { if (up) return; g.topics.forEach(function (t) { if (!up && t.status === want && !t.all) up = { g: g, t: t }; }); });
-    });
-    var upEl = document.getElementById('tp-upnext');
-    if (up) {
-      upEl.hidden = false;
-      upEl.innerHTML = 'UP NEXT: <strong>' + esc(up.t.name) + '</strong> \u00B7 ' + esc(up.g.name) +
-        ' <a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(up.g.entry.file) + '&topic=' + encodeURIComponent(up.t.name) + '">Practice</a>';
+    function renderUpNext() {
+      var up = null;
+      ['Learning', 'Ready to Learn'].forEach(function (want) {
+        if (up) return;
+        groups.forEach(function (g) { if (up) return; g.topics.forEach(function (t) { if (!up && t.status === want && !t.all) up = { g: g, t: t }; }); });
+      });
+      var upEl = document.getElementById('tp-upnext');
+      if (up) {
+        upEl.hidden = false;
+        upEl.innerHTML = 'UP NEXT: <strong>' + esc(up.t.name) + '</strong> \u00B7 ' + esc(up.g.name) +
+          ' <a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(up.g.entry.file) + '&topic=' + encodeURIComponent(up.t.name) + '">Practice</a>';
+      } else {
+        upEl.hidden = true;
+        upEl.innerHTML = '';
+      }
     }
+    renderUpNext();
 
     // Pie
     var svg = document.getElementById('tp-pie');
     var CX = 210, CY = 210, R = 198;
-    var a = -Math.PI / 2;
-    var parts = [];
-    groups.forEach(function (g, gi) {
-      var span = totalTopics ? (Math.PI * 2) * (g.topics.length / totalTopics) : 0;
-      var order = [['Mastered', g.color], ['Learning', tint(g.color, 0.45)], ['Ready to Learn', tint(g.color, 0.82)]];
-      var cur = a;
-      order.forEach(function (o) {
-        if (!g.counts[o[0]]) return;
-        var sub = span * (g.counts[o[0]] / g.topics.length);
-        parts.push('<path d="' + wedge(CX, CY, R, cur, cur + sub) + '" fill="' + o[1] + '" stroke="#fff" stroke-width="2" data-group="' + gi + '"><title>' + esc(g.name) + '</title></path>');
-        cur += sub;
+    function pieHtml() {
+      var a = -Math.PI / 2;
+      var parts = [];
+      groups.forEach(function (g, gi) {
+        var span = totalTopics ? (Math.PI * 2) * (g.topics.length / totalTopics) : 0;
+        var order = [['Mastered', g.color], ['Learning', tint(g.color, 0.45)], ['Ready to Learn', tint(g.color, 0.82)]];
+        var cur = a;
+        order.forEach(function (o) {
+          if (!g.counts[o[0]]) return;
+          var sub = span * (g.counts[o[0]] / g.topics.length);
+          parts.push('<path d="' + wedge(CX, CY, R, cur, cur + sub) + '" fill="' + o[1] + '" stroke="#fff" stroke-width="2" data-group="' + gi + '"><title>' + esc(g.name) + '</title></path>');
+          cur += sub;
+        });
+        a += span;
       });
-      a += span;
-    });
-    parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
-    parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="40" font-weight="700" fill="#0f172a"></text>');
-    parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="14" fill="#475569"></text>');
-    svg.innerHTML = parts.join('');
+      parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
+      parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="40" font-weight="700" fill="#0f172a"></text>');
+      parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="14" fill="#475569"></text>');
+      return parts.join('');
+    }
+    svg.innerHTML = pieHtml();
 
     // Interaction state: preview = slice under the pointer; locked = tapped slice.
     var preview = -1, locked = -1, mi = 0;
@@ -250,6 +291,7 @@
       var html = '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + g.color + '"></span> ' + esc(g.name) +
         (locked >= 0 ? ' <button type="button" class="tp-reset" id="tp-reset">Whole chapter</button>' : '') + '</p>' +
         '<p class="tp-detail-counts"><span style="color:' + g.color + ';font-weight:700">' + g.pct + '% done</span> \u00B7 <span style="color:#15803d">Mastered ' + c['Mastered'] + '</span> \u00B7 <span style="color:#f59e0b">Learning ' + c['Learning'] + '</span> \u00B7 <span style="color:#2563eb">Ready ' + c['Ready to Learn'] + '</span></p>';
+      html += '<p class="tp-detail-counts"><button type="button" id="tp-done-btn">' + (g.manualDone ? '\u2713 Done with this slice \u2014 tap to undo' : 'Done with this slice') + '</button></p>';
       html += '<p class="tp-detail-counts"><a class="tp-practice" href="notepad.html?exam=' + encodeURIComponent(g.entry.file) + '">This set\'s Notepad</a> \u00B7 <a class="tp-practice" href="quality.html?exam=' + encodeURIComponent(g.entry.file) + '">This set\'s Quality review</a></p>';
       if (!g.isTextbook) {
         html += '<div class="tp-topic-row"><span class="tp-topic-name">Full set exam</span><span class="tp-topic-meta">every topic in this set</span><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(g.entry.file) + '">Start</a></div>';
@@ -266,6 +308,18 @@
       box.innerHTML = html;
       var rb = document.getElementById('tp-reset');
       if (rb) rb.addEventListener('click', function () { locked = -1; preview = -1; draw(); });
+      var dBtn = document.getElementById('tp-done-btn');
+      if (dBtn) dBtn.addEventListener('click', function () {
+        var nowDone = !g.manualDone;
+        setSliceDone(g.entry.file, nowDone);
+        g.manualDone = nowDone;
+        g.topics.forEach(function (t) { t.status = nowDone ? 'Mastered' : t._auto; });
+        recount(g);
+        refreshTotals();
+        svg.innerHTML = pieHtml();
+        renderUpNext();
+        draw();
+      });
     }
 
     function draw() {

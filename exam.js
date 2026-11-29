@@ -515,6 +515,7 @@ function finish() {
   document.getElementById('question-box').hidden = true;
   document.getElementById('progress').textContent = '';
   document.getElementById('result-box').hidden = false;
+  if (typeof refreshSliceBtn === 'function') refreshSliceBtn();
   document.getElementById('score').textContent = 'Score: ' + score + ' of ' + exam.questions.length;
 
   lastMissed = [];
@@ -716,6 +717,33 @@ document.getElementById('flag-btn').onclick = () => {
 };
 document.getElementById('quality-btn').onclick = () => { openQualityPanel(); };
 document.getElementById('research-btn').onclick = () => { openResearchPanel(); };
+
+// "Done with this slice" (Damoni, Nov 28, 2026): a button on the results
+// screen that marks the whole set complete — the same sliceDone record the
+// topics page writes (synced; the mark stands over attempts until tapped
+// again). The button element exists only on pages that opt in (NREMT), and
+// it shows only for full-set runs: not topic runs, not the population run,
+// not macro runs. Writing it never touches the run itself or its place.
+var sliceDoneBtn = document.getElementById('slice-done-btn');
+function refreshSliceBtn() {
+  if (!sliceDoneBtn) return;
+  sliceDoneBtn.hidden = !!topicParam || isPopulation || !file || /macro/.test(file);
+  if (sliceDoneBtn.hidden) return;
+  let rec = null;
+  try { rec = (JSON.parse(localStorage.getItem('sliceDone') || '{}') || {})[file]; } catch (e) { rec = null; }
+  sliceDoneBtn.textContent = (rec && rec.done) ? '\u2713 Done with this slice \u2014 tap to undo' : 'Done with this slice';
+}
+if (sliceDoneBtn) {
+  sliceDoneBtn.onclick = () => {
+    let all = {};
+    try { all = JSON.parse(localStorage.getItem('sliceDone') || '{}') || {}; } catch (e) { all = {}; }
+    const cur = !!((all[file] || {}).done);
+    all[file] = { done: !cur, ts: Date.now() };
+    try { localStorage.setItem('sliceDone', JSON.stringify(all)); } catch (e) {}
+    refreshSliceBtn();
+  };
+  refreshSliceBtn();
+}
 
 // Inline further research (Damoni, Nov 26, 2026): the button opens a
 // comment form right here in the exam — same in-page pattern as the
