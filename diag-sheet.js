@@ -9,11 +9,21 @@
 // correct answer, explanation). Answering is NOT required: the button is
 // live on every question before any answer is picked, and sending touches
 // nothing about the run or his place in it.
+// It also adds a "Scroll to next question" button (Damoni, Nov 28, 2026):
+// it fires the runner's own Next control, which advances and re-renders;
+// on an unanswered question nothing is recorded — no answer, no attempt,
+// no mark — the runner only keeps his place, as it does on any move.
+// The button hides on the last question of a slice (there is no next),
+// so scrolling can never end the run. The runner's own Back button
+// already moves back the same way. Diagnostic only: this file loads
+// only on the NREMT site and activates only for the diagnostic file, so
+// regular exams are untouched.
 (function () {
   var params = new URLSearchParams(location.search);
   if (params.get('exam') !== 'nremt-ch1-diagnostic.json') return;
 
   var byQuestion = {};
+  var posInRun = {}; // question text -> {pos, total} within its topic slice
   var ctx = null; // {fromFile, fromTest, topic, question, correct, explanation}
 
   function esc(s) {
@@ -23,6 +33,7 @@
   }
 
   fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    var groups = {};
     (d.questions || []).forEach(function (q) {
       byQuestion[q.question] = {
         fromFile: q.fromFile || 'nremt-ch1-diagnostic.json',
@@ -32,6 +43,12 @@
         correct: (typeof q.answer === 'number' && q.choices) ? (q.choices[q.answer] || '') : '',
         explanation: q.explanation || ''
       };
+      var g = groups[q.topic] || (groups[q.topic] = []);
+      posInRun[q.question] = { pos: g.length, total: 0 };
+      g.push(q.question);
+    });
+    Object.keys(groups).forEach(function (t) {
+      groups[t].forEach(function (qt) { posInRun[qt].total = groups[t].length; });
     });
     refreshCtx();
   }).catch(function () {});
@@ -44,6 +61,22 @@
   var anchor = document.getElementById('slice-done-btn') || document.getElementById('research-btn');
   if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(btn, anchor.nextSibling);
   else document.getElementById('question-box').appendChild(btn);
+
+  // Scroll button: sits right after the Comment sheet button in the
+  // same row. Hidden until the current question is identified, and
+  // hidden on the last question of the slice.
+  var scrollBtn = document.createElement('button');
+  scrollBtn.id = 'diag-scroll-btn';
+  scrollBtn.type = 'button';
+  scrollBtn.textContent = 'Scroll to next question \u2192';
+  scrollBtn.hidden = true;
+  btn.parentNode.insertBefore(scrollBtn, btn.nextSibling);
+  scrollBtn.addEventListener('click', function () {
+    var nb = document.getElementById('next-btn');
+    if (!nb) return;
+    panel.hidden = true;
+    nb.click();
+  });
 
   var panel = document.createElement('section');
   panel.id = 'diag-panel';
@@ -70,6 +103,8 @@
     var hit = byQuestion[text];
     if (hit) ctx = hit;
     if (ctx) contextEl.textContent = 'Chapter 1, ' + ctx.fromTest + ' \u00B7 Topic: ' + ctx.topic;
+    var p = posInRun[text];
+    scrollBtn.hidden = !(p && p.pos < p.total - 1);
   }
   // The runner swaps the question text in place; watch it, and also poll
   // cheaply in case a mutation is missed.
