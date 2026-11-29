@@ -63,7 +63,18 @@
     "Elderly and pregnant patients can be killed by foodborne illness — listeriosis in a pregnant or elderly patient with fever and confusion is easy to miss."
    ],
    "history": "In 1993, E. coli O157:H7 in undercooked Jack in the Box hamburgers sickened 732 people across four states; four children died and 178 were left with permanent injury. In 2011, Listeria on Jensen Farms cantaloupes infected 147 people in 28 states and killed 33, most of them elderly — the CDC called it the deadliest US foodborne outbreak in decades. One contaminated item, shipped nationally, can seed cases everywhere before anyone connects them.",
-   "science": "Speed tells you the cargo. A preformed toxin — made by bacteria such as Staphylococcus aureus multiplying in food left sitting warm — is already finished when eaten, so vomiting and cramps hit within a few hours. A live infection swallowed with food takes much longer, because the organism must invade and multiply first. That is why dozens of people falling ill at the same time, a few hours after one shared dish, points to toxin rather than infection."
+   "science": "Speed tells you the cargo. A preformed toxin — made by bacteria such as Staphylococcus aureus multiplying in food left sitting warm — is already finished when eaten, so vomiting and cramps hit within a few hours. A live infection swallowed with food takes much longer, because the organism must invade and multiply first. That is why dozens of people falling ill at the same time, a few hours after one shared dish, points to toxin rather than infection.",
+   "perQuestion": {
+    "In 2011, Listeria monocytogenes on whole cantaloupes from Jensen Farms in Colorado infected 147 people in 28 states. Thirty-three people died, most of them elderly, and one pregnant patient miscarriage. CDC called it the deadliest US foodborne outbreak in decades. What should EMTs keep in mind from this case?": {
+     "what": "Listeria monocytogenes is the bacterium behind listeriosis, a foodborne infection carried here by contaminated whole cantaloupes.",
+     "details": [
+      "The 2011 Jensen Farms outbreak: 147 people infected in 28 states, 33 died — most of them elderly — and one pregnant patient miscarried. The CDC called it the deadliest US foodborne outbreak in decades.",
+      "Field rule from this case: an elderly or pregnant patient with fever and confusion after suspect food should have listeriosis considered — in these groups foodborne illness can be deadly, and it is easy to miss.",
+      "One contaminated item shipped nationally can seed cases everywhere before anyone connects them, so a single patient's food history can be an early outbreak clue."
+     ],
+     "science": "Listeria is an intracellular bacterium: it can cross the placenta and the blood-brain barrier, which is why it causes miscarriage in pregnant patients and meningitis — fever with confusion — in elderly and immunocompromised patients. It also keeps growing at refrigerator temperatures, unlike most foodborne bacteria, so chilled ready-to-eat foods are a classic source."
+    }
+   }
   },
   "wellness": {
    "what": "Wellness is the active, ongoing pursuit of good health — daily habits of sleep, exercise, nutrition, and screening that build and keep health across a whole career, rather than reacting after illness or a bad call.",
@@ -1470,7 +1481,18 @@
     "Elderly and pregnant patients can be killed by foodborne illness — listeriosis in a pregnant or elderly patient with fever and confusion is easy to miss."
    ],
    "history": "In 1993, E. coli O157:H7 in undercooked Jack in the Box hamburgers sickened 732 people across four states; four children died and 178 were left with permanent injury. In 2011, Listeria on Jensen Farms cantaloupes infected 147 people in 28 states and killed 33, most of them elderly — the CDC called it the deadliest US foodborne outbreak in decades. One contaminated item, shipped nationally, can seed cases everywhere before anyone connects them.",
-   "science": "Speed tells you the cargo. A preformed toxin — made by bacteria such as Staphylococcus aureus multiplying in food left sitting warm — is already finished when eaten, so vomiting and cramps hit within a few hours. A live infection swallowed with food takes much longer, because the organism must invade and multiply first. That is why dozens of people falling ill at the same time, a few hours after one shared dish, points to toxin rather than infection."
+   "science": "Speed tells you the cargo. A preformed toxin — made by bacteria such as Staphylococcus aureus multiplying in food left sitting warm — is already finished when eaten, so vomiting and cramps hit within a few hours. A live infection swallowed with food takes much longer, because the organism must invade and multiply first. That is why dozens of people falling ill at the same time, a few hours after one shared dish, points to toxin rather than infection.",
+   "perQuestion": {
+    "In 2011, Listeria monocytogenes on whole cantaloupes from Jensen Farms in Colorado infected 147 people in 28 states. Thirty-three people died, most of them elderly, and one pregnant patient miscarriage. CDC called it the deadliest US foodborne outbreak in decades. What should EMTs keep in mind from this case?": {
+     "what": "Listeria monocytogenes is the bacterium behind listeriosis, a foodborne infection carried here by contaminated whole cantaloupes.",
+     "details": [
+      "The 2011 Jensen Farms outbreak: 147 people infected in 28 states, 33 died — most of them elderly — and one pregnant patient miscarried. The CDC called it the deadliest US foodborne outbreak in decades.",
+      "Field rule from this case: an elderly or pregnant patient with fever and confusion after suspect food should have listeriosis considered — in these groups foodborne illness can be deadly, and it is easy to miss.",
+      "One contaminated item shipped nationally can seed cases everywhere before anyone connects them, so a single patient's food history can be an early outbreak clue."
+     ],
+     "science": "Listeria is an intracellular bacterium: it can cross the placenta and the blood-brain barrier, which is why it causes miscarriage in pregnant patients and meningitis — fever with confusion — in elderly and immunocompromised patients. It also keeps growing at refrigerator temperatures, unlike most foodborne bacteria, so chilled ready-to-eat foods are a classic source."
+    }
+   }
   },
   "transmission": {
    "what": "Transmission is the way an infectious disease spreads — how the pathogen gets from its source to each new person, by whatever route: contact, air, a vehicle such as food, or a vector such as a mosquito.",
