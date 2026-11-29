@@ -15,17 +15,19 @@
   try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { hist = {}; }
 
   // "Done with this slice" (Damoni, Nov 28, 2026): a manual completion mark
-  // per set file, stored in the sliceDone key and synced like everything
-  // else. Record shape: { done: bool, ts: ms }. While done, every topic in
-  // the set shows Mastered. The mark STANDS over attempts — a later
-  // unfinished attempt does not un-complete it; tapping the button again
-  // (done:false with a newer ts) is the undo, and the slice falls back to
-  // its attempt-based status.
+  // per slice — a topic in a set — stored in the sliceDone key and synced
+  // like everything else. Record key: file + '|' + topic; shape
+  // { done: bool, ts: ms }. While done, that topic shows Mastered. The mark
+  // STANDS over attempts — a later unfinished attempt does not un-complete
+  // it; tapping the button again (done:false with a newer ts) is the undo,
+  // and the topic falls back to its attempt-based status. The button lives
+  // on every exam question (it completes the current question's slice) and
+  // on the set's panel here (it writes one record per topic in the set).
   var sliceDone = {};
   try { sliceDone = JSON.parse(localStorage.getItem('sliceDone') || '{}'); } catch (e) { sliceDone = {}; }
-  function sliceIsDone(f) { var r = sliceDone[f]; return !!(r && r.done); }
-  function setSliceDone(f, done) {
-    sliceDone[f] = { done: !!done, ts: Date.now() };
+  function sliceIsDone(f, topic) { var r = sliceDone[f + '|' + topic]; return !!(r && r.done); }
+  function setSliceDone(f, topic, done) {
+    sliceDone[f + '|' + topic] = { done: !!done, ts: Date.now() };
     try { localStorage.setItem('sliceDone', JSON.stringify(sliceDone)); } catch (e) {}
   }
 
@@ -189,10 +191,12 @@
         g.topics = [{ name: 'All textbook case questions', n: g.questions.length, topic_n: 0, status: attempted ? 'Learning' : 'Ready to Learn', flagged: 0, all: true }];
       }
       // Snapshot the attempt-based status of every topic (the undo target),
-      // then apply the manual "Done with this slice" mark if one is set.
-      g.topics.forEach(function (t) { t._auto = t.status; });
-      g.manualDone = sliceIsDone(g.entry.file);
-      if (g.manualDone) g.topics.forEach(function (t) { t.status = 'Mastered'; });
+      // then apply any manual "Done with this slice" marks, topic by topic.
+      g.topics.forEach(function (t) {
+        t._auto = t.status;
+        if (sliceIsDone(g.entry.file, t.name)) t.status = 'Mastered';
+      });
+      g.manualDone = g.topics.length > 0 && g.topics.every(function (t) { return sliceIsDone(g.entry.file, t.name); });
       recount(g);
     });
 
@@ -311,9 +315,11 @@
       var dBtn = document.getElementById('tp-done-btn');
       if (dBtn) dBtn.addEventListener('click', function () {
         var nowDone = !g.manualDone;
-        setSliceDone(g.entry.file, nowDone);
+        g.topics.forEach(function (t) {
+          setSliceDone(g.entry.file, t.name, nowDone);
+          t.status = nowDone ? 'Mastered' : t._auto;
+        });
         g.manualDone = nowDone;
-        g.topics.forEach(function (t) { t.status = nowDone ? 'Mastered' : t._auto; });
         recount(g);
         refreshTotals();
         svg.innerHTML = pieHtml();
