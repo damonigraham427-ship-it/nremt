@@ -144,7 +144,7 @@
     }
     if (String(ch) === '1') {
       var dg = document.createElement('p');
-      dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic pie \u2014 one question per topic, with comment sheets</a>';
+      dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic pie \u2014 every question, with comment sheets</a>';
       document.getElementById('tp-main').insertBefore(dg, document.getElementById('tp-main').children[1]);
     }
     Promise.all(es.map(function (e) {

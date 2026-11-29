@@ -1,11 +1,14 @@
-// Chapter 1 — Diagnostic pie (Damoni, Nov 28, 2026): a second pie for
-// Chapter 1 whose slices are the chapter's 33 TOPICS (the topic-level
-// tests), one sampled question per topic, held in
-// nremt-ch1-diagnostic.json. The pie is a sampler, not a status circle:
-// slices are equal, nothing here reads or writes attempt history. Each
-// slice opens its sampled question in the normal runner as a one-question
-// topic run, where the question's Comment sheet (diag-sheet.js) is the
-// point of the exercise.
+// Chapter 1 — Diagnostic pie (Damoni, Nov 28, 2026; full sets restored the
+// same night): a second pie for Chapter 1 whose slices are the chapter's
+// 33 TOPICS (the topic-level tests). Each slice holds that topic's FULL
+// question set from the regular sets — 238 questions total — held in
+// nremt-ch1-diagnostic.json. This is a commenting instrument for
+// custom-designing his exam: he opens a slice, pages through its
+// questions, and comments (via the Comment sheet, diag-sheet.js) only on
+// the questions that pertain to him. Many questions stay totally
+// unanswered, by design — nothing here reads or writes attempt history,
+// and the diagnostic file is not in the site index, so no status page,
+// pie, or list ever reads it.
 (function () {
   var PALETTE = ['#2563eb', '#0891b2', '#059669', '#65a30d', '#d97706', '#dc2626', '#7c3aed', '#db2777', '#0d9488', '#475569', '#9333ea'];
   function esc(s) {
@@ -21,20 +24,34 @@
     return 'M' + cx + ' ' + cy + ' L' + x0.toFixed(1) + ' ' + y0.toFixed(1) + ' A' + r + ' ' + r + ' 0 ' + large + ' 1 ' + x1.toFixed(1) + ' ' + y1.toFixed(1) + ' Z';
   }
   function shortTopic(t) { return t.length > 26 ? t.slice(0, 24) + '\u2026' : t; }
-  function openHref(q) {
-    return 'exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(q.topic);
+  function openHref(topic) {
+    return 'exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(topic);
   }
 
   fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
-    var qs = (d.questions || []).slice().sort(function (a, b) { return (a.topic_n || 0) - (b.topic_n || 0); });
+    var all = d.questions || [];
+    // Group by topic, in chapter topic order (topic_n of the first question).
+    var topics = [];
+    var byTopic = {};
+    all.forEach(function (q) {
+      if (!byTopic[q.topic]) {
+        byTopic[q.topic] = { topic: q.topic, fromTest: q.fromTest || '', n: q.topic_n || 0, questions: [] };
+        topics.push(byTopic[q.topic]);
+      }
+      byTopic[q.topic].questions.push(q);
+    });
+    topics.sort(function (a, b) { return a.n - b.n; });
+    var total = all.length;
+
     var svg = document.getElementById('dg-pie');
     var detail = document.getElementById('dg-detail');
     var CX = 210, CY = 210, R = 198;
     var parts = [];
-    var step = (Math.PI * 2) / qs.length;
-    qs.forEach(function (q, i) {
-      var a0 = -Math.PI / 2 + i * step;
-      parts.push('<path d="' + wedge(CX, CY, R, a0, a0 + step) + '" fill="' + PALETTE[i % PALETTE.length] + '" stroke="#fff" stroke-width="2" data-i="' + i + '"><title>' + esc(q.topic) + '</title></path>');
+    var ang = -Math.PI / 2;
+    topics.forEach(function (t, i) {
+      var sweep = (Math.PI * 2) * (t.questions.length / total);
+      t.a0 = ang; t.a1 = ang + sweep; ang = t.a1;
+      parts.push('<path d="' + wedge(CX, CY, R, t.a0, t.a1) + '" fill="' + PALETTE[i % PALETTE.length] + '" stroke="#fff" stroke-width="2" data-i="' + i + '"><title>' + esc(t.topic) + '</title></path>');
     });
     parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="dg-center-bg"></circle>');
     parts.push('<text id="dg-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a"></text>');
@@ -51,26 +68,29 @@
       var num = document.getElementById('dg-center-num');
       var lab = document.getElementById('dg-center-lab');
       if (ai >= 0) {
-        var q = qs[ai];
-        num.textContent = 'Topic ' + (ai + 1);
+        var t = topics[ai];
+        num.textContent = t.questions.length + ' qs';
         num.setAttribute('fill', PALETTE[ai % PALETTE.length]);
-        lab.textContent = shortTopic(q.topic);
+        lab.textContent = shortTopic(t.topic);
       } else {
-        num.textContent = '33';
+        num.textContent = String(total);
         num.setAttribute('fill', '#0f172a');
-        lab.textContent = 'topics sampled';
+        lab.textContent = 'questions \u00B7 33 topics';
       }
       if (ai < 0) {
-        detail.innerHTML = '<p class="tp-detail-hint">Pick a slice \u2014 its sampled question shows here.</p>';
+        detail.innerHTML = '<p class="tp-detail-hint">Pick a slice \u2014 its full question set shows here.</p>';
         return;
       }
-      var s = qs[ai];
+      var s = topics[ai];
+      var qlist = s.questions.map(function (q, j) {
+        return '<p class="dg-qline">' + (j + 1) + '. ' + esc(q.question) + '</p>';
+      }).join('');
       detail.innerHTML =
         '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[ai % PALETTE.length] + '"></span> ' + esc(s.topic) + '</p>' +
-        '<p class="tp-detail-counts">Topic ' + (ai + 1) + ' of 33 \u00B7 sampled from Chapter 1, ' + esc(s.fromTest) + '</p>' +
-        '<p>' + esc(s.question) + '</p>' +
-        '<p><a class="tp-practice" href="' + openHref(s) + '">Open this question</a></p>' +
-        '<p class="tp-detail-hint">On the question, tap \u201CComment sheet\u201D to say what you want to learn about this subject.</p>';
+        '<p class="tp-detail-counts">Topic ' + (ai + 1) + ' of 33 \u00B7 ' + s.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(s.fromTest) + '</p>' +
+        '<p><a class="tp-practice" href="' + openHref(s.topic) + '">Open this slice</a></p>' +
+        '<p class="tp-detail-hint">Inside, page through the questions and tap \u201CComment sheet\u201D on the ones that pertain to you. Leaving questions unanswered is by design.</p>' +
+        qlist;
     }
     function sliceFromEvent(ev) {
       var t = ev.target;
@@ -91,10 +111,10 @@
     });
 
     var list = document.getElementById('dg-list');
-    list.innerHTML = qs.map(function (q, i) {
-      return '<div class="tp-topic-row"><span class="tp-topic-name">' + (i + 1) + '. ' + esc(q.topic) + '</span>' +
-        '<span class="tp-topic-meta">' + esc(q.fromTest) + '</span>' +
-        '<a class="tp-practice" href="' + openHref(q) + '">Open</a></div>';
+    list.innerHTML = topics.map(function (t, i) {
+      return '<div class="tp-topic-row"><span class="tp-topic-name">' + (i + 1) + '. ' + esc(t.topic) + '</span>' +
+        '<span class="tp-topic-meta">' + esc(t.fromTest) + ' \u00B7 ' + t.questions.length + ' questions</span>' +
+        '<a class="tp-practice" href="' + openHref(t.topic) + '">Open</a></div>';
     }).join('');
     draw();
   }).catch(function () {
