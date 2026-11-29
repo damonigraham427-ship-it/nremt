@@ -68,12 +68,12 @@
     entries.forEach(function (e) { if (chapters.indexOf(e.chapter) === -1) chapters.push(e.chapter); });
     chapters.sort(function (a, b) { return a - b; });
     if (!chParam) return renderCards(entries, chapters);
-    // Chapter 1's original pie is REMOVED (Damoni, Nov 29, 2026): the
-    // diagnostic is Chapter 1's pie now, so the Ch 1 topics page sends
-    // him straight there. His Ch 1 attempt history and the set files
-    // stay in storage untouched — only this display/entrance is gone.
-    // Other chapters render as before; Macro and Case Study pies too.
-    if (String(chParam) === '1') { location.replace('diagnostic.html'); return; }
+    // Chapter 1 (Damoni, Nov 29, 2026): the ORIGINAL Ch 1 pie (the 6
+    // sets) is removed. In its place sits a SECOND pie populated by
+    // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
+    // the set files stay in storage untouched. Other chapters render
+    // as before; Macro and Case Study pies too.
+    if (String(chParam) === '1') { renderDiagPie(macro); return; }
     var macro = allNremt.filter(function (e) { return /macro/.test(e.file) && String(e.chapter) === String(chParam); })[0] || null;
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
@@ -137,6 +137,111 @@
       consider(topic, latestTopic, byTopicQ[topic]);
     });
     return out;
+  }
+
+  // Chapter 1's pie (Damoni, Nov 29, 2026, as corrected the same day):
+  // a SECOND pie in the original pie's place, populated by the
+  // diagnostic — NOT a pie on the diagnostic page (that page stays
+  // list-only). One slice per diagnostic topic (33), sized by question
+  // count. Solid color = marked Done in the diagnostic (diagDone);
+  // faded color = he has left a comment sheet on the topic
+  // (diagCommented, written by diag-sheet.js on each successful send);
+  // pale = neither. The four comments sent before the diagCommented
+  // key existed are seeded: medical control (x2), automated external
+  // defibrillator, HIPAA — all Set 1; the outbox holds them
+  // permanently, so the seed is a fact. Nothing here reads attempt
+  // history; the diagnostic stays unscored.
+  var DG_BASE_COMMENTED = { 'medical control': 1, 'automated external defibrillator': 1, 'HIPAA': 1 };
+  function renderDiagPie(macro) {
+    document.getElementById('tp-title').textContent = 'Chapter 1 \u2014 Diagnostic pie';
+    document.getElementById('tp-note').textContent = 'This pie fills in from the diagnostic: a slice turns faded color once you leave a comment sheet on that topic in the diagnostic, and solid when you mark it Done there. The original Chapter 1 pie is retired; your attempt history is kept in storage, untouched.';
+    document.getElementById('tp-main').hidden = false;
+    var hint = document.querySelector('.tp-center-hint');
+    if (hint) hint.textContent = 'Each slice is one diagnostic topic. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.';
+    if (macro) {
+      var mb = document.createElement('p');
+      mb.innerHTML = '<a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(macro.file) + '">Chapter 1 macro exam \u2014 all questions</a>';
+      document.getElementById('tp-main').insertBefore(mb, document.getElementById('tp-main').children[1]);
+    }
+    var dg = document.createElement('p');
+    dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets</a>';
+    document.getElementById('tp-main').insertBefore(dg, document.getElementById('tp-main').children[1]);
+
+    var doneMap = {};
+    try { doneMap = JSON.parse(localStorage.getItem('diagDone') || '{}') || {}; } catch (e) { doneMap = {}; }
+    var commentedMap = {};
+    try { commentedMap = JSON.parse(localStorage.getItem('diagCommented') || '{}') || {}; } catch (e) { commentedMap = {}; }
+    function isDone(t) { var r = doneMap[t]; return !!(r && r.done); }
+    function hasCommented(t) { return !!DG_BASE_COMMENTED[t] || !!commentedMap[t]; }
+
+    fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+      var topics = [];
+      var byTopic = {};
+      (d.questions || []).forEach(function (q) {
+        if (!byTopic[q.topic]) {
+          byTopic[q.topic] = { topic: q.topic, fromTest: q.fromTest || '', n: q.topic_n || 0, questions: [] };
+          topics.push(byTopic[q.topic]);
+        }
+        byTopic[q.topic].questions.push(q);
+      });
+      topics.sort(function (a, b) { return a.n - b.n; });
+      var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
+      var covered = topics.filter(function (t) { return isDone(t.topic) || hasCommented(t.topic); }).length;
+
+      var svg = document.getElementById('tp-pie');
+      var detail = document.getElementById('tp-detail');
+      var CX = 210, CY = 210, R = 198;
+      var locked = -1;
+      function drawPie() {
+        var parts = [];
+        var ang = -Math.PI / 2;
+        topics.forEach(function (t, i) {
+          var sweep = (Math.PI * 2) * (t.questions.length / totalQ);
+          var a0 = ang, a1 = ang + sweep; ang = a1;
+          var fill, op;
+          if (isDone(t.topic)) { fill = PALETTE[i % PALETTE.length]; op = '1'; }
+          else if (hasCommented(t.topic)) { fill = PALETTE[i % PALETTE.length]; op = '0.45'; }
+          else { fill = '#e2e8f0'; op = '1'; }
+          var dim = (locked >= 0 && i !== locked) ? ';opacity:0.55' : '';
+          parts.push('<path d="' + wedge(CX, CY, R, a0, a1) + '" fill="' + fill + '" fill-opacity="' + op + '" stroke="#fff" stroke-width="2" data-i="' + i + '" style="cursor:pointer' + dim + '"><title>' + esc(t.topic) + '</title></path>');
+        });
+        parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
+        parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">' + covered + ' / 33</text>');
+        parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="13" fill="#475569">topics covered</text>');
+        svg.innerHTML = parts.join('');
+        svg.querySelectorAll('path[data-i]').forEach(function (p) {
+          p.addEventListener('click', function () {
+            locked = +p.getAttribute('data-i');
+            drawPie();
+            drawDetail();
+          });
+        });
+        var bg = document.getElementById('tp-center-bg');
+        if (bg) bg.addEventListener('click', function () { locked = -1; drawPie(); drawDetail(); });
+      }
+      function drawDetail() {
+        if (locked < 0) {
+          var dc = topics.filter(function (t) { return isDone(t.topic); }).length;
+          var cc = topics.filter(function (t) { return !isDone(t.topic) && hasCommented(t.topic); }).length;
+          detail.innerHTML = '<p class="tp-detail-head">Chapter 1 \u2014 diagnostic standing</p>' +
+            '<p class="tp-detail-counts">' + covered + ' of 33 topics covered \u00B7 ' + cc + ' commented \u00B7 ' + dc + ' marked Done</p>' +
+            '<p class="tp-detail-hint">Tap a slice to see that topic\u2019s standing. Work the slices in the diagnostic \u2014 this pie updates from there.</p>';
+          return;
+        }
+        var t = topics[locked];
+        var state = isDone(t.topic) ? 'Marked Done in the diagnostic.' :
+          (hasCommented(t.topic) ? 'You have commented on this slice in the diagnostic.' : 'Not covered yet \u2014 no comment on it, and not marked Done.');
+        detail.innerHTML =
+          '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[locked % PALETTE.length] + '"></span> ' + esc(t.topic) + '</p>' +
+          '<p class="tp-detail-counts">Topic ' + (locked + 1) + ' of 33 \u00B7 ' + t.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(t.fromTest) + '</p>' +
+          '<p>' + esc(state) + '</p>' +
+          '<p><a class="tp-practice" href="exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(t.topic) + '">Open this slice in the diagnostic</a></p>';
+      }
+      drawPie();
+      drawDetail();
+    }).catch(function () {
+      document.getElementById('tp-detail').textContent = 'Could not load the diagnostic questions.';
+    });
   }
 
   function renderChapter(es, ch, macro) {
