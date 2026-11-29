@@ -1,0 +1,120 @@
+// Comment sheet for the Chapter 1 Diagnostic (Damoni, Nov 28, 2026).
+// Loads on the exam page but activates ONLY for the diagnostic exam file
+// (nremt-ch1-diagnostic.json). It adds a "Comment sheet" button to the
+// per-question button row and a panel in the same pattern as the Quality
+// review / Further research panels. He writes what he wants to learn
+// about the current question's subject — confusion and extra information
+// welcome — and Send reports it through examSync.sendReport as type
+// 'diagnostic' with the full context (origin set file, topic, question,
+// correct answer, explanation). Answering is NOT required: the button is
+// live on every question before any answer is picked, and sending touches
+// nothing about the run or his place in it.
+(function () {
+  var params = new URLSearchParams(location.search);
+  if (params.get('exam') !== 'nremt-ch1-diagnostic.json') return;
+
+  var byQuestion = {};
+  var ctx = null; // {fromFile, fromTest, topic, question, correct, explanation}
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+
+  fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    (d.questions || []).forEach(function (q) {
+      byQuestion[q.question] = {
+        fromFile: q.fromFile || 'nremt-ch1-diagnostic.json',
+        fromTest: q.fromTest || '',
+        topic: q.topic || '',
+        question: q.question,
+        correct: (typeof q.answer === 'number' && q.choices) ? (q.choices[q.answer] || '') : '',
+        explanation: q.explanation || ''
+      };
+    });
+    refreshCtx();
+  }).catch(function () {});
+
+  // Button + panel, built once the exam page's row exists.
+  var btn = document.createElement('button');
+  btn.id = 'diag-btn';
+  btn.type = 'button';
+  btn.textContent = '\uD83D\uDCDD Comment sheet';
+  var anchor = document.getElementById('slice-done-btn') || document.getElementById('research-btn');
+  if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(btn, anchor.nextSibling);
+  else document.getElementById('question-box').appendChild(btn);
+
+  var panel = document.createElement('section');
+  panel.id = 'diag-panel';
+  panel.className = 'note-card';
+  panel.hidden = true;
+  panel.innerHTML =
+    '<h3>\uD83D\uDCDD Comment sheet \u2014 this question</h3>' +
+    '<p id="diag-context" class="np-q"></p>' +
+    '<textarea id="diag-comment" class="note-area" rows="4" placeholder="What do you want to learn about this subject? Anything confusing, or extra information, goes here\u2026"></textarea>' +
+    '<button id="diag-send" type="button">Send to Edison</button> ' +
+    '<button id="diag-close" type="button">Close</button>' +
+    '<p id="diag-status" role="status"></p>';
+  var rp = document.getElementById('research-panel');
+  if (rp && rp.parentNode) rp.parentNode.insertBefore(panel, rp.nextSibling);
+  else document.getElementById('question-box').appendChild(panel);
+
+  var contextEl = panel.querySelector('#diag-context');
+  var textEl = panel.querySelector('#diag-comment');
+  var statusEl = panel.querySelector('#diag-status');
+
+  function refreshCtx() {
+    var qt = document.getElementById('question-text');
+    var text = qt ? qt.textContent : '';
+    var hit = byQuestion[text];
+    if (hit) ctx = hit;
+    if (ctx) contextEl.textContent = 'Chapter 1, ' + ctx.fromTest + ' \u00B7 Topic: ' + ctx.topic;
+  }
+  // The runner swaps the question text in place; watch it, and also poll
+  // cheaply in case a mutation is missed.
+  var qtEl = document.getElementById('question-text');
+  if (qtEl && window.MutationObserver) {
+    new MutationObserver(refreshCtx).observe(qtEl, { childList: true, characterData: true, subtree: true });
+  }
+  setInterval(refreshCtx, 700);
+
+  btn.addEventListener('click', function () {
+    refreshCtx();
+    statusEl.textContent = '';
+    panel.hidden = false;
+    panel.scrollIntoView({ block: 'nearest' });
+  });
+  panel.querySelector('#diag-close').addEventListener('click', function () { panel.hidden = true; });
+  panel.querySelector('#diag-send').addEventListener('click', function () {
+    var text = textEl.value.trim();
+    if (!text) { statusEl.textContent = 'Write what you want to learn first.'; return; }
+    if (!ctx) { statusEl.textContent = 'Still loading the question context \u2014 try again in a second.'; return; }
+    var report = {
+      id: 'dg' + Date.now(),
+      ts: new Date().toISOString(),
+      page: 'diagnostic',
+      type: 'diagnostic',
+      file: ctx.fromFile,
+      groups: [{
+        title: 'Chapter 1 Diagnostic \u2014 ' + ctx.fromTest + ' \u00B7 ' + ctx.topic,
+        items: [{ question: ctx.question, topic: ctx.topic, correct: ctx.correct, explanation: ctx.explanation, comment: text }]
+      }]
+    };
+    var sendBtn = panel.querySelector('#diag-send');
+    sendBtn.disabled = true;
+    statusEl.textContent = 'Sending\u2026';
+    var wait = setInterval(function () {
+      if (window.examSync && window.examSync.sendReport) {
+        clearInterval(wait);
+        window.examSync.sendReport(report).then(function () {
+          statusEl.textContent = 'Sent \u2713 \u2014 Edison will discuss it with you.';
+          sendBtn.disabled = false;
+        }).catch(function () {
+          statusEl.textContent = 'Could not send \u2014 sign in to sync first (blue bar at the top), then try again.';
+          sendBtn.disabled = false;
+        });
+      }
+    }, 200);
+  });
+})();

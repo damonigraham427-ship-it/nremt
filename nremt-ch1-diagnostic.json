@@ -1,0 +1,532 @@
+{
+ "questions": [
+  {
+   "answer": 0,
+   "choices": [
+    "A termination-of-resuscitation order is only as reliable as the accurate, complete findings the crew reports to the physician",
+    "Physicians should never give orders by phone",
+    "Crews may stop CPR whenever they believe a patient is dead",
+    "Online medical control removes the crew's responsibility for patient assessment"
+   ],
+   "explanation": "Ending resuscitation required a physician's order, and that order depended on an accurate crew report — the core of online medical control.",
+   "question": "In Southfield, Michigan in 2020, a physician declared Timesha Beauchamp dead by phone based on a crew's report; she was later found breathing at a funeral home, and regulators found the paramedic had stopped CPR early and reported inaccurate vitals. What does this case show about online medical control?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "medical control",
+   "topic_n": 1,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Defibrillation works only after hospital arrival",
+    "Immediate CPR and early defibrillation — the early links of the chain of survival — drive survival",
+    "An AED should be applied only after ALS providers arrive",
+    "A single shock guarantees a full recovery"
+   ],
+   "explanation": "Hamlin's case is a textbook chain of survival: quick recognition, immediate CPR, and early defibrillation, which UC Health credited for his recovery.",
+   "question": "When Buffalo Bills safety Damar Hamlin collapsed in cardiac arrest during a 2023 game in Cincinnati, trainers reached him within seconds, started CPR, and applied an AED; he needed one shock on the field and recovered with intact neurologic function. Which lesson does this case best illustrate?",
+   "source": "Flashcard Case Studies — Set 1",
+   "topic": "automated external defibrillator",
+   "topic_n": 2,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The agency bought newer equipment for the ambulances",
+    "One supervisor counseled the crew with the worst record",
+    "The medical director signed the new protocol",
+    "It reviews the whole system, changes practice based on the data, and keeps measuring the result"
+   ],
+   "explanation": "CQI is a cycle: review the whole system, change what the data points to, then measure again. A signature, new gear, or counseling one crew does not close that loop.",
+   "question": "A year of run reports shows that crews across the whole agency keep missing the same assessment step. The agency rewrites its protocol, retrains every crew, and keeps tracking the numbers to see whether the miss rate drops. What makes this continuous quality improvement rather than a one-time fix?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "continuous quality improvement",
+   "topic_n": 3,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Share the full story, because immediate family always has a right to know",
+    "Tell him her diagnosis but leave out the treatment details",
+    "Give him the run report number so he can look the call up himself",
+    "Decline to share her medical information, because she has not authorized its release"
+   ],
+   "explanation": "HIPAA protects a patient's health information, and an alert patient who has not authorized release keeps that protection even against family. Sharing part of the information, or a way to look it up, is still a disclosure.",
+   "question": "After a call, the patient's adult son phones the station and asks how his mother is doing. She is alert, and she has told the crew she does not want her information shared. What should you do?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "HIPAA",
+   "topic_n": 4,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "It is the only route any provider is allowed to use for emergency drugs",
+    "It puts the drug directly into the bloodstream, giving the fastest and most controllable effect",
+    "It keeps working even after the patient's circulation has stopped",
+    "It removes the need to confirm the drug's dose and concentration"
+   ],
+   "explanation": "IV therapy delivers medication straight into the circulation, so onset is fast and the dose can be titrated. Dose and concentration still have to be confirmed, and no route works once circulation has stopped.",
+   "question": "Your paramedic partner has just placed a line in a deteriorating patient's arm and is giving the next drug through it instead of as a shot in the muscle or by mouth. Why is that route the right choice for this patient?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "intravenous therapy",
+   "topic_n": 5,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The receiving hospital extends its medical license to any crew that transports patients there",
+    "Her national certification is itself a license to practice medicine in the field",
+    "She practices under the medical director's delegated authority, through the protocols and standing orders he signed",
+    "Her agency's operating certificate gives each of its EMTs independent authority to treat"
+   ],
+   "explanation": "EMTs do not practice medicine independently. A physician medical director delegates his medical authority to them through written protocols and standing orders — that delegation is what makes field treatment legal. Certification only records that she passed an exam, a hospital's license covers its own facility, and an agency's operating certificate authorizes the service to run, not the EMT to practice medicine.",
+   "question": "During a quality review, a new EMT is asked how she can legally give medications and perform treatments in the field when she holds no medical license of her own. Which explanation is correct?",
+   "source": "Flashcard Slides — Set 1",
+   "topic": "medical director",
+   "topic_n": 6,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Practice as an EMT in that state, because certification alone does not grant permission to practice",
+    "Sit for a specialty certification exam",
+    "Use the title “certified EMT” on a job application",
+    "Renew her national certification when it comes due"
+   ],
+   "explanation": "Certification says she met a national standard; it is not permission to work. She still needs the state's licensure before she can legally perform EMT skills there.",
+   "question": "An EMT passes the national registry exam and earns her certification, but her state application to practice is still pending. She is on tomorrow's ambulance schedule. What is she NOT yet allowed to do?",
+   "source": "Flashcard Slides — Set 2",
+   "topic": "certification",
+   "topic_n": 7,
+   "fromFile": "nremt-ch1-set2.json",
+   "fromTest": "Set 2"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Mutual aid is not permitted inside a primary service area",
+    "A primary service area is only as strong as its backup plan when the assigned provider runs out of units",
+    "Fire departments are forbidden to transport patients in such areas",
+    "Primary service areas guarantee a unit is always available"
+   ],
+   "explanation": "The deck's connection: a primary service area is only as strong as its backup plan when the assigned provider runs out of units.",
+   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
+   "source": "Flashcard Case Studies — Set 2",
+   "topic": "primary service area",
+   "topic_n": 8,
+   "fromFile": "nremt-ch1-set2.json",
+   "fromTest": "Set 2"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "He is covered, because his employer can keep him working until his credentialing file is reviewed again",
+    "He is practicing without licensure — national certification never substitutes for the state's permission, so he must stop until the state renews it",
+    "His national certification gives him a grace period to keep working while the state renewal is processed",
+    "Only his medical director can decide whether he keeps working, since the state is not involved after the first license"
+   ],
+   "explanation": "The stem gives two facts: the state's permission has expired, and only his certification is current. Certification shows he once met a standard; licensure is the state's actual permission to perform a regulated act, and without it he has no legal authority to treat patients, no matter what his employer or medical director says. There is no certification grace period that replaces the state's permission.",
+   "question": "An EMT's state permission to practice expired last month. His national certification is still current and his chief has not noticed, so he keeps running calls. Which statement about his situation is true?",
+   "source": "Quiz-Style Slides — Set 2",
+   "topic": "licensure",
+   "topic_n": 9,
+   "fromFile": "nremt-ch1-set2.json",
+   "fromTest": "Set 2"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Giving naloxone to the overdose patient in front of you",
+    "Transporting each overdose patient to the closest hospital",
+    "A community naloxone distribution and education program aimed at the whole county",
+    "Adding a second paramedic to every ambulance"
+   ],
+   "explanation": "Public health works on the health of entire populations, so a county-wide prevention program fits it. Treating and transporting the patient in front of you is individual care, even when the same drug is involved.",
+   "question": "Overdose deaths in your county have doubled in a year. Which response is a population-level public health approach rather than individual patient care?",
+   "source": "Flashcard Slides — Set 2",
+   "topic": "public health",
+   "topic_n": 10,
+   "fromFile": "nremt-ch1-set2.json",
+   "fromTest": "Set 2"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Telehealth removes the need for a field assessment",
+    "Low-acuity patients must always be transported to an ED",
+    "Telehealth brings physician decisions to the patient and keeps ambulances free for emergencies",
+    "MIH programs are run by hospitals, not EMS agencies"
+   ],
+   "explanation": "The deck's connection: telehealth brings physician decisions to the patient and keeps ambulances free for emergencies.",
+   "question": "Houston's ETHAN program connects low-acuity 911 patients by video to an emergency physician who decides whether they need the ED, a clinic, or a primary care referral; in its first year only 18% went by ambulance to the ED versus 74% of matched controls. What does ETHAN demonstrate about MIH?",
+   "source": "Flashcard Case Studies — Set 2",
+   "topic": "mobile integrated health care",
+   "topic_n": 11,
+   "fromFile": "nremt-ch1-set2.json",
+   "fromTest": "Set 2"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Credentialing, verifying his qualifications against the issuing records before letting him practice",
+    "Certification, checking his national exam score",
+    "Accreditation, the review of the agency's training program",
+    "Licensure, the state's initial permission for him to work"
+   ],
+   "explanation": "Credentialing is the employer's process of determining and checking the qualifications needed to practice in that system. Verifying documents against the issuing records, instead of trusting photocopies, is exactly the step that catches a forgery.",
+   "question": "A new hire treated patients for months before anyone discovered that his certificate was forged. The agency had only ever looked at his own photocopies. Which hiring step, done properly, should have caught this?",
+   "source": "Flashcard Slides — Set 2",
+   "topic": "credentialing",
+   "topic_n": 12,
+   "fromFile": "nremt-ch1-set2.json",
+   "fromTest": "Set 2"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Paramedic",
+    "Advanced EMT",
+    "Emergency medical responder",
+    "Emergency medical technician"
+   ],
+   "explanation": "IV therapy and certain emergency medications are within the advanced EMT scope, which sits above the EMT but below the paramedic.",
+   "question": "On scene, a provider starts an IV line and gives a patient one of the emergency medicines her training and protocols allow, but she does not perform paramedic-level skills. What level of provider is she?",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "advanced EMT",
+   "topic_n": 13,
+   "fromFile": "nremt-ch1-set3.json",
+   "fromTest": "Set 3"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Applying an AED to a pulseless, apneic patient",
+    "Placing an endotracheal tube and administering IV cardiac medications",
+    "Assisting a patient with his own prescribed nitroglycerin",
+    "Ventilating an apneic patient with a bag-mask device"
+   ],
+   "explanation": "An EMT is trained in basic life support: AED use, airway adjuncts, bag-mask ventilation, and assisting with prescribed medications. Endotracheal intubation and IV cardiac drugs belong to higher provider levels.",
+   "question": "Which of the following actions is OUTSIDE an EMT's scope of practice?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical technician",
+   "topic_n": 14,
+   "fromFile": "nremt-ch1-set3.json",
+   "fromTest": "Set 3"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Request an ALS intercept so a higher-level crew can meet you and provide those interventions",
+    "Continue to the most distant hospital without asking for help",
+    "Stop the ambulance and wait on scene until he stabilizes on his own",
+    "Attempt the IV medications yourselves after a quick online search"
+   ],
+   "explanation": "When a patient needs care above your level, the move is to bring that level to the patient with an ALS intercept. Attempting advanced skills you are not trained or authorized for puts the patient at risk.",
+   "question": "You are a basic-level crew transporting a patient whose condition is deteriorating. He now needs IV medications and an advanced airway that your crew cannot provide. What is the best move?",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "advanced life support",
+   "topic_n": 15,
+   "fromFile": "nremt-ch1-set3.json",
+   "fromTest": "Set 3"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Continuous quality improvement",
+    "Emergency medical dispatch",
+    "Online medical direction",
+    "Public safety access point"
+   ],
+   "explanation": "Emergency medical dispatch is the system that lets a call-taker do two jobs at once: select the appropriate units for a call and give the caller vital instructions until crews arrive — here, driven by a structured interrogation protocol. A public safety access point is the center itself, the place where 911 calls are answered, not the dispatch method; both centers in the stem are access points, but only the second is practicing EMD. Online medical direction is a physician directing field providers, and quality improvement reviews care afterward.",
+   "question": "Two 911 centers answer the same kinds of calls. At the first, call-takers write down the address and send an ambulance. At the second, call-takers work from a structured medical protocol: they question the caller with set questions, choose the response the answers call for, and coach the caller through care until the crew arrives. The second center is using:",
+   "source": "Quiz-Style Slides — Set 3",
+   "topic": "emergency medical dispatch",
+   "topic_n": 16,
+   "fromFile": "nremt-ch1-set3.json",
+   "fromTest": "Set 3"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The receiving hospital's trauma surgery team",
+    "The EMS system, the coordinated network of agencies that has to work as one",
+    "One EMT's clinical assessment skills",
+    "A single agency's scheduling office"
+   ],
+   "explanation": "EMS is the combined effort of several professionals and agencies, so a breakdown in coordination between them is a system failure. The documentation error is an individual failure; the radio problem is not.",
+   "question": "After a multi-car crash, a review finds that one EMT made a documentation error. It also finds that dispatch, fire, police, and the hospital each used different radio channels and never shared information during the response. The radio problem is best described as a failure of:",
+   "source": "Flashcard Slides — Set 3",
+   "topic": "emergency medical services",
+   "topic_n": 17,
+   "fromFile": "nremt-ch1-set3.json",
+   "fromTest": "Set 3"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Community paramedicine",
+    "Secondary prevention",
+    "Mobile integrated health care",
+    "Public health"
+   ],
+   "explanation": "The visit works because of the mechanism: in heart failure, a rapid weight gain is fluid building up days before a crisis, and catching it early lets a medication change prevent the emergency. The role doing that catching — an experienced, specially trained paramedic making planned home visits to manage a patient's known chronic illness — is community paramedicine. It is not secondary prevention, which means screening people to detect a disease they do not yet know they have; this patient's disease is diagnosed and being actively managed. Mobile integrated health care is the broader system umbrella, not the name of this paramedic's expanded role.",
+   "question": "A specially trained paramedic visits an enrolled heart-failure patient at home twice a week. The man was hospitalized twice last year. Today his scale shows a 4-pound gain since Tuesday and his ankles are newly swollen, so she calls his cardiologist, who raises his water pill dose over the phone. No ambulance is needed. This kind of scheduled, in-home management of a known chronic illness is:",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "community paramedicine",
+   "topic_n": 18,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Primary prevention",
+    "Community paramedicine",
+    "Evidence-based practice",
+    "Secondary prevention"
+   ],
+   "explanation": "The injury already happened, so limiting its effects is secondary prevention.",
+   "question": "After a man falls from a ladder, the crew carefully protects his spine so the injury does not get worse. What type of prevention is this?",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "secondary prevention",
+   "topic_n": 19,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "A device should stay in use as long as crews are familiar with it",
+    "'We've always done it' is not evidence — every intervention costs scene time and must earn its place with evidence",
+    "Randomized trials should not change EMS practice",
+    "MAST trousers failed only because crews applied them incorrectly"
+   ],
+   "explanation": "The MAST case's lesson is that tradition is not evidence and every intervention must earn its place with evidence.",
+   "question": "A 1989 Houston trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST. MAST did not improve survival, added prehospital time, and the Houston Fire Department stopped using the device. What lesson does this classic evidence-based medicine case teach?",
+   "source": "Flashcard Case Studies — Set 4",
+   "topic": "evidence-based medicine",
+   "topic_n": 20,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Emergency medical responder",
+    "Emergency medical dispatcher",
+    "Emergency medical technician",
+    "Paramedic"
+   ],
+   "explanation": "An EMR is a trained professional, such as a lifeguard, police officer, or firefighter, who may arrive first and provide initial care before the ambulance. The lifeguard is not the dispatched crew, the dispatcher, or a paramedic.",
+   "question": "A lifeguard pulls a drowning child from a pool and begins care. The ambulance is still six minutes away, and the lifeguard keeps working until the crew takes over. In the EMS system, the lifeguard is acting as a(n):",
+   "source": "Flashcard Slides — Set 4",
+   "topic": "emergency medical responder",
+   "topic_n": 21,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Public safety access point",
+    "Secondary prevention center",
+    "Emergency operations center",
+    "Medical control center"
+   ],
+   "explanation": "The public safety access point is the staffed center that first receives 911 calls and manages requests for police, fire, and ambulance service — which is why the caller's number and location data land on its screens even when the caller says nothing. An emergency operations center coordinates large incidents rather than answering routine 911 calls, and medical control is physician oversight of field care, not a call-answering center.",
+   "question": "A caller dials 911 and, panicking, hangs up without saying a word. The call-taker's screen still shows the caller's phone number and location, and help is sent to that address. The center where that call — and its location information — first landed is known as a:",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "public safety access point",
+   "topic_n": 22,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "Primary prevention",
+    "Continuous quality improvement",
+    "Medical direction",
+    "Secondary prevention"
+   ],
+   "explanation": "Correctly installed seats act before a crash, preventing the injury from occurring.",
+   "question": "Firefighters set up a free child car-seat check and install seats correctly for parents before anyone leaves the parking lot. What type of prevention is this?",
+   "source": "Quiz-Style Slides — Set 5",
+   "topic": "primary prevention",
+   "topic_n": 23,
+   "fromFile": "nremt-ch1-set5.json",
+   "fromTest": "Set 5"
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The National EMS Education Standards, which spell out what a course must teach",
+    "The agency's own protocol book",
+    "The Americans With Disabilities Act",
+    "The National EMS Scope of Practice Model"
+   ],
+   "explanation": "What a course must teach and what a provider may do are two different questions with two different documents. The Education Standards answer the dean's first question — course content. The Scope of Practice Model answers the second, because it is the document that assigns skills to each provider level. A local protocol book only reflects one agency's rules inside that scope, and the Americans With Disabilities Act covers disability rights, not clinical skills.",
+   "question": "A college is starting an AEMT program, and the dean asks two different questions. First: what must the course teach? Second: once they graduate, which skills will those AEMTs actually be allowed to perform? The second question is answered by:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "National EMS Scope of Practice Model",
+   "topic_n": 24,
+   "fromFile": "nremt-ch1-set5.json",
+   "fromTest": "Set 5"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Leave the interpreter behind and sort out communication when a family member reaches the hospital",
+    "Make sure the patient can communicate effectively, using the interpreter or another aid, and notify the hospital in advance",
+    "Refuse the transport until the patient provides her own interpreter",
+    "Rely only on handwritten notes, even though the patient says they do not work well for her"
+   ],
+   "explanation": "The ADA protects people with disabilities against discrimination, and for a deaf patient that means effective communication during care, not being cut off from it. Leaving the interpreter behind or refusing transport denies her equal access to care.",
+   "question": "Your patient is deaf and communicates through a sign-language interpreter who is on scene with her. Your partner suggests leaving the interpreter behind to save room in the ambulance. What should you do?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "Americans With Disabilities Act",
+   "topic_n": 25,
+   "fromFile": "nremt-ch1-set5.json",
+   "fromTest": "Set 5"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Credentialing",
+    "Benchmarking",
+    "Quality control",
+    "Continuous quality improvement"
+   ],
+   "explanation": "Quality control is oversight of the care given on individual calls: the medical director reviews a specific provider's reports, checks them against the standard, and corrects that provider. Continuous quality improvement — the label he used — is the system-wide side, collecting data from all crews over time to improve the whole system. Nothing in his description compares the agency with outside systems (benchmarking) or verifies a provider's qualifications to practice (credentialing).",
+   "question": "At a staff meeting, the medical director describes his month: 'I personally reviewed the patient care reports from one EMT's calls, checked each one against our protocols, and sat down with him about the two calls where his care fell short.' He calls this the department's continuous quality improvement. His label is wrong — the activity he described is actually an example of:",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "quality control",
+   "topic_n": 26,
+   "fromFile": "nremt-ch1-set5.json",
+   "fromTest": "Set 5"
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Emergency medical dispatcher",
+    "Emergency medical responder",
+    "Medical director",
+    "Paramedic"
+   ],
+   "explanation": "Endotracheal intubation, IV cardiac pharmacology, and rhythm interpretation together are the paramedic's advanced life support skill set — no lower level carries all three, which is why the intercept has to bring that level to the patient. An emergency medical responder provides basic first-response care only. The medical director and the emergency medical dispatcher direct care from off scene; neither rides the intercept to perform these skills.",
+   "question": "Your BLS crew is 35 minutes from the hospital with a man your AED shocked back to a weak pulse. His blood pressure is falling, his breathing is too slow to support him, and keeping his airway open is getting harder. He needs an advanced airway placed into the trachea, IV cardiac medications, and someone who can read the cardiac monitor and act on it during the rest of the transport. You request an intercept with the closest ALS unit. That unit must be staffed at which provider level?",
+   "source": "Flashcard Slides — Set 5",
+   "topic": "paramedic",
+   "topic_n": 27,
+   "fromFile": "nremt-ch1-set5.json",
+   "fromTest": "Set 5"
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The medication error goes to medical direction; the pay complaint and the promotion question go to the human resources department",
+    "The medication error goes to the human resources department; the pay complaint and the promotion question go to medical direction",
+    "All three matters go to medical direction, because they all grew out of patient care",
+    "All three matters go to the human resources department, because they all involve the same employee"
+   ],
+   "explanation": "Patient-care decisions, including a medication given outside protocol, belong to medical direction. Pay and career progression — two of the human resources department's three areas, along with EMT well-being — belong to human resources. The fact that one employee raised all three does not pull them into a single office; each matter follows the kind of problem it is.",
+   "question": "During a chart review, a medical director finds that an EMT gave a medication outside protocol. That same week, the EMT files a complaint that his overtime pay was figured wrong and asks how to be considered for a field training officer opening. Which pairing sends each matter to the right office?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "human resources department",
+   "topic_n": 28,
+   "fromFile": "nremt-ch1-set6.json",
+   "fromTest": "Set 6"
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Because email reminders transfer responsibility only when the EMT replies to them",
+    "Because the credential belongs to the individual EMT, and getting the continuing education to keep it current is that EMT's own responsibility — offering courses and reminders does not transfer the duty to the agency",
+    "Because the state office of EMS renews the card automatically whenever an agency offers the courses",
+    "Because an agency is never permitted to schedule continuing education for its own EMTs"
+   ],
+   "explanation": "Continuing education is the individual EMT's own responsibility to obtain. His agency did more than it had to — it offered the courses and sent reminders — but providing the opportunity is not the same as carrying the duty. The card lapsed because the credential, and the obligation to maintain it, belong to the EMT himself.",
+   "question": "Two EMTs work for the same agency, which offers every refresher course in-house and emails renewal reminders. One EMT attends and renews on time. The other skips the courses, lets his card lapse, and argues the reminders prove keeping him current was the agency's job. A hearing officer rejects his argument. Why?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Continuing education",
+   "topic_n": 29,
+   "fromFile": "nremt-ch1-set6.json",
+   "fromTest": "Set 6"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "That combat wounds are naturally less deadly than highway crash injuries",
+    "That hospitals were the weakest link and should be rebuilt before ambulances were improved",
+    "That an organized system of trained attendants, equipped transport, and coordinated care saves lives — and that civilians were dying because no such system existed for them",
+    "That military medics should be hired to replace civilian ambulance attendants"
+   ],
+   "explanation": "The report's argument was that the gap was the system, not the injuries: where care was organized — trained people, equipped transport, coordination — patients lived. Civilian ambulance care had none of that structure, which is why the report called for building the same kind of system at home. It never proposed replacing civilian attendants with soldiers, and it indicted prehospital care, not the hospitals, as the missing piece.",
+   "question": "In making its case, the 1966 white paper pointed to wounded soldiers in Vietnam, who were reached by trained medics, moved fast, and treated inside an organized system — and survived at rates civilian crash victims back home did not match. What was the comparison meant to prove?",
+   "source": "Quiz-Style Slides — Set 6",
+   "topic": "Accidental Death and Disability: The Neglected Disease of Modern Society",
+   "topic_n": 30,
+   "fromFile": "nremt-ch1-set6.json",
+   "fromTest": "Set 6"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "A skill-based slip, because his hands fumbled a familiar task",
+    "An equipment failure",
+    "A knowledge-based failure",
+    "A rule-based failure, because he knowingly broke a rule"
+   ],
+   "explanation": "The oximeter worked exactly as designed — carbon monoxide fools it — and the EMT broke no rule on purpose and fumbled no skill. The gap was in what he knew: he had never learned how carbon monoxide affects oximeter readings, so he reasoned from a number he trusted. An error that comes from not knowing the pertinent information is a knowledge-based failure.",
+   "question": "An EMT treats a patient found in a closed garage with a generator running. The pulse oximeter reads 99%, so the EMT decides the patient does not need oxygen and works at an unhurried pace — unaware that carbon monoxide tricks the oximeter into showing a normal reading, something he was never taught. The patient gets worse. Reviewers classify the error as:",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "Knowledge-based failure",
+   "topic_n": 31,
+   "fromFile": "nremt-ch1-set6.json",
+   "fromTest": "Set 6"
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Her EMT course's sponsoring hospital",
+    "The county health department",
+    "The National Registry of EMTs",
+    "The state office of EMS"
+   ],
+   "explanation": "The National Registry certifies that she passed the national exam — she already holds that card. The credential to actually practice in a state is issued by the state office of EMS, the state-level office that regulates the standards for prehospital care and the individuals who provide it. Until it issues hers, she cannot legally work, no matter what her Registry card says.",
+   "question": "Two friends pass the same national EMT exam on the same day. One starts running calls the next week. The other has her Registry card in hand but is told she still cannot work a shift, because the credential that lets her practice in her state has not been issued yet. Which body issues that credential?",
+   "source": "Flashcard Slides — Set 6",
+   "topic": "State office of EMS",
+   "topic_n": 32,
+   "fromFile": "nremt-ch1-set6.json",
+   "fromTest": "Set 6"
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Continuing education hours for recertification",
+    "OSHA's vaccination offer to current employees",
+    "EMT licensure/employment requirements, which include proof of immunization against certain communicable diseases",
+    "State office of EMS disciplinary rules"
+   ],
+   "explanation": "A real Texas EMT pipeline will not move an applicant forward without documented immunization or a titer proving immunity.",
+   "question": "A Texas EMT program run by TEEX requires applicants to submit proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years before the application moves forward. These requirements are part of what?",
+   "source": "Flashcard Case Studies — Set 6",
+   "topic": "EMT licensure/employment requirements",
+   "topic_n": 33,
+   "fromFile": "nremt-ch1-set6.json",
+   "fromTest": "Set 6"
+  }
+ ]
+}

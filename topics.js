@@ -142,6 +142,11 @@
       mb.innerHTML = '<a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(macro.file) + '">Chapter ' + ch + ' macro exam \u2014 all questions</a>';
       document.getElementById('tp-main').insertBefore(mb, document.getElementById('tp-main').children[1]);
     }
+    if (String(ch) === '1') {
+      var dg = document.createElement('p');
+      dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic pie \u2014 one question per topic, with comment sheets</a>';
+      document.getElementById('tp-main').insertBefore(dg, document.getElementById('tp-main').children[1]);
+    }
     Promise.all(es.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
         return { entry: e, questions: d.questions || [] };
