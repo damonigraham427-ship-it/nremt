@@ -68,13 +68,13 @@
     entries.forEach(function (e) { if (chapters.indexOf(e.chapter) === -1) chapters.push(e.chapter); });
     chapters.sort(function (a, b) { return a - b; });
     if (!chParam) return renderCards(entries, chapters);
+    var macro = allNremt.filter(function (e) { return /macro/.test(e.file) && String(e.chapter) === String(chParam); })[0] || null;
     // Chapter 1 (Damoni, Nov 29, 2026): the ORIGINAL Ch 1 pie (the 6
     // sets) is removed. In its place sits a SECOND pie populated by
     // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
     if (String(chParam) === '1') { renderDiagPie(macro); return; }
-    var macro = allNremt.filter(function (e) { return /macro/.test(e.file) && String(e.chapter) === String(chParam); })[0] || null;
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
     document.getElementById('tp-chapters').textContent = 'Could not load the exam list.';
