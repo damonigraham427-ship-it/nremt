@@ -146,12 +146,15 @@
   // count. Solid color = marked Done in the diagnostic (diagDone);
   // faded color = he has left a comment sheet on the topic
   // (diagCommented, written by diag-sheet.js on each successful send);
-  // pale = neither. The four comments sent before the diagCommented
-  // key existed are seeded: medical control (x2), automated external
-  // defibrillator, HIPAA — all Set 1; the outbox holds them
-  // permanently, so the seed is a fact. Nothing here reads attempt
-  // history; the diagnostic stays unscored.
-  var DG_BASE_COMMENTED = { 'medical control': 1, 'automated external defibrillator': 1, 'HIPAA': 1 };
+  // pale = neither. Comments the diagCommented key cannot prove are
+  // seeded: medical control (x2), automated external defibrillator,
+  // HIPAA — all Set 1, sent before the key existed — plus intravenous
+  // therapy (Nov 29, 2026, report dg1795989012229; seeded because
+  // whether his phone ran the recording build for that send is
+  // unconfirmed). The outbox holds them permanently, so the seed is a
+  // fact. Nothing here reads attempt history; the diagnostic stays
+  // unscored.
+  var DG_BASE_COMMENTED = { 'medical control': 1, 'automated external defibrillator': 1, 'HIPAA': 1, 'intravenous therapy': 1 };
   function renderDiagPie(macro) {
     document.getElementById('tp-title').textContent = 'Chapter 1 \u2014 Diagnostic pie';
     document.getElementById('tp-note').textContent = 'This pie fills in from the diagnostic: a slice turns faded color once you leave a comment sheet on that topic in the diagnostic, and solid when you mark it Done there. The original Chapter 1 pie is retired; your attempt history is kept in storage, untouched.';
