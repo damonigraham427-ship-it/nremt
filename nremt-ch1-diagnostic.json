@@ -1985,15 +1985,15 @@
    "fromTest": "Set 3"
   },
   {
+   "question": "A heart-failure patient keeps landing in the emergency department every few weeks — fluid builds up at home until he is in crisis, he gets treated and sent home, and the cycle repeats. Which chain shows how community paramedicine breaks that pattern?",
+   "choices": [
+    "The patient calls 911 sooner → the crew transports faster → the ED treats and discharges him → the cycle repeats, just with better response times",
+    "The ED flags him as a frequent visitor → his chart is marked → he is told to follow up with his own doctor → nothing else changes",
+    "His physician refers him → a community paramedic visits on a set schedule → she checks his condition and medications at home and reports what she finds → the physician adjusts treatment between crises, so problems get caught before they become 911 calls",
+    "A paramedic is stationed in the ED → she treats him there each time he arrives → he leaves with new prescriptions → the visits continue as before"
+   ],
    "answer": 2,
-   "choices": [
-    "Secondary prevention",
-    "Public safety access point",
-    "Community paramedicine",
-    "Evidence-based medicine"
-   ],
-   "explanation": "Providing ongoing care for a chronic condition in the community, outside of an emergency call, is community paramedicine.",
-   "question": "An experienced paramedic visits a patient at home each week to check his long-term heart condition and make sure he is taking his medicines correctly. What is this program called?",
+   "explanation": "Every link in the right chain does a job. It starts with a referral, not a 911 call. The visits are scheduled, so the patient is seen between crises instead of only during them. The home check covers the two things that actually decompensate — his condition and whether his medications are being taken right. And the findings go back to his physician, who can change treatment early. The other chains keep the reactive pattern (faster transport, a flagged chart, treatment inside the ED) and never put anyone in the home, which is the whole point of the model.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2001,31 +2001,31 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 0,
+   "question": "Two paramedics describe their jobs. The first completed advanced training and now carries a set panel of referred patients: scheduled home visits, chronic-condition checks, and a report to each patient's own doctor after every visit. The second works in a program office coordinating EMS, hospital, and clinic resources so that frequent 911 callers across the whole system get routed to the right level of care. Which statement sorts them correctly?",
    "choices": [
-    "Community paramedicine",
-    "Emergency medical responder",
-    "Secondary prevention",
-    "Public safety access point"
+    "Both are community paramedics, because both work outside of 911 response",
+    "The first is practicing community paramedicine — the expanded role of the specially trained paramedic; the second describes mobile integrated health care, the broader system that coordinates care across providers",
+    "The first is mobile integrated health care and the second is community paramedicine",
+    "Neither counts, because paramedics may only respond to 911 calls"
    ],
-   "explanation": "Home evaluations and helping patients connect to regular care are the work of community paramedicine.",
-   "question": "A specially trained paramedic does home health checks for frequent 911 callers and helps one patient get connected to a regular doctor. What is this role an example of?",
-   "source": "Quiz-Style Slides — Set 4",
-   "topic": "community paramedicine",
-   "topic_n": 18,
-   "fromFile": "nremt-ch1-set4.json",
-   "fromTest": "Set 4"
-  },
-  {
    "answer": 1,
+   "explanation": "Community paramedicine names the provider: an experienced paramedic with advanced training doing expanded work — home evaluations, chronic illness monitoring, patient advocacy — in the community. Mobile integrated health care is the wider umbrella: the system-level model that weaves EMS into the rest of health care so patients get coordinated care instead of repeated emergency trips. The two ideas overlap in practice — a community paramedic is often the person an MIH program sends through the door — but the role and the system are not the same thing, and swapping the labels loses that distinction.",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "community paramedicine",
+   "topic_n": 18,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "question": "On a scheduled home visit, a community paramedic checks a diabetic patient's feet and finds a small open blister on the sole. The patient is surprised — he never felt it and had no idea it was there. Why does finding something this small, this early, matter so much for him?",
    "choices": [
-    "Evidence-based medicine",
-    "Community paramedicine",
-    "Primary prevention",
-    "Emergency medical dispatch"
+    "It matters mainly for the record — every home visit is supposed to document at least one new finding",
+    "Diabetes damages the small nerves in the feet, so he genuinely cannot feel the injury; an unnoticed sore can break down into an ulcer, become infected, and end in amputation — catching it while it is still a blister is what breaks that chain",
+    "A blister proves his blood sugar is spiking dangerously right now, so he needs emergency transport before it gets worse",
+    "It does not really matter — a blister is too minor to act on and can safely wait for his next office visit"
    ],
-   "explanation": "Monitoring chronic conditions at home is a service provided under the community paramedicine model.",
-   "question": "Instead of only responding to emergencies, a veteran paramedic monitors diabetic patients at home and watches for problems before they become emergencies. What is this model of care called?",
+   "answer": 1,
+   "explanation": "The clue is in the stem: he never felt it. Years of high blood sugar damage the peripheral nerves (and the small blood vessels), so a diabetic patient loses the protective pain sensation that tells everyone else to limp, rest, and treat a sore. Without that alarm, a blister gets walked on, breaks down into an ulcer, and opens the door to infection — the path that leads to diabetic amputations. That is why the home visit includes a foot check at all: the paramedic is supplying the surveillance the patient's own nerves no longer provide, and a blister found today is cheap compared with an ulcer found next month.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2049,15 +2049,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 1,
+   "question": "A woman breaks her ankle in a fall, and the crew splints it and applies a cold pack. The splint doesn't set the bone and the cold doesn't undo the fracture — so why does doing both right away still change how this injury turns out?",
    "choices": [
-    "Primary prevention",
-    "Secondary prevention",
-    "Public safety access",
-    "Evidence-based medicine"
+    "Immobilizing the limb keeps the broken bone ends from tearing more muscle, blood vessels, and nerves every time it moves, and the cold narrows blood vessels so less swelling builds up in tissue that has little room to expand",
+    "The splint realigns the bone so healing can start on scene, and the cold numbs the tissue so the inflammatory response never begins",
+    "Splinting and cold are comfort measures only — the total damage from an injury is fixed at the moment of impact and nothing afterward changes it",
+    "The cold pack drops the limb's temperature enough to shut down inflammation completely, and stopping inflammation is what heals the fracture"
    ],
-   "explanation": "Care aimed at keeping an existing injury from causing more harm is secondary prevention.",
-   "question": "A woman has already broken her ankle in a fall, and the crew splints it and applies cold to reduce further damage and swelling. What type of prevention is this an example of?",
+   "answer": 0,
+   "explanation": "The damage from the impact itself is already done, but a second wave follows it: every movement grinds fracture fragments into soft tissue, and bleeding plus inflammation swell a tight space, raising pressure and starving tissue of blood. The splint blocks the mechanical part of that second wave and the cold slows the swelling part. That is the mechanism underneath secondary prevention — the event already happened, and the care limits how much damage follows it.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19,
@@ -2065,15 +2065,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "Following a car crash, EMTs control a patient's heavy leg bleeding within minutes of arrival. Which chain of events have they interrupted?",
    "choices": [
-    "Community paramedicine",
-    "Primary prevention",
-    "Secondary prevention",
-    "Emergency medical response"
+    "Blood loss, then falling circulating volume, then shock, then organs starved of oxygen, then death",
+    "Blood loss, then wound infection, then fever, then organ failure several days later",
+    "Pain, then rising blood pressure, then a stroke, then brain damage",
+    "Bleeding, then clotting at the wound, then swelling, then pressure on the nerves"
    ],
-   "explanation": "Acting after the event to limit how bad the outcome becomes is secondary prevention.",
-   "question": "Following a car crash, EMTs control a patient's bleeding promptly so blood loss and shock do not progress. What type of prevention does this represent?",
+   "answer": 0,
+   "explanation": "Bleeding kills by volume: less blood circulating means less oxygen delivered, which becomes shock and then organ damage. Controlling the bleeding breaks the first link of that chain. That is secondary prevention — the crash already happened, so this care limits how far the injury's effects run. Primary prevention, like the seat belt, would have acted before the crash ever occurred.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19,
@@ -2083,13 +2083,13 @@
   {
    "answer": 0,
    "choices": [
-    "Evidence-based medicine",
-    "Secondary prevention",
-    "Community paramedicine",
-    "Public safety access point"
+    "A randomized trial comparing the two devices on survival to hospital discharge",
+    "A larger bench study showing the new device ends fibrillation even faster",
+    "A collection of dramatic save stories from departments already using it",
+    "A survey of paramedics who say the new device feels more reliable"
    ],
-   "explanation": "Evidence-based medicine bases decisions on proven patient outcomes, not on a manufacturer's claim alone.",
-   "question": "A maker says its defibrillator stops ventricular fibrillation on the first shock 95% of the time, but no study shows patients survive more often with it. What approach says this claim alone does not prove the device saves more lives?",
+   "explanation": "First-shock success is a surrogate endpoint — a stand-in number. A device can convert a rhythm on the monitor without one extra patient walking out of the hospital. Evidence-based medicine ranks evidence by design and by outcome: a randomized comparison measuring survival outweighs bench performance, save stories, and opinion, because randomization evens out the other differences between patients that would otherwise be tangled up with the result.",
+   "question": "A sales rep tells your medical director his defibrillator terminates ventricular fibrillation on the first shock 95% of the time, and he wants the department to buy it. The director answers that first-shock success is the wrong number to judge by. What kind of evidence would actually settle whether this device saves more lives than the one crews already carry?",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20,
@@ -2097,15 +2097,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 3,
+   "answer": 2,
    "choices": [
-    "Community paramedicine",
-    "Secondary prevention",
-    "Public safety access point",
-    "Evidence-based medicine"
+    "IV fluids given on scene reliably restore a normal blood pressure in bleeding patients",
+    "A full head-to-toe assessment must always be finished before any patient is transported",
+    "Internal bleeding can only be stopped by surgery, so extra scene minutes delay the one treatment that can save him",
+    "Fast-transport crews just happen to work closer to trauma centers"
    ],
-   "explanation": "Following EMS research on what actually improves trauma survival is evidence-based medicine.",
-   "question": "For a major trauma patient, the crew skips time-consuming field procedures and transports quickly for surgery, following findings from prehospital studies. What is this decision mostly based on?",
+   "explanation": "The mechanism decides it: bleeding inside the abdomen is a surgical problem. Nothing done on scene stops it, so every extra minute spent there is a minute taken from the operating room — the only place the bleeding can actually be controlled. That is why prehospital trauma studies pushed rapid transport and limited on-scene procedures for major trauma: the practice follows measured patient outcomes, not the habit of finishing every intervention before moving.",
+   "question": "Your patient was stabbed in the abdomen, is pale and sweaty, and has a weak, fast pulse. Your partner wants to stay on scene to start a second IV line and finish a full assessment before moving. Research on hypotensive penetrating trauma points the other way. Why does the evidence favor loading this patient and going?",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20,
@@ -2115,13 +2115,13 @@
   {
    "answer": 1,
    "choices": [
-    "Primary prevention",
-    "Evidence-based medicine",
-    "Emergency medical response",
-    "Mobile integrated health care"
+    "Adopt the neighboring department's change, because local custom is the strongest evidence available",
+    "Adopt the trial-backed change, then track the department's own patient outcomes to confirm the benefit appears in its system",
+    "Adopt the trial-backed change and close the question — published results never need local checking",
+    "Hold both changes until every provider in the department agrees with them"
    ],
-   "explanation": "A protocol change driven by the strength of the scientific evidence is evidence-based medicine.",
-   "question": "An agency changes its treatment protocol only after well-conducted studies show the new method gives patients better outcomes. What approach to medicine is the agency using?",
+   "explanation": "Evidence-based medicine classifies recommendations by the strength of the evidence behind them, so a well-conducted randomized trial outweighs 'we've always done it.' And the process does not stop at adoption: tracking your own outcomes afterward is the continuous quality improvement loop, and it is how a medical director verifies that a benefit shown in a published trial actually shows up in her own patients.",
+   "question": "Your medical director is weighing two protocol changes. One is backed by a large randomized trial showing better patient outcomes. The other is something a neighboring department has 'always done,' with no outcome data behind it. What does she do if she is practicing evidence-based medicine all the way through?",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20,
@@ -2129,31 +2129,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "A firefighter two blocks from a collapse gets there four minutes before the ambulance and finds the man pulseless and not breathing. She starts compressions and sends someone for the station's AED. Her partner asks why she isn't starting an IV line or putting in an advanced airway while they wait. The best answer is:",
    "choices": [
-    "Emergency medical technician",
-    "Community paramedic",
-    "Emergency medical responder",
-    "Public safety access point"
+    "Those skills belong to higher levels of licensure; her level is built around immediate, simple, life-saving care until the ambulance takes over",
+    "EMRs are allowed those skills only when no ambulance is coming",
+    "She could do them, but only after the medical director answers the radio",
+    "Firefighters are never part of the EMS system, so she should only watch until the crew arrives"
    ],
-   "explanation": "The trained first person on scene providing initial assistance is an emergency medical responder.",
-   "question": "A firefighter stationed two blocks away reaches a collapsed man first and starts basic care several minutes before the ambulance arrives. What level of provider is this firefighter acting as?",
-   "source": "Quiz-Style Slides — Set 4",
-   "topic": "emergency medical responder",
-   "topic_n": 21,
-   "fromFile": "nremt-ch1-set4.json",
-   "fromTest": "Set 4"
-  },
-  {
    "answer": 0,
-   "choices": [
-    "Emergency medical responder",
-    "Emergency medical technician",
-    "Paramedic",
-    "Medical director"
-   ],
-   "explanation": "Arriving first and providing initial medical assistance before the ambulance is the emergency medical responder role.",
-   "question": "A law enforcement officer is first to reach a crash victim and controls bleeding until the EMT crew gets there. What is this officer's role in the EMS system?",
+   "explanation": "The emergency medical responder sits at the first rung of the provider ladder: the training is deliberately narrow — compressions, AED, bleeding control, basic airway and oxygen — because the EMR's job is to start the care that cannot wait, not to carry the full treatment. IV therapy and advanced airways belong to the AEMT and paramedic levels (the ladder runs EMR, EMT, AEMT, paramedic). Nothing about a long wait expands her scope, and a radio call cannot lend her someone else's license. She is very much part of the system: she is its first link.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "emergency medical responder",
    "topic_n": 21,
@@ -2161,63 +2145,47 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 3,
+   "question": "A police officer reaches a crash first, controls the victim's bleeding with direct pressure, and keeps pressure on until the EMT crew pulls up. Put the officer's part in the right order: (1) he keeps controlling bleeding and watches the victim's breathing, (2) he tells the crew what he found, what he did, and how the victim responded, (3) he applies direct pressure to stop the bleeding, (4) he helps the crew as they direct once they take over care.",
    "choices": [
-    "Community paramedics",
-    "Emergency medical dispatchers",
-    "Emergency medical technicians",
-    "Emergency medical responders"
+    "3, 1, 2, 4",
+    "1, 3, 4, 2",
+    "2, 3, 1, 4",
+    "3, 2, 4, 1"
    ],
-   "explanation": "Arriving first and starting care is the defining part of the emergency medical responder role.",
-   "question": "Because they are often already out in the community, police and fire personnel frequently begin care before EMS crews arrive. What are these trained first-arriving personnel called?",
-   "source": "Quiz-Style Slides — Set 4",
-   "topic": "emergency medical responder",
-   "topic_n": 21,
-   "fromFile": "nremt-ch1-set4.json",
-   "fromTest": "Set 4"
-  },
-  {
-   "answer": 1,
-   "choices": [
-    "Emergency operations center",
-    "Public safety access point",
-    "Community paramedicine center",
-    "Secondary dispatch center"
-   ],
-   "explanation": "That center manages requests for police, fire, and ambulance services; it is the public safety access point.",
-   "question": "A caller dials 911 and reaches a staffed center that takes the report and sends police, fire, and ambulance units as needed. What is this center called?",
-   "source": "Quiz-Style Slides — Set 4",
-   "topic": "public safety access point",
-   "topic_n": 22,
-   "fromFile": "nremt-ch1-set4.json",
-   "fromTest": "Set 4"
-  },
-  {
-   "answer": 2,
-   "choices": [
-    "An emergency medical dispatch office",
-    "A secondary prevention center",
-    "A public safety access point",
-    "A community paramedic station"
-   ],
-   "explanation": "Managing incoming emergency requests is the job of the public safety access point.",
-   "question": "Trained personnel at a central call center receive a report of a house fire and coordinate the fire and EMS response. What facility are they working in?",
-   "source": "Quiz-Style Slides — Set 4",
-   "topic": "public safety access point",
-   "topic_n": 22,
-   "fromFile": "nremt-ch1-set4.json",
-   "fromTest": "Set 4"
-  },
-  {
    "answer": 0,
+   "explanation": "The chain follows from what the EMR role is. First comes the immediate life threat he can act on — bleeding control (3). While waiting, he maintains that care and monitors the victim (1). When the higher level arrives, care transfers through his report — what he found, what he did, and the response (2) — because the crew's decisions depend on it. Only then does he shift to assisting under their direction (4). Reporting before treating (choice C) leaves the bleeding unstopped, and handing over before reporting (choice D) breaks the transfer the whole role is built around.",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "emergency medical responder",
+   "topic_n": 21,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "question": "For decades, the police officers, firefighters, and lifeguards who arrived first were called 'first responders.' The National Highway Traffic Safety Administration's National EMS Scope of Practice Model replaced that label with 'emergency medical responder' as the first of four national levels of EMS licensure. Why does the rename matter beyond wording?",
    "choices": [
-    "Public safety access point",
-    "Secondary prevention center",
-    "Emergency operations center",
-    "Medical control center"
+    "It ties the first-arriving role to a defined national level — set training, set skills, and a place on the licensure ladder — instead of a nickname for whoever happens to arrive first",
+    "It made first-arriving personnel federal employees under NHTSA",
+    "It raised first-arriving personnel to the same scope as EMTs",
+    "It was only a paperwork change so departments could order new patches"
    ],
-   "explanation": "The public safety access point is the staffed center that first receives 911 calls and manages requests for police, fire, and ambulance service — which is why the caller's number and location data land on its screens even when the caller says nothing. An emergency operations center coordinates large incidents rather than answering routine 911 calls, and medical control is physician oversight of field care, not a call-answering center.",
-   "question": "A caller dials 911 and, panicking, hangs up without saying a word. The call-taker's screen still shows the caller's phone number and location, and help is sent to that address. The center where that call — and its location information — first landed is known as a:",
+   "answer": 0,
+   "explanation": "Before the model, 'first responder' described a situation — whoever got there first. Naming the EMR as the first level of licensure (EMR, EMT, AEMT, paramedic) made it a credential: a defined set of skills and training that a state licenses and a medical director can plan around, so a system can count on what the first-arriving provider can actually do. It did not federalize anyone, and it did not raise the scope — the EMR level stays the narrowest on the ladder on purpose.",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "emergency medical responder",
+   "topic_n": 21,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "question": "A 911 call is answered at the county communications center. The caller needs an ambulance, so the call-taker transfers the call to the city EMS dispatch center, which sends the unit. In this chain, the county center that answered the call first is the:",
+   "choices": [
+    "Primary PSAP — it received the call directly from the public",
+    "Secondary PSAP — it is the one that passed the call along",
+    "Emergency operations center for the county",
+    "Medical control center for EMS"
+   ],
+   "answer": 0,
+   "explanation": "A primary PSAP receives 911 calls directly from the public; a secondary PSAP receives calls that a primary PSAP transfers to it — here, the city dispatch center is the secondary one. Every transfer adds a handoff, which is why the center that answers first matters to response time.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "public safety access point",
    "topic_n": 22,
@@ -2225,15 +2193,47 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "At the center that answers her 911 call, the call-taker works through a structured set of questions to pin down the problem, assigns the call a priority, sends the closest appropriate unit, and then stays on the line coaching the caller through CPR until crews arrive. That structured system of interrogation, prioritization, and prearrival instructions is known as:",
+   "choices": [
+    "Emergency medical dispatch",
+    "Public safety access point",
+    "Medical control",
+    "Continuous quality improvement"
+   ],
+   "answer": 0,
+   "explanation": "Emergency medical dispatch is the system — the structured interrogation, the priority determination, and the prearrival instructions. The public safety access point is the place where that system is used, and medical control is physician oversight of field providers, not of callers.",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "public safety access point",
+   "topic_n": 22,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "question": "A caller dials 911 and, panicking, hangs up without saying a word — yet the call-taker's screen shows the caller's phone number and the address the call came from, and help is sent there. What put that information on the screen before anyone spoke?",
+   "choices": [
+    "Enhanced 911's automatic number and location identification, which delivers the caller's number and location to the PSAP along with the call",
+    "The call-taker traced the call through the phone carrier after the hang-up",
+    "The caller's phone transmitted its GPS position because the caller pressed a panic control",
+    "Dispatch software estimated the address from the call's area code"
+   ],
+   "answer": 0,
+   "explanation": "With enhanced 911, automatic number identification (ANI) and automatic location identification (ALI) arrive at the public safety access point with the call itself — the number and location are delivered by the network, not gathered by the call-taker. That is why a silent or hang-up 911 call still gets a callback and a response to the location shown.",
+   "source": "Quiz-Style Slides — Set 4",
+   "topic": "public safety access point",
+   "topic_n": 22,
+   "fromFile": "nremt-ch1-set4.json",
+   "fromTest": "Set 4"
+  },
+  {
+   "question": "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. What made it possible for this program to operate as a recognized, paid service?",
    "choices": [
     "A federal rule requiring every state to hire community paramedics",
     "A study proving home visits eliminate emergency department use",
     "Legal recognition of the role plus a payment mechanism",
     "A requirement that paramedics replace primary care doctors"
    ],
+   "answer": 2,
    "explanation": "Minnesota shows that legal recognition and payment are what let community paramedicine operate.",
-   "question": "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. What made it possible for this program to operate as a recognized, paid service?",
    "source": "Case Studies — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2241,15 +2241,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 3,
+   "question": "In April 2014, an outage at a single 911 routing center caused thousands of calls across multiple states to never reach any dispatch center at all — including calls about a heart attack and a home intruder — and the FCC later fined the carriers involved $17.4 million. What does that failure show about how a 911 call reaches help?",
    "choices": [
-    "Community paramedicine hub",
-    "Emergency medical responder station",
-    "Secondary prevention center",
-    "Public safety access point"
+    "The call-takers in the affected states refused to answer during the outage",
+    "The calls failed because callers dialed a wrong number while the system was down",
+    "The dispatch centers in those states were closed at the time of the calls",
+    "A call reaches help only if the network first routes it to the PSAP serving the caller's location — when that routing step failed upstream, the calls never arrived anywhere, no matter how well staffed the centers were"
    ],
-   "explanation": "The FCC holds carriers responsible for delivering 911 calls to public safety access points (PSAPs).",
-   "question": "In April 2014, an outage at a 911 routing center caused thousands of calls across multiple states to never reach dispatch centers, including calls about a heart attack and a home intruder; the FCC later fined the carriers involved $17.4 million. The center that receives 911 calls and dispatches responders is known as a:",
+   "answer": 3,
+   "explanation": "A 911 call is routed by the caller's location to the public safety access point designated to serve that area; the PSAP can only act on calls the network delivers to it. The 2014 outage broke the delivery step itself, so the calls never rang anywhere — which is why the FCC holds carriers responsible for delivering 911 calls to PSAPs. The system those carriers feed is young: the first 911 call was placed in Haleyville, Alabama, in 1968.",
    "source": "Case Studies — Set 4",
    "topic": "public safety access point",
    "topic_n": 22,
@@ -2257,15 +2257,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 1,
+   "question": "Which term is defined as: 'A health care model in which experienced paramedics receive advanced training to equip them to provide additional services in the prehospital environment, such as health evaluations, monitoring of chronic illnesses or conditions, and patient advocacy'?",
    "choices": [
     "Mobile integrated health care",
     "Community paramedicine",
     "Emergency medical dispatch",
     "Public health"
    ],
+   "answer": 1,
    "explanation": "The deck defines community paramedicine as the model in which experienced paramedics get advanced training to provide added prehospital services such as health evaluations and chronic illness monitoring.",
-   "question": "Which term is defined as: 'A health care model in which experienced paramedics receive advanced training to equip them to provide additional services in the prehospital environment, such as health evaluations, monitoring of chronic illnesses or conditions, and patient advocacy'?",
    "source": "Flashcard Slides — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2273,15 +2273,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 0,
+   "question": "A specially trained paramedic visits an enrolled heart-failure patient at home twice a week. The man was hospitalized twice last year. Today his scale shows a 4-pound gain since Tuesday and his ankles are newly swollen, so she calls his cardiologist, who raises his water pill dose over the phone. No ambulance is needed. This kind of scheduled, in-home management of a known chronic illness is:",
    "choices": [
     "Community paramedicine",
     "Secondary prevention",
     "Mobile integrated health care",
     "Public health"
    ],
+   "answer": 0,
    "explanation": "The visit works because of the mechanism: in heart failure, a rapid weight gain is fluid building up days before a crisis, and catching it early lets a medication change prevent the emergency. The role doing that catching — an experienced, specially trained paramedic making planned home visits to manage a patient's known chronic illness — is community paramedicine. It is not secondary prevention, which means screening people to detect a disease they do not yet know they have; this patient's disease is diagnosed and being actively managed. Mobile integrated health care is the broader system umbrella, not the name of this paramedic's expanded role.",
-   "question": "A specially trained paramedic visits an enrolled heart-failure patient at home twice a week. The man was hospitalized twice last year. Today his scale shows a 4-pound gain since Tuesday and his ankles are newly swollen, so she calls his cardiologist, who raises his water pill dose over the phone. No ambulance is needed. This kind of scheduled, in-home management of a known chronic illness is:",
    "source": "Flashcard Slides — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2289,15 +2289,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 0,
+   "question": "In 2011, the Western Eagle County Ambulance District in rural Colorado launched one of the first community paramedic programs. Two paramedics made doctor-referred home visits — checking vitals, ECGs, blood draws, medications, and wounds — and wrote reports for the referring physicians. What does this program show about the community paramedic role?",
    "choices": [
     "Community paramedics report home findings to the patient's referring physician, and hazards or missed medications found on a house call can prevent the next 911 run",
     "Community paramedics replace primary care physicians for rural patients",
     "Community paramedic visits are unplanned 911 responses rather than scheduled referrals",
     "Community paramedics work without any physician involvement"
    ],
+   "answer": 0,
    "explanation": "The Eagle County case states that community paramedics report home findings to the referring physician and that fall hazards or missed meds found on a house call can prevent the next 911 run.",
-   "question": "In 2011, the Western Eagle County Ambulance District in rural Colorado launched one of the first community paramedic programs. Two paramedics made doctor-referred home visits — checking vitals, ECGs, blood draws, medications, and wounds — and wrote reports for the referring physicians. What does this program show about the community paramedic role?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2305,15 +2305,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 3,
+   "question": "REMSA in Reno, Nevada, sent community paramedics on home visits to patients with CHF, COPD, recent heart attack or heart surgery, and frequent ED use. By mid-2016 it had enrolled 1,524 patients, and CHF readmissions had fallen 37%. Why did scheduled home visits cut readmissions for these heart-failure patients?",
    "choices": [
-    "CHF readmissions were unchanged",
-    "CHF readmissions rose 37%",
-    "CHF readmissions fell 58%",
-    "CHF readmissions fell 37%"
+    "The paramedics took over the patients' care entirely, so cardiologists and primary care doctors were no longer involved",
+    "Scheduled checks catch fluid building up — a few pounds of rapid weight gain, new swelling, worse breathlessness — days before it becomes a crisis, so medications can be adjusted at home instead of the patient coming back through the ED",
+    "Enrolled patients agreed not to return to the hospital, so the readmissions were avoided on paper",
+    "The home visits were really transport trips — patients were taken to a clinic instead of the hospital, so the hospital stopped counting them"
    ],
-   "explanation": "The REMSA case reports that CHF readmissions fell 37% after community paramedics monitored chronic illness at home.",
-   "question": "REMSA in Reno, Nevada, sent community paramedics on home visits to patients with CHF, COPD, recent heart attack or heart surgery, and frequent ED use. By mid-2016 it had enrolled 1,524 patients. What was the reported effect on CHF readmissions?",
+   "answer": 1,
+   "explanation": "A heart-failure readmission usually is not a new disease — it is the same fluid problem building up unseen at home until the patient is drowning and has to come back. Scheduled visits put eyes on the early signs: the scale jumps a few pounds, the ankles swell, the breathing gets a little worse. Caught at that stage, a medication adjustment at home can drain the fluid off; missed, the same patient returns by ambulance days later. That early-detection mechanism — monitoring a known chronic illness in the home, the core of the community paramedicine model — is what the 37% drop is measuring.",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2337,15 +2337,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 0,
+   "question": "On a follow-up visit after an elderly man's fall, a community paramedicine crew checks his splint, watches the injured arm for swelling and circulation problems, teaches him how to move without putting weight on it, and arranges a grab bar for his bathtub. Which of these is primary prevention rather than secondary?",
    "choices": [
-    "Secondary prevention",
-    "Primary prevention",
-    "Evidence-based medicine",
-    "Community paramedicine"
+    "Arranging the grab bar — it acts before any injury to keep a future fall from happening, while the splint check, the circulation watch, and the no-weight-bearing teaching all limit the effects of the injury he already has",
+    "Checking his splint — it is the only one performed hands-on by a clinician; the rest is teaching or arranging, not prevention",
+    "Teaching him to move without putting weight on the arm — it prevents injury, while the other three only treat the injury he has",
+    "Watching the arm for swelling — it looks for a new condition instead of treating the existing injury, so it belongs to a different category"
    ],
-   "explanation": "Secondary prevention means limiting the effects of an injury or illness that cannot be completely prevented. The fall already happened, so care that keeps it from getting worse is secondary; primary prevention would have stopped the fall from occurring at all.",
-   "question": "On a follow-up visit after an elderly man's fall, the crew checks his splint, watches the injured arm for swelling and circulation problems, and teaches him how to move without putting weight on it. This care, aimed at limiting the effects of an injury that has already happened, is an example of:",
+   "answer": 0,
+   "explanation": "Primary prevention acts before the event; secondary prevention acts after it, limiting its effects. The grab bar targets a fall that has not happened yet, so it is primary. The other three all work on the injury he already has — even the movement teaching, which sounds preventive but exists to protect the healing injury, so it is secondary. Sorting actions by when they act, not by who performs them, is what separates the two levels.",
    "source": "Flashcard Slides — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19,
@@ -2449,15 +2449,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "Which term is defined as: 'A trained professional, such as police officer, firefighter, lifeguard, or other rescuer, who may arrive first at the scene of an emergency to provide initial medical assistance'?",
    "choices": [
     "Emergency medical technician",
     "Emergency medical dispatcher",
     "Emergency medical responder",
     "Medical director"
    ],
+   "answer": 2,
    "explanation": "The deck defines an emergency medical responder as a trained professional, such as a police officer, firefighter, or lifeguard, who may arrive first and provide initial medical assistance.",
-   "question": "Which term is defined as: 'A trained professional, such as police officer, firefighter, lifeguard, or other rescuer, who may arrive first at the scene of an emergency to provide initial medical assistance'?",
    "source": "Flashcard Slides — Set 4",
    "topic": "emergency medical responder",
    "topic_n": 21,
@@ -2465,15 +2465,15 @@
    "fromTest": "Set 4"
   },
   {
+   "question": "A lifeguard pulls a drowning child from a pool. The child is unresponsive and not breathing, and the ambulance is six minutes away. A bystander who once took a CPR class says, 'Just do compressions — breaths don't matter.' Why is that advice wrong for this child?",
+   "choices": [
+    "Drowning arrest is an oxygen problem first: the child stopped breathing from lack of air, so ventilation is what restarts the system — the first-arriving responder's breaths and oxygen are the treatment, not an extra",
+    "Compressions alone always work better in children, so the bystander is actually right",
+    "Breaths matter only after the ambulance arrives with oxygen",
+    "The child needs a shock from an AED before any breaths are given"
+   ],
    "answer": 0,
-   "choices": [
-    "Emergency medical responder",
-    "Emergency medical dispatcher",
-    "Emergency medical technician",
-    "Paramedic"
-   ],
-   "explanation": "An EMR is a trained professional, such as a lifeguard, police officer, or firefighter, who may arrive first and provide initial care before the ambulance. The lifeguard is not the dispatched crew, the dispatcher, or a paramedic.",
-   "question": "A lifeguard pulls a drowning child from a pool and begins care. The ambulance is still six minutes away, and the lifeguard keeps working until the crew takes over. In the EMS system, the lifeguard is acting as a(n):",
+   "explanation": "Most adult arrests start as an electrical problem in the heart; drowning starts as an air problem. The child went without oxygen, the blood oxygen fell, and the heart stopped because it was starved of oxygen — an asphyxial arrest. Pushing on the chest circulates whatever oxygen is left, which is very little; giving breaths puts oxygen back in, which is the actual deficit. That is why the EMR at the poolside — the trained first link, minutes ahead of the crew — gives rescue breaths with compressions instead of compressions alone.",
    "source": "Flashcard Slides — Set 4",
    "topic": "emergency medical responder",
    "topic_n": 21,
@@ -2481,15 +2481,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 3,
+   "question": "In 2010, Quincy, Massachusetts police became the first department in the state's naloxone program: every officer was trained and carried nasal naloxone, and officers usually reach overdoses before the ambulance. From 2010 to 2013, Quincy police administered naloxone 201 times. The deeper reason those minutes matter is what the drug does in the body:",
    "choices": [
-    "Police officers replaced EMTs as the primary responders to overdoses",
-    "Naloxone can only be given by police officers in Massachusetts",
-    "The ambulance always arrives before police at overdose calls",
-    "Police, often first to arrive, delivered a life-saving intervention before EMS — the EMR role"
+    "Opioids quiet the brainstem centers that drive breathing; naloxone knocks the opioid off its receptors, so the drive to breathe returns — and an officer minutes ahead of the ambulance restores breathing before the brain goes too long without oxygen",
+    "Naloxone restarts the heart directly, like a chemical AED",
+    "Naloxone works by making the patient vomit up the drug",
+    "The minutes don't matter medically — the program was mainly about police public relations"
    ],
-   "explanation": "The Quincy case connects because police, often first to arrive, delivered a life-saving EMR intervention with naloxone.",
-   "question": "In 2010, Quincy, Massachusetts police became the first department in the state's naloxone program: every officer was trained and carried nasal naloxone, and officers usually reach overdoses before the ambulance. From 2010 to 2013, Quincy police administered naloxone 201 times. Why does this case illustrate the emergency medical responder role?",
+   "answer": 0,
+   "explanation": "An overdose kills through the brainstem: opioids bind receptors there and blunt the automatic drive to breathe, breathing slows or stops, and the brain is injured by lack of oxygen while the heart may still beat. Naloxone is a competitive antagonist — it displaces the opioid from those receptors and breathing resumes. That mechanism is exactly why the EMR role exists: the intervention is simple enough for the first rung of the ladder, and its value is measured in the minutes between the officer's arrival and the ambulance's.",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "emergency medical responder",
    "topic_n": 21,
@@ -2497,15 +2497,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 1,
+   "question": "Which term is defined as: 'A call center, staffed by trained personnel who are responsible for managing requests for police, fire, and ambulance services'?",
    "choices": [
     "Emergency medical dispatch",
     "Public safety access point",
     "Primary service area",
     "Medical control"
    ],
+   "answer": 1,
    "explanation": "The deck defines a public safety access point as the call center, staffed by trained personnel, that manages requests for police, fire, and ambulance services.",
-   "question": "Which term is defined as: 'A call center, staffed by trained personnel who are responsible for managing requests for police, fire, and ambulance services'?",
    "source": "Flashcard Slides — Set 4",
    "topic": "public safety access point",
    "topic_n": 22,
@@ -2513,15 +2513,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 0,
+   "question": "A woman dials 911 to report a house fire. Her call is answered in the wrong county, and two minutes are lost while it is transferred to the center that can actually send units. Where did the delay begin?",
    "choices": [
     "At the public safety access point that first answered her 911 call",
     "In the fire crew's turnout time at the station",
     "At the hospital's emergency department",
     "In the ambulance's drive to the scene"
    ],
+   "answer": 0,
    "explanation": "The PSAP is the staffed call center that takes 911 calls and manages requests for police, fire, and ambulance. Her call landed at the wrong one, so the delay began there, before any crew was even sent.",
-   "question": "A woman dials 911 to report a house fire. Her call is answered in the wrong county, and two minutes are lost while it is transferred to the center that can actually send units. Where did the delay begin?",
    "source": "Flashcard Slides — Set 4",
    "topic": "public safety access point",
    "topic_n": 22,
@@ -2529,15 +2529,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 0,
+   "question": "On April 9, 2014, a software counter at a 911 routing center in Englewood, Colorado, hit its limit and stopped routing new 911 calls. In all, 81 PSAPs in 7 states were affected and more than 6,600 calls never got through. What should EMTs expect after a 911 outage like this?",
    "choices": [
     "Delayed calls and sicker patients, so crews should know their agency's backup plan and alternate numbers",
     "No effect, because PSAPs never depend on outside routing networks",
     "Fewer calls, because blocked callers do not call back",
     "Immediate transfer of all calls to a neighboring state's PSAPs"
    ],
+   "answer": 0,
    "explanation": "The 2014 outage case teaches EMTs to know the backup plan for a 911 outage and to expect delayed calls and sicker patients afterward.",
-   "question": "On April 9, 2014, a software counter at a 911 routing center in Englewood, Colorado, hit its limit and stopped routing new 911 calls. In all, 81 PSAPs in 7 states were affected and more than 6,600 calls never got through. What should EMTs expect after a 911 outage like this?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "public safety access point",
    "topic_n": 22,
@@ -2545,15 +2545,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "In Baltimore in 2023, callers sometimes waited minutes for a 911 answer because of low staffing and high call volume, and the city's bystander CPR rate was about 21% versus about 40% nearby. Why do slow 911 answer times matter to field crews?",
    "choices": [
     "Answer time only affects the dispatch center's statistics, not patient care",
     "Slow answers give field crews more time to prepare",
     "Slow answers delay dispatch-assisted CPR and the whole chain of survival, since answer time is the first interval in every response",
     "Slow answers are caused by field crews tying up the phone lines"
    ],
+   "answer": 2,
    "explanation": "The Baltimore case connects because answer time is the first interval in every response, and slow answers delay dispatch-assisted CPR and the whole chain of survival.",
-   "question": "In Baltimore in 2023, callers sometimes waited minutes for a 911 answer because of low staffing and high call volume, and the city's bystander CPR rate was about 21% versus about 40% nearby. Why do slow 911 answer times matter to field crews?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "public safety access point",
    "topic_n": 22,
