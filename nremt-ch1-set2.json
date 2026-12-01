@@ -253,15 +253,15 @@
    "topic_n": 12
   },
   {
-   "question": "A Florida fire department hired an EMT who claimed he had passed the paramedic exam and turned in a license verification. A deputy chief checked the license number against state records and found it belonged to someone else, exposing the forgery. What practice caught the fraud?",
+   "question": "A Florida fire department hired an EMT who claimed he had passed the paramedic exam. His file held a photocopy of a license that looked genuine, and it sat there unquestioned until a deputy chief checked the license number against the state's own records — and found the number belonged to someone else. Why did the state-records check catch what the file copy never could?",
    "choices": [
-    "An annual public health audit",
-    "Credentialing, by verifying documents against state records",
-    "A mutual aid review by a neighboring agency",
-    "Checking the applicant's own photocopies"
+    "A photocopy can only show that a document exists; checking the number against the issuing state's records is what shows whether the credential is real and actually belongs to that person",
+    "Photocopies fade over time, so fine print like license numbers becomes unreadable and errors slip through",
+    "State databases are updated every day, while a paper file is only reviewed when someone comes up for promotion",
+    "The deputy chief simply had more years of experience than the staff who first filed the paperwork"
    ],
-   "answer": 1,
-   "explanation": "Checking documents against state records (primary-source verification) is part of credentialing, and it is what caught the forged license.",
+   "answer": 0,
+   "explanation": "Credentialing rests on primary-source verification: confirming a credential with the body that issued it. A photocopy is evidence the applicant supplied himself — it proves a document exists, not that it is genuine, current, or his. The moment the number was checked against the state's own records, the forgery collapsed, because the number belonged to someone else. Fading, update schedules, and seniority are not the mechanism; the source of the check is.",
    "source": "Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12
@@ -295,15 +295,15 @@
    "topic_n": 11
   },
   {
-   "answer": 1,
+   "question": "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?",
    "choices": [
     "911 calls are profitable enough on their own to fund round-the-clock coverage",
     "Standby readiness costs money whether or not the phone rings, and steadier transfer work can help carry that cost — one reason the county defended exclusivity",
     "Counties are required to fund ambulance readiness entirely from tax revenue",
     "Restricting transfers was mainly about keeping response times short"
    ],
+   "answer": 1,
    "explanation": "Keeping a unit staffed and ready around the clock costs money even on quiet nights. The county argued that the steadier income from transfers helps carry that standby cost, and the court accepted the argument — the economics of paying for readiness are part of why exclusive primary service areas were defended in court.",
-   "question": "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?",
    "source": "Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8
@@ -337,29 +337,29 @@
    "topic_n": 7
   },
   {
-   "answer": 0,
+   "question": "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?",
    "choices": [
     "Certification protects the public only if the exam measures what each candidate actually knows",
     "Certification is granted by the local medical director, not a national body",
     "Recruits may share exam questions as long as they passed first",
     "Exam security rules apply only to paramedic candidates"
    ],
+   "answer": 0,
    "explanation": "The deck's lesson: certification protects the public only if the exam measures what each candidate actually knows, and receiving exam content can cost a certification.",
-   "question": "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "certification",
    "topic_n": 7
   },
   {
-   "answer": 3,
+   "question": "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?",
    "choices": [
     "Skills testing only matters for paramedic programs",
     "Graduates are responsible for scheduling their own state audits",
     "A program's certificate protects graduates even without records",
     "If a program cannot prove testing happened, the state treats it as not done"
    ],
+   "answer": 3,
    "explanation": "The deck states that if a program can't prove testing happened, the state treats it as not done, so EMTs should keep their own records.",
-   "question": "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "certification",
    "topic_n": 7
@@ -393,29 +393,29 @@
    "topic_n": 8
   },
   {
-   "answer": 1,
+   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
    "choices": [
     "Mutual aid is not permitted inside a primary service area",
     "A primary service area is only as strong as its backup plan when the assigned provider runs out of units",
     "Fire departments are forbidden to transport patients in such areas",
     "Primary service areas guarantee a unit is always available"
    ],
+   "answer": 1,
    "explanation": "The deck's connection: a primary service area is only as strong as its backup plan when the assigned provider runs out of units.",
-   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8
   },
   {
-   "answer": 2,
+   "question": "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?",
    "choices": [
     "Rural counties are exempt from designating a service area",
     "Helicopters can permanently replace ground ambulances in a service area",
     "A primary service area only works if someone can staff it and pay for it",
     "A service area ends automatically when a subsidy expires"
    ],
+   "answer": 2,
    "explanation": "The deck's connection: a primary service area only works if someone can staff it and pay for it.",
-   "question": "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8
@@ -449,29 +449,29 @@
    "topic_n": 9
   },
   {
-   "answer": 1,
+   "question": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident. What does this show about licensure?",
    "choices": [
     "Licenses can only be suspended after a criminal conviction",
     "A state board can suspend a license quickly, then hold a full hearing that can end in revocation",
     "License discipline is handled by the provider's own agency, not the state",
     "Suspension is the most severe action a board can take"
    ],
+   "answer": 1,
    "explanation": "The deck's connection: a state board can suspend a license within days, then hold a full hearing that can end in revocation.",
-   "question": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident. What does this show about licensure?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "licensure",
    "topic_n": 9
   },
   {
-   "answer": 2,
+   "question": "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?",
    "choices": [
     "It replaces state licenses with one national license",
     "It lets any EMT work in any state without restriction",
     "Licenses stay state-based; the Compact is how member states recognize each other's licenses",
     "It is run by the NREMT as a certification program"
    ],
+   "answer": 2,
    "explanation": "The deck states that licenses stay state-based and the Compact is how member states recognize each other's licenses.",
-   "question": "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "licensure",
    "topic_n": 9
@@ -603,15 +603,15 @@
    "topic_n": 12
   },
   {
-   "question": "In Austin, Texas, the Office of the Medical Director alone grants or revokes the credentials medics need to practice in that system, separate from state certification. What does this mean for a state-certified medic?",
+   "question": "In Austin, Texas, the Office of the Medical Director credentials every medic who practices in that system, on top of state certification. A newly hired paramedic arrives with a current Texas license and years of experience elsewhere, but she cannot run calls in Austin until that credentialing process is finished. Why not?",
    "choices": [
-    "State certification guarantees the right to work in any system",
-    "Only the state can remove a medic from duty",
-    "Decredentialing is a form of state discipline",
-    "A state-certified medic can still lose the local credential needed to work in a system"
+    "Certification and licensure say she met a general standard; credentialing is the local medical director's own authorization — he verifies she can practice under his protocols and grants her specific privileges before she treats patients in his system",
+    "Her Texas license is valid only in the county where she first worked, so she has to be licensed again for Austin",
+    "Credentialing is a billing requirement — she cannot run calls until the system is able to charge for her care",
+    "Every new medic sits out a fixed probationary period as a staffing rule, no matter what her qualifications are"
    ],
-   "answer": 3,
-   "explanation": "The deck's connection: a state-certified medic can still lose the local credential needed to work in a system.",
+   "answer": 0,
+   "explanation": "Two different gates stand between training and treating patients. Licensure is the state's permission to practice at a level, and hers is in order. Credentialing is the system's gate: the medical director — the physician legally responsible for the care given under his direction — checks the individual provider's knowledge, skills, and judgment against his own protocols and authorizes specific privileges. The license says she is a paramedic. The credential says she may work as one here, under this director. That local authorization is also why the same office can later withdraw it — the gate that lets a provider in is the gate that can be closed.",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12

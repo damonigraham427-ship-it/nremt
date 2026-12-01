@@ -253,15 +253,15 @@
    "topic_n": 33
   },
   {
-   "answer": 3,
+   "question": "A crew treating a severely dehydrated patient hung a 250 mL bag of 10% dextrose instead of the intended normal saline; the two bags looked identical. The provider later explained that she believed the dextrose bag was 'basically the same fluid with a little sugar in it.' Her hands did exactly what she meant them to do — she reached for that bag on purpose. Why does the root-cause review classify this as a knowledge-based failure rather than a slip of the hand?",
    "choices": [
     "Because any error involving a medication is automatically classified as knowledge-based",
     "Because the bags were look-alikes, and look-alike packaging is always classified as a knowledge problem",
     "Because she knowingly violated the protocol for fluid selection",
     "Because a slip means the hands fail an intention that was right; here the intention itself was built on something she did not know — what that concentration of dextrose actually does in the body — so the plan was wrong before her hands ever moved"
    ],
+   "answer": 3,
    "explanation": "That distinction is the heart of the error framework. A skill-based slip is a correct plan executed badly — the hand fumbles, the wrong look-alike gets grabbed by accident. A knowledge-based failure is a plan built on missing knowledge and then executed exactly as intended: she meant to hang that bag because she believed the fluids were equivalent. The look-alike bags are a system factor worth fixing, but the classification follows her understanding, and the fix for her part is education about concentrations — the same reason a review that finds a knowledge gap answers with teaching rather than blame.",
-   "question": "A crew treating a severely dehydrated patient hung a 250 mL bag of 10% dextrose instead of the intended normal saline; the two bags looked identical. The provider later explained that she believed the dextrose bag was 'basically the same fluid with a little sugar in it.' Her hands did exactly what she meant them to do — she reached for that bag on purpose. Why does the root-cause review classify this as a knowledge-based failure rather than a slip of the hand?",
    "source": "Case Studies — Set 6",
    "topic": "Knowledge-based failure",
    "topic_n": 31
@@ -295,15 +295,15 @@
    "topic_n": 32
   },
   {
-   "answer": 0,
+   "question": "Over 13 months, seven paramedics and three EMT officers resigned from a county EMS agency over lagging pay, and the director asked the county council to amend the salary ordinance so wages could be raised. Which chain shows how a pay problem in the human resources department's compensation area turns into a patient-care problem?",
    "choices": [
     "Pay lags → experienced providers resign → shifts run short and coverage thins → response times grow and the remaining crews carry heavier loads",
     "Pay lags → the medical director rewrites protocols → crews retrain → response times grow",
     "Pay lags → the state office of EMS lowers licensure standards → unqualified providers are hired → care suffers",
     "Pay lags → call volume rises → the agency buys more ambulances → the budget fails"
    ],
+   "answer": 0,
    "explanation": "Compensation is one of the human resources department's three areas, and its failure travels: when pay lags, experienced providers leave; when they leave, shifts run short; short shifts mean thinner coverage, longer responses, and more fatigue for everyone who stayed. Nothing in the chain requires a protocol change or a licensure change — the harm runs through staffing, which is why a salary ordinance ends up in front of the county council.",
-   "question": "Over 13 months, seven paramedics and three EMT officers resigned from a county EMS agency over lagging pay, and the director asked the county council to amend the salary ordinance so wages could be raised. Which chain shows how a pay problem in the human resources department's compensation area turns into a patient-care problem?",
    "source": "Case Studies — Set 6",
    "topic": "human resources department",
    "topic_n": 28
@@ -477,15 +477,15 @@
    "topic_n": 33
   },
   {
-   "answer": 0,
+   "question": "In 2025, Virginia Beach EMS created a Health and Wellness Manager role reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. Which pairing gets both halves right — the area this role serves, and why it protects patients as well as providers?",
    "choices": [
     "EMT well-being — a workforce running on chronic stress and broken sleep makes more errors and quits sooner, so guarding providers' health guards the care they give",
     "EMT compensation — the role exists to raise pay until the burnout numbers fall",
     "Career progression — the role gives burned-out providers a promotion path out of field work",
     "None of the human resources areas — well-being is a private matter that stays outside the agency's responsibility"
    ],
+   "answer": 0,
    "explanation": "EMT well-being is one of the human resources department's three areas (well-being, career progression, compensation), and this agency built a dedicated role to own it. The second half follows from what chronic stress does: sustained stress and poor sleep degrade attention, memory, and judgment — the exact faculties patient care runs on — and drive experienced providers out of the field. A wellness role is therefore an operational safety role, not a perk.",
-   "question": "In 2025, Virginia Beach EMS created a Health and Wellness Manager role reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. Which pairing gets both halves right — the area this role serves, and why it protects patients as well as providers?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "human resources department",
    "topic_n": 28
@@ -533,15 +533,15 @@
    "topic_n": 29
   },
   {
-   "answer": 1,
+   "question": "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic. The patient suffered a cardiac arrest. What type of failure was this?",
    "choices": [
     "A failure of the state office of EMS",
     "A knowledge-based failure: the provider did not know the pertinent information and did not confirm it",
     "An equipment failure in the syringe",
     "A documentation failure after the call"
    ],
+   "answer": 1,
    "explanation": "Before any drug is given, confirm medication, dose, and route out loud with your partner; if you do not know, stop and ask.",
-   "question": "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic. The patient suffered a cardiac arrest. What type of failure was this?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "Knowledge-based failure",
    "topic_n": 31
@@ -561,29 +561,29 @@
    "topic_n": 32
   },
   {
-   "answer": 0,
+   "question": "An applicant submits her proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years to a Texas EMT program run by TEEX, which requires all of it before her application moves forward. She asks, 'So once the program accepts these, I'm licensed to work as an EMT?' Why is the answer no?",
    "choices": [
     "The immunization proof clears the program's documentation gate; the license itself is granted by the Texas Department of State Health Services only after she completes the course and passes the credentialing exam",
     "TEEX programs cannot lead to licensure in Texas",
     "Immunization records expire the moment a program accepts them",
     "Only hospitals, not training programs, are allowed to accept immunization proof"
    ],
+   "answer": 0,
    "explanation": "She has cleared one gate, not the whole fence. The TEEX submission is a program requirement — part of the documentation side of EMT licensure/employment requirements. Licensure is a separate gate with a different owner: the Texas Department of State Health Services, the state office of EMS, issues the license, and only after the approved course is completed and the credentialing exam is passed. Proof of immunization gets her application moving; it does not put a license in her hand.",
-   "question": "An applicant submits her proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years to a Texas EMT program run by TEEX, which requires all of it before her application moves forward. She asks, 'So once the program accepts these, I'm licensed to work as an EMT?' Why is the answer no?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "EMT licensure/employment requirements",
    "topic_n": 33
   },
   {
-   "answer": 0,
+   "question": "In his first week at an ambulance service, an EMT declines the hepatitis B vaccination series that OSHA's Bloodborne Pathogens standard requires his employer to offer at no cost, and he signs the written declination form. Six months later, after a needle-stick scare on a call, he changes his mind and asks for the series. What happens?",
    "choices": [
     "The employer must provide the series at no cost when he asks — declining earlier does not close the door",
     "He must pay for the series himself, because he turned down the free offer",
     "He has to wait for his next annual review to be offered it again",
     "He can no longer receive the series from this employer at all"
    ],
+   "answer": 0,
    "explanation": "Under OSHA's Bloodborne Pathogens standard, the offer is a standing one: an employee who declines signs a declination so the refusal is documented, but if he later decides to accept while still covered by the standard, the employer must make the vaccination available at that time, still at no cost. The declination protects the employer on paper — it does not waive the worker's protection. This is the employment side of the immunization requirement, run day to day by the human resources department (Topic 28).",
-   "question": "In his first week at an ambulance service, an EMT declines the hepatitis B vaccination series that OSHA's Bloodborne Pathogens standard requires his employer to offer at no cost, and he signs the written declination form. Six months later, after a needle-stick scare on a call, he changes his mind and asks for the series. What happens?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "EMT licensure/employment requirements",
    "topic_n": 33

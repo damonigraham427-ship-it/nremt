@@ -287,15 +287,15 @@
    "topic_n": 2
   },
   {
-   "answer": 0,
+   "question": "Atlanta joined CARES, a registry that links 911 call data, EMS run data, and hospital outcome data into one record for each cardiac arrest. Looking across that whole chain, the registry showed that each 911 call passed through police and a county dispatcher before reaching EMS — a handoff no single agency's own reports had ever timed. After the handoff was streamlined, the average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds. Why did it take a linked registry to find a delay this large?",
    "choices": [
     "Each agency measured only its own segment of the call, so the time lost in the handoffs between agencies appeared in nobody's numbers; only end-to-end data made the gap visible",
     "The dispatchers had been deliberately falsifying their time records, and the registry exposed the false numbers",
     "Hospital outcome data changed how quickly ambulances could be dispatched once the hospital joined the system",
     "Once the registry was installed, its computers automatically re-routed the calls around the dispatchers"
    ],
+   "answer": 0,
    "explanation": "Every agency's internal review stopped at its own borders, and the delay lived in the borders between them. CARES worked as a CQI tool because it measured the entire chain of survival end to end, which is what exposed a 64-second loss no internal audit could see.",
-   "question": "Atlanta joined CARES, a registry that links 911 call data, EMS run data, and hospital outcome data into one record for each cardiac arrest. Looking across that whole chain, the registry showed that each 911 call passed through police and a county dispatcher before reaching EMS — a handoff no single agency's own reports had ever timed. After the handoff was streamlined, the average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds. Why did it take a linked registry to find a delay this large?",
    "source": "Case Studies — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3
@@ -429,15 +429,15 @@
    "topic_n": 3
   },
   {
-   "answer": 0,
+   "question": "Seattle/King County's Medic One system reviews every cardiac arrest and feeds the results back to the crews involved. The reviews showed rescuers were pausing chest compressions too long and too often, so in 2005 the protocols changed to keep pauses as short as possible and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. The pause problem mattered because of what a pause does to blood flow. Which statement explains it?",
    "choices": [
     "The pressure that pushes blood through the heart muscle itself builds up gradually over a run of compressions and falls off quickly when compressions stop, so long, frequent pauses leave the heart under-perfused for much of the arrest",
     "Pausing lets the heart muscle rest and recover, so longer pauses should have raised survival rather than lowered it",
     "Pauses matter only because they delay the ambulance's arrival at the hospital, where real treatment begins",
     "Blood keeps flowing at full pressure for several minutes after compressions stop, so brief pauses are harmless at any length"
    ],
+   "answer": 0,
    "explanation": "Coronary perfusion pressure — the pressure gradient that feeds the heart muscle during CPR — climbs slowly while compressions continue and collapses within seconds of a pause, and it takes many compressions to build back. King County's data-driven review found the pauses, the physiology explained why they were killing patients, and shortening them raised survival.",
-   "question": "Seattle/King County's Medic One system reviews every cardiac arrest and feeds the results back to the crews involved. The reviews showed rescuers were pausing chest compressions too long and too often, so in 2005 the protocols changed to keep pauses as short as possible and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. The pause problem mattered because of what a pause does to blood flow. Which statement explains it?",
    "source": "Flashcard Case Studies — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3

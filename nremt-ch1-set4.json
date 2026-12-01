@@ -211,15 +211,15 @@
    "topic_n": 22
   },
   {
-   "question": "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. What made it possible for this program to operate as a recognized, paid service?",
+   "question": "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. A neighboring state copies the Minnesota statute word for word, so the role is fully legal there too — but no insurer and no Medicaid program will pay for the visits. Based on what made Minnesota's program work, what happens in the neighboring state?",
    "choices": [
-    "A federal rule requiring every state to hire community paramedics",
-    "A study proving home visits eliminate emergency department use",
-    "Legal recognition of the role plus a payment mechanism",
-    "A requirement that paramedics replace primary care doctors"
+    "The role exists on paper, but without a payment mechanism the visits cannot be sustained as a regular service — the program stalls at small, grant-funded pilots",
+    "A federal rule steps in and requires Medicaid in every state to pay once a role is defined in state law",
+    "Paramedics there can bill each patient's regular doctor directly, which replaces the missing payment mechanism",
+    "The program operates at full scale anyway, because legal recognition was the only barrier Minnesota had faced"
    ],
-   "answer": 2,
-   "explanation": "Minnesota shows that legal recognition and payment are what let community paramedicine operate.",
+   "answer": 0,
+   "explanation": "Minnesota's program rested on two legs at once: legal recognition of the role and a payment mechanism that made the work sustainable. The stem removes the second leg. A service nobody pays for can survive briefly on grants or goodwill, but agencies cannot staff, schedule, and answer for ongoing home visits that generate no revenue — so the role stays legal and the program stays a pilot. No federal rule forces payment, billing private doctors is not how the service is funded, and recognition alone was never the whole of what Minnesota did.",
    "source": "Case Studies — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18
@@ -323,29 +323,29 @@
    "topic_n": 19
   },
   {
-   "answer": 2,
+   "question": "After Michigan partly repealed its universal motorcycle helmet law in 2012, helmet use among injured riders dropped and head injuries among hospitalized riders rose from 43.4% to 49.6%. Why is helmet use classified as secondary prevention?",
    "choices": [
     "Helmets prevent most motorcycle crashes from happening",
     "Helmets eliminate the need for EMS after a crash",
     "Helmets do not prevent crashes; they limit the severity of the injury when a crash occurs",
     "Helmets are a form of primary prevention because they stop injuries entirely"
    ],
+   "answer": 2,
    "explanation": "The Michigan case connects because helmets don't prevent crashes — they limit injury severity, which is secondary prevention.",
-   "question": "After Michigan partly repealed its universal motorcycle helmet law in 2012, helmet use among injured riders dropped and head injuries among hospitalized riders rose from 43.4% to 49.6%. Why is helmet use classified as secondary prevention?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19
   },
   {
-   "answer": 1,
+   "question": "In the BEST-MSU trial, mobile stroke units carrying a CT scanner, labs, and tPA reached a median onset-to-tPA time of 72 minutes, versus 108 minutes with standard EMS, and patients had less disability at 90 days. What is the EMT lesson from this secondary prevention case?",
    "choices": [
     "Only mobile stroke units can recognize a stroke in the field",
     "Recognize stroke early, report the last-known-well time, and give the hospital pre-notification",
     "tPA should be given by EMTs on every suspected stroke call",
     "Stroke treatment timing does not affect patient disability"
    ],
+   "answer": 1,
    "explanation": "The case's lesson is to recognize stroke early, report the last-known-well time, and pre-notify the hospital, since faster treatment limits brain damage.",
-   "question": "In the BEST-MSU trial, mobile stroke units carrying a CT scanner, labs, and tPA reached a median onset-to-tPA time of 72 minutes, versus 108 minutes with standard EMS, and patients had less disability at 90 days. What is the EMT lesson from this secondary prevention case?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19
@@ -379,29 +379,29 @@
    "topic_n": 20
   },
   {
-   "answer": 1,
+   "question": "A 1989 Houston trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST. MAST did not improve survival, added prehospital time, and the Houston Fire Department stopped using the device. What lesson does this classic evidence-based medicine case teach?",
    "choices": [
     "A device should stay in use as long as crews are familiar with it",
     "'We've always done it' is not evidence — every intervention costs scene time and must earn its place with evidence",
     "Randomized trials should not change EMS practice",
     "MAST trousers failed only because crews applied them incorrectly"
    ],
+   "answer": 1,
    "explanation": "The MAST case's lesson is that tradition is not evidence and every intervention must earn its place with evidence.",
-   "question": "A 1989 Houston trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST. MAST did not improve survival, added prehospital time, and the Houston Fire Department stopped using the device. What lesson does this classic evidence-based medicine case teach?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20
   },
   {
-   "answer": 2,
+   "question": "In the AVOID trial (Melbourne, 2015), non-hypoxic STEMI patients were randomized to 8 L/min oxygen or no oxygen. The oxygen group had more repeat heart attacks and arrhythmias and larger infarcts at six months. How did this evidence change practice?",
    "choices": [
     "Oxygen was increased to higher flow rates for all chest pain patients",
     "Oxygen was removed from ambulances entirely",
     "Routine 'oxygen for all chest pain' changed to oxygen only when indicated — check SpO2 and treat hypoxia per protocol",
     "Oxygen was shown to have no effect in STEMI patients"
    ],
+   "answer": 2,
    "explanation": "AVOID changed routine oxygen for all chest pain to oxygen only when indicated, treating oxygen as a drug guided by SpO2 and protocol.",
-   "question": "In the AVOID trial (Melbourne, 2015), non-hypoxic STEMI patients were randomized to 8 L/min oxygen or no oxygen. The oxygen group had more repeat heart attacks and arrhythmias and larger infarcts at six months. How did this evidence change practice?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20

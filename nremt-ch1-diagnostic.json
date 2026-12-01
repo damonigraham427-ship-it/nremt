@@ -321,15 +321,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "Atlanta joined CARES, a registry that links 911 call data, EMS run data, and hospital outcome data into one record for each cardiac arrest. Looking across that whole chain, the registry showed that each 911 call passed through police and a county dispatcher before reaching EMS — a handoff no single agency's own reports had ever timed. After the handoff was streamlined, the average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds. Why did it take a linked registry to find a delay this large?",
    "choices": [
     "Each agency measured only its own segment of the call, so the time lost in the handoffs between agencies appeared in nobody's numbers; only end-to-end data made the gap visible",
     "The dispatchers had been deliberately falsifying their time records, and the registry exposed the false numbers",
     "Hospital outcome data changed how quickly ambulances could be dispatched once the hospital joined the system",
     "Once the registry was installed, its computers automatically re-routed the calls around the dispatchers"
    ],
+   "answer": 0,
    "explanation": "Every agency's internal review stopped at its own borders, and the delay lived in the borders between them. CARES worked as a CQI tool because it measured the entire chain of survival end to end, which is what exposed a 64-second loss no internal audit could see.",
-   "question": "Atlanta joined CARES, a registry that links 911 call data, EMS run data, and hospital outcome data into one record for each cardiac arrest. Looking across that whole chain, the registry showed that each 911 call passed through police and a county dispatcher before reaching EMS — a handoff no single agency's own reports had ever timed. After the handoff was streamlined, the average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds. Why did it take a linked registry to find a delay this large?",
    "source": "Case Studies — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3,
@@ -481,15 +481,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "Seattle/King County's Medic One system reviews every cardiac arrest and feeds the results back to the crews involved. The reviews showed rescuers were pausing chest compressions too long and too often, so in 2005 the protocols changed to keep pauses as short as possible and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. The pause problem mattered because of what a pause does to blood flow. Which statement explains it?",
    "choices": [
     "The pressure that pushes blood through the heart muscle itself builds up gradually over a run of compressions and falls off quickly when compressions stop, so long, frequent pauses leave the heart under-perfused for much of the arrest",
     "Pausing lets the heart muscle rest and recover, so longer pauses should have raised survival rather than lowered it",
     "Pauses matter only because they delay the ambulance's arrival at the hospital, where real treatment begins",
     "Blood keeps flowing at full pressure for several minutes after compressions stop, so brief pauses are harmless at any length"
    ],
+   "answer": 0,
    "explanation": "Coronary perfusion pressure — the pressure gradient that feeds the heart muscle during CPR — climbs slowly while compressions continue and collapses within seconds of a pause, and it takes many compressions to build back. King County's data-driven review found the pauses, the physiology explained why they were killing patients, and shortening them raised survival.",
-   "question": "Seattle/King County's Medic One system reviews every cardiac arrest and feeds the results back to the crews involved. The reviews showed rescuers were pausing chest compressions too long and too often, so in 2005 the protocols changed to keep pauses as short as possible and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. The pause problem mattered because of what a pause does to blood flow. Which statement explains it?",
    "source": "Flashcard Case Studies — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3,
@@ -961,15 +961,15 @@
    "fromTest": "Set 2"
   },
   {
-   "question": "A Florida fire department hired an EMT who claimed he had passed the paramedic exam and turned in a license verification. A deputy chief checked the license number against state records and found it belonged to someone else, exposing the forgery. What practice caught the fraud?",
+   "question": "A Florida fire department hired an EMT who claimed he had passed the paramedic exam. His file held a photocopy of a license that looked genuine, and it sat there unquestioned until a deputy chief checked the license number against the state's own records — and found the number belonged to someone else. Why did the state-records check catch what the file copy never could?",
    "choices": [
-    "An annual public health audit",
-    "Credentialing, by verifying documents against state records",
-    "A mutual aid review by a neighboring agency",
-    "Checking the applicant's own photocopies"
+    "A photocopy can only show that a document exists; checking the number against the issuing state's records is what shows whether the credential is real and actually belongs to that person",
+    "Photocopies fade over time, so fine print like license numbers becomes unreadable and errors slip through",
+    "State databases are updated every day, while a paper file is only reviewed when someone comes up for promotion",
+    "The deputy chief simply had more years of experience than the staff who first filed the paperwork"
    ],
-   "answer": 1,
-   "explanation": "Checking documents against state records (primary-source verification) is part of credentialing, and it is what caught the forged license.",
+   "answer": 0,
+   "explanation": "Credentialing rests on primary-source verification: confirming a credential with the body that issued it. A photocopy is evidence the applicant supplied himself — it proves a document exists, not that it is genuine, current, or his. The moment the number was checked against the state's own records, the forgery collapsed, because the number belonged to someone else. Fading, update schedules, and seniority are not the mechanism; the source of the check is.",
    "source": "Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12,
@@ -1009,15 +1009,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 1,
+   "question": "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?",
    "choices": [
     "911 calls are profitable enough on their own to fund round-the-clock coverage",
     "Standby readiness costs money whether or not the phone rings, and steadier transfer work can help carry that cost — one reason the county defended exclusivity",
     "Counties are required to fund ambulance readiness entirely from tax revenue",
     "Restricting transfers was mainly about keeping response times short"
    ],
+   "answer": 1,
    "explanation": "Keeping a unit staffed and ready around the clock costs money even on quiet nights. The county argued that the steadier income from transfers helps carry that standby cost, and the court accepted the argument — the economics of paying for readiness are part of why exclusive primary service areas were defended in court.",
-   "question": "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?",
    "source": "Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8,
@@ -1057,15 +1057,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 0,
+   "question": "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?",
    "choices": [
     "Certification protects the public only if the exam measures what each candidate actually knows",
     "Certification is granted by the local medical director, not a national body",
     "Recruits may share exam questions as long as they passed first",
     "Exam security rules apply only to paramedic candidates"
    ],
+   "answer": 0,
    "explanation": "The deck's lesson: certification protects the public only if the exam measures what each candidate actually knows, and receiving exam content can cost a certification.",
-   "question": "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "certification",
    "topic_n": 7,
@@ -1073,15 +1073,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 3,
+   "question": "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?",
    "choices": [
     "Skills testing only matters for paramedic programs",
     "Graduates are responsible for scheduling their own state audits",
     "A program's certificate protects graduates even without records",
     "If a program cannot prove testing happened, the state treats it as not done"
    ],
+   "answer": 3,
    "explanation": "The deck states that if a program can't prove testing happened, the state treats it as not done, so EMTs should keep their own records.",
-   "question": "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "certification",
    "topic_n": 7,
@@ -1121,15 +1121,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 1,
+   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
    "choices": [
     "Mutual aid is not permitted inside a primary service area",
     "A primary service area is only as strong as its backup plan when the assigned provider runs out of units",
     "Fire departments are forbidden to transport patients in such areas",
     "Primary service areas guarantee a unit is always available"
    ],
+   "answer": 1,
    "explanation": "The deck's connection: a primary service area is only as strong as its backup plan when the assigned provider runs out of units.",
-   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8,
@@ -1137,15 +1137,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 2,
+   "question": "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?",
    "choices": [
     "Rural counties are exempt from designating a service area",
     "Helicopters can permanently replace ground ambulances in a service area",
     "A primary service area only works if someone can staff it and pay for it",
     "A service area ends automatically when a subsidy expires"
    ],
+   "answer": 2,
    "explanation": "The deck's connection: a primary service area only works if someone can staff it and pay for it.",
-   "question": "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8,
@@ -1185,15 +1185,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 1,
+   "question": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident. What does this show about licensure?",
    "choices": [
     "Licenses can only be suspended after a criminal conviction",
     "A state board can suspend a license quickly, then hold a full hearing that can end in revocation",
     "License discipline is handled by the provider's own agency, not the state",
     "Suspension is the most severe action a board can take"
    ],
+   "answer": 1,
    "explanation": "The deck's connection: a state board can suspend a license within days, then hold a full hearing that can end in revocation.",
-   "question": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident. What does this show about licensure?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "licensure",
    "topic_n": 9,
@@ -1201,15 +1201,15 @@
    "fromTest": "Set 2"
   },
   {
-   "answer": 2,
+   "question": "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?",
    "choices": [
     "It replaces state licenses with one national license",
     "It lets any EMT work in any state without restriction",
     "Licenses stay state-based; the Compact is how member states recognize each other's licenses",
     "It is run by the NREMT as a certification program"
    ],
+   "answer": 2,
    "explanation": "The deck states that licenses stay state-based and the Compact is how member states recognize each other's licenses.",
-   "question": "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "licensure",
    "topic_n": 9,
@@ -1361,15 +1361,15 @@
    "fromTest": "Set 2"
   },
   {
-   "question": "In Austin, Texas, the Office of the Medical Director alone grants or revokes the credentials medics need to practice in that system, separate from state certification. What does this mean for a state-certified medic?",
+   "question": "In Austin, Texas, the Office of the Medical Director credentials every medic who practices in that system, on top of state certification. A newly hired paramedic arrives with a current Texas license and years of experience elsewhere, but she cannot run calls in Austin until that credentialing process is finished. Why not?",
    "choices": [
-    "State certification guarantees the right to work in any system",
-    "Only the state can remove a medic from duty",
-    "Decredentialing is a form of state discipline",
-    "A state-certified medic can still lose the local credential needed to work in a system"
+    "Certification and licensure say she met a general standard; credentialing is the local medical director's own authorization — he verifies she can practice under his protocols and grants her specific privileges before she treats patients in his system",
+    "Her Texas license is valid only in the county where she first worked, so she has to be licensed again for Austin",
+    "Credentialing is a billing requirement — she cannot run calls until the system is able to charge for her care",
+    "Every new medic sits out a fixed probationary period as a staffing rule, no matter what her qualifications are"
    ],
-   "answer": 3,
-   "explanation": "The deck's connection: a state-certified medic can still lose the local credential needed to work in a system.",
+   "answer": 0,
+   "explanation": "Two different gates stand between training and treating patients. Licensure is the state's permission to practice at a level, and hers is in order. Credentialing is the system's gate: the medical director — the physician legally responsible for the care given under his direction — checks the individual provider's knowledge, skills, and judgment against his own protocols and authorizes specific privileges. The license says she is a paramedic. The credential says she may work as one here, under this director. That local authorization is also why the same office can later withdraw it — the gate that lets a provider in is the gate that can be closed.",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12,
@@ -1633,15 +1633,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 1,
+   "question": "In 2011 the NREMT adopted a transition policy after the National EMS Scope of Practice Model created the Advanced EMT level to replace the many EMT-Intermediate levels. Providers at the old EMT-I/85 level who missed their transition deadlines (2015-2017) were recertified as EMTs — not allowed to keep the I/85 level, and not stripped of certification altogether. Why did the policy land on that middle outcome?",
    "choices": [
-    "They were promoted to paramedic",
-    "They were recertified as EMTs",
-    "They kept the EMT-I/85 level indefinitely",
-    "They lost all EMS certification permanently"
+    "Keeping the old level forever would have defeated the point of one national set of levels, but the providers' training and experience still met the EMT requirements — so they kept practicing at the level they could document",
+    "The NREMT needed to reduce the number of certified providers, and stepping I/85s down was the fastest way to shrink the workforce",
+    "EMT-I/85 training had been found unsafe, so the level had to end, but a legal settlement barred removing anyone's certification entirely",
+    "States refused to recognize the Advanced EMT level, so the NREMT compromised by moving everyone it could down to EMT"
    ],
-   "explanation": "I/85s who missed their transition deadlines (2015-2017) were recertified as EMTs.",
-   "question": "In 2011 the NREMT adopted a transition policy after the National EMS Scope of Practice Model created the Advanced EMT level to replace the many EMT-Intermediate levels. What happened to EMT-I/85 providers who missed their transition deadline?",
+   "answer": 0,
+   "explanation": "The transition policy balanced two pressures. The Scope of Practice Model existed to replace a patchwork of intermediate levels with one national structure, so the I/85 level could not survive indefinitely. But the providers holding it were trained, experienced, and still fully qualified at the EMT level — discarding them would have punished people for a paperwork deadline and drained the workforce. Recertification as EMTs is the outcome both pressures point to: the old level ends, the provider keeps practicing at the level his documented training supports.",
    "source": "Case Studies — Set 3",
    "topic": "advanced EMT",
    "topic_n": 13,
@@ -1649,15 +1649,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 2,
+   "question": "In a Los Angeles and Orange County trial (1994-1997), 830 children who needed airway help received bag-valve-mask (BVM) ventilation only on odd days, or BVM followed by field intubation on even days. What did the study find about survival to hospital discharge?",
    "choices": [
     "Intubation doubled survival compared with BVM alone",
     "BVM alone doubled survival compared with intubation",
     "Survival was similar (30% BVM vs. 26% intubation), with no significant difference",
     "Neither group had any survivors"
    ],
+   "answer": 2,
    "explanation": "The JAMA 2000 trial found no significant survival difference, showing core EMT ventilation skills are what count.",
-   "question": "In a Los Angeles and Orange County trial (1994-1997), 830 children who needed airway help received bag-valve-mask (BVM) ventilation only on odd days, or BVM followed by field intubation on even days. What did the study find about survival to hospital discharge?",
    "source": "Case Studies — Set 3",
    "topic": "emergency medical technician",
    "topic_n": 14,
@@ -1665,15 +1665,15 @@
    "fromTest": "Set 3"
   },
   {
-   "question": "In the OPALS study in Ontario, paramedic ALS (intubation and IV drugs) was added in 17 cities that already had rapid defibrillation. What happened to survival to hospital discharge for cardiac arrest patients?",
+   "question": "In the OPALS study in Ontario, paramedic ALS (intubation and IV drugs) was added in 17 cities that already had rapid defibrillation, and survival to hospital discharge for cardiac arrest patients barely moved: 5.0% before ALS vs. 5.1% after. If the advanced interventions were performed correctly, why did adding them leave survival essentially unchanged?",
    "choices": [
-    "It did not change (5.0% before ALS vs. 5.1% after)",
-    "It doubled once ALS was added",
-    "It fell sharply because of intubation delays",
-    "It rose mainly because of IV drug administration"
+    "Survival was decided earlier in the chain — whether the arrest was witnessed, whether a bystander started CPR, and how fast the first shock came; intubation and drugs act later, on patients whose outcome those early minutes had already largely set",
+    "Paramedics in the study cities were poorly trained, so their intubations and drug administrations rarely succeeded",
+    "Cardiac arrest survival is fixed by the patient's age and medical history, so no field intervention at any stage can change it",
+    "The defibrillation program was withdrawn when ALS arrived, canceling out whatever gains the new skills would have made"
    ],
    "answer": 0,
-   "explanation": "OPALS (NEJM, 2004) found survival unchanged; it was tied instead to witnessed arrest, bystander CPR, and rapid defibrillation.",
+   "explanation": "OPALS (NEJM, 2004) found survival tied to witnessed arrest, bystander CPR, and rapid defibrillation — the early links of the chain of survival. ALS interventions act minutes later in that chain, after prolonged no-flow time has already done its damage, so performing them correctly still could not move the number. Nothing in the study suggests the paramedics performed badly, the rapid-defibrillation program stayed in place (ALS was added to it), and survival plainly is not fixed — the early interventions are exactly what changes it.",
    "source": "Case Studies — Set 3",
    "topic": "advanced life support",
    "topic_n": 15,
@@ -1681,15 +1681,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 0,
+   "question": "A caller tells the EMD her husband collapsed and is \"still breathing — he makes a snorting sound every few seconds.\" She is holding off on CPR because she takes the sounds to mean his heart is working. What does the EMD's protocol have her do?",
    "choices": [
     "Treat the sounds as agonal gasps, tell the caller this is cardiac arrest, and coach her through compressions",
     "Accept that he is breathing and have her watch him closely until the crew arrives",
     "Have her roll him onto his side so the snorting airway stays open on its own",
     "Ask her to count the snorts for a full minute before deciding anything"
    ],
+   "answer": 0,
    "explanation": "Those snorts are agonal gasps — a brainstem reflex that can keep firing for minutes after the heart has stopped. They move almost no air, but they fool callers into reporting \"breathing,\" which is the most common reason cardiac arrest goes unrecognized on the phone. The protocol exists to override that false report: collapse plus gasping is treated as arrest until proven otherwise, and compressions start on the dispatcher's word. King County, Washington built its survival rates on exactly this recognition problem — its dispatchers were coaching CPR by phone as early as 1985.",
-   "question": "A caller tells the EMD her husband collapsed and is \"still breathing — he makes a snorting sound every few seconds.\" She is holding off on CPR because she takes the sounds to mean his heart is working. What does the EMD's protocol have her do?",
    "source": "Case Studies — Set 3",
    "topic": "emergency medical dispatch",
    "topic_n": 16,
@@ -1729,15 +1729,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 0,
+   "question": "An Ohio AEMT learns that AEMTs in a neighboring state may give a medication Ohio has not approved for the AEMT level. Her medical director thinks it is a good idea and offers to add it to the agency's protocols. Why can the two of them not simply do that?",
    "choices": [
-    "The state EMS board",
-    "The individual AEMT, based on experience",
-    "The patient's receiving hospital",
-    "The ambulance service's billing department"
+    "They can — a medical director's protocol is the highest authority on what his own medics may give",
+    "An AEMT's drug authority is set by the state EMS board; a medical director may narrow what his own medics do below that scope, but he cannot expand it past what the board has set",
+    "They can, as long as the medication is approved for AEMTs in at least one other state",
+    "Only the NREMT can add the medication, because it certifies AEMTs nationally"
    ],
-   "explanation": "The deck's Ohio case states that the state EMS board, not the medic, sets and changes AEMT drug authority; medical directors may limit scope but never expand it.",
-   "question": "In Ohio in 2025, the state EMFTS Board expanded AEMT use of ondansetron, allowing it for patients 4 and older and dropping the oral-only route limit. Who has the authority to set and change what drugs an Ohio AEMT may give?",
+   "answer": 1,
+   "explanation": "Scope of practice flows downward from the state. Ohio's EMS board — the EMFTS Board — sets the ceiling for each provider level, which is why expansions of Ohio AEMT practice have come as board actions. A medical director works underneath that ceiling: he can restrict his own medics further, but no local protocol can legalize a drug the board has not authorized for that level. The NREMT certifies individuals; it does not set any state's scope of practice.",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "advanced EMT",
    "topic_n": 13,
@@ -1793,15 +1793,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 2,
+   "question": "In Brooklyn in 2009, two uniformed FDNY EMTs on dispatch duty were asked to help Eutisha Rennix, a pregnant woman who had fallen ill in a cafe. One called 911, but both left without ever checking on her, and she and her baby died. What issue did this case raise?",
    "choices": [
     "Whether ambulances should carry obstetric equipment",
     "Whether dispatchers should code cafe calls as high priority",
     "An EMT's ethical duty to act, even when not assigned to a call",
     "Whether EMTs may treat patients inside private businesses"
    ],
+   "answer": 2,
    "explanation": "The deck says the Brooklyn case raised questions about an EMT's ethical duty to act even when not assigned to a call, since training creates ethical expectations.",
-   "question": "In Brooklyn in 2009, two uniformed FDNY EMTs on dispatch duty were asked to help Eutisha Rennix, a pregnant woman who had fallen ill in a cafe. One called 911, but both left without ever checking on her, and she and her baby died. What issue did this case raise?",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emergency medical technician",
    "topic_n": 14,
@@ -1889,15 +1889,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 1,
+   "question": "Two metro Phoenix dispatch centers adopted a telephone CPR (T-CPR) bundle — protocols, training, data review, and feedback — and researchers studied 2,334 cardiac arrests from before and after. Afterward, T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%. What do these results show about the dispatcher's place in a cardiac arrest?",
    "choices": [
-    "T-CPR delivery fell and survival stayed the same",
-    "T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%",
-    "Survival fell because callers were kept on the phone too long",
-    "The bundle only changed documentation, not patient outcomes"
+    "The dispatcher is effectively the first provider on the scene: coached compressions start minutes before any crew arrives, and treating dispatch as a clinical skill — with protocols, training, and feedback — measurably raises survival",
+    "The bundle mainly improved documentation, so the same care was finally being counted correctly",
+    "Survival rose because callers were kept on the phone longer, which delayed ambulances and calmed bystanders down",
+    "The results show T-CPR only helps when the caller already knows CPR, so dispatcher coaching matters little"
    ],
-   "explanation": "The deck's Phoenix case is strong evidence that dispatcher pre-arrival instructions save lives: T-CPR delivery and survival both rose after the bundle was adopted.",
-   "question": "Two metro Phoenix dispatch centers adopted a telephone CPR (T-CPR) bundle of protocols, training, data, and feedback, studied across 2,334 cardiac arrests. What was the result?",
+   "answer": 0,
+   "explanation": "In the minutes before an ambulance arrives, the only provider a cardiac arrest patient has is the caller — and the dispatcher is that caller's coach: recognizing the arrest, starting compressions, keeping them going. Phoenix treated that coaching the way a system treats any clinical skill, with standard protocols, deliberate training, and feedback from real cases. Delivery rose, first compressions came sooner, and more patients survived. The dispatcher is a working link in the chain of survival, not a switchboard in front of it.",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emergency medical dispatch",
    "topic_n": 16,
@@ -1905,15 +1905,15 @@
    "fromTest": "Set 3"
   },
   {
-   "answer": 3,
+   "question": "In Cumberland, Rhode Island in 2018, Rena Fleury collapsed at her son's football game. At least four people called 911, but the call takers did not recognize cardiac arrest or give phone CPR instructions, and she received no CPR for up to five minutes despite two nearby AEDs. What failed in this case?",
    "choices": [
     "The AEDs at the field were not maintained",
     "The callers refused to follow instructions",
     "Ambulances were sent to the wrong address",
     "EMD protocols for recognizing arrest and coaching CPR were not applied"
    ],
+   "answer": 3,
    "explanation": "The deck says the Cumberland case shows what happens when EMD protocols for recognizing arrest and coaching CPR aren't applied.",
-   "question": "In Cumberland, Rhode Island in 2018, Rena Fleury collapsed at her son's football game. At least four people called 911, but the call takers did not recognize cardiac arrest or give phone CPR instructions, and she received no CPR for up to five minutes despite two nearby AEDs. What failed in this case?",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emergency medical dispatch",
    "topic_n": 16,
@@ -2225,15 +2225,15 @@
    "fromTest": "Set 4"
   },
   {
-   "question": "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. What made it possible for this program to operate as a recognized, paid service?",
+   "question": "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. A neighboring state copies the Minnesota statute word for word, so the role is fully legal there too — but no insurer and no Medicaid program will pay for the visits. Based on what made Minnesota's program work, what happens in the neighboring state?",
    "choices": [
-    "A federal rule requiring every state to hire community paramedics",
-    "A study proving home visits eliminate emergency department use",
-    "Legal recognition of the role plus a payment mechanism",
-    "A requirement that paramedics replace primary care doctors"
+    "The role exists on paper, but without a payment mechanism the visits cannot be sustained as a regular service — the program stalls at small, grant-funded pilots",
+    "A federal rule steps in and requires Medicaid in every state to pay once a role is defined in state law",
+    "Paramedics there can bill each patient's regular doctor directly, which replaces the missing payment mechanism",
+    "The program operates at full scale anyway, because legal recognition was the only barrier Minnesota had faced"
    ],
-   "answer": 2,
-   "explanation": "Minnesota shows that legal recognition and payment are what let community paramedicine operate.",
+   "answer": 0,
+   "explanation": "Minnesota's program rested on two legs at once: legal recognition of the role and a payment mechanism that made the work sustainable. The stem removes the second leg. A service nobody pays for can survive briefly on grants or goodwill, but agencies cannot staff, schedule, and answer for ongoing home visits that generate no revenue — so the role stays legal and the program stays a pilot. No federal rule forces payment, billing private doctors is not how the service is funded, and recognition alone was never the whole of what Minnesota did.",
    "source": "Case Studies — Set 4",
    "topic": "community paramedicine",
    "topic_n": 18,
@@ -2353,15 +2353,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "After Michigan partly repealed its universal motorcycle helmet law in 2012, helmet use among injured riders dropped and head injuries among hospitalized riders rose from 43.4% to 49.6%. Why is helmet use classified as secondary prevention?",
    "choices": [
     "Helmets prevent most motorcycle crashes from happening",
     "Helmets eliminate the need for EMS after a crash",
     "Helmets do not prevent crashes; they limit the severity of the injury when a crash occurs",
     "Helmets are a form of primary prevention because they stop injuries entirely"
    ],
+   "answer": 2,
    "explanation": "The Michigan case connects because helmets don't prevent crashes — they limit injury severity, which is secondary prevention.",
-   "question": "After Michigan partly repealed its universal motorcycle helmet law in 2012, helmet use among injured riders dropped and head injuries among hospitalized riders rose from 43.4% to 49.6%. Why is helmet use classified as secondary prevention?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19,
@@ -2369,15 +2369,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 1,
+   "question": "In the BEST-MSU trial, mobile stroke units carrying a CT scanner, labs, and tPA reached a median onset-to-tPA time of 72 minutes, versus 108 minutes with standard EMS, and patients had less disability at 90 days. What is the EMT lesson from this secondary prevention case?",
    "choices": [
     "Only mobile stroke units can recognize a stroke in the field",
     "Recognize stroke early, report the last-known-well time, and give the hospital pre-notification",
     "tPA should be given by EMTs on every suspected stroke call",
     "Stroke treatment timing does not affect patient disability"
    ],
+   "answer": 1,
    "explanation": "The case's lesson is to recognize stroke early, report the last-known-well time, and pre-notify the hospital, since faster treatment limits brain damage.",
-   "question": "In the BEST-MSU trial, mobile stroke units carrying a CT scanner, labs, and tPA reached a median onset-to-tPA time of 72 minutes, versus 108 minutes with standard EMS, and patients had less disability at 90 days. What is the EMT lesson from this secondary prevention case?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "secondary prevention",
    "topic_n": 19,
@@ -2417,15 +2417,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 1,
+   "question": "A 1989 Houston trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST. MAST did not improve survival, added prehospital time, and the Houston Fire Department stopped using the device. What lesson does this classic evidence-based medicine case teach?",
    "choices": [
     "A device should stay in use as long as crews are familiar with it",
     "'We've always done it' is not evidence — every intervention costs scene time and must earn its place with evidence",
     "Randomized trials should not change EMS practice",
     "MAST trousers failed only because crews applied them incorrectly"
    ],
+   "answer": 1,
    "explanation": "The MAST case's lesson is that tradition is not evidence and every intervention must earn its place with evidence.",
-   "question": "A 1989 Houston trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST. MAST did not improve survival, added prehospital time, and the Houston Fire Department stopped using the device. What lesson does this classic evidence-based medicine case teach?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20,
@@ -2433,15 +2433,15 @@
    "fromTest": "Set 4"
   },
   {
-   "answer": 2,
+   "question": "In the AVOID trial (Melbourne, 2015), non-hypoxic STEMI patients were randomized to 8 L/min oxygen or no oxygen. The oxygen group had more repeat heart attacks and arrhythmias and larger infarcts at six months. How did this evidence change practice?",
    "choices": [
     "Oxygen was increased to higher flow rates for all chest pain patients",
     "Oxygen was removed from ambulances entirely",
     "Routine 'oxygen for all chest pain' changed to oxygen only when indicated — check SpO2 and treat hypoxia per protocol",
     "Oxygen was shown to have no effect in STEMI patients"
    ],
+   "answer": 2,
    "explanation": "AVOID changed routine oxygen for all chest pain to oxygen only when indicated, treating oxygen as a drug guided by SpO2 and protocol.",
-   "question": "In the AVOID trial (Melbourne, 2015), non-hypoxic STEMI patients were randomized to 8 L/min oxygen or no oxygen. The oxygen group had more repeat heart attacks and arrhythmias and larger infarcts at six months. How did this evidence change practice?",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "evidence-based medicine",
    "topic_n": 20,
@@ -2817,15 +2817,15 @@
    "fromTest": "Set 5"
   },
   {
-   "question": "In 2010, Quincy, Massachusetts police became the first police department to carry intranasal naloxone, because officers were often the first on scene at opioid overdoses. What national scope change followed in 2017?",
+   "question": "In 2010, Quincy, Massachusetts police became the first police department to carry intranasal naloxone, because officers were often the first on scene at opioid overdoses — calls where the patient dies by stopped breathing, and minutes decide the outcome. Naloxone sprayed in the nose needs no needle and only brief training. Which national scope change do those facts point to?",
    "choices": [
-    "Naloxone was restricted to paramedics only",
-    "EMTs were barred from giving naloxone",
-    "Naloxone was added to the EMR and EMT levels",
-    "Police departments were required to stop carrying naloxone"
+    "Restricting naloxone to paramedics, since medication administration belongs at the highest level",
+    "Requiring naloxone to be given by IV before the intranasal route is attempted",
+    "Adding naloxone to the EMR and EMT levels — the levels most likely to reach the patient first",
+    "Removing naloxone from police officers and reserving it for hospital staff"
    ],
    "answer": 2,
-   "explanation": "A 2017 national change notice added naloxone to the EMR and EMT levels of the Scope of Practice Model.",
+   "explanation": "Every fact in the stem pushes the same direction: the drug is time-critical, the providers who arrive first are the lowest-tier ones, and the intranasal route demands little training and no needle skills. Restricting it upward or requiring an IV first would hand it to people who arrive later and defeat the point. That is the change that followed: a 2017 national change notice added naloxone to the EMR and EMT levels of the Scope of Practice Model.",
    "source": "Case Studies — Set 5",
    "topic": "National EMS Scope of Practice Model",
    "topic_n": 24,
@@ -3105,15 +3105,15 @@
    "fromTest": "Set 5"
   },
   {
-   "answer": 1,
+   "question": "Freedom House Ambulance Service began in Pittsburgh in 1967 and trained unemployed Hill District residents as some of the first US paramedics. The genuinely new thing about it was not the ambulance — it was where the care happened and who stood behind it: crews performed advanced, hospital-level skills in homes and on the street, working under physicians Peter Safar and later Nancy Caroline, who trained them and reviewed their care. What does Freedom House mark the beginning of?",
    "choices": [
-    "The role began in rural fire departments without any training",
-    "The profession began with community members who received rigorous training",
-    "Paramedics were originally hospital nurses reassigned to ambulances",
-    "The role was created by a federal law in 1967"
+    "The paramedic as a field clinician — advanced care moved out of the hospital and into the community, delivered by non-physicians working under physician medical direction",
+    "The modern hospital emergency department, which Freedom House crews staffed between calls",
+    "Ambulance transport as a paid municipal service replacing volunteer squads",
+    "The 911 system, which Freedom House set up to receive Pittsburgh's calls"
    ],
-   "explanation": "The deck's lesson is that the paramedic profession began with community members who received rigorous training.",
-   "question": "Freedom House Ambulance Service began in Pittsburgh in 1967 and trained unemployed Hill District residents, starting with 20 men, as some of the first US paramedics, working with Dr. Peter Safar; its standards became a national training model. What does this case show about the origin of the paramedic role?",
+   "answer": 0,
+   "explanation": "Before Freedom House, an ambulance mostly moved people — treatment waited for the hospital. Freedom House put the treatment in the field: residents recruited from the neighborhood, trained to an advanced standard, and backed by physicians who authorized their skills and reviewed their work. That combination — advanced skills, delivered where the patient is, under medical direction — is the paramedic role being born, and the pattern every paramedic system since has followed.",
    "source": "Flashcard Case Studies — Set 5",
    "topic": "paramedic",
    "topic_n": 27,
@@ -3121,15 +3121,15 @@
    "fromTest": "Set 5"
   },
   {
-   "answer": 2,
+   "question": "In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose for a roughly 200-lb man, though he weighed about 143 lb; he went into cardiac arrest and died. What lesson does this case teach about paramedic pharmacology?",
    "choices": [
     "Sedative doses do not depend on patient weight",
     "Ketamine should be given before any weight estimate is made",
     "Weight-based dosing needs a careful estimate, and patients need monitoring after sedation",
     "Only physicians may decide sedative doses in the field"
    ],
+   "answer": 2,
    "explanation": "The deck's lessons are that weight-based dosing needs a careful estimate and patients need monitoring after sedation.",
-   "question": "In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose for a roughly 200-lb man, though he weighed about 143 lb; he went into cardiac arrest and died. What lesson does this case teach about paramedic pharmacology?",
    "source": "Flashcard Case Studies — Set 5",
    "topic": "paramedic",
    "topic_n": 27,
@@ -3425,15 +3425,15 @@
    "fromTest": "Set 6"
   },
   {
-   "answer": 3,
+   "question": "A crew treating a severely dehydrated patient hung a 250 mL bag of 10% dextrose instead of the intended normal saline; the two bags looked identical. The provider later explained that she believed the dextrose bag was 'basically the same fluid with a little sugar in it.' Her hands did exactly what she meant them to do — she reached for that bag on purpose. Why does the root-cause review classify this as a knowledge-based failure rather than a slip of the hand?",
    "choices": [
     "Because any error involving a medication is automatically classified as knowledge-based",
     "Because the bags were look-alikes, and look-alike packaging is always classified as a knowledge problem",
     "Because she knowingly violated the protocol for fluid selection",
     "Because a slip means the hands fail an intention that was right; here the intention itself was built on something she did not know — what that concentration of dextrose actually does in the body — so the plan was wrong before her hands ever moved"
    ],
+   "answer": 3,
    "explanation": "That distinction is the heart of the error framework. A skill-based slip is a correct plan executed badly — the hand fumbles, the wrong look-alike gets grabbed by accident. A knowledge-based failure is a plan built on missing knowledge and then executed exactly as intended: she meant to hang that bag because she believed the fluids were equivalent. The look-alike bags are a system factor worth fixing, but the classification follows her understanding, and the fix for her part is education about concentrations — the same reason a review that finds a knowledge gap answers with teaching rather than blame.",
-   "question": "A crew treating a severely dehydrated patient hung a 250 mL bag of 10% dextrose instead of the intended normal saline; the two bags looked identical. The provider later explained that she believed the dextrose bag was 'basically the same fluid with a little sugar in it.' Her hands did exactly what she meant them to do — she reached for that bag on purpose. Why does the root-cause review classify this as a knowledge-based failure rather than a slip of the hand?",
    "source": "Case Studies — Set 6",
    "topic": "Knowledge-based failure",
    "topic_n": 31,
@@ -3473,15 +3473,15 @@
    "fromTest": "Set 6"
   },
   {
-   "answer": 0,
+   "question": "Over 13 months, seven paramedics and three EMT officers resigned from a county EMS agency over lagging pay, and the director asked the county council to amend the salary ordinance so wages could be raised. Which chain shows how a pay problem in the human resources department's compensation area turns into a patient-care problem?",
    "choices": [
     "Pay lags → experienced providers resign → shifts run short and coverage thins → response times grow and the remaining crews carry heavier loads",
     "Pay lags → the medical director rewrites protocols → crews retrain → response times grow",
     "Pay lags → the state office of EMS lowers licensure standards → unqualified providers are hired → care suffers",
     "Pay lags → call volume rises → the agency buys more ambulances → the budget fails"
    ],
+   "answer": 0,
    "explanation": "Compensation is one of the human resources department's three areas, and its failure travels: when pay lags, experienced providers leave; when they leave, shifts run short; short shifts mean thinner coverage, longer responses, and more fatigue for everyone who stayed. Nothing in the chain requires a protocol change or a licensure change — the harm runs through staffing, which is why a salary ordinance ends up in front of the county council.",
-   "question": "Over 13 months, seven paramedics and three EMT officers resigned from a county EMS agency over lagging pay, and the director asked the county council to amend the salary ordinance so wages could be raised. Which chain shows how a pay problem in the human resources department's compensation area turns into a patient-care problem?",
    "source": "Case Studies — Set 6",
    "topic": "human resources department",
    "topic_n": 28,
@@ -3681,15 +3681,15 @@
    "fromTest": "Set 6"
   },
   {
-   "answer": 0,
+   "question": "In 2025, Virginia Beach EMS created a Health and Wellness Manager role reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. Which pairing gets both halves right — the area this role serves, and why it protects patients as well as providers?",
    "choices": [
     "EMT well-being — a workforce running on chronic stress and broken sleep makes more errors and quits sooner, so guarding providers' health guards the care they give",
     "EMT compensation — the role exists to raise pay until the burnout numbers fall",
     "Career progression — the role gives burned-out providers a promotion path out of field work",
     "None of the human resources areas — well-being is a private matter that stays outside the agency's responsibility"
    ],
+   "answer": 0,
    "explanation": "EMT well-being is one of the human resources department's three areas (well-being, career progression, compensation), and this agency built a dedicated role to own it. The second half follows from what chronic stress does: sustained stress and poor sleep degrade attention, memory, and judgment — the exact faculties patient care runs on — and drive experienced providers out of the field. A wellness role is therefore an operational safety role, not a perk.",
-   "question": "In 2025, Virginia Beach EMS created a Health and Wellness Manager role reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. Which pairing gets both halves right — the area this role serves, and why it protects patients as well as providers?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "human resources department",
    "topic_n": 28,
@@ -3745,15 +3745,15 @@
    "fromTest": "Set 6"
   },
   {
-   "answer": 1,
+   "question": "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic. The patient suffered a cardiac arrest. What type of failure was this?",
    "choices": [
     "A failure of the state office of EMS",
     "A knowledge-based failure: the provider did not know the pertinent information and did not confirm it",
     "An equipment failure in the syringe",
     "A documentation failure after the call"
    ],
+   "answer": 1,
    "explanation": "Before any drug is given, confirm medication, dose, and route out loud with your partner; if you do not know, stop and ask.",
-   "question": "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic. The patient suffered a cardiac arrest. What type of failure was this?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "Knowledge-based failure",
    "topic_n": 31,
@@ -3777,15 +3777,15 @@
    "fromTest": "Set 6"
   },
   {
-   "answer": 0,
+   "question": "An applicant submits her proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years to a Texas EMT program run by TEEX, which requires all of it before her application moves forward. She asks, 'So once the program accepts these, I'm licensed to work as an EMT?' Why is the answer no?",
    "choices": [
     "The immunization proof clears the program's documentation gate; the license itself is granted by the Texas Department of State Health Services only after she completes the course and passes the credentialing exam",
     "TEEX programs cannot lead to licensure in Texas",
     "Immunization records expire the moment a program accepts them",
     "Only hospitals, not training programs, are allowed to accept immunization proof"
    ],
+   "answer": 0,
    "explanation": "She has cleared one gate, not the whole fence. The TEEX submission is a program requirement — part of the documentation side of EMT licensure/employment requirements. Licensure is a separate gate with a different owner: the Texas Department of State Health Services, the state office of EMS, issues the license, and only after the approved course is completed and the credentialing exam is passed. Proof of immunization gets her application moving; it does not put a license in her hand.",
-   "question": "An applicant submits her proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years to a Texas EMT program run by TEEX, which requires all of it before her application moves forward. She asks, 'So once the program accepts these, I'm licensed to work as an EMT?' Why is the answer no?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "EMT licensure/employment requirements",
    "topic_n": 33,
@@ -3793,15 +3793,15 @@
    "fromTest": "Set 6"
   },
   {
-   "answer": 0,
+   "question": "In his first week at an ambulance service, an EMT declines the hepatitis B vaccination series that OSHA's Bloodborne Pathogens standard requires his employer to offer at no cost, and he signs the written declination form. Six months later, after a needle-stick scare on a call, he changes his mind and asks for the series. What happens?",
    "choices": [
     "The employer must provide the series at no cost when he asks — declining earlier does not close the door",
     "He must pay for the series himself, because he turned down the free offer",
     "He has to wait for his next annual review to be offered it again",
     "He can no longer receive the series from this employer at all"
    ],
+   "answer": 0,
    "explanation": "Under OSHA's Bloodborne Pathogens standard, the offer is a standing one: an employee who declines signs a declination so the refusal is documented, but if he later decides to accept while still covered by the standard, the employer must make the vaccination available at that time, still at no cost. The declination protects the employer on paper — it does not waive the worker's protection. This is the employment side of the immunization requirement, run day to day by the human resources department (Topic 28).",
-   "question": "In his first week at an ambulance service, an EMT declines the hepatitis B vaccination series that OSHA's Bloodborne Pathogens standard requires his employer to offer at no cost, and he signs the written declination form. Six months later, after a needle-stick scare on a call, he changes his mind and asks for the series. What happens?",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "EMT licensure/employment requirements",
    "topic_n": 33,

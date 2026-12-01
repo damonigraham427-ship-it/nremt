@@ -225,15 +225,15 @@
    "topic_n": 23
   },
   {
-   "question": "In 2010, Quincy, Massachusetts police became the first police department to carry intranasal naloxone, because officers were often the first on scene at opioid overdoses. What national scope change followed in 2017?",
+   "question": "In 2010, Quincy, Massachusetts police became the first police department to carry intranasal naloxone, because officers were often the first on scene at opioid overdoses — calls where the patient dies by stopped breathing, and minutes decide the outcome. Naloxone sprayed in the nose needs no needle and only brief training. Which national scope change do those facts point to?",
    "choices": [
-    "Naloxone was restricted to paramedics only",
-    "EMTs were barred from giving naloxone",
-    "Naloxone was added to the EMR and EMT levels",
-    "Police departments were required to stop carrying naloxone"
+    "Restricting naloxone to paramedics, since medication administration belongs at the highest level",
+    "Requiring naloxone to be given by IV before the intranasal route is attempted",
+    "Adding naloxone to the EMR and EMT levels — the levels most likely to reach the patient first",
+    "Removing naloxone from police officers and reserving it for hospital staff"
    ],
    "answer": 2,
-   "explanation": "A 2017 national change notice added naloxone to the EMR and EMT levels of the Scope of Practice Model.",
+   "explanation": "Every fact in the stem pushes the same direction: the drug is time-critical, the providers who arrive first are the lowest-tier ones, and the intranasal route demands little training and no needle skills. Restricting it upward or requiring an IV first would hand it to people who arrive later and defeat the point. That is the change that followed: a 2017 national change notice added naloxone to the EMR and EMT levels of the Scope of Practice Model.",
    "source": "Case Studies — Set 5",
    "topic": "National EMS Scope of Practice Model",
    "topic_n": 24
@@ -477,29 +477,29 @@
    "topic_n": 27
   },
   {
-   "answer": 1,
+   "question": "Freedom House Ambulance Service began in Pittsburgh in 1967 and trained unemployed Hill District residents as some of the first US paramedics. The genuinely new thing about it was not the ambulance — it was where the care happened and who stood behind it: crews performed advanced, hospital-level skills in homes and on the street, working under physicians Peter Safar and later Nancy Caroline, who trained them and reviewed their care. What does Freedom House mark the beginning of?",
    "choices": [
-    "The role began in rural fire departments without any training",
-    "The profession began with community members who received rigorous training",
-    "Paramedics were originally hospital nurses reassigned to ambulances",
-    "The role was created by a federal law in 1967"
+    "The paramedic as a field clinician — advanced care moved out of the hospital and into the community, delivered by non-physicians working under physician medical direction",
+    "The modern hospital emergency department, which Freedom House crews staffed between calls",
+    "Ambulance transport as a paid municipal service replacing volunteer squads",
+    "The 911 system, which Freedom House set up to receive Pittsburgh's calls"
    ],
-   "explanation": "The deck's lesson is that the paramedic profession began with community members who received rigorous training.",
-   "question": "Freedom House Ambulance Service began in Pittsburgh in 1967 and trained unemployed Hill District residents, starting with 20 men, as some of the first US paramedics, working with Dr. Peter Safar; its standards became a national training model. What does this case show about the origin of the paramedic role?",
+   "answer": 0,
+   "explanation": "Before Freedom House, an ambulance mostly moved people — treatment waited for the hospital. Freedom House put the treatment in the field: residents recruited from the neighborhood, trained to an advanced standard, and backed by physicians who authorized their skills and reviewed their work. That combination — advanced skills, delivered where the patient is, under medical direction — is the paramedic role being born, and the pattern every paramedic system since has followed.",
    "source": "Flashcard Case Studies — Set 5",
    "topic": "paramedic",
    "topic_n": 27
   },
   {
-   "answer": 2,
+   "question": "In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose for a roughly 200-lb man, though he weighed about 143 lb; he went into cardiac arrest and died. What lesson does this case teach about paramedic pharmacology?",
    "choices": [
     "Sedative doses do not depend on patient weight",
     "Ketamine should be given before any weight estimate is made",
     "Weight-based dosing needs a careful estimate, and patients need monitoring after sedation",
     "Only physicians may decide sedative doses in the field"
    ],
+   "answer": 2,
    "explanation": "The deck's lessons are that weight-based dosing needs a careful estimate and patients need monitoring after sedation.",
-   "question": "In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose for a roughly 200-lb man, though he weighed about 143 lb; he went into cardiac arrest and died. What lesson does this case teach about paramedic pharmacology?",
    "source": "Flashcard Case Studies — Set 5",
    "topic": "paramedic",
    "topic_n": 27

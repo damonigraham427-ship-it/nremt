@@ -211,57 +211,57 @@
    "topic_n": 17
   },
   {
-   "answer": 1,
+   "question": "In 2011 the NREMT adopted a transition policy after the National EMS Scope of Practice Model created the Advanced EMT level to replace the many EMT-Intermediate levels. Providers at the old EMT-I/85 level who missed their transition deadlines (2015-2017) were recertified as EMTs — not allowed to keep the I/85 level, and not stripped of certification altogether. Why did the policy land on that middle outcome?",
    "choices": [
-    "They were promoted to paramedic",
-    "They were recertified as EMTs",
-    "They kept the EMT-I/85 level indefinitely",
-    "They lost all EMS certification permanently"
+    "Keeping the old level forever would have defeated the point of one national set of levels, but the providers' training and experience still met the EMT requirements — so they kept practicing at the level they could document",
+    "The NREMT needed to reduce the number of certified providers, and stepping I/85s down was the fastest way to shrink the workforce",
+    "EMT-I/85 training had been found unsafe, so the level had to end, but a legal settlement barred removing anyone's certification entirely",
+    "States refused to recognize the Advanced EMT level, so the NREMT compromised by moving everyone it could down to EMT"
    ],
-   "explanation": "I/85s who missed their transition deadlines (2015-2017) were recertified as EMTs.",
-   "question": "In 2011 the NREMT adopted a transition policy after the National EMS Scope of Practice Model created the Advanced EMT level to replace the many EMT-Intermediate levels. What happened to EMT-I/85 providers who missed their transition deadline?",
+   "answer": 0,
+   "explanation": "The transition policy balanced two pressures. The Scope of Practice Model existed to replace a patchwork of intermediate levels with one national structure, so the I/85 level could not survive indefinitely. But the providers holding it were trained, experienced, and still fully qualified at the EMT level — discarding them would have punished people for a paperwork deadline and drained the workforce. Recertification as EMTs is the outcome both pressures point to: the old level ends, the provider keeps practicing at the level his documented training supports.",
    "source": "Case Studies — Set 3",
    "topic": "advanced EMT",
    "topic_n": 13
   },
   {
-   "answer": 2,
+   "question": "In a Los Angeles and Orange County trial (1994-1997), 830 children who needed airway help received bag-valve-mask (BVM) ventilation only on odd days, or BVM followed by field intubation on even days. What did the study find about survival to hospital discharge?",
    "choices": [
     "Intubation doubled survival compared with BVM alone",
     "BVM alone doubled survival compared with intubation",
     "Survival was similar (30% BVM vs. 26% intubation), with no significant difference",
     "Neither group had any survivors"
    ],
+   "answer": 2,
    "explanation": "The JAMA 2000 trial found no significant survival difference, showing core EMT ventilation skills are what count.",
-   "question": "In a Los Angeles and Orange County trial (1994-1997), 830 children who needed airway help received bag-valve-mask (BVM) ventilation only on odd days, or BVM followed by field intubation on even days. What did the study find about survival to hospital discharge?",
    "source": "Case Studies — Set 3",
    "topic": "emergency medical technician",
    "topic_n": 14
   },
   {
-   "question": "In the OPALS study in Ontario, paramedic ALS (intubation and IV drugs) was added in 17 cities that already had rapid defibrillation. What happened to survival to hospital discharge for cardiac arrest patients?",
+   "question": "In the OPALS study in Ontario, paramedic ALS (intubation and IV drugs) was added in 17 cities that already had rapid defibrillation, and survival to hospital discharge for cardiac arrest patients barely moved: 5.0% before ALS vs. 5.1% after. If the advanced interventions were performed correctly, why did adding them leave survival essentially unchanged?",
    "choices": [
-    "It did not change (5.0% before ALS vs. 5.1% after)",
-    "It doubled once ALS was added",
-    "It fell sharply because of intubation delays",
-    "It rose mainly because of IV drug administration"
+    "Survival was decided earlier in the chain — whether the arrest was witnessed, whether a bystander started CPR, and how fast the first shock came; intubation and drugs act later, on patients whose outcome those early minutes had already largely set",
+    "Paramedics in the study cities were poorly trained, so their intubations and drug administrations rarely succeeded",
+    "Cardiac arrest survival is fixed by the patient's age and medical history, so no field intervention at any stage can change it",
+    "The defibrillation program was withdrawn when ALS arrived, canceling out whatever gains the new skills would have made"
    ],
    "answer": 0,
-   "explanation": "OPALS (NEJM, 2004) found survival unchanged; it was tied instead to witnessed arrest, bystander CPR, and rapid defibrillation.",
+   "explanation": "OPALS (NEJM, 2004) found survival tied to witnessed arrest, bystander CPR, and rapid defibrillation — the early links of the chain of survival. ALS interventions act minutes later in that chain, after prolonged no-flow time has already done its damage, so performing them correctly still could not move the number. Nothing in the study suggests the paramedics performed badly, the rapid-defibrillation program stayed in place (ALS was added to it), and survival plainly is not fixed — the early interventions are exactly what changes it.",
    "source": "Case Studies — Set 3",
    "topic": "advanced life support",
    "topic_n": 15
   },
   {
-   "answer": 0,
+   "question": "A caller tells the EMD her husband collapsed and is \"still breathing — he makes a snorting sound every few seconds.\" She is holding off on CPR because she takes the sounds to mean his heart is working. What does the EMD's protocol have her do?",
    "choices": [
     "Treat the sounds as agonal gasps, tell the caller this is cardiac arrest, and coach her through compressions",
     "Accept that he is breathing and have her watch him closely until the crew arrives",
     "Have her roll him onto his side so the snorting airway stays open on its own",
     "Ask her to count the snorts for a full minute before deciding anything"
    ],
+   "answer": 0,
    "explanation": "Those snorts are agonal gasps — a brainstem reflex that can keep firing for minutes after the heart has stopped. They move almost no air, but they fool callers into reporting \"breathing,\" which is the most common reason cardiac arrest goes unrecognized on the phone. The protocol exists to override that false report: collapse plus gasping is treated as arrest until proven otherwise, and compressions start on the dispatcher's word. King County, Washington built its survival rates on exactly this recognition problem — its dispatchers were coaching CPR by phone as early as 1985.",
-   "question": "A caller tells the EMD her husband collapsed and is \"still breathing — he makes a snorting sound every few seconds.\" She is holding off on CPR because she takes the sounds to mean his heart is working. What does the EMD's protocol have her do?",
    "source": "Case Studies — Set 3",
    "topic": "emergency medical dispatch",
    "topic_n": 16
@@ -295,15 +295,15 @@
    "topic_n": 13
   },
   {
-   "answer": 0,
+   "question": "An Ohio AEMT learns that AEMTs in a neighboring state may give a medication Ohio has not approved for the AEMT level. Her medical director thinks it is a good idea and offers to add it to the agency's protocols. Why can the two of them not simply do that?",
    "choices": [
-    "The state EMS board",
-    "The individual AEMT, based on experience",
-    "The patient's receiving hospital",
-    "The ambulance service's billing department"
+    "They can — a medical director's protocol is the highest authority on what his own medics may give",
+    "An AEMT's drug authority is set by the state EMS board; a medical director may narrow what his own medics do below that scope, but he cannot expand it past what the board has set",
+    "They can, as long as the medication is approved for AEMTs in at least one other state",
+    "Only the NREMT can add the medication, because it certifies AEMTs nationally"
    ],
-   "explanation": "The deck's Ohio case states that the state EMS board, not the medic, sets and changes AEMT drug authority; medical directors may limit scope but never expand it.",
-   "question": "In Ohio in 2025, the state EMFTS Board expanded AEMT use of ondansetron, allowing it for patients 4 and older and dropping the oral-only route limit. Who has the authority to set and change what drugs an Ohio AEMT may give?",
+   "answer": 1,
+   "explanation": "Scope of practice flows downward from the state. Ohio's EMS board — the EMFTS Board — sets the ceiling for each provider level, which is why expansions of Ohio AEMT practice have come as board actions. A medical director works underneath that ceiling: he can restrict his own medics further, but no local protocol can legalize a drug the board has not authorized for that level. The NREMT certifies individuals; it does not set any state's scope of practice.",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "advanced EMT",
    "topic_n": 13
@@ -351,15 +351,15 @@
    "topic_n": 14
   },
   {
-   "answer": 2,
+   "question": "In Brooklyn in 2009, two uniformed FDNY EMTs on dispatch duty were asked to help Eutisha Rennix, a pregnant woman who had fallen ill in a cafe. One called 911, but both left without ever checking on her, and she and her baby died. What issue did this case raise?",
    "choices": [
     "Whether ambulances should carry obstetric equipment",
     "Whether dispatchers should code cafe calls as high priority",
     "An EMT's ethical duty to act, even when not assigned to a call",
     "Whether EMTs may treat patients inside private businesses"
    ],
+   "answer": 2,
    "explanation": "The deck says the Brooklyn case raised questions about an EMT's ethical duty to act even when not assigned to a call, since training creates ethical expectations.",
-   "question": "In Brooklyn in 2009, two uniformed FDNY EMTs on dispatch duty were asked to help Eutisha Rennix, a pregnant woman who had fallen ill in a cafe. One called 911, but both left without ever checking on her, and she and her baby died. What issue did this case raise?",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emergency medical technician",
    "topic_n": 14
@@ -435,29 +435,29 @@
    "topic_n": 16
   },
   {
-   "answer": 1,
+   "question": "Two metro Phoenix dispatch centers adopted a telephone CPR (T-CPR) bundle — protocols, training, data review, and feedback — and researchers studied 2,334 cardiac arrests from before and after. Afterward, T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%. What do these results show about the dispatcher's place in a cardiac arrest?",
    "choices": [
-    "T-CPR delivery fell and survival stayed the same",
-    "T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%",
-    "Survival fell because callers were kept on the phone too long",
-    "The bundle only changed documentation, not patient outcomes"
+    "The dispatcher is effectively the first provider on the scene: coached compressions start minutes before any crew arrives, and treating dispatch as a clinical skill — with protocols, training, and feedback — measurably raises survival",
+    "The bundle mainly improved documentation, so the same care was finally being counted correctly",
+    "Survival rose because callers were kept on the phone longer, which delayed ambulances and calmed bystanders down",
+    "The results show T-CPR only helps when the caller already knows CPR, so dispatcher coaching matters little"
    ],
-   "explanation": "The deck's Phoenix case is strong evidence that dispatcher pre-arrival instructions save lives: T-CPR delivery and survival both rose after the bundle was adopted.",
-   "question": "Two metro Phoenix dispatch centers adopted a telephone CPR (T-CPR) bundle of protocols, training, data, and feedback, studied across 2,334 cardiac arrests. What was the result?",
+   "answer": 0,
+   "explanation": "In the minutes before an ambulance arrives, the only provider a cardiac arrest patient has is the caller — and the dispatcher is that caller's coach: recognizing the arrest, starting compressions, keeping them going. Phoenix treated that coaching the way a system treats any clinical skill, with standard protocols, deliberate training, and feedback from real cases. Delivery rose, first compressions came sooner, and more patients survived. The dispatcher is a working link in the chain of survival, not a switchboard in front of it.",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emergency medical dispatch",
    "topic_n": 16
   },
   {
-   "answer": 3,
+   "question": "In Cumberland, Rhode Island in 2018, Rena Fleury collapsed at her son's football game. At least four people called 911, but the call takers did not recognize cardiac arrest or give phone CPR instructions, and she received no CPR for up to five minutes despite two nearby AEDs. What failed in this case?",
    "choices": [
     "The AEDs at the field were not maintained",
     "The callers refused to follow instructions",
     "Ambulances were sent to the wrong address",
     "EMD protocols for recognizing arrest and coaching CPR were not applied"
    ],
+   "answer": 3,
    "explanation": "The deck says the Cumberland case shows what happens when EMD protocols for recognizing arrest and coaching CPR aren't applied.",
-   "question": "In Cumberland, Rhode Island in 2018, Rena Fleury collapsed at her son's football game. At least four people called 911, but the call takers did not recognize cardiac arrest or give phone CPR instructions, and she received no CPR for up to five minutes despite two nearby AEDs. What failed in this case?",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emergency medical dispatch",
    "topic_n": 16
