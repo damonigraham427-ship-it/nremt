@@ -251,11 +251,16 @@
   // diagnostic label and no comment coverage here — the diagnostic lives
   // only under the original Chapter 1 entry (renderDiagPie, untouched).
   function renderNewCh1Pie(chEntries) {
-    document.getElementById('tp-title').textContent = 'New Chapter 1 \u2014 Topics';
+    // Duplicate page (Damoni via Cognitive Psychology Bot, Dec 1, 2026):
+    // chapter1-exam-pie.html renders THIS SAME pie inside old Chapter 1 —
+    // same renderer, same rebuilt-only cutoff, same storage, so its state
+    // can never drift from New Chapter 1's. Only the heading differs.
+    var isDupPage = (location.pathname || '').indexOf('chapter1-exam-pie') >= 0;
+    document.getElementById('tp-title').textContent = isDupPage ? 'Chapter 1 \u2014 Exam pie' : 'New Chapter 1 \u2014 Topics';
     document.getElementById('tp-note').textContent = 'Status from your attempts on the REBUILT sets only \u2014 attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct. The % is your mastered share.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.textContent = 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
+    if (hint) hint.textContent = isDupPage ? 'The rebuilt Chapter 1 exam pie, duplicated inside Chapter 1. It reads the same attempts as New Chapter 1.' : 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
     var setEntries = chEntries.filter(function (e) { return /nremt-ch1-set\d+\.json/.test(e.file); });
     Promise.all(setEntries.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {

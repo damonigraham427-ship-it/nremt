@@ -247,6 +247,12 @@ function renderChapters() {
         wrap.appendChild(navCard('New Chapter 1', 'topic circle \u00B7 practice by topic', '#0f766e', () => {
           location.href = 'topics.html?ch=1&form=exam';
         }));
+        // Chapter 1 exam-pie duplicate (Damoni via Cognitive Psychology
+        // Bot, Dec 1, 2026): old Chapter 1 also carries the rebuilt exam
+        // pie on its own page. The diagnostic page is untouched.
+        wrap.appendChild(navCard('Chapter 1 \u2014 Exam pie', 'the rebuilt sets\u2019 pie \u00B7 inside Chapter 1', PALETTE[i % PALETTE.length], () => {
+          location.href = 'chapter1-exam-pie.html?ch=1&form=exam';
+        }));
       }
       return;
     }
