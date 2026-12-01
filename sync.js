@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented', 'diag2Done', 'diag2Commented', 'diagSentences'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -178,6 +178,33 @@
     add(R); add(L);
     return out;
   }
+  function mergeDiagSentences(L, R) { // diagSentences: {file: {questionText: {order:{list,ts}, removed:{id:ts}, added:{id:{text,ts}}, comments:{id:{text,ts}}}}}; per-question field merges — order newest ts wins, removed union (max ts), added union by id (newest wins), comments per id newest wins.
+    var out = {};
+    function newer(a, b) { return (b && (b.ts || 0) > (a ? (a.ts || 0) : -1)) ? b : a; }
+    function mergeQ(ql, qr) {
+      var o = { order: null, removed: {}, added: {}, comments: {} };
+      o.order = newer(ql && ql.order, qr && qr.order) || null;
+      [ql, qr].forEach(function (q) {
+        if (!q) return;
+        Object.keys(q.removed || {}).forEach(function (id) { if (!(id in o.removed) || q.removed[id] > o.removed[id]) o.removed[id] = q.removed[id]; });
+        Object.keys(q.added || {}).forEach(function (id) { if (!o.added[id] || (q.added[id].ts || 0) > (o.added[id].ts || 0)) o.added[id] = q.added[id]; });
+        Object.keys(q.comments || {}).forEach(function (id) { if (!o.comments[id] || (q.comments[id].ts || 0) > (o.comments[id].ts || 0)) o.comments[id] = q.comments[id]; });
+      });
+      return o;
+    }
+    var files = {};
+    Object.keys(L || {}).forEach(function (f) { files[f] = 1; });
+    Object.keys(R || {}).forEach(function (f) { files[f] = 1; });
+    Object.keys(files).forEach(function (f) {
+      var fl = (L || {})[f] || {}, fr = (R || {})[f] || {};
+      var qs = {};
+      Object.keys(fl).forEach(function (q) { qs[q] = 1; });
+      Object.keys(fr).forEach(function (q) { qs[q] = 1; });
+      out[f] = {};
+      Object.keys(qs).forEach(function (q) { out[f][q] = mergeQ(fl[q], fr[q]); });
+    });
+    return out;
+  }
   function mergeState(local, remote) {
     var out = {};
     var keys = {};
@@ -196,6 +223,9 @@
       else if (k === 'sliceDone') out[k] = mergeSliceDone(L, R);
       else if (k === 'diagDone') out[k] = mergeDiagDone(L, R);
       else if (k === 'diagCommented') out[k] = mergeDiagCommented(L, R);
+      else if (k === 'diag2Done') out[k] = mergeDiagDone(L, R);
+      else if (k === 'diag2Commented') out[k] = mergeDiagCommented(L, R);
+      else if (k === 'diagSentences') out[k] = mergeDiagSentences(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
