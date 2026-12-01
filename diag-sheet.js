@@ -30,7 +30,7 @@
   // stays). The comment sheet stays: it is the diagnostic's core, and
   // its submissions route to the Cognitive Psychology Bot (routeTo).
   var killStyle = document.createElement('style');
-  killStyle.textContent = '#supporting-btn, #nom-btn, #supporting-panel, #nomenclature-panel, #slice-done-btn, #flag-btn { display: none !important; }';
+  killStyle.textContent = '#supporting-btn, #nom-btn, #supporting-panel, #nomenclature-panel, #slice-done-btn, #flag-btn, #quality-btn, #research-btn, #quality-panel, #research-panel { display: none !important; }';
   document.head.appendChild(killStyle);
   (function tagRoute() {
     if (window.examSync && window.examSync.sendReport && !window.examSync.__diagTagged) {
@@ -93,20 +93,33 @@
   if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(btn, anchor.nextSibling);
   else document.getElementById('question-box').appendChild(btn);
 
-  // Scroll button: sits right after the Comment sheet button in the
-  // same row. Hidden until the current question is identified, and
-  // hidden on the last question of the slice.
-  var scrollBtn = document.createElement('button');
-  scrollBtn.id = 'diag-scroll-btn';
-  scrollBtn.type = 'button';
-  scrollBtn.textContent = 'Scroll to next question \u2192';
-  scrollBtn.hidden = true;
-  btn.parentNode.insertBefore(scrollBtn, btn.nextSibling);
-  scrollBtn.addEventListener('click', function () {
-    var nb = document.getElementById('next-btn');
-    if (!nb) return;
-    panel.hidden = true;
-    nb.click();
+  // Complete button (Damoni, Dec 1, 2026): sits right after the
+  // Comment sheet button. The slice completes when HE taps it —
+  // manual only, never scored, never automatic. Writes the same
+  // diagCh1Done record the Diagnostic Chapter 1 pie reads. (The old
+  // "Scroll to next question" button is gone: the runner's Next now
+  // stays visible on this diagnostic, so scanning is Next/Back.)
+  var completeBtn = document.createElement('button');
+  completeBtn.id = 'diag-complete-btn';
+  completeBtn.type = 'button';
+  completeBtn.textContent = 'Complete this slice';
+  btn.parentNode.insertBefore(completeBtn, btn.nextSibling);
+  function refreshComplete() {
+    if (!ctx) { completeBtn.hidden = true; return; }
+    completeBtn.hidden = false;
+    var all = {};
+    try { all = JSON.parse(localStorage.getItem('diagCh1Done') || '{}') || {}; } catch (e) { all = {}; }
+    var r = all[ctx.topic];
+    completeBtn.textContent = (r && r.done) ? '\u2713 Complete \u2014 tap to undo' : 'Complete this slice';
+  }
+  completeBtn.addEventListener('click', function () {
+    if (!ctx) return;
+    var all = {};
+    try { all = JSON.parse(localStorage.getItem('diagCh1Done') || '{}') || {}; } catch (e) { all = {}; }
+    var cur = all[ctx.topic];
+    all[ctx.topic] = { done: !(cur && cur.done), ts: Date.now() };
+    try { localStorage.setItem('diagCh1Done', JSON.stringify(all)); } catch (e) {}
+    refreshComplete();
   });
 
   var panel = document.createElement('section');
@@ -135,7 +148,7 @@
     if (hit) ctx = hit;
     if (ctx) contextEl.textContent = 'Chapter 1, ' + ctx.fromTest + ' \u00B7 Topic: ' + ctx.topic;
     var p = posInRun[text];
-    scrollBtn.hidden = !(p && p.pos < p.total - 1);
+    refreshComplete();
   }
   // The runner swaps the question text in place; watch it, and also poll
   // cheaply in case a mutation is missed.

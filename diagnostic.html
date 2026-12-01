@@ -9,12 +9,19 @@
 <body>
 <main>
 <p><a href="exams.html?cat=NREMT">&larr; NREMT chapters</a></p>
-<h1>Diagnostic Chapter 1</h1>
-<p class="check-note">Every rebuilt question from each of Chapter 1's 33 topics — 238 questions in all. Open a slice, page through its questions, and use the <strong>Comment sheet</strong> on the questions that pertain to you to tell Edison how to custom-build your exam. You do not have to answer anything: leaving questions totally unanswered is by design, and nothing here is scored.</p>
-<div id="dg-detail"></div>
-<h2>All 33 topics</h2><div id="dg-list"></div>
+<h1 id="tp-title">Diagnostic Chapter 1</h1>
+<p class="check-note" id="tp-note">The rebuilt Chapter 1 questions in diagnostic form. Pick a slice, open it, page through its questions with Next and Back, and use the comment sheet on the ones that pertain to you. A slice completes only when you tap Complete — nothing here is scored.</p>
+<div id="tp-main" hidden>
+<div class="tp-layout">
+<div class="tp-piebox">
+<svg id="tp-pie" viewBox="0 0 420 420" role="img" aria-label="Diagnostic Chapter 1 topic circle"></svg>
+<p class="tp-center-hint">Each slice is one topic. Solid color = complete · faded color = commented · pale = not yet. Tap a slice to open it.</p>
+<div id="tp-detail"></div>
+</div>
+</div>
+</div>
 </main>
-<script src="diagnostic.js?v=11"></script>
+<script src="diagnostic.js?v=12"></script>
 <script src="sync.js?v=10"></script>
 </body>
 </html>
