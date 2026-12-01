@@ -430,7 +430,43 @@
     "Registries like CARES link 911, EMS, and hospital data, exposing problems no single agency can see from its own charts."
    ],
    "history": "Seattle and King County's Medic One system tracks every cardiac arrest and gives crews case-by-case feedback. When reviews exposed long pauses in CPR, protocols changed in 2005 to limit pauses and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. Atlanta's CARES registry ran the same loop at the dispatch end: linked data showed each 911 call passed through police and a county dispatcher before reaching EMS, taking 107 seconds to dispatch an ambulance. After the process changed, the time fell to 43 seconds.",
-   "what": "Continuous quality improvement (CQI) is an agency's ongoing, system-wide review of care — audits of charts, response times, and outcomes — used to find weak spots, change practice, and then measure whether the change worked. Its aim is fixing the system, not punishing the provider."
+   "what": "Continuous quality improvement (CQI) is an agency's ongoing, system-wide review of care — audits of charts, response times, and outcomes — used to find weak spots, change practice, and then measure whether the change worked. Its aim is fixing the system, not punishing the provider.",
+   "perQuestion": {
+    "Atlanta joined CARES, a registry that links 911 call data, EMS run data, and hospital outcome data into one record for each cardiac arrest. Looking across that whole chain, the registry showed that each 911 call passed through police and a county dispatcher before reaching EMS — a handoff no single agency's own reports had ever timed. After the handoff was streamlined, the average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds. Why did it take a linked registry to find a delay this large?": {
+     "what": "A registry that links the whole chain of survival — 911, EMS, hospital — can expose delays that live in the handoffs between agencies, where no single agency's own audit ever looks.",
+     "details": [
+      "CARES: Cardiac Arrest Registry to Enhance Survival — agencies enter their arrest data and get it back benchmarked against other systems",
+      "The Atlanta chain: caller → police call-taker → county dispatcher → EMS dispatcher → crew. Each handoff added seconds nobody owned",
+      "A call-taker's job: answer, get the location and problem, enter it. A dispatcher's job: pick and send the unit. In Atlanta those jobs sat in different agencies",
+      "CQI cycle: measure, feed the data back, change the process, measure again — the registry is what made the 'measure' step cover the whole call",
+      "Result in Atlanta: average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds"
+     ],
+     "history": [
+      "CARES began in the Atlanta area in 2004, run from Emory University, and grew into a national registry",
+      "It was built on the Utstein idea: if every system records arrests the same way, systems can finally be compared"
+     ],
+     "science": [
+      "Brain cells begin dying within minutes without oxygen, so seconds lost before dispatch are subtracted from everything the crew can do later",
+      "Survival from cardiac arrest falls with every minute of delay to CPR and defibrillation — the dispatch interval is the first link of that clock"
+     ]
+    },
+    "Seattle/King County's Medic One system reviews every cardiac arrest and feeds the results back to the crews involved. The reviews showed rescuers were pausing chest compressions too long and too often, so in 2005 the protocols changed to keep pauses as short as possible and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. The pause problem mattered because of what a pause does to blood flow. Which statement explains it?": {
+     "details": [
+      "Coronary perfusion pressure: the pressure that feeds the heart muscle builds up gradually over a run of compressions and collapses within seconds when compressions stop",
+      "Medic One practice: every arrest case is reviewed, and the results are fed back to the crews who ran the call",
+      "2005 protocol change: keep pauses as short as possible; about 2,500 EMTs were retrained",
+      "Result in the case: witnessed ventricular-fibrillation survival climbed from about 33% to over 50%"
+     ],
+     "history": [
+      "Seattle/King County's Medic One system has tracked cardiac arrest outcomes for decades and is known for some of the highest reported survival rates in the United States"
+     ],
+     "science": [
+      "The heart muscle is perfused while compressions cycle; pressure must be rebuilt compression by compression after every pause",
+      "Long, frequent pauses leave the heart under-perfused for much of the arrest, lowering the chance a shock restores a perfusing rhythm"
+     ],
+     "what": "Why CPR quality is a system problem, not just a crew problem: King County reviews every cardiac arrest, and the data exposed long compression pauses as a hidden killer."
+    }
+   }
   },
   "intravenous therapy": {
    "details": [
@@ -642,7 +678,32 @@
     "No medical director, no service: state law requires a licensed medical director, and a service that loses one must suspend operations until another is found."
    ],
    "history": "The role traces to Seattle, where cardiologist Dr. Leonard Cobb built the Medic One program: in 1969 he set the training standard for firefighters, authorized advanced skills under his authority, and reviewed care from the first patient onward; the first paramedic class answered its first call in 1970. The modern warning case is Eagle Point, Wisconsin, where the medical director resigned in February 2023 after complaining that providers were not following protocol. Because state law requires a licensed medical director, the town had to suspend its EMS service until a new one was found.",
-   "what": "The medical director is the physician who authorizes or delegates to EMTs the authority to provide medical care in the field. EMTs hold no medical license of their own; they practice under the medical director's delegated authority, carried out through the protocols and standing orders he signs."
+   "what": "The medical director is the physician who authorizes or delegates to EMTs the authority to provide medical care in the field. EMTs hold no medical license of their own; they practice under the medical director's delegated authority, carried out through the protocols and standing orders he signs.",
+   "perQuestion": {
+    "In February 2023, the medical director of the Town of Eagle Point, Wisconsin EMS service resigned after complaining that providers were not following protocol; because state law requires a licensed medical director, the town had to suspend its EMS service until a new one was found. What does this case demonstrate?": {
+     "details": [
+      "Wisconsin law requires an EMS service to operate under a licensed medical director",
+      "The director is the physician who authorizes protocols and standing orders — the legal basis providers practice under",
+      "The resignation followed complaints that providers were not following protocol",
+      "With no director, there is no legal authority to practice, so the service itself stopped running",
+      "How the role works day to day: the director sets protocols, oversees training and case review, and is the physician providers answer to for the care given under those protocols"
+     ],
+     "what": "A medical director is not a figurehead: when Eagle Point's director resigned in February 2023, the Wisconsin town's EMS service had to suspend operations until a new one was found."
+    },
+    "Seattle's Medic One program began after cardiologist Dr. Leonard Cobb set the training standard for firefighters in 1969, personally authorized the advanced skills they would use, and reviewed care from the first patient onward; the first paramedic class answered its first call in 1970. A modern medical director reviews a paramedic's recent calls, finds a pattern she doesn't like, and orders retraining before he works another shift. Which part of Cobb's original model is she carrying on?": {
+     "details": [
+      "A modern director who audits a paramedic's calls and orders retraining is exercising the oversight half of Cobb's model",
+      "The other half is authorization: setting the training standard and approving the skills providers may use",
+      "Licensure and certification are not the director's half — the state issues the license; the director directs care inside the system"
+     ],
+     "history": [
+      "1969: cardiologist Leonard Cobb set the training standard for Seattle firefighters",
+      "1970: the first Medic One paramedic class answered its first call",
+      "Medic One is treated as the origin of the medical director role, not just of paramedic training"
+     ],
+     "what": "The medical director role was born whole in Seattle: Dr. Leonard Cobb both authorized the first paramedics' skills and reviewed their care from the first patient onward — authorization and oversight in one office."
+    }
+   }
   }
  },
  "nremt-ch1-set2.json": {
@@ -654,7 +715,27 @@
     "Keep your own records — if a program cannot prove your skills testing happened, the state treats it as not done."
    ],
    "history": "Certification protects the public only if the exam measures what each candidate actually knows. In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits; the recruits were censured, fined, and their results voided. The paperwork side failed in California, where Los Medanos College could not prove that required skills testing had occurred for its 2019–2023 EMT classes — and about 247 graduates learned they had never been eligible for their certificates. Both cases end at the same place: a credential is worth only what its process can prove.",
-   "what": "Certification is the process in which a person, an institution, or a program is evaluated and recognized as meeting certain predetermined standards to provide safe and ethical care. For an EMT, passing the National Registry exam earns certification — recognition of meeting a national standard, not permission to work."
+   "what": "Certification is the process in which a person, an institution, or a program is evaluated and recognized as meeting certain predetermined standards to provide safe and ethical care. For an EMT, passing the National Registry exam earns certification — recognition of meeting a national standard, not permission to work.",
+   "perQuestion": {
+    "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?": {
+     "details": [
+      "2023, Indiana: a fire captain texted NREMT exam answers to eight recruits",
+      "The recruits were censured and fined, and their exam results were voided",
+      "Receiving exam content can cost a candidate a certification, not just the person who sent it",
+      "Certification is a national credential earned by examination; the license to practice is a separate, state-issued permission"
+     ],
+     "what": "Certification only protects the public if the exam honestly measures each candidate — a Muncie fire captain texting NREMT answers to eight recruits broke exactly that link."
+    },
+    "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?": {
+     "details": [
+      "Los Medanos College, California: the college could not prove skills testing occurred for its 2019-2023 EMT classes",
+      "About 247 graduates learned they had never been eligible for their certificates",
+      "Documentation is the proof of training; undocumented testing does not count",
+      "Practical rule for students: keep your own copies of skills sheets, course records, and completion paperwork"
+     ],
+     "what": "If a program cannot prove required skills testing happened, the state treats it as never done — about 247 Los Medanos graduates learned their certificates had never been valid."
+    }
+   }
   },
   "credentialing": {
    "details": [
@@ -664,7 +745,37 @@
     "Credentials can be revoked locally: in Austin, Texas, the Office of the Medical Director alone grants or revokes the credentials medics need to practice in that system."
    ],
    "history": "Credentialing fails quietly when employers trust paper. In Florida, a fire department hired an EMT who claimed he had passed the paramedic exam; a deputy chief checked the license number against state records and found it belonged to someone else, exposing the forgery. In Colorado, two medical services companies skipped that check and accepted forged documents from a man whose paramedic certificate had expired in 2012; he treated over 100 patients. The difference between the two cases is one verification against the state registry.",
-   "what": "Credentialing is the established process to determine the qualifications necessary to be allowed to practice a particular profession, or to function as an organization. In EMS, it is the employer's own verification — license, certifications, and skills records — before and while you work in that system."
+   "what": "Credentialing is the established process to determine the qualifications necessary to be allowed to practice a particular profession, or to function as an organization. In EMS, it is the employer's own verification — license, certifications, and skills records — before and while you work in that system.",
+   "perQuestion": {
+    "A Florida fire department hired an EMT who claimed he had passed the paramedic exam. His file held a photocopy of a license that looked genuine, and it sat there unquestioned until a deputy chief checked the license number against the state's own records — and found the number belonged to someone else. Why did the state-records check catch what the file copy never could?": {
+     "what": "Credentialing rests on primary-source verification: a credential counts only when you confirm it with the body that issued it, not from paper the applicant hands you.",
+     "details": [
+      "A photocopy proves a document exists. It cannot prove the document is genuine, current, or belongs to the person standing in front of you",
+      "The check that works: take the license number and query the issuing state's own records — the answer comes from the source, not the applicant",
+      "Licensure vs. credentialing: the state licenses; the agency credentials — verifying licenses, certifications, and fitness before letting a provider work under its medical director",
+      "How it runs day to day: HR or a credentialing officer verifies at hire, files the proof, and re-verifies before each renewal date; an expired or unverifiable credential means the provider does not take calls",
+      "In this case the number was real — it just belonged to someone else, which is exactly the fraud a file copy can never detect"
+     ]
+    },
+    "In Austin, Texas, the Office of the Medical Director credentials every medic who practices in that system, on top of state certification. A newly hired paramedic arrives with a current Texas license and years of experience elsewhere, but she cannot run calls in Austin until that credentialing process is finished. Why not?": {
+     "details": [
+      "Austin's Office of the Medical Director credentials every medic who practices in that system, on top of state certification",
+      "Credentialing verifies the individual provider's knowledge, skills, and judgment against the director's own protocols, then grants specific privileges",
+      "Her Texas license is valid statewide — the wait is not a new license, it is local authorization to run calls in this system",
+      "The same gate works both ways: the office that grants the credential can later withdraw it"
+     ],
+     "what": "Licensure says a medic met the state's general standard; credentialing is the local medical director's own authorization. Austin's experienced new hire waits at the second gate, not the first."
+    },
+    "In Colorado, two medical services companies hired a man whose paramedic certificate had expired in 2012 after accepting his forged documents; he treated over 100 patients. Where did credentialing fail?": {
+     "details": [
+      "The man's paramedic certificate had expired in 2012",
+      "Two medical services companies hired him after accepting his forged documents",
+      "He treated over 100 patients before the failure surfaced",
+      "Verification means checking the primary source — the state registry — not the paper an applicant hands you"
+     ],
+     "what": "Credentialing failed at the front door in Colorado: two companies accepted a man's forged documents instead of checking the state registry, and he treated over 100 patients on a certificate that had expired in 2012."
+    }
+   }
   },
   "licensure": {
    "details": [
@@ -674,7 +785,27 @@
     "The EMS Compact is how member states recognize each other's licenses — the licenses themselves stay state-based."
    ],
    "history": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident — licensure is the state's lever, and it can move fast ahead of the full hearing. The cross-border answer came in March 2020, when the EMS Compact was activated for COVID-19: EMS personnel licensed in a member state received a 'privilege to practice' in other member states. The Compact did not create a national license; it is a recognition system layered on top of state licensure.",
-   "what": "Licensure is the process whereby a competent authority, usually the state, allows people to perform a regulated act. For EMTs, the state office of EMS issues the license, and only that permission makes practicing legal."
+   "what": "Licensure is the process whereby a competent authority, usually the state, allows people to perform a regulated act. For EMTs, the state office of EMS issues the license, and only that permission makes practicing legal.",
+   "perQuestion": {
+    "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident. What does this show about licensure?": {
+     "details": [
+      "2023, Memphis: two responders' licenses were suspended at an emergency board meeting within days of the incident",
+      "An emergency suspension is fast but temporary; a full hearing follows and can end in revocation",
+      "License discipline belongs to the state board, not to the provider's own agency",
+      "Suspension is not the most severe action a board can take — revocation ends the license"
+     ],
+     "what": "Licensure discipline can move in days: Tennessee's EMS Board suspended two Memphis responders' licenses at an emergency meeting shortly after the Tyre Nichols response — with a full hearing still to come."
+    },
+    "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?": {
+     "details": [
+      "The Compact was activated for COVID-19 in March 2020",
+      "Personnel licensed in a member state received a privilege to practice in other member states",
+      "There is no single national license; each provider's license still comes from a state",
+      "The Compact is an agreement among states — it is not an NREMT certification program"
+     ],
+     "what": "The EMS Compact is recognition, not replacement: licenses stay state-based, and member states honor each other's licenses through a 'privilege to practice.'"
+    }
+   }
   },
   "mobile integrated health care": {
    "details": [
@@ -685,7 +816,33 @@
    ],
    "economics": "MIH is paid for by the trips that never happen. In Fort Worth, MedStar's program for frequent 911 callers sent a mobile healthcare paramedic to each patient's home for a medication and needs review, and ambulance trips to the emergency department dropped 47.6% among enrolled patients. Houston's ETHAN program showed the same arithmetic from the dispatch side: in its first year, only 18% of its patients went by ambulance to the ED, against 74% of matched controls. Every avoided transport is an ambulance left free for a true emergency.",
    "science": "The home visit works because some conditions announce themselves quietly first. In heart failure, the heart falls behind and fluid backs up: weight climbs by pounds over a few days and ankles swell, well before the patient crashes into breathlessness. A scale, a wound check, and a medication review at home catch that climb while a phone call to the patient's doctor and a dose change can still fix it — days before the same problem becomes a 911 call and a hospital admission.",
-   "what": "Mobile integrated health care (MIH) is a method of delivering health care within the community rather than at a physician's office or hospital. EMS providers make scheduled home visits to enrolled patients, check on them, and report back to each patient's own doctor."
+   "what": "Mobile integrated health care (MIH) is a method of delivering health care within the community rather than at a physician's office or hospital. EMS providers make scheduled home visits to enrolled patients, check on them, and report back to each patient's own doctor.",
+   "perQuestion": {
+    "In Fort Worth, Texas, MedStar's program for frequent 911 callers sent a mobile healthcare paramedic to each patient's home for a medication and needs review, and ambulance trips to the ED dropped 47.6% among enrolled patients. Why did sending a paramedic into these patients' homes cut their ambulance trips so sharply?": {
+     "what": "MedStar's home-visit program cut ambulance trips nearly in half by treating why frequent callers call — unmanaged medications and unmet everyday needs — instead of only answering the calls.",
+     "details": [
+      "The pattern in the data: a small number of patients generate a large share of 911 calls",
+      "The mobile healthcare paramedic works scheduled home visits, not emergency response — reviewing medications, checking the home, and sorting out needs with the patient",
+      "A medication review catches the classic problems: duplicate prescriptions, doses taken at wrong times, medicines that ran out weeks ago",
+      "Connecting the patient to a regular doctor gives them someone to call before a small problem becomes a 911 call",
+      "Result at MedStar: ambulance trips to the ED dropped 47.6% among enrolled patients"
+     ],
+     "history": [
+      "MedStar, the Fort Worth area's EMS provider, launched its mobile integrated health care work in 2009 — among the first programs of its kind in the country",
+      "Its frequent-caller program became a national model for community paramedicine"
+     ],
+     "economics": "Every avoided ED trip saves the cost of an ambulance response and an emergency department visit, and frees a unit for true emergencies. The program spends scheduled paramedic time — cheap, planned hours — to prevent unplanned emergency responses."
+    },
+    "Houston's ETHAN program connects low-acuity 911 patients by video to an emergency physician who decides whether they need the ED, a clinic, or a primary care referral; in its first year only 18% went by ambulance to the ED versus 74% of matched controls. What does ETHAN demonstrate about MIH?": {
+     "details": [
+      "ETHAN (Emergency TeleHealth And Navigation) is a Houston Fire Department program",
+      "How a call flows: a low-acuity 911 patient is connected by video to an emergency physician, who decides whether the patient needs the ED, a clinic, or a primary care referral",
+      "First-year results: only 18% of ETHAN patients went by ambulance to the ED, versus 74% of matched controls",
+      "The MIH point: physician judgment travels to the patient instead of the patient always traveling to the hospital"
+     ],
+     "what": "Houston's ETHAN program puts a physician on a video screen in front of low-acuity 911 patients, so the ED decision gets made at the scene and ambulances stay free for emergencies."
+    }
+   }
   },
   "primary service area": {
    "details": [
@@ -696,7 +853,41 @@
    ],
    "economics": "The money logic is cross-subsidy. Emergency readiness — staffed ambulances waiting for calls that may not come — is expensive, while scheduled transfer work is steadier income; exclusive service areas let the transfer income help pay for 911 coverage. The failure case is Pickens County, Alabama, which lost its ambulance subsidy in 2024, fell to a single ambulance, and then lost service entirely. Winthrop, Massachusetts showed the staffing edge of the same problem in 2024, when both of the primary provider's units were busy and mutual aid found no unit for a child who had stopped breathing.",
    "history": "In 1985, San Bernardino County, California, split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. The ruling became part of the legal basis for primary service areas in California: one designated provider per zone, holding the obligation to answer every emergency call inside it.",
-   "what": "A primary service area is the designated geographic area in which an EMS agency is responsible for the provision of prehospital emergency care and transportation to the hospital. If the call falls inside your area, the duty to respond is yours."
+   "what": "A primary service area is the designated geographic area in which an EMS agency is responsible for the provision of prehospital emergency care and transportation to the hospital. If the call falls inside your area, the duty to respond is yours.",
+   "perQuestion": {
+    "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?": {
+     "what": "An exclusive primary service area is partly an economic bargain: the steadier income from interfacility transfers helps pay for crews standing ready around the clock, whether the phone rings or not.",
+     "details": [
+      "Standby cost: salaries, a staffed station, and a ready ambulance run 24 hours a day — the bill arrives even on a night with no calls",
+      "911 calls alone are unpredictable income; scheduled transfers between facilities are steadier work that can cross-subsidize readiness",
+      "San Bernardino County divided its territory into 15 exclusive operating areas in 1985, each with one assigned provider",
+      "The county's court argument: restrict transfers to the assigned provider, and the transfer income keeps 911 coverage funded"
+     ],
+     "history": [
+      "California's EMS Act of 1980 let counties designate exclusive operating areas for ambulance service",
+      "The California Supreme Court upheld San Bernardino County's exclusive areas in 1997, accepting the readiness-funding argument"
+     ],
+     "economics": "Readiness is a fixed cost and emergencies are random. Exclusivity trades competition for stability: one provider gets all the work in an area — including the profitable transfers — in exchange for guaranteeing coverage of the unprofitable standby hours."
+    },
+    "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?": {
+     "details": [
+      "Winthrop, Massachusetts, 2024: both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing",
+      "Mutual-aid calls to neighboring services found no available unit",
+      "A primary service area designates one agency as responsible for EMS response in that area",
+      "What makes the designation real: available units plus working mutual-aid agreements for when the assigned provider runs out"
+     ],
+     "what": "A primary service area is a promise of coverage — Winthrop showed the promise is only as strong as the backup plan for the moment every assigned unit is already busy."
+    },
+    "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?": {
+     "details": [
+      "Pickens County, Alabama, 2024: the county ambulance subsidy was lost",
+      "Service dropped to one ambulance before ending altogether",
+      "Designating a service area does not staff it — a provider must be able to hire crews and pay for readiness"
+     ],
+     "economics": "The expensive part of EMS is standby readiness: crews must be staffed around the clock whether or not calls come in. Rural call volume rarely pays for that readiness by itself, so rural systems often depend on county subsidies or tax support to survive.",
+     "what": "A service area drawn on a map still needs people and money: when Pickens County lost its ambulance subsidy, coverage fell to a single ambulance and then ended entirely."
+    }
+   }
   },
   "public health": {
    "details": [
@@ -707,7 +898,44 @@
    ],
    "economics": "Bystander naloxone distribution is a deliberately small intervention: a nasal spray device and short training, spread widely through a community instead of held in a station. The measured return came from a 2013 study of Massachusetts communities, which found opioid death rates 27% lower with moderate enrollment in overdose education and naloxone distribution programs, and 46% lower with high enrollment. Prevention money in public health is judged this way — population rates moved per program — rather than by the outcome of any single call.",
    "science": "Naloxone shows the population approach at the level of one drug. Opioids kill by binding receptors in the brainstem that drive breathing, slowing respiration until it stops. Naloxone is an antagonist: it displaces opioids from those receptors and restores the breathing drive within minutes. Because the drug is safe and simple to give, the science scales — the same receptor reversal a paramedic performs can be placed in the hands of family members and bystanders, which is what turns a medication into a population-level intervention.",
-   "what": "Public health is the branch of medicine focused on examining the health needs of entire populations with the goal of preventing health problems. It works on communities, not on the one patient in front of you — and EMS run data is one of its raw materials."
+   "what": "Public health is the branch of medicine focused on examining the health needs of entire populations with the goal of preventing health problems. It works on communities, not on the one patient in front of you — and EMS run data is one of its raw materials.",
+   "perQuestion": {
+    "The Minnesota Department of Health uses ambulance run data to flag local overdose spikes, confirms each spike with other data, and then alerts local and tribal health agencies. This is an example of EMS documentation serving as:": {
+     "what": "When health officials mine ambulance run data to spot overdose spikes and warn communities, routine EMS documentation has become public health surveillance.",
+     "details": [
+      "Surveillance in practice: collect reports continuously, analyze them for patterns, and push warnings back out to the people who can act",
+      "The EMT's part happens on every call: an accurate run report — what was found, what was given, where — becomes one data point in the state's picture",
+      "Minnesota's loop: run data flags a spike → the health department confirms it against other data → alerts go to local and tribal health agencies where the spike is happening",
+      "Why EMS sees it first: crews reach overdose patients hours or days before hospitals and clinics finish their own counts"
+     ],
+     "science": [
+      "A spike in overdoses in one neighborhood often means a change in the drug supply — stronger or contaminated product — which is why speed of detection saves lives",
+      "Confirmation matters: one busy night can be chance, so analysts check the signal against other sources before alerting"
+     ]
+    },
+    "In Brooklyn in 2016, EMS found 33 people intoxicated by a synthetic cannabinoid near one intersection, and the city's health department issued a public alert. How did EMS contribute to the public health response?": {
+     "details": [
+      "Brooklyn, 2016: EMS found 33 people intoxicated by a synthetic cannabinoid near one intersection",
+      "The pattern across calls — same place, same presentation — signaled an outbreak rather than isolated incidents",
+      "New York City's health department issued a public alert",
+      "Syndromic surveillance: EMS call and run data watched in aggregate so unusual clusters surface early"
+     ],
+     "what": "EMS is public health's early-warning system: 33 people intoxicated by a synthetic cannabinoid near one Brooklyn intersection turned a run of individual 911 calls into a citywide health alert."
+    },
+    "A 2013 study of Massachusetts communities found opioid overdose death rates were 27% lower where bystander naloxone (OEND) programs had moderate enrollment and 46% lower where enrollment was high, compared with communities with no program. Why does that pattern — bigger enrollment, bigger drop — make researchers more confident the programs themselves caused the lower death rates?": {
+     "details": [
+      "2013 study of Massachusetts communities with bystander naloxone (OEND) programs",
+      "Overdose death rates were 27% lower where enrollment was moderate and 46% lower where enrollment was high, compared with communities with no program",
+      "OEND = overdose education and naloxone distribution: training laypeople and putting the drug in their hands"
+     ],
+     "science": [
+      "Dose-response relationship: when the effect grows in step with how much of an intervention a population gets, the intervention itself becomes the explanation that fits",
+      "A background trend — a new law, a change in the drug supply — would lower deaths roughly equally everywhere; a benefit tracking enrollment town by town points at the program",
+      "This is the same population-data thinking EMS run reports feed: comparing data across places and time is how public health knows a program works"
+     ],
+     "what": "The Massachusetts naloxone study doubles as a lesson in reading evidence: the bigger a community's bystander naloxone enrollment, the bigger its drop in overdose deaths — a dose-response pattern."
+    }
+   }
   }
  },
  "nremt-ch1-set3.json": {
@@ -719,7 +947,32 @@
     "The state EMS board sets and changes what drugs an AEMT may give; a medical director may limit that scope but never expand it."
    ],
    "history": "The AEMT level is young. Before it, states ran a patchwork of EMT-Intermediate levels with differing skills and names. The National EMS Scope of Practice Model created the single Advanced EMT level, and in 2011 the NREMT adopted a transition policy for the old levels. EMT-Intermediate/85 providers who missed their transition deadlines, which ran from 2015 to 2017, were recertified as EMTs — the deadline, not their ability, decided which level they kept. The level is still being tuned: in 2025, Ohio's state EMFTS Board expanded AEMT use of ondansetron, widening what the level may give.",
-   "what": "An advanced EMT (AEMT) is an individual who has training in specific aspects of advanced life support, such as intravenous therapy and the administration of certain emergency medications. The level sits one step above the EMT and below the paramedic, and adds a supraglottic airway device to the IV and medication skills."
+   "what": "An advanced EMT (AEMT) is an individual who has training in specific aspects of advanced life support, such as intravenous therapy and the administration of certain emergency medications. The level sits one step above the EMT and below the paramedic, and adds a supraglottic airway device to the IV and medication skills.",
+   "perQuestion": {
+    "In 2011 the NREMT adopted a transition policy after the National EMS Scope of Practice Model created the Advanced EMT level to replace the many EMT-Intermediate levels. Providers at the old EMT-I/85 level who missed their transition deadlines (2015-2017) were recertified as EMTs — not allowed to keep the I/85 level, and not stripped of certification altogether. Why did the policy land on that middle outcome?": {
+     "what": "When the national scope model replaced dozens of state intermediate levels with one ladder, providers whose old level disappeared were stepped down to the highest level their documented training still supported — EMT — rather than being discarded.",
+     "details": [
+      "The old patchwork: states ran many intermediate levels (like EMT-I/85, the 1985 curriculum) with different skills from state to state",
+      "The National EMS Scope of Practice Model set four national levels: EMR, EMT, Advanced EMT, Paramedic",
+      "Advanced EMT kept most of what the intermediate levels did — IV therapy, certain medications, advanced airway devices — so the work itself did not vanish",
+      "Transition deadlines ran 2015–2017; missing the deadline ended the old level, not the provider",
+      "Recertifying as an EMT matched the credential to training the provider could document — nobody lost a job over a paperwork category"
+     ],
+     "history": [
+      "The National EMS Scope of Practice Model was published in 2007 to end the state-by-state patchwork of provider levels",
+      "The NREMT adopted its transition policy in 2011, giving I/85 and I/99 providers a window to move to the new levels"
+     ]
+    },
+    "An Ohio AEMT learns that AEMTs in a neighboring state may give a medication Ohio has not approved for the AEMT level. Her medical director thinks it is a good idea and offers to add it to the agency's protocols. Why can the two of them not simply do that?": {
+     "details": [
+      "Ohio's EMFTS Board sets the scope for each level; expansions of Ohio AEMT practice have come as board actions",
+      "A medication approved for AEMTs in a neighboring state is not thereby legal in Ohio",
+      "The NREMT certifies individuals; it does not set any state's scope of practice",
+      "Local protocols live underneath the state ceiling — they can restrict, never expand"
+     ],
+     "what": "Scope of practice flows downward from the state: Ohio's EMS board sets the ceiling for each provider level, and a medical director may narrow his own medics below it but can never raise it."
+    }
+   }
   },
   "advanced life support": {
    "details": [
@@ -731,7 +984,48 @@
    "economics": "ALS is a staffing promise, and promises cost money. In 2024, Kentucky had only 2,474 of its 4,292 certified paramedics actually working for an ambulance service, while state rules required Class I ALS agencies to keep a paramedic on duty at all times. The Kentucky Board of EMS answered with an emergency regulation allowing an ALS agency to keep operating with an AEMT or a paramedic on duty under a temporary staffing waiver — bending the staffing rule rather than letting advanced coverage disappear from communities that could not hire.",
    "history": "ALS began in Belfast in the 1960s. Many heart attack patients died in the first hour or two, often before they ever reached a hospital, so Dr. Frank Pantridge put a defibrillator and trained staff into an ambulance — a mobile coronary care unit that started hospital-level care at the patient's side instead of at the hospital door. Taking advanced airway management, IV lines, and cardiac medications out into the field, rather than waiting for the patient to reach them, is still the founding idea of advanced life support.",
    "science": "The OPALS study in Ontario added paramedic ALS — intubation and IV drugs — in 17 cities that already had rapid defibrillation, and survival to hospital discharge did not change: 5.0% before ALS versus 5.1% after. Survival instead tracked witnessed arrest, bystander CPR, and rapid defibrillation. The mechanism explains the result: in cardiac arrest the killing problem is minutes without blood flow and a shockable rhythm left unshocked. Tubes and drugs do not restore perfusion; compressions and an early shock do. ALS adds the most when the basics are already fast.",
-   "what": "Advanced life support (ALS) is care beyond basic life support: advanced airway management such as endotracheal intubation, intravenous access and medications, and cardiac monitoring with rhythm interpretation — layered on top of CPR, oxygen, and defibrillation, never instead of them."
+   "what": "Advanced life support (ALS) is care beyond basic life support: advanced airway management such as endotracheal intubation, intravenous access and medications, and cardiac monitoring with rhythm interpretation — layered on top of CPR, oxygen, and defibrillation, never instead of them.",
+   "perQuestion": {
+    "In the OPALS study in Ontario, paramedic ALS (intubation and IV drugs) was added in 17 cities that already had rapid defibrillation, and survival to hospital discharge for cardiac arrest patients barely moved: 5.0% before ALS vs. 5.1% after. If the advanced interventions were performed correctly, why did adding them leave survival essentially unchanged?": {
+     "what": "OPALS showed that adding ALS — intubation and IV drugs — on top of rapid defibrillation barely changed cardiac arrest survival, because survival is largely decided by the early links: witnessed arrest, bystander CPR, and a fast first shock.",
+     "details": [
+      "OPALS: the Ontario Prehospital Advanced Life Support study — ALS was added in 17 cities that already had rapid defibrillation programs",
+      "Result: survival to hospital discharge 5.0% before ALS vs. 5.1% after — essentially unchanged",
+      "The chain of survival runs in order: recognition and call, early CPR, early defibrillation, then advanced care. Later links cannot rescue a chain that broke at the start",
+      "What this means for an EMT: flawless compressions and a fast AED shock are worth more than standing by for advanced skills to arrive"
+     ],
+     "history": [
+      "Published in the New England Journal of Medicine in 2004 (Stiell and colleagues)",
+      "OPALS is one of the largest EMS studies ever conducted and pushed systems to invest in bystander CPR and public defibrillation first"
+     ],
+     "science": [
+      "After several minutes with no blood flow, the brain and heart are injured in ways later drugs cannot undo — intubation and IV medications act on a patient whose outcome the no-flow minutes already largely set",
+      "Defibrillation only works on a shockable rhythm, and the chance it succeeds falls steeply with each passing minute"
+     ]
+    },
+    "In 2024, Kentucky had only 2,474 of its 4,292 certified paramedics working for an ambulance service, while state rules required Class I ALS agencies to keep a paramedic on duty at all times. What did the Kentucky Board of EMS emergency regulation allow?": {
+     "details": [
+      "Kentucky, 2024: 2,474 of 4,292 certified paramedics were working for an ambulance service",
+      "State rules required Class I ALS agencies to keep a paramedic on duty at all times",
+      "The Kentucky Board of EMS emergency regulation let an ALS agency keep operating with an AEMT or a paramedic on duty, under a temporary staffing waiver",
+      "The alternative the waiver avoided: ALS agencies closing during the shortage"
+     ],
+     "what": "A certificate count is not a workforce: Kentucky had 4,292 certified paramedics but only 2,474 working for an ambulance service, and its emergency staffing waiver kept ALS agencies open through the gap."
+    },
+    "Because epinephrine auto-injectors are expensive for BLS agencies to stock, Pennsylvania's 2023 BLS protocols let trained EMTs give 1 mg/mL epinephrine by syringe and vial (\"Check and Inject\"), with added training and medical director authorization. What does this case illustrate?": {
+     "details": [
+      "Pennsylvania's 2023 BLS protocols authorize the syringe-and-vial technique for anaphylaxis",
+      "Requirements: added training and medical director authorization",
+      "The drug, concentration, and dose are unchanged — only the delivery device changed",
+      "Auto-injectors were not banned; this is an added, cheaper route to the same medication"
+     ],
+     "economics": "Auto-injector pricing drove the change: a vial and syringe deliver the same drug for a fraction of the device cost, traded against extra training and the time to draw up a dose.",
+     "science": [
+      "Epinephrine is the first-line treatment for anaphylaxis; what changed in Pennsylvania is who may give it and how it is drawn up, not what it does"
+     ],
+     "what": "Pennsylvania's 'Check and Inject' shows a skill migrating down the ladder: trained EMTs draw up 1 mg/mL epinephrine from a vial because the auto-injector version is expensive for BLS agencies to stock."
+    }
+   }
   },
   "emergency medical dispatch": {
    "details": [
@@ -742,7 +1036,45 @@
    ],
    "history": "Dispatcher CPR proved itself early. In a 1985 King County, Washington study, dispatchers began giving CPR instructions by phone to callers, and bystander CPR rose from 45% to 56%, with no excess injury found in hospital records. Two metro Phoenix dispatch centers later adopted a full telephone-CPR bundle — protocols, training, data, and feedback — studied across 2,334 cardiac arrests: instruction delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%. The failure case is Cumberland, Rhode Island (2018), where call-takers did not recognize an arrest, gave no phone CPR instructions, and a collapsed woman received no CPR for up to five minutes despite two nearby AEDs.",
    "science": "A coached caller is a perfusion device. Chest compressions squeeze the heart and move the oxygen already in the blood to the brain; without them, the brain begins to be injured within minutes — long before any crew can arrive. That is why the dispatcher's second job, instructions, matters as much as the first, unit selection: the protocol turns a panicked description into the right units rolling and compressions starting in the same phone call.",
-   "what": "Emergency medical dispatch (EMD) is a system that assists dispatchers in selecting appropriate units to respond to a particular call for assistance and provides callers with vital instructions until the arrival of EMS crews. One call-taker does both jobs at once, working from a structured medical protocol."
+   "what": "Emergency medical dispatch (EMD) is a system that assists dispatchers in selecting appropriate units to respond to a particular call for assistance and provides callers with vital instructions until the arrival of EMS crews. One call-taker does both jobs at once, working from a structured medical protocol.",
+   "perQuestion": {
+    "A caller tells the EMD her husband collapsed and is \"still breathing — he makes a snorting sound every few seconds.\" She is holding off on CPR because she takes the sounds to mean his heart is working. What does the EMD's protocol have her do?": {
+     "what": "Agonal gasps — occasional snorting breaths after the heart stops — fool callers into reporting 'breathing.' The EMD's protocol treats collapse plus gasping as cardiac arrest and starts telephone CPR.",
+     "details": [
+      "The EMD (emergency medical dispatcher) works from a structured protocol: ask the scripted questions, classify the call, send the right unit, then stay on the line giving pre-arrival instructions",
+      "Telephone CPR: the dispatcher counts the pace, tells the caller where to place their hands, and keeps compressions going until the crew takes over",
+      "The trap this question tests: a caller who believes gasping means breathing will refuse CPR — the dispatcher has to override that belief out loud",
+      "Dispatchers work at the PSAP in shifts around the clock; a single call-taker may coach CPR several times in one shift"
+     ],
+     "history": [
+      "King County, Washington — home of Medic One — had dispatchers coaching CPR by phone as early as 1985 and built some of the world's highest arrest survival rates on recognizing arrest early",
+      "Dispatcher recognition of agonal gasps is now a measured quality standard for dispatch centers"
+     ],
+     "science": [
+      "Agonal gasps are a brainstem reflex, not breathing — they can continue for minutes after the heart stops but move almost no air",
+      "Gasping shows up in a large share of witnessed arrests in the first minutes, which is exactly when callers are on the phone with dispatch"
+     ]
+    },
+    "Two metro Phoenix dispatch centers adopted a telephone CPR (T-CPR) bundle — protocols, training, data review, and feedback — and researchers studied 2,334 cardiac arrests from before and after. Afterward, T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%. What do these results show about the dispatcher's place in a cardiac arrest?": {
+     "details": [
+      "Two metro Phoenix dispatch centers adopted the T-CPR bundle; researchers studied 2,334 cardiac arrests from before and after",
+      "After the bundle: T-CPR delivery rose from 43.5% to 52.8%, time to first compression fell, and survival rose from 9.1% to 12.0%",
+      "How a T-CPR call works: the telecommunicator recognizes arrest from the caller's answers, starts coaching compressions, and keeps coaching until the crew takes over",
+      "The bundle treated coaching like any clinical skill — standard protocols, deliberate training, and feedback from real cases"
+     ],
+     "what": "The dispatcher is effectively the first provider on the scene: Phoenix's telephone-CPR bundle treated dispatch as a clinical skill — protocols, training, data review, feedback — and survival rose."
+    },
+    "In Cumberland, Rhode Island in 2018, Rena Fleury collapsed at her son's football game. At least four people called 911, but the call takers did not recognize cardiac arrest or give phone CPR instructions, and she received no CPR for up to five minutes despite two nearby AEDs. What failed in this case?": {
+     "details": [
+      "Cumberland, Rhode Island, 2018: Rena Fleury collapsed at her son's football game",
+      "At least four people called 911",
+      "Call takers did not recognize cardiac arrest and did not give telephone CPR instructions",
+      "She received no CPR for up to five minutes, with two AEDs nearby",
+      "The failed link was dispatch: EMD protocols for recognizing arrest and coaching CPR existed but were not applied"
+     ],
+     "what": "Rena Fleury's collapse at a Rhode Island football game in 2018 is the mirror image of the Phoenix case: at least four 911 calls, no arrest recognition, no phone CPR — and up to five minutes without compressions despite two nearby AEDs."
+    }
+   }
   },
   "emergency medical services": {
    "details": [
@@ -751,7 +1083,32 @@
     "Federal EMS leadership sits in NHTSA, part of the Department of Transportation."
    ],
    "history": "Modern EMS starts with the 1966 White Paper, 'Accidental Death and Disability,' which exposed that ambulances were ill-equipped and often staffed by poorly trained personnel. Congress answered the same year with the Highway Safety Act of 1966, which established federal EMS leadership in NHTSA within the Department of Transportation. NHTSA wrote the first standard EMT curriculum — the 70-hour basic course — and model state EMS legislation, giving the country one framework to build on instead of local improvisation.",
-   "what": "Emergency medical services is a multidisciplinary system that represents the combined efforts of several professionals and agencies to provide prehospital emergency care to the sick and injured. Dispatchers, first responders, EMTs, paramedics, and hospital staff are all parts of the one system."
+   "what": "Emergency medical services is a multidisciplinary system that represents the combined efforts of several professionals and agencies to provide prehospital emergency care to the sick and injured. Dispatchers, first responders, EMTs, paramedics, and hospital staff are all parts of the one system.",
+   "perQuestion": {
+    "In 1966 the National Academy of Sciences/National Research Council published \"Accidental Death and Disability,\" known as the White Paper. What did it do?": {
+     "details": [
+      "It made 29 recommendations, 11 of them for EMS",
+      "Among its calls: ambulance standards, state regulation of EMS, and one national emergency number",
+      "It did not create 911 or the paramedic curriculum — those came after, in response to it"
+     ],
+     "history": [
+      "Published in 1966 by the National Academy of Sciences/National Research Council",
+      "Full title: 'Accidental Death and Disability: The Neglected Disease of Modern Society'"
+     ],
+     "what": "The 1966 White Paper is the founding document of modern US EMS: it exposed ambulances as ill-equipped and their attendants as poorly trained, and demanded an organized system instead."
+    },
+    "Congress answered the White Paper with the Highway Safety Act of 1966. What did the Act establish?": {
+     "details": [
+      "NHTSA wrote the first standard EMT curriculum — the 70-hour basic course — and model state EMS legislation",
+      "Federal EMS leadership sat in Transportation, not in Health and Human Services",
+      "The EMS Systems Act's regional programs came later (1973) and are a different law"
+     ],
+     "history": [
+      "Highway Safety Act of 1966 — the legislative sequel to the White Paper, passed the same year"
+     ],
+     "what": "Congress answered the White Paper with the Highway Safety Act of 1966, which put federal EMS leadership in NHTSA — inside the Department of Transportation — and produced the first standard EMT curriculum."
+    }
+   }
   },
   "emergency medical technician": {
    "details": [
@@ -761,7 +1118,35 @@
     "Training creates an ethical duty to act that follows the EMT, not just the assignment sheet."
    ],
    "science": "A Los Angeles and Orange County trial (1994–1997) tested what the EMT's core ventilation skill is worth. Children who needed airway help received bag-valve-mask ventilation only, or BVM followed by field intubation, on alternating days. Survival to hospital discharge was similar — 30% with BVM versus 26% with intubation, no significant difference. The mechanism explains it: survival turns on oxygen reaching the blood, and a well-sealed mask with good technique moves that oxygen. The endotracheal tube is a tool; ventilation is the treatment, and ventilation is an EMT skill.",
-   "what": "An emergency medical technician is an individual who has training in basic life support, including automated external defibrillation, use of a definitive airway adjunct, and assisting patients with certain medications. The EMT is the basic-level field provider on the ambulance."
+   "what": "An emergency medical technician is an individual who has training in basic life support, including automated external defibrillation, use of a definitive airway adjunct, and assisting patients with certain medications. The EMT is the basic-level field provider on the ambulance.",
+   "perQuestion": {
+    "In a Los Angeles and Orange County trial (1994-1997), 830 children who needed airway help received bag-valve-mask (BVM) ventilation only on odd days, or BVM followed by field intubation on even days. What did the study find about survival to hospital discharge?": {
+     "what": "The Gausche trial (JAMA, 2000) tested whether adding field intubation helped sick children — and found bag-valve-mask ventilation alone did just as well, putting the weight back on core EMT airway skills.",
+     "details": [
+      "Design: 830 children in Los Angeles and Orange Counties, 1994–1997 — BVM only on odd days, BVM plus intubation on even days",
+      "Result: survival to hospital discharge was similar — about 30% with BVM vs. 26% with intubation, no significant difference",
+      "A BVM done well means a tight mask seal, the right rate, and watching the chest rise — a skill every EMT owns",
+      "Field intubation of children is hard: small airways, little practice, and long pauses in ventilation while attempting it"
+     ],
+     "history": [
+      "Published in JAMA in 2000; lead author Marianne Gausche — often called the Gausche study",
+      "It remains one of the largest prehospital airway trials ever run in children and reshaped how systems teach pediatric airway care"
+     ],
+     "science": [
+      "What a hypoxic child needs first is oxygen moving in and out — ventilation. A tube that takes minutes to place while ventilation stops can cost more oxygen than it gains",
+      "Children desaturate faster than adults: smaller oxygen reserves relative to how fast they burn oxygen"
+     ]
+    },
+    "In Brooklyn in 2009, two uniformed FDNY EMTs on dispatch duty were asked to help Eutisha Rennix, a pregnant woman who had fallen ill in a cafe. One called 911, but both left without ever checking on her, and she and her baby died. What issue did this case raise?": {
+     "details": [
+      "Brooklyn, 2009: Eutisha Rennix, a pregnant woman, fell ill in a cafe",
+      "Two uniformed FDNY EMTs on dispatch duty were asked to help; one called 911, but both left without ever checking on her",
+      "Rennix and her baby died",
+      "The issue the case raised: training creates ethical expectations of an EMT even when off assignment"
+     ],
+     "what": "The death of Eutisha Rennix in a Brooklyn cafe in 2009 forced a national question: does a uniformed EMT who was never assigned to the call still have an ethical duty to act?"
+    }
+   }
   }
  },
  "nremt-ch1-set4.json": {
@@ -775,7 +1160,42 @@
    "economics": "The role survives only if someone pays for it, which is why Minnesota's two moves mattered together: legal recognition of the role plus a Medicaid payment mechanism. The return shows up in readmissions. REMSA in Reno, Nevada sent community paramedics to patients with heart failure, COPD, recent heart attack or heart surgery, and frequent ED use, enrolling 1,524 patients by mid-2016 — and heart failure readmissions fell 37%. A prevented readmission is among the most expensive hospital events a system can avoid.",
    "history": "Community paramedicine became a recognized role in 2011. Minnesota was the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. The same year, the Western Eagle County Ambulance District in rural Colorado launched one of the first programs: two paramedics made doctor-referred home visits — checking vitals, ECGs, blood draws, medications, and wounds — and wrote reports for the referring physicians. House calls found the hazards and missed medications that cause the next 911 run.",
    "science": "The home visit is timed to the physiology. In heart failure, a weakening heart lets fluid accumulate gradually: a patient can gain four pounds of water in two days while still feeling nearly normal, with newly swollen ankles as the visible sign. Caught then, a raised water-pill dose ordered by phone can drain the fluid. Caught a week later, the same fluid backs up into the lungs, and the patient needs an ambulance and a hospital bed. The scale on a scheduled visit is an early-warning instrument, not a formality.",
-   "what": "Community paramedicine is a health care model in which experienced paramedics receive advanced training to equip them to provide additional services in the prehospital environment, such as health evaluations, monitoring of chronic illnesses or conditions, and patient advocacy. The visits are scheduled home visits, not emergency responses."
+   "what": "Community paramedicine is a health care model in which experienced paramedics receive advanced training to equip them to provide additional services in the prehospital environment, such as health evaluations, monitoring of chronic illnesses or conditions, and patient advocacy. The visits are scheduled home visits, not emergency responses.",
+   "perQuestion": {
+    "In 2011, Minnesota became the first state to define community paramedics in law, and its Medicaid program began paying for their care of patients with frequent emergency department visits. A neighboring state copies the Minnesota statute word for word, so the role is fully legal there too — but no insurer and no Medicaid program will pay for the visits. Based on what made Minnesota's program work, what happens in the neighboring state?": {
+     "what": "Minnesota's community paramedic program worked because it had two legs — a law defining the role and a Medicaid payment mechanism. Copy the law without the payment, and the role exists only on paper.",
+     "details": [
+      "Minnesota, 2011: first state to define community paramedics in law; its Medicaid program began paying for their care of frequent ED users",
+      "The community paramedic's work: scheduled home visits under a care plan — checking medications, monitoring chronic conditions, connecting patients to clinics",
+      "Grant-funded pilots can run for a year or two; a standing service needs a payer, because agencies cannot schedule staff time that earns nothing",
+      "Legal recognition answers 'may they do this work?' Payment answers 'can an agency afford to send them?' — a program needs both"
+     ],
+     "economics": "A home visit that prevents one ED trip saves far more than the visit costs — but the savings land with the insurer while the cost lands on the EMS agency. Medicaid payment is what moves the money so the agency doing the work gets paid for it."
+    },
+    "In 2011, the Western Eagle County Ambulance District in rural Colorado launched one of the first community paramedic programs. Two paramedics made doctor-referred home visits — checking vitals, ECGs, blood draws, medications, and wounds — and wrote reports for the referring physicians. What does this program show about the community paramedic role?": {
+     "details": [
+      "Launched in 2011 by the Western Eagle County Ambulance District in rural Colorado — one of the first community paramedic programs in the US",
+      "The visits were planned referrals from physicians, not 911 responses",
+      "Visit work: checking vitals, ECGs, blood draws, medications, and wounds",
+      "The paramedics wrote reports for the referring physicians, closing the loop with the patient's own doctor",
+      "What a house call can catch: fall hazards and missed medications — findings that can prevent the next 911 run"
+     ],
+     "what": "Community paramedicine in Eagle County, Colorado: two paramedics making scheduled, doctor-referred home visits — checking patients where they live and reporting everything back to the referring physician."
+    },
+    "REMSA in Reno, Nevada, sent community paramedics on home visits to patients with CHF, COPD, recent heart attack or heart surgery, and frequent ED use. By mid-2016 it had enrolled 1,524 patients, and CHF readmissions had fallen 37%. Why did scheduled home visits cut readmissions for these heart-failure patients?": {
+     "details": [
+      "REMSA (Reno, Nevada) sent community paramedics to patients with CHF, COPD, recent heart attack or heart surgery, and frequent ED use",
+      "By mid-2016 the program had enrolled 1,524 patients, and CHF readmissions had fallen 37%",
+      "The paramedics monitored a known chronic illness at home; they did not take over the patients' care from their physicians"
+     ],
+     "science": [
+      "A heart-failure readmission is usually the same fluid problem building up unseen at home, not a new disease",
+      "Early warning signs a scheduled visit can catch: a few pounds of rapid weight gain, new ankle swelling, slightly worse breathlessness",
+      "Caught at that stage, a medication adjustment at home can drain the fluid off; missed, the same patient returns by ambulance days later"
+     ],
+     "what": "REMSA's Reno program shows the mechanism behind the numbers: scheduled home visits cut heart-failure readmissions 37% because the visits catch fluid building up days before it becomes a crisis."
+    }
+   }
   },
   "emergency medical responder": {
    "details": [
@@ -784,7 +1204,23 @@
     "The four levels in order: emergency medical responder, EMT, advanced EMT, paramedic."
    ],
    "history": "Quincy, Massachusetts built the EMR idea into policing. In 2010, Quincy police became the first department in the state's naloxone program: every officer was trained and carried nasal naloxone, because officers usually reach overdoses before the ambulance. From 2010 to 2013, Quincy officers administered naloxone 201 times. The case is the EMR role in one picture — the trained professional who is already there delivers the life-saving intervention that cannot wait for the ambulance.",
-   "what": "An emergency medical responder is a trained professional, such as a police officer, firefighter, lifeguard, or other rescuer, who may arrive first at the scene of an emergency to provide initial medical assistance. EMRs hold the first of the four national provider levels."
+   "what": "An emergency medical responder is a trained professional, such as a police officer, firefighter, lifeguard, or other rescuer, who may arrive first at the scene of an emergency to provide initial medical assistance. EMRs hold the first of the four national provider levels.",
+   "perQuestion": {
+    "In 2010, Quincy, Massachusetts police became the first department in the state's naloxone program: every officer was trained and carried nasal naloxone, and officers usually reach overdoses before the ambulance. From 2010 to 2013, Quincy police administered naloxone 201 times. The deeper reason those minutes matter is what the drug does in the body:": {
+     "details": [
+      "2010: Quincy police became the first department in the state's naloxone program",
+      "Every officer was trained and carried nasal naloxone",
+      "From 2010 to 2013, Quincy officers administered naloxone 201 times",
+      "The EMR logic: the intervention is simple enough for the first rung of the response ladder, and its value is measured in minutes"
+     ],
+     "science": [
+      "Opioids bind receptors in the brainstem and blunt the automatic drive to breathe; breathing slows or stops while the heart may still be beating",
+      "Naloxone is a competitive antagonist — it knocks the opioid off those receptors, and the drive to breathe returns",
+      "The injury clock runs on oxygen: restoring breathing minutes before the ambulance arrives is what prevents hypoxic brain damage"
+     ],
+     "what": "Quincy, Massachusetts put naloxone in police hands in 2010 because officers usually reach an overdose first — and the drug's mechanism is exactly why those minutes matter."
+    }
+   }
   },
   "evidence-based medicine": {
    "details": [
@@ -795,7 +1231,31 @@
    ],
    "history": "MAST trousers were standard trauma gear until evidence caught up. In a 1989 Houston trial, hypotensive trauma patients were randomized to MAST or no MAST: survival did not improve, prehospital time grew, and the Houston Fire Department stopped using the device. The AVOID trial (Melbourne, 2015) did the same to a reflex: heart attack patients who were not hypoxic and received routine oxygen had more repeat heart attacks and arrhythmias and larger infarcts at six months. Practice changed to oxygen only when indicated — 'we've always done it' is not evidence.",
    "science": "AVOID's lesson is that oxygen is a drug with a dose, not a harmless default. In a patient whose blood is already fully saturated, extra oxygen adds nothing to carry — and high oxygen levels can narrow coronary blood vessels and add oxidative injury to heart muscle already starved by a blocked artery. Treating hypoxia is lifesaving; overshooting it is harm. That is why the modern rule is to check SpO2 and give oxygen to a target per protocol, the same discipline applied to any other medication.",
-   "what": "Evidence-based medicine is an approach to medicine where decisions are based on well-conducted research, classifying recommendations based on the strength of the scientific evidence. It is also called science-based medicine, and it outranks habit, opinion, and a manufacturer's claim."
+   "what": "Evidence-based medicine is an approach to medicine where decisions are based on well-conducted research, classifying recommendations based on the strength of the scientific evidence. It is also called science-based medicine, and it outranks habit, opinion, and a manufacturer's claim.",
+   "perQuestion": {
+    "A 1989 Houston trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST. MAST did not improve survival, added prehospital time, and the Houston Fire Department stopped using the device. What lesson does this classic evidence-based medicine case teach?": {
+     "details": [
+      "The trial randomized 911 hypotensive trauma patients to MAST trousers or no MAST",
+      "MAST did not improve survival and added prehospital time",
+      "Lesson: 'we've always done it' is not evidence — every intervention costs scene time and must earn its place"
+     ],
+     "history": [
+      "1989, Houston: one of the early randomized trials of a standard EMS intervention, run on real 911 patients"
+     ],
+     "what": "The 1989 Houston MAST trial is evidence-based medicine's cautionary tale: a familiar, trusted device was tested properly, showed no survival benefit, and the Houston Fire Department stopped using it."
+    },
+    "In the AVOID trial (Melbourne, 2015), non-hypoxic STEMI patients were randomized to 8 L/min oxygen or no oxygen. The oxygen group had more repeat heart attacks and arrhythmias and larger infarcts at six months. How did this evidence change practice?": {
+     "details": [
+      "AVOID trial, Melbourne, 2015: non-hypoxic STEMI patients were randomized to 8 L/min oxygen or no oxygen",
+      "The oxygen group had more repeat heart attacks and arrhythmias, and larger infarcts at six months",
+      "Practice change: routine 'oxygen for all chest pain' became oxygen only when indicated — check SpO2 and treat hypoxia per protocol"
+     ],
+     "science": [
+      "More oxygen is not automatically better: excess oxygen can constrict coronary vessels and worsen reperfusion injury, which is the suspected route of the harm AVOID measured"
+     ],
+     "what": "The AVOID trial treated oxygen as what it is — a drug with a dose and indications: routine oxygen for heart-attack patients who were not hypoxic caused measurable harm, and practice changed."
+    }
+   }
   },
   "public safety access point": {
    "details": [
@@ -805,7 +1265,39 @@
     "Know your agency's backup plan and alternate numbers for a 911 outage, and expect delayed calls and sicker patients after one."
    ],
    "history": "On April 9, 2014, a software counter at a 911 routing center in Englewood, Colorado hit its limit and stopped routing new 911 calls. In all, 81 PSAPs in seven states were affected and more than 6,600 calls never got through, including calls about a heart attack and a home intruder; the FCC later fined the carriers involved $17.4 million. Baltimore's 2023 experience was the slow version of the same failure: low staffing and high call volume left callers waiting minutes for a 911 answer, in a city whose bystander CPR rate was about 21% against about 40% nearby.",
-   "what": "A public safety access point (PSAP) is a call center, staffed by trained personnel, that is responsible for managing requests for police, fire, and ambulance services. It is the facility where a 911 call first lands."
+   "what": "A public safety access point (PSAP) is a call center, staffed by trained personnel, that is responsible for managing requests for police, fire, and ambulance services. It is the facility where a 911 call first lands.",
+   "perQuestion": {
+    "In April 2014, an outage at a single 911 routing center caused thousands of calls across multiple states to never reach any dispatch center at all — including calls about a heart attack and a home intruder — and the FCC later fined the carriers involved $17.4 million. What does that failure show about how a 911 call reaches help?": {
+     "what": "A 911 call only reaches help if the network routes it to the right PSAP first. The April 2014 outage broke that routing step upstream, so thousands of calls never rang anywhere — and the FCC fined the carriers $17.4 million.",
+     "details": [
+      "How a call travels: your phone connects to the 911 network, which uses your location to route the call to the public safety answering point (PSAP) designated for that area",
+      "Inside the PSAP: call-takers answer and gather the information; dispatchers send police, fire, or EMS units and stay in radio contact with them",
+      "The 2014 failure sat at a single routing center serving multiple states — one point of failure silenced calls about a heart attack and a home intruder alike",
+      "Staffing could not save those calls: a PSAP can only act on calls the network delivers to it"
+     ],
+     "history": [
+      "The first 911 call was placed in Haleyville, Alabama, in 1968 — the system the carriers feed is younger than many of the people using it",
+      "The FCC's $17.4 million in fines after the 2014 outage rested on carriers' legal duty to deliver 911 calls to PSAPs reliably"
+     ]
+    },
+    "On April 9, 2014, a software counter at a 911 routing center in Englewood, Colorado, hit its limit and stopped routing new 911 calls. In all, 81 PSAPs in 7 states were affected and more than 6,600 calls never got through. What should EMTs expect after a 911 outage like this?": {
+     "details": [
+      "The failure point was a routing center in Englewood, Colorado, shared by PSAPs across seven states",
+      "More than 6,600 calls never reached a call taker",
+      "What field crews should expect after an outage: delayed calls and sicker patients when those callers finally get through",
+      "Crews should know their agency's backup plan and alternate numbers for a 911 failure"
+     ],
+     "what": "On April 9, 2014, a software counter at a Colorado 911 routing center hit its limit and stopped routing new calls — 81 PSAPs in 7 states were affected and more than 6,600 calls never got through."
+    },
+    "In Baltimore in 2023, callers sometimes waited minutes for a 911 answer because of low staffing and high call volume, and the city's bystander CPR rate was about 21% versus about 40% nearby. Why do slow 911 answer times matter to field crews?": {
+     "details": [
+      "Baltimore, 2023: low staffing and high call volume left callers sometimes waiting minutes for a 911 answer",
+      "The city's bystander CPR rate was about 21%, versus about 40% nearby",
+      "A slow answer delays telephone CPR coaching — the first link of the chain of survival is the phone call itself"
+     ],
+     "what": "Answer time is the first interval in every response: Baltimore's minutes-long 911 waits in 2023 delayed dispatch-assisted CPR and dispatch itself, long before any crew could be sent."
+    }
+   }
   },
   "secondary prevention": {
    "details": [
@@ -816,7 +1308,28 @@
    ],
    "history": "Michigan partly repealed its universal motorcycle helmet law in 2012. Helmet use among injured riders dropped, and head injuries among hospitalized riders rose from 43.4% to 49.6% — a natural experiment in what secondary prevention is worth, since helmets never prevented a single crash, only limited what the crash did to the rider. The BEST-MSU trial showed the same principle against the clock: mobile stroke units carrying a CT scanner, labs, and tPA reached a median onset-to-treatment time of 72 minutes versus 108 with standard EMS, and patients had less disability at 90 days.",
    "science": "Stroke shows why limiting damage is a race. Brain tissue downstream of a blocked vessel dies as minutes pass without blood flow, but tissue at the margin — still alive, not yet destroyed — can be saved if flow returns in time. Thrombolytic treatment reopens the vessel; every minute saved in recognition, last-known-well reporting, and hospital pre-notification is brain that stays alive. The injury has already happened, but its final size is still being decided, which is exactly the ground secondary prevention works on.",
-   "what": "Secondary prevention means efforts to limit the effects of an injury or illness that you cannot completely prevent. The event has already happened; the goal now is to keep the outcome from getting worse."
+   "what": "Secondary prevention means efforts to limit the effects of an injury or illness that you cannot completely prevent. The event has already happened; the goal now is to keep the outcome from getting worse.",
+   "perQuestion": {
+    "After Michigan partly repealed its universal motorcycle helmet law in 2012, helmet use among injured riders dropped and head injuries among hospitalized riders rose from 43.4% to 49.6%. Why is helmet use classified as secondary prevention?": {
+     "details": [
+      "After Michigan partly repealed its universal motorcycle helmet law in 2012, helmet use among injured riders dropped",
+      "Head injuries among hospitalized riders rose from 43.4% to 49.6%",
+      "Primary prevention stops the event from occurring; secondary prevention reduces the harm once the event occurs — a helmet works only in the second way"
+     ],
+     "what": "Helmets are secondary prevention: they do not prevent the crash — they limit the severity of injury when the crash happens. Michigan's 2012 partial repeal of its universal helmet law demonstrated the classification in reverse."
+    },
+    "In the BEST-MSU trial, mobile stroke units carrying a CT scanner, labs, and tPA reached a median onset-to-tPA time of 72 minutes, versus 108 minutes with standard EMS, and patients had less disability at 90 days. What is the EMT lesson from this secondary prevention case?": {
+     "details": [
+      "BEST-MSU trial: median onset-to-tPA time was 72 minutes with mobile stroke units versus 108 minutes with standard EMS",
+      "Patients treated by the mobile units had less disability at 90 days",
+      "The field EMT's contribution to that clock: early recognition, an accurate last-known-well time, and hospital pre-notification"
+     ],
+     "science": [
+      "Stroke treatment is time-limited: the faster tPA is given, the more brain tissue is saved — which is why every interval, including the field intervals, shows up in the outcome"
+     ],
+     "what": "Mobile stroke units compress the treatment clock by carrying the hospital's tools — CT scanner, labs, tPA — but the EMT lesson from BEST-MSU is the field basics: recognize the stroke, report last-known-well, pre-notify."
+    }
+   }
   }
  },
  "nremt-ch1-set5.json": {
@@ -828,7 +1341,41 @@
     "Leaving a patient's interpreter behind to save room in the ambulance denies her equal access to her own care."
    ],
    "history": "Michael Day, a firefighter/paramedic with well-controlled insulin-dependent diabetes, was North Kansas City's top-ranked applicant, but the city withdrew his preliminary job offer after learning of his diabetes. The 2001 ADA settlement required the city to assess applicants individually and end its pre-offer medical questions. The same duties reach the ambulance: Tri-Med Ambulance in Kent, Washington settled in 2022 after transporting a deaf patient with no communication aids, agreeing to aids and video remote interpreting in every emergency ambulance, and Hardin County EMS in Kentucky settled in 2018 over a refused service dog, agreeing to ADA training for staff.",
-   "what": "The Americans With Disabilities Act (ADA) is comprehensive federal legislation designed to protect people with disabilities against discrimination. In EMS it governs both who can be hired and how patients with disabilities must be served."
+   "what": "The Americans With Disabilities Act (ADA) is comprehensive federal legislation designed to protect people with disabilities against discrimination. In EMS it governs both who can be hired and how patients with disabilities must be served.",
+   "perQuestion": {
+    "Michael Day, a firefighter/paramedic with well-controlled insulin-dependent diabetes, was North Kansas City's top-ranked applicant, but the city withdrew his preliminary job offer after learning of his diabetes. What did the 2001 ADA settlement require of the city?": {
+     "what": "The Michael Day settlement is the ADA hiring rule in action: an employer must judge each applicant's actual ability to do the job — it cannot screen people out with pre-offer medical questions or blanket bans on a condition.",
+     "details": [
+      "Michael Day: firefighter/paramedic with well-controlled insulin-dependent diabetes, and North Kansas City's top-ranked applicant — the offer was withdrawn only when the city learned of his diabetes",
+      "What the 2001 settlement required: assess applicants individually, and end pre-offer medical questions",
+      "Under the ADA, medical questions and exams come after a conditional offer — and even then, exclusion must rest on the individual's actual ability and safety, not a diagnosis label",
+      "Well-controlled is the point: the same condition can disqualify one applicant and be a non-issue for another, which is why the law demands the individual look"
+     ],
+     "history": [
+      "The Americans with Disabilities Act was signed in 1990; its employment title (Title I) covers hiring by employers including cities and fire departments",
+      "The Day settlement came through the U.S. Department of Justice, which enforces the ADA against state and local governments"
+     ]
+    },
+    "In Kent, Washington, a Tri-Med Ambulance crew transported a deaf patient with no communication aids and never told the hospital the patient needed communication services; the 2022 settlement required aids and video remote interpreting in every emergency ambulance. Under the ADA, what must EMS do for such a patient?": {
+     "details": [
+      "Kent, Washington: a Tri-Med Ambulance crew transported a deaf patient with no communication aids",
+      "The crew never told the receiving hospital the patient needed communication services",
+      "The 2022 settlement required aids and video remote interpreting in every emergency ambulance",
+      "The ADA duty for EMS: communicate effectively with patients with disabilities, using aids or interpreters, and alert the hospital in advance",
+      "Video remote interpreting connects the crew by video to a live interpreter, so communication does not wait for an interpreter to arrive in person"
+     ],
+     "what": "A deaf patient transported with no communication aids — and a hospital never warned she was coming — produced a 2022 settlement requiring communication aids and video remote interpreting in every Tri-Med emergency ambulance."
+    },
+    "Hardin County EMS in Kentucky allegedly refused a patient's service dog in the ambulance twice; its 2018 settlement required ADA training for staff, including how to accommodate service animals. What is the general rule for service animals?": {
+     "details": [
+      "Hardin County EMS, Kentucky: two alleged refusals of a patient's service dog in the ambulance",
+      "The 2018 settlement required ADA training for staff",
+      "General rule: a service animal must generally be allowed unless it interferes with treatment",
+      "A service animal is not a pet — it is trained to perform work for a person with a disability, and blindness is not the only disability it can serve"
+     ],
+     "what": "Service animals generally ride: after Hardin County EMS allegedly refused a patient's service dog twice, its 2018 settlement required ADA training for staff, including how to accommodate service animals."
+    }
+   }
   },
   "National EMS Scope of Practice Model": {
    "details": [
@@ -839,7 +1386,30 @@
     "The model changes over time: a 2017 change notice added naloxone to the EMR and EMT levels."
    ],
    "history": "The model exists because of a planning effort. In the early 2000s, NHTSA's EMS Education Agenda for the Future laid out a system of national documents, each with its own job: the Agenda for the Future described where EMS should head, the Core Content defined the knowledge base, the Education Standards spelled out what courses must teach, and the Scope of Practice Model did the concrete work of assigning each skill to the level that may perform it. States then build on it — Ohio's 2025 skill expansions used the national model as their floor.",
-   "what": "The National EMS Scope of Practice Model is the NHTSA document that draws the lines between the four provider levels — EMR, EMT, AEMT, and paramedic — by listing the skills each level may perform."
+   "what": "The National EMS Scope of Practice Model is the NHTSA document that draws the lines between the four provider levels — EMR, EMT, AEMT, and paramedic — by listing the skills each level may perform.",
+   "perQuestion": {
+    "In 2010, Quincy, Massachusetts police became the first police department to carry intranasal naloxone, because officers were often the first on scene at opioid overdoses — calls where the patient dies by stopped breathing, and minutes decide the outcome. Naloxone sprayed in the nose needs no needle and only brief training. Which national scope change do those facts point to?": {
+     "what": "Quincy's police naloxone program made the scope argument in real life: the providers who arrive first at an overdose are the lowest-tier ones, so a fast, simple antidote belongs at the EMR and EMT levels too.",
+     "details": [
+      "In 2010 Quincy, Massachusetts became the first police department in the nation to carry intranasal naloxone — officers were routinely first on scene at overdoses",
+      "Intranasal means a spray up the nose: no needle, no IV, and only brief training to give it",
+      "The scope logic: match the drug to the provider most likely to reach the patient in time, not to the highest credential",
+      "A 2017 national change notice added naloxone to the EMR and EMT levels of the Scope of Practice Model"
+     ],
+     "science": [
+      "Opioids kill by suppressing the brainstem's respiratory drive — breathing slows and stops while the heart may keep beating for a time",
+      "Naloxone is an opioid antagonist: it displaces opioids from their receptors and restores breathing, which is why minutes matter — the patient is dying of not breathing, and the antidote reverses exactly that"
+     ]
+    },
+    "In 2025, Ohio's EMS board expanded several provider skills, using the national model as its floor; Ohio medical directors may limit the board's scope but never exceed it. What does Ohio's approach show about the National EMS Scope of Practice Model?": {
+     "details": [
+      "In 2025, Ohio's EMS board expanded several provider skills, using the national model as its floor",
+      "Ohio medical directors may limit the board's scope for their own medics but may never exceed it",
+      "States adapt the model individually — the same provider level can legally do different things in different states"
+     ],
+     "what": "The National EMS Scope of Practice Model is a template and a floor, not federal law: Ohio's 2025 skill expansions show that a provider's legal scope is the scope their own state sets."
+    }
+   }
   },
   "paramedic": {
    "details": [
@@ -849,7 +1419,29 @@
    ],
    "history": "The paramedic profession began in Pittsburgh. Freedom House Ambulance Service started in 1967 in the Hill District and trained unemployed residents — starting with 20 men — under Dr. Peter Safar, making them some of the first paramedics in the United States. Its crews provided real advanced care before the hospital, and its training standards became a national model. The founding lesson stands: the profession began with community members who received rigorous training, not with a hospital department extending itself.",
    "science": "Paramedic pharmacology runs on weight. Most drug doses are set per kilogram because a drug distributes through the body's tissues and fluids — the same number of milligrams in a smaller body reaches a higher concentration and a stronger effect. In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose sized for a roughly 200-pound man; he weighed about 143 pounds. He went into cardiac arrest and died. Estimate the weight carefully, dose to the patient in front of you, and monitor after sedation.",
-   "what": "A paramedic is an individual who has extensive training in advanced life support, including endotracheal intubation, emergency pharmacology, cardiac monitoring, and other advanced assessment and treatment skills. It is the highest prehospital provider level."
+   "what": "A paramedic is an individual who has extensive training in advanced life support, including endotracheal intubation, emergency pharmacology, cardiac monitoring, and other advanced assessment and treatment skills. It is the highest prehospital provider level.",
+   "perQuestion": {
+    "Freedom House Ambulance Service began in Pittsburgh in 1967 and trained unemployed Hill District residents as some of the first US paramedics. The genuinely new thing about it was not the ambulance — it was where the care happened and who stood behind it: crews performed advanced, hospital-level skills in homes and on the street, working under physicians Peter Safar and later Nancy Caroline, who trained them and reviewed their care. What does Freedom House mark the beginning of?": {
+     "details": [
+      "Before Freedom House, an ambulance mostly moved people — treatment waited for the hospital",
+      "Crews were recruited from the neighborhood and trained to an advanced standard",
+      "Physicians authorized the skills and reviewed the care — the same medical-direction pattern every paramedic system since has followed"
+     ],
+     "history": [
+      "Freedom House Ambulance Service began in Pittsburgh's Hill District in 1967",
+      "Physicians Peter Safar and, later, Nancy Caroline trained the crews and oversaw their work"
+     ],
+     "what": "Freedom House marks the birth of the paramedic role: advanced, hospital-level care moved out of the hospital and into homes and streets, delivered by non-physicians working under physician medical direction."
+    },
+    "In Aurora, Colorado, in 2019, paramedics injected Elijah McClain with 500 mg of ketamine, a dose for a roughly 200-lb man, though he weighed about 143 lb; he went into cardiac arrest and died. What lesson does this case teach about paramedic pharmacology?": {
+     "details": [
+      "Aurora, Colorado, 2019: paramedics injected Elijah McClain with 500 mg of ketamine",
+      "He went into cardiac arrest and died",
+      "The case's lessons: weight-based dosing needs a careful weight estimate, and a sedated patient needs monitoring afterward"
+     ],
+     "what": "Elijah McClain was injected with 500 mg of ketamine — a dose sized for a roughly 200-lb man, though he weighed about 143 lb. Weight-based dosing is arithmetic a paramedic cannot afford to estimate carelessly."
+    }
+   }
   },
   "primary prevention": {
    "details": [
@@ -860,7 +1452,32 @@
    ],
    "history": "In the early 1970s, New York City found that window falls were badly injuring and killing young children. Its 'Children Can't Fly' program paired family education with free, easy-to-install window guards, and landlords were later required to install guards where young children lived; reported Bronx window falls dropped by about 50% from 1973 to 1975. Florida's pool law shows the same pattern at state scale: new residential pools must have a safety feature such as a four-foot isolation fence, and a Cochrane review found fenced pools had about 73% lower drowning risk.",
    "science": "The hepatitis B vaccine is primary prevention inside the body. The vaccine presents the immune system with harmless viral protein; the system builds antibodies and memory cells against it. If the real virus arrives later — through a needlestick or a blood splash — the response is immediate instead of starting from zero, and the infection never takes hold. The protection is built before exposure, which is the whole mechanism of primary prevention: the defense exists before the threat does.",
-   "what": "Primary prevention means efforts to prevent an injury or illness from ever occurring. It acts before the event — education, barriers, and vaccines — so there is no patient."
+   "what": "Primary prevention means efforts to prevent an injury or illness from ever occurring. It acts before the event — education, barriers, and vaccines — so there is no patient.",
+   "perQuestion": {
+    "In the early 1970s, New York City found that window falls were badly injuring and killing young children. Its 'Children Can't Fly' program paired family education with free, easy-to-install window guards, and landlords were later required to install guards where young children lived. Reported Bronx window falls dropped by about 50% from 1973 to 1975. What made the guards, specifically, an example of primary prevention?": {
+     "what": "New York's 'Children Can't Fly' program is the classic primary prevention case: window guards stop the fall itself, so the injury event never happens — no memory, judgment, or action needed in the moment.",
+     "details": [
+      "Primary prevention acts before the event: guards, vaccines, and education that keeps injuries from occurring at all",
+      "Secondary prevention acts during/after to limit harm — seat belts and helmets reduce injury severity; tertiary care limits disability afterward",
+      "Passive protection beats active protection: a guard works on a day when everyone forgets, while education only works when someone remembers and acts",
+      "The program paired both anyway — family education plus free, easy-to-install guards — then landlords were required to install guards where young children lived",
+      "Reported Bronx window falls dropped by about 50% from 1973 to 1975"
+     ],
+     "history": [
+      "The New York City health department launched 'Children Can't Fly' in the early 1970s after tracking how many young children were falling from tenement windows",
+      "New York City later required window guards in apartments where young children live — a rule still known to landlords today"
+     ]
+    },
+    "Florida law requires new residential pools to have a safety feature such as a four-foot isolation fence with self-closing, self-latching gates, and a Cochrane review found fenced pools had about 73% lower drowning risk. How does pool fencing illustrate primary prevention?": {
+     "details": [
+      "Florida law requires new residential pools to have a safety feature such as a four-foot isolation fence with self-closing, self-latching gates",
+      "A Cochrane review found fenced pools had about 73% lower drowning risk",
+      "Isolation fencing separates the pool from the house and yard, so a child cannot reach the water unnoticed",
+      "Contrast with secondary prevention: fencing acts before the event, not after it"
+     ],
+     "what": "Pool fencing is primary prevention in its purest form: a physical barrier that stops the drowning from ever happening, so no rescue or response time is ever needed."
+    }
+   }
   },
   "quality control": {
    "details": [
@@ -870,7 +1487,31 @@
     "Where no effective quality assurance program exists, poor care and false documentation go uncaught."
    ],
    "history": "Worcester, Massachusetts, 2008, is the case for why quality control exists. Paramedics walked a severe chest-pain patient down three flights of stairs against state protocol, and their trip record falsely claimed a stair chair was used; the patient died at the hospital. The state found widespread problems, including no effective quality assurance program — nothing was watching individual calls. In Austin, Texas, medical director Dr. Paul Hinchey had decredentialed six field providers by 2015, and a city attorney confirmed the credential decision rested solely with him: the strongest quality-control tool sits in one office.",
-   "what": "Quality control is oversight by the medical director to ensure the appropriate medical care standards are met by EMTs on each call. The unit of review is the individual call or the individual provider, checked against the standard."
+   "what": "Quality control is oversight by the medical director to ensure the appropriate medical care standards are met by EMTs on each call. The unit of review is the individual call or the individual provider, checked against the standard.",
+   "perQuestion": {
+    "In Worcester, Massachusetts in 2008, paramedics walked a severe chest-pain patient down three flights of stairs against state protocol, and their trip record falsely claimed a stair chair was used; the patient died at the hospital. What did the state find about the agency's oversight?": {
+     "what": "Worcester 2008 is what a missing quality program looks like from inside a case: protocol broken, record falsified, patient dead — and a state investigation that found the agency had no effective quality assurance program to catch any of it.",
+     "details": [
+      "The call: severe chest-pain patient walked down three flights of stairs against state protocol; the trip record falsely claimed a stair chair was used; the patient died at the hospital",
+      "What a QA program does on an ordinary week: supervisors and the medical director review run reports, audit charts against protocol, and feed problems back to crews",
+      "High-risk calls get the closest look — cardiac arrests, advanced airways, deaths — often 100% review rather than a sample",
+      "Quality control vs. CQI: QC checks individual calls and providers against the standard; CQI looks for system-wide patterns. Worcester lacked the basic checking layer",
+      "Falsified documentation is the failure QA exists to catch: if nobody compares the record against what happened, the record becomes fiction"
+     ],
+     "history": [
+      "The Massachusetts state EMS office investigated the 2008 Worcester case and found widespread problems across the agency, not just one crew's bad night"
+     ]
+    },
+    "In Austin, Texas, medical director Dr. Paul Hinchey had decredentialed six field providers by 2015, and a city attorney confirmed the credential decision rested solely with him. The state took no action — those providers' Texas licensure stayed fully intact — yet none of them could run calls in Austin again. Why?": {
+     "details": [
+      "A city attorney confirmed the credential decision rested solely with the medical director",
+      "The state took no action against those providers; their licensure was untouched",
+      "Quality control versus CQI: quality control can end an individual's practice under a director; continuous quality improvement works on system-wide patterns and cannot remove anyone's credential",
+      "Decredentialing is the far end of the same per-provider oversight that begins with chart review"
+     ],
+     "what": "Austin's Dr. Paul Hinchey decredentialed six providers by 2015 while their Texas licenses stayed fully intact — proof that the local credential, not the state license, is the gate that actually decides who runs calls."
+    }
+   }
   }
  },
  "nremt-ch1-set6.json": {
@@ -883,7 +1524,20 @@
     "It came from outside the industry it criticized — the National Academy of Sciences / National Research Council, through its Committees on Trauma and Shock — not from the funeral-home operators who ran most ambulance services."
    ],
    "history": "Before 1966, American ambulance care had no system to speak of: many services were run by funeral homes, the hearse doubled as the ambulance, equipment was minimal, and nobody set a standard for what an attendant had to know. The white paper's exposure changed that directly. Its recommendations pushed the federal government to set standards for ambulance design, equipment, and attendant training, backed by new federal programs — the Highway Safety Act of 1966 put federal EMS leadership in NHTSA the same year. Ambulance care became more regulated afterward, not less, and modern EMS is dated from this report.",
-   "what": "\"Accidental Death and Disability: The Neglected Disease of Modern Society\" is the 1966 report by the National Academy of Sciences / National Research Council — the white paper — that exposed how inadequate American ambulance care was and became the founding document of the modern US EMS system."
+   "what": "\"Accidental Death and Disability: The Neglected Disease of Modern Society\" is the 1966 report by the National Academy of Sciences / National Research Council — the white paper — that exposed how inadequate American ambulance care was and became the founding document of the modern US EMS system.",
+   "perQuestion": {
+    "The report's title called accidental death a disease — Accidental Death and Disability: The Neglected Disease of Modern Society — pointing to numbers like 52 million accidental injuries and 107,000 deaths in 1965 alone. Why frame accidents as a disease instead of as random misfortune?": {
+     "details": [
+      "The report pointed to numbers like 52 million accidental injuries and 107,000 deaths in 1965 alone",
+      "The framing is the seed of injury prevention and of the organized EMS system the report demanded",
+      "The claim was not contagion — accidents do not spread person to person; the point was method, not biology"
+     ],
+     "history": [
+      "Full title: 'Accidental Death and Disability: The Neglected Disease of Modern Society' (1966)"
+     ],
+     "what": "Calling accidental death a 'disease' was the White Paper's central argument in a single word: a disease has patterns, causes, and points of prevention and treatment — so trauma could be counted, studied, and attacked systematically instead of accepted as fate."
+    }
+   }
   },
   "Continuing education": {
    "details": [
@@ -893,7 +1547,41 @@
     "Strong CE systems widen trust: King County credits its ongoing training for the extensive array of medications and procedures its paramedics are allowed to use."
    ],
    "history": "King County, Washington treats continuing education as infrastructure. Its Training and Education Section's CE program was reaccredited through CAPCE, and the county distributed ten new online CE courses for EMTs, paramedics, and telecommunicators. The county credits this ongoing training for letting its paramedics use an extensive array of medications and procedures — the wider the scope a system trusts its providers with, the more continuing education it has to run underneath that trust to keep it justified.",
-   "what": "Continuing education is the ongoing education that maintains, updates, and expands the knowledge and skills of someone already certified. Obtaining it is the individual EMT's own responsibility."
+   "what": "Continuing education is the ongoing education that maintains, updates, and expands the knowledge and skills of someone already certified. Obtaining it is the individual EMT's own responsibility.",
+   "perQuestion": {
+    "An Indiana EMT's certification is nearing its two-year expiration and she has not completed the required 40 hours of continuing education. Under the state's instructions, what happens if she does not meet the requirement?": {
+     "what": "Continuing education is the individual EMT's own obligation in Indiana: complete the required 40 hours in the two-year cycle or stop providing EMT services at expiration — the burden of proving compliance sits on the provider, not the agency.",
+     "details": [
+      "Indiana's terms in this case: 40 hours of continuing education per two-year certification cycle",
+      "How CE gets done in real schedules: agency in-service trainings, refresher courses, conferences, hospital lectures, and approved online modules — logged hour by hour",
+      "Keep your own records: certificates and course logs are the proof, and Indiana puts demonstrating compliance on the individual EMT",
+      "No automatic grace period: if the hours are not met at expiration, the EMT stops working as an EMT until they are",
+      "Why agencies still nag about it: a lapsed EMT cannot be scheduled, so one person's missed hours become everyone's overtime"
+     ]
+    },
+    "King County's continuing education program was reaccredited through CAPCE, and its Training and Education Section distributed ten new online CE courses for EMTs, paramedics, and telecommunicators. The county credits this ongoing training for letting its paramedics use an extensive array of medications and procedures. What does this show about continuing education?": {
+     "details": [
+      "The county's CE program was reaccredited through CAPCE, the Commission on Accreditation for Prehospital Continuing Education",
+      "The Training and Education Section distributed ten new online CE courses",
+      "The courses serve EMTs, paramedics, and telecommunicators",
+      "CE maintains, updates, and expands provider knowledge — it builds on initial training rather than replacing it",
+      "Online delivery fits CE around shift schedules: courses can be completed between calls and on off days instead of pulling crews into a classroom"
+     ],
+     "what": "King County treats continuing education as part of why its providers are trusted with more: a CAPCE-reaccredited CE program, ten new online courses, and paramedics cleared for an extensive array of medications and procedures."
+    },
+    "In 1967 in Pittsburgh, a new ambulance service trained its crews for 32 weeks and more than 300 hours, covering anatomy, physiology, and CPR. In its first year it made 5,868 runs, and its crews are recognized as the nation's first paramedics. What did Freedom House Ambulance prove about EMS training?": {
+     "details": [
+      "Training covered anatomy, physiology, and CPR across 32 weeks and 300+ hours",
+      "In its first year the service made 5,868 runs",
+      "The lesson EMS education was built on: what a provider can do in the field is set by training, not by the job's old title",
+      "Continuing education rests on the same idea — capability follows education, so education does not stop at initial certification"
+     ],
+     "history": [
+      "Freedom House began in Pittsburgh in 1967, a year after the 1966 White Paper exposed how unprepared ambulance services were"
+     ],
+     "what": "Freedom House is also an education parable: recruits from the community, given 32 weeks and more than 300 hours of serious training, became the nation's first paramedics — capability followed the depth of the training."
+    }
+   }
   },
   "EMT licensure/employment requirements": {
    "details": [
@@ -903,7 +1591,26 @@
     "Under OSHA's Bloodborne Pathogens standard, employers must offer the hepatitis B series at no cost within 10 days of initial assignment; a worker who declines must sign a written declination form."
    ],
    "science": "Immunization proof rests on how immunity works. A vaccine trains the immune system in advance: antibodies are produced and memory cells are kept, so a later real exposure is answered in hours instead of the week a first response takes. A titer is the receipt — a blood test measuring those antibodies. Two documented doses or a positive titer both prove the training happened; a childhood recollection proves neither. That is why programs will not move an application forward, and why hepatitis B protection follows the EMT into employment rather than ending at graduation.",
-   "what": "EMT licensure/employment requirements are the criteria a person must meet to become licensed and employed as an EMT. The textbook names one explicitly: proof of immunization against certain communicable diseases."
+   "what": "EMT licensure/employment requirements are the criteria a person must meet to become licensed and employed as an EMT. The textbook names one explicitly: proof of immunization against certain communicable diseases.",
+   "perQuestion": {
+    "An applicant submits her proof of MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years to a Texas EMT program run by TEEX, which requires all of it before her application moves forward. She asks, 'So once the program accepts these, I'm licensed to work as an EMT?' Why is the answer no?": {
+     "details": [
+      "What the TEEX program requires up front: MMR and varicella vaccination (two doses or a positive titer), hepatitis B vaccination (three doses or a positive titer), and Tdap within the last ten years",
+      "Program paperwork and licensure are separate gates with different owners",
+      "Texas DSHS is the state office of EMS — the body that issues the license"
+     ],
+     "what": "Immunization proof clears a program's documentation gate, not the profession's: the license itself is granted by the Texas Department of State Health Services, and only after the approved course is completed and the credentialing exam is passed."
+    },
+    "In his first week at an ambulance service, an EMT declines the hepatitis B vaccination series that OSHA's Bloodborne Pathogens standard requires his employer to offer at no cost, and he signs the written declination form. Six months later, after a needle-stick scare on a call, he changes his mind and asks for the series. What happens?": {
+     "details": [
+      "The standard requires employers to offer the hepatitis B vaccination series at no cost to employees with occupational exposure",
+      "An employee who declines signs a written declination form, so the refusal is documented",
+      "The declination does not waive the protection: if he later asks while still covered by the standard, the employer must provide the series then, still free",
+      "Day to day, this employment-side requirement is run by the human resources department"
+     ],
+     "what": "Declining the hepatitis B series is not a permanent no: under OSHA's Bloodborne Pathogens standard the employer's free offer stands, and an EMT who changes his mind after a needle-stick scare still receives the series at no cost."
+    }
+   }
   },
   "Knowledge-based failure": {
    "details": [
@@ -915,7 +1622,31 @@
    ],
    "history": "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic; the patient suffered a cardiac arrest. In another reviewed case, a crew hung a 250 mL bag of 10% dextrose instead of the intended normal saline — the two bags looked identical — and the root-cause review found the provider did not appreciate the concentration she was administering. Both reviews named the same failure and the same fix: missing knowledge, answered with education.",
    "science": "The carbon monoxide case shows the mechanism. A pulse oximeter shines light through a fingertip and estimates oxygen saturation from how the blood absorbs it — but it cannot distinguish oxygen-carrying hemoglobin from carbon-monoxide-carrying hemoglobin, so in CO poisoning it displays a reassuring 99% while the blood carries far less usable oxygen. The device worked exactly as designed; the number was a trap for a provider who had never been taught the limitation. Knowledge-based failures often look like this: sound reasoning built on a fact that was never learned.",
-   "what": "A knowledge-based failure is an error that happens because the provider did not know the pertinent information — for example, giving the wrong drug because she did not know what that drug does, its concentration, or when it is used."
+   "what": "A knowledge-based failure is an error that happens because the provider did not know the pertinent information — for example, giving the wrong drug because she did not know what that drug does, its concentration, or when it is used.",
+   "perQuestion": {
+    "A crew treating a severely dehydrated patient hung a 250 mL bag of 10% dextrose instead of the intended normal saline; the two bags looked identical. The provider later explained that she believed the dextrose bag was 'basically the same fluid with a little sugar in it.' Her hands did exactly what she meant them to do — she reached for that bag on purpose. Why does the root-cause review classify this as a knowledge-based failure rather than a slip of the hand?": {
+     "what": "This error is knowledge-based, not a slip: the provider's hands did exactly what she intended — the plan itself was built on not knowing what 10% dextrose does in the body. Classification follows the understanding, and the fix is education, not blame.",
+     "details": [
+      "The three error types: skill-based (a slip — right plan, hands fumble it), rule-based (the wrong rule applied), knowledge-based (no rule or knowledge to draw on, so the plan is invented from a wrong understanding)",
+      "Her words give it away: she believed the dextrose bag was 'basically the same fluid with a little sugar in it' — she reached for it on purpose",
+      "Look-alike bags are a system factor worth fixing with storage and labeling — but they explain the opportunity, not the classification",
+      "Matched fixes: knowledge gaps get teaching, slips get better design and checklists. A review that answers a knowledge gap with discipline teaches nothing"
+     ],
+     "science": [
+      "A 250 mL bag of 10% dextrose carries 25 grams of glucose and is strongly hypertonic; normal saline is isotonic, close to the body's own salt concentration",
+      "A severely dehydrated patient needs volume that stays in circulation. A concentrated sugar solution is a different treatment with different effects — not a substitute fluid"
+     ]
+    },
+    "In New Zealand in 2023, an EMT gave adrenaline intravenously from a syringe intended for the nebuliser route, without confirming the medication, dose, and route with the paramedic. The patient suffered a cardiac arrest. What type of failure was this?": {
+     "details": [
+      "The EMT gave adrenaline IV from a syringe intended for the nebuliser route",
+      "The medication, dose, and route were not confirmed with the paramedic before administration",
+      "The failure was in what the provider knew, not in the equipment or the paperwork",
+      "The habit that prevents it: confirm medication, dose, and route out loud with your partner before giving any drug — and if you do not know, stop and ask"
+     ],
+     "what": "A knowledge-based failure in New Zealand in 2023: adrenaline drawn up for the nebuliser route was given intravenously, without confirming medication, dose, and route — and the patient suffered a cardiac arrest."
+    }
+   }
   },
   "State office of EMS": {
    "details": [
@@ -925,7 +1656,22 @@
     "Hospitals and national organizations do not discipline your state credential; the state office does."
    ],
    "history": "Maryland's MIEMSS is the strong form of the idea. The Maryland Institute for Emergency Medical Services Systems became an independent agency in 1993; it oversees and coordinates the statewide EMS system, licenses and regulates commercial ambulance services, and reviews and approves education programs. It is the textbook job description with a name: one state office regulating the standards for prehospital care and the individuals who provide it, across the whole state.",
-   "what": "The state office of EMS is the state-level office that typically regulates the standards for prehospital emergency care and the individuals who provide it."
+   "what": "The state office of EMS is the state-level office that typically regulates the standards for prehospital emergency care and the individuals who provide it.",
+   "perQuestion": {
+    "Maryland's MIEMSS became an independent agency in 1993. It oversees and coordinates the statewide EMS system, licenses and regulates commercial ambulance services, and reviews and approves education programs. What is MIEMSS an example of?": {
+     "details": [
+      "MIEMSS = Maryland Institute for Emergency Medical Services Systems",
+      "It oversees and coordinates the statewide EMS system",
+      "It licenses and regulates commercial ambulance services",
+      "It reviews and approves EMS education programs",
+      "It is a state regulator — not a national accreditor and not a hospital's medical control office"
+     ],
+     "history": [
+      "MIEMSS became an independent state agency in 1993"
+     ],
+     "what": "MIEMSS is Maryland's state office of EMS: an independent agency that oversees the statewide system, licenses commercial ambulance services, and approves education programs — the textbook job of a state EMS office."
+    }
+   }
   },
   "human resources department": {
    "details": [
@@ -936,7 +1682,32 @@
    ],
    "economics": "Compensation is where human resources meets the public budget. In the county case, seven paramedics and three EMT officers resigned over 13 months over lagging pay, and the agency director had to ask the county council to amend the salary ordinance before wages could be raised at all. Public EMS pay is set by ordinance and appropriation, not by a supervisor's decision — and when it lags, the cost arrives as resignations, overtime, and uncovered shifts rather than as a line item anyone voted on.",
    "history": "The well-being third of the human resources job is getting roles of its own. In 2025, Virginia Beach EMS created a Health and Wellness Manager position reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. The responsibility HR always owned on paper — the well-being of the EMT — is becoming a staffed specialty inside the department's area.",
-   "what": "The human resources department is the department that deals with the well-being of the EMT, career progression, and EMT compensation. Pay raises, promotion paths, and the agency wellness program live there — not with the medical director, whose office handles patient care and protocols."
+   "what": "The human resources department is the department that deals with the well-being of the EMT, career progression, and EMT compensation. Pay raises, promotion paths, and the agency wellness program live there — not with the medical director, whose office handles patient care and protocols.",
+   "perQuestion": {
+    "Over 13 months, seven paramedics and three EMT officers resigned from a county EMS agency over lagging pay, and the director asked the county council to amend the salary ordinance so wages could be raised. Which chain shows how a pay problem in the human resources department's compensation area turns into a patient-care problem?": {
+     "what": "A pay problem becomes a patient-care problem through staffing: lagging wages push experienced providers out, short shifts thin coverage, and response times and crew fatigue grow — which is why the director ended up asking the county council to amend the salary ordinance.",
+     "details": [
+      "The chain in this case: pay lags → 7 paramedics and 3 EMT officers resign over 13 months → shifts run short → coverage thins and response times grow → remaining crews carry heavier loads",
+      "Compensation is one of the human resources department's core areas, alongside hiring/retention and employee support — this case lives in the pay area, but the damage lands on the schedule",
+      "Experience walks out the door with each resignation: a senior paramedic takes years of judgment that a new hire cannot replace on day one",
+      "The fix ran through government: EMS salaries set by ordinance meant the director needed the county council to amend it before wages could move"
+     ],
+     "economics": "Turnover is expensive twice: the agency pays overtime to cover empty shifts and pays again to recruit and train replacements, while the service gets worse in the meantime. Raising pay early is usually cheaper than rebuilding a workforce that has already left."
+    },
+    "In 2025, Virginia Beach EMS created a Health and Wellness Manager role reporting directly to the chief, after a Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts. Which pairing gets both halves right — the area this role serves, and why it protects patients as well as providers?": {
+     "details": [
+      "The role was created in 2025 and reports directly to the chief",
+      "A Virginia survey found 82% of EMS providers had experienced burnout, traumatic stress, PTSD, depression, or similar impacts",
+      "Well-being is one of the human resources department's three areas, alongside career progression and compensation",
+      "The role is an operational safety role, not a perk: it exists to protect patients as well as providers"
+     ],
+     "science": [
+      "Sustained stress and poor sleep degrade attention, memory, and judgment — the exact faculties patient care runs on",
+      "Burnout also drives experienced providers out of the field, thinning the workforce the system depends on"
+     ],
+     "what": "Virginia Beach EMS made provider well-being someone's actual job in 2025 — a Health and Wellness Manager reporting directly to the chief — because a workforce running on chronic stress and broken sleep makes more errors and quits sooner."
+    }
+   }
   }
  },
  "nremt-ch2-set2.json": {
@@ -3863,10 +4634,50 @@
    "economics": "EMS is paid for mostly at the local level, through a mix of taxes, billing for transports, and grants. Insurers have traditionally paid for the ride to the hospital rather than for care given on scene, so the money in the system has long pushed toward transporting everyone. Agenda 2050's push toward preventive, people-centered care is partly an attempt to change what the system rewards.",
    "perQuestion": {
     "You're teaching a National Registry review course, and a student asks where the model EMT scope of practice and the national EMT education standards come from at the federal level. What do you tell her?": {
-     "what": "This question asks who writes the national template, not who licenses you. The model scope of practice and the national education standards are federal products — NHTSA, inside the US Department of Transportation.",
+     "what": "This question is about who writes the national playbook: the model scope of practice and the education standards that every state's EMT programs are built from.",
      "details": [
-      "Licensing and certification sit with the state; the federal role is the model documents the states adapt.",
-      "EMS sits in Transportation rather than Health and Human Services because the modern system grew out of highway crash deaths — the 1966 white paper and the Highway Safety Act."
+      "Publisher: the National Highway Traffic Safety Administration (NHTSA), working through its Office of EMS",
+      "NHTSA sits inside the US Department of Transportation — which is why the DOT choice is close but not the precise answer",
+      "The two documents: the National EMS Scope of Practice Model (who may do what) and the National EMS Education Standards (what each level must be taught)",
+      "States adopt and adapt the models into their own law, which is why an EMT's exact scope differs a little from state to state",
+      "The National Registry builds its certification exams on those same standards, so the classroom, the exam, and the street all trace back to one source"
+     ],
+     "history": [
+      "1966 — the white paper 'Accidental Death and Disability' exposed how unprepared civilian ambulance care was and pushed the federal government to act",
+      "1973 — the EMS Systems Act put federal money and structure behind building local EMS systems",
+      "The Highway Safety Act of 1966 is what landed EMS inside the transportation world in the first place — ambulances were treated as a highway-safety problem"
+     ]
+    },
+    "Your crew is posted at a city-run recreation center for a standby event. A man who uses a wheelchair tells you a county program there once turned him away because staff said they \"weren't set up for people like him.\" If it happened the way he describes, which federal law would that violate?": {
+     "what": "This question is about the Americans with Disabilities Act as it applies to government-run programs: a public service cannot turn someone away because serving him takes extra setup.",
+     "details": [
+      "The part that applies here: Title II of the ADA, which covers programs and services run by state and local governments — a county recreation program is squarely inside it",
+      "Title I covers employment, and Title III covers private businesses open to the public; knowing which title fits the setting is the real skill in this question",
+      "A public program may have to make reasonable modifications — a ramp, a different sign-up process, staff assistance — instead of declaring itself 'not set up' for a wheelchair user",
+      "For EMS crews the same law shows up daily: a patient who uses a wheelchair, a service animal, or a sign-language interpreter is owed equal access to care, not a workaround",
+      "Standby duty at a public event puts the crew inside that program's world — complaints like this man's are worth passing up the chain, not shrugging off"
+     ],
+     "history": [
+      "Signed July 26, 1990, by President George H. W. Bush — the ADA is the civil-rights law for disability in public life",
+      "It grew out of Section 504 of the Rehabilitation Act of 1973, which had covered only programs taking federal money",
+      "The ADA Amendments Act of 2008 widened the definition of disability after court rulings had narrowed it"
+     ]
+    },
+    "Your agency says it's rebuilding around the EMS Agenda 2050 vision of a people-centered EMS system, and four changes are proposed at the planning meeting. Which one actually matches that vision?": {
+     "what": "This question tests whether you can recognize the EMS Agenda 2050 vision in action: people-centered care, where the record follows the patient and EMS prevents calls instead of only answering them.",
+     "details": [
+      "The vision in one line: a people-centered system that is safe and effective, integrated and seamless, reliable and prepared, socially equitable, and sustainable and adaptive",
+      "Records that follow the patient: the hospital, the clinic, and the crew all work from the same health record instead of re-asking the same questions at every stop",
+      "Preventive home visits for frequent callers are the community paramedicine / mobile integrated healthcare piece — scheduled visits that fix the reason for the calls (medications, falls, no ride to dialysis) instead of a 9-1-1 run every week",
+      "Why the other choices fail: closing stations trades access for speed, transport counts reward volume over outcomes, and hospital-only follow-up abandons the prevention half of the vision",
+      "On the street this looks like: a crew that can pull up the patient's history on the monitor, and a standing program that visits high-use patients on Tuesdays before they become Friday-night emergencies"
+     ],
+     "history": [
+      "EMS Agenda 2050 was published in 2019 after a two-year national project led by NHTSA with EMS stakeholders from across the country",
+      "It is the successor to the 1996 EMS Agenda for the Future, the document that first mapped EMS as a full health-care system rather than a ride to the hospital"
+     ],
+     "economics": [
+      "Frequent-caller programs are sold to agency leadership on math: a scheduled home visit costs a fraction of an emergency response plus an ER visit, and it frees the unit for true emergencies"
      ]
     }
    }
@@ -3880,7 +4691,56 @@
     "Transport is not a pause in care. Reassess frequently and check that ongoing treatments are working and were given correctly."
    ],
    "history": "The EMT role was formalized in the 1970s, when the first national EMT curriculum turned ambulance driving into a trained medical job with a defined scope of practice. Before that, many ambulances were run by funeral homes and staffed with little or no medical training. The roles in this chapter (assessment, care, safety, privacy) are the direct descendants of that first national standard.",
-   "science": "After a shock restarts the heart, the body is unstable. The heart muscle has been starved of oxygen and the brain has gone without full blood flow, so rhythm and breathing can fail again without warning. That is why a patient who regains a pulse still gets continuous reassessment and oxygen support, and why the crew stays ready to resume CPR: a second arrest in the first minutes is a real risk."
+   "science": "After a shock restarts the heart, the body is unstable. The heart muscle has been starved of oxygen and the brain has gone without full blood flow, so rhythm and breathing can fail again without warning. That is why a patient who regains a pulse still gets continuous reassessment and oxygen support, and why the crew stays ready to resume CPR: a second arrest in the first minutes is a real risk.",
+   "perQuestion": {
+    "You're a brand-new EMT pulling into the driveway on your first cardiac arrest, with a police car and a firefighter's truck already on scene. Before any patient care happens, what has to come first?": {
+     "what": "This question is about the order of operations on any call: your own safety is assessed before patient care begins, because a hurt EMT helps no one.",
+     "details": [
+      "Scene size-up starts before you touch the patient: hazards, violence, fire, wires, traffic, and whether you have enough help",
+      "The rule behind the answer: an injured or dead EMT becomes a second patient and the original patient loses a rescuer",
+      "Each agency on this scene owns a lane — police handle security and traffic, firefighters handle fire and hazard problems and bring the AED, EMS runs patient care",
+      "Safety is not a one-time check: it is re-evaluated the whole call, since scenes change (crowds gather, a hazard appears, a patient becomes violent)",
+      "If the scene is not safe, the move is to stage nearby and wait for the agency that can make it safe — not to push in anyway"
+     ],
+     "science": [
+      "Cardiac arrest care is time-critical, which is exactly why the safety check is built to take seconds, not minutes — it happens on the walk in, not instead of care"
+     ]
+    },
+    "All of the following are part of an EMT's roles and responsibilities EXCEPT:": {
+     "what": "This question checks the boundary of the EMT's job description: a long list of real duties, with one item — giving patients legal advice — that belongs to a different profession.",
+     "details": [
+      "On the textbook's list: preparation for the call, scene safety, patient assessment and care, lifting and moving, transport, transfer of care, documentation, and patient advocacy",
+      "Upholding medical and legal standards means working inside them — consent, confidentiality, refusal rules — not interpreting the law for a patient",
+      "A patient asking 'can I sue?' or 'should I sign this?' gets a referral to an attorney or the hospital's staff, not the EMT's opinion",
+      "Transfer of care is a two-step handoff: a verbal report to the receiving nurse or physician at the bedside, then the written patient care report left with the chart",
+      "Documentation is a legal record as much as a medical one — the PCR can be read in court years later, which is why accuracy is on the roles list at all"
+     ]
+    },
+    "On your first arrest, the police officer started CPR and the firefighter's AED shock brought back a carotid pulse before you walked in. Working alongside your paramedic partner, what should your immediate focus be?": {
+     "what": "This question is about the minutes right after a pulse comes back (ROSC): the emergency is not over, and the EMT's job is reassessment, breathing support, and readiness for the patient to arrest again.",
+     "details": [
+      "Post-ROSC routine: confirm the airway, support breathing and oxygen, check the pulse and blood pressure, and keep the monitor on the patient",
+      "Re-arrest is a standing threat in the first minutes after ROSC, so hands and equipment stay on the patient — nobody leaves to hunt the house for pill bottles until the patient is stable and packaged",
+      "The team on this call shows how a first arrest actually runs: the police officer started CPR, the firefighter's AED delivered the shock, and the EMT and paramedic partner now split airway, monitor, and medications",
+      "History and medications still matter — a partner or officer can gather them in parallel while the clinicians stay at the patient's side",
+      "The hospital report comes after the patient is reassessed and packaged, and it goes by radio or phone while care continues, not before it"
+     ],
+     "science": [
+      "A heart that has just been restarted is electrically and mechanically unstable — rhythm problems and low blood pressure are expected, which is why continuous monitoring, not a single pulse check, is the standard",
+      "The brain has just been through a period of no blood flow, so oxygen and ventilation support in these minutes directly affect the outcome the patient is left with"
+     ]
+    },
+    "The firefighter drives so you and your partner can both work in the back during the ride to the hospital. What does successful patient management during this transport look like?": {
+     "what": "This question is about transport as a treatment phase, not a pause: the patient is reassessed on a schedule and every running treatment is rechecked the whole ride.",
+     "details": [
+      "The reassessment rhythm from the textbook: an unstable patient is reassessed about every 5 minutes, a stable patient about every 15",
+      "Each reassessment covers the same ground — mental status, airway, breathing, circulation, vital signs — plus whether treatments (oxygen, splints, medications) are working and were given correctly",
+      "Why the firefighter drives: with a third responder at the wheel, both clinicians stay in the back, so the ride has two sets of hands instead of one",
+      "The radio or phone report to the hospital happens during this phase, so the receiving team is ready before the doors open",
+      "A change found en route — dropping pressure, worsening breathing — is treated en route, not saved for the hospital"
+     ]
+    }
+   }
   },
   "Professionalism and teamwork": {
    "what": "Professionalism is the behavior expected of an EMT on every call: honest conduct, a clean and well-groomed appearance, and respect for others. Teamwork is what lets a police officer, a firefighter, an EMT, and a paramedic from different agencies work one call as one team.",
@@ -3889,7 +4749,55 @@
     "Teamwork and diplomacy come down to communicating clearly while treating the person you are speaking to with respect.",
     "Professional attributes include honest behavior and respect for others; blaming others, lying, and ignoring team members are the opposite.",
     "With an upset family member, be honest and empathetic, explain in plain language what you are doing, and do not speculate about how the patient will do."
-   ]
+   ],
+   "perQuestion": {
+    "A veteran EMT tells a new hire, \"The learning part of this job ended the day we finished our course — from here on it's just experience.\" What's wrong with that thinking?": {
+     "what": "This question is about the shape of an EMS career: education has a beginning (the initial course) but no end — continuing education is the phase that runs until retirement.",
+     "details": [
+      "The textbook frames EMS education as phases: initial education, then continuing education for the whole career, with refresher training as required",
+      "Experience and education are not the same thing: experience repeats what you already know, while CE is how new evidence, new protocols, and rarely-used skills get in",
+      "How it fits a working life: agencies build CE into the schedule with in-service training days, skills labs, and case reviews, and providers add conferences and online courses between shifts",
+      "The paperwork rhythm: certification and licensure run on renewal cycles — the National Registry's recertification cycle is two years — and CE hours are the currency that keeps the card valid",
+      "Medical directors use CE deliberately: when a protocol changes or a chart review finds a weak spot, assigned CE is how the fix reaches every crew"
+     ],
+     "history": [
+      "The continuous-education idea hardened as EMS professionalized after the 1970s — once EMS had national standards and registries, keeping a credential came to mean proving ongoing learning, not just passing one exam"
+     ]
+    },
+    "Mid-arrest, you need the doorway clear to move the patient, but the police officer is standing in it talking to the patient's daughter. Which response best shows teamwork and diplomacy?": {
+     "what": "This question is about teamwork and diplomacy between agencies: getting what the patient needs from another responder with a clear, respectful request instead of a turf fight.",
+     "details": [
+      "The textbook's definition in action: teamwork and diplomacy mean communicating in a way that gives respect to the listener",
+      "Notice what the right answer does: it names the need (the doorway, to move the patient), gives the officer a specific place to go, and folds the daughter into the move instead of abandoning her",
+      "Each agency's lane on a medical scene: police manage security, bystanders, and family; fire handles hazards and extra hands; EMS directs patient care — nobody outranks the others outside their lane",
+      "Officers standing in doorways are usually doing their job — talking to family, gathering information — so the fix is information ('we need this doorway to get him out'), not authority",
+      "Scenes like this recur weekly: the crew that asks well gets the doorway, the driveway, and the family's cooperation on the next call too"
+     ]
+    },
+    "Which set of traits best describes the professional attributes expected of an EMT?": {
+     "what": "This question tests the textbook's list of professional attributes — and whether you can spot the near-miss lists, where one trait has been swapped for something that sounds diligent but actually breaks teamwork.",
+     "details": [
+      "The textbook's attributes include: integrity, empathy, self-motivation, a professional appearance and personal hygiene, self-confidence, time management, communication skills, teamwork and diplomacy, respect, patient advocacy, and careful delivery of care",
+      "Appearance is on the list for a practical reason: patients decide whether to trust a crew in the first seconds, and a clean, groomed, uniformed provider starts with that trust",
+      "Why 'handling every task yourself' fails: it reads as diligence but it refuses help, overloads one provider, and is the opposite of teamwork",
+      "Why 'putting your own needs first' fails: the attribute is patient advocacy — the patient's needs set the priorities on a call",
+      "Why 'calling out a partner in front of the patient' fails: corrections happen privately — after the call, or quietly out of earshot — so the patient's confidence in the crew survives"
+     ]
+    },
+    "Mid-arrest, the patient's daughter arrives, confused and very upset. She told her father to rest while she called 9-1-1, and now she's watching you work on him. What's the best way to handle her?": {
+     "what": "This question is about talking to family in the worst minutes of their lives: honest, plain-language, empathetic communication that neither hides behind confidentiality nor promises an outcome nobody can promise.",
+     "details": [
+      "The communication rules from the textbook: be honest, use plain language instead of medical jargon, do not speculate about the patient's current or future condition, and respect confidentiality",
+      "'We are doing everything we can for him, and here is what is happening right now' is the shape of a good update — present-tense facts, no predictions",
+      "When staffing allows, one responder is assigned to the family: updates every few minutes, a chair, a glass of water, and staying where she can see she has not been forgotten",
+      "Confidentiality is not a gag: it limits what can be shared with outsiders, but a daughter at the scene is owed honest communication about her father's care",
+      "Families remember these minutes word for word for years — the tone used here becomes part of how the family carries the outcome, whatever it is"
+     ],
+     "science": [
+      "Research on family-witnessed resuscitation has found that relatives who are offered the chance to be present during CPR tend to cope better afterward — one reason modern practice keeps family close and informed rather than sending them away"
+     ]
+    }
+   }
   },
   "Injury prevention": {
    "what": "Injury prevention means stopping injuries before they happen, or stopping them from happening again. Primary prevention acts before any injury (vaccines, school safety lessons). Secondary prevention acts after an injury, teaching the people involved so the same injury does not repeat.",
@@ -3900,7 +4808,25 @@
    ],
    "history": "In the 1960s and 1970s, William Haddon, the first head of NHTSA, reframed injuries as preventable events rather than random accidents. His work treated injury as the result of energy hitting the body faster than the body can handle, and it gave prevention its structure: stop the energy, separate it from people, or protect the body from it. Modern injury prevention programs still run on that frame.",
    "economics": "Prevention is the cheapest care in the system. A pool fence, a vaccine, or a five-minute safety talk costs a fraction of one ambulance ride, emergency department visit, and hospital stay, and the injury that never happens also never takes a crew out of service for an hour.",
-   "science": "An injury is physics before it is medicine: kinetic energy from a fall or crash, heat from a fire, or electricity does damage when it reaches tissue faster than the tissue can absorb it. Prevention works by shrinking that energy, slowing its release, or putting a barrier (a helmet, a pool fence, a handrail) between the energy and the body."
+   "science": "An injury is physics before it is medicine: kinetic energy from a fall or crash, heat from a fire, or electricity does damage when it reaches tissue faster than the tissue can absorb it. Prevention works by shrinking that energy, slowing its release, or putting a barrier (a helmet, a pool fence, a handrail) between the energy and the body.",
+   "perQuestion": {
+    "Which of the following is an example of secondary prevention?": {
+     "what": "This question is about the two levels of injury prevention: primary prevention stops the event before it happens; secondary prevention happens after an event, to keep it from happening again or getting worse.",
+     "details": [
+      "Primary prevention (before): vaccinations, teaching safety in schools, car-seat and helmet programs — aimed at people who have not been hurt yet",
+      "Secondary prevention (after): the pool-safety teaching at this scene is aimed at the specific people involved, right after the fall, so the next slip never happens",
+      "EMS is built into prevention because crews see the injury patterns first — the same pool, the same intersection, the same staircase — and their run data shows public health where the problems are",
+      "On-scene teaching is short and concrete by design: two minutes on the pool gate and the wet deck, delivered while the event is fresh, lands harder than a brochure later",
+      "The cardiac-arrest choice is the trap: that is treatment, not prevention of any kind"
+     ],
+     "science": [
+      "Drowning is a leading cause of unintentional death in young children, which is why so much EMS prevention work targets water — barriers, supervision, and swim lessons"
+     ],
+     "economics": [
+      "Prevention is the cheapest call an agency never runs: a few minutes of teaching at a scene costs almost nothing next to a repeat emergency response and hospital stay"
+     ]
+    }
+   }
   },
   "Quality improvement and research": {
    "what": "Continuous quality improvement (CQI) is the ongoing review of an EMS system (audits of calls, charts, and outcomes) used to find problems and fix them through remediation and training rather than punishment. Research is the other half: it generates the data that show which treatments actually help patients and which do not.",
@@ -3911,7 +4837,32 @@
     "EMTs who participate in research help shape the future of care, not just deliver today's version of it."
    ],
    "history": "Quality improvement methods came into health care from manufacturing, where post-war Japanese industry, guided by statisticians like W. Edwards Deming, proved that inspecting a whole process beats blaming individual workers for defects. EMS adopted the same idea: review the system, fix the process, and retrain, instead of only disciplining the last person who touched the call.",
-   "economics": "The run reviews in this chapter kept finding the same documentation problem, and documentation is where quality meets money: the chart is what insurers pay from and what gets read if care is ever questioned. Fixing one system-wide charting habit through training pays back on every call that follows, in cleaner claims and a defensible record."
+   "economics": "The run reviews in this chapter kept finding the same documentation problem, and documentation is where quality meets money: the chart is what insurers pay from and what gets read if care is ever questioned. Fixing one system-wide charting habit through training pays back on every call that follows, in cleaner claims and a defensible record.",
+   "perQuestion": {
+    "Your agency's run reviews keep turning up the same documentation problem across several stations. Which next step fits how continuous quality improvement is supposed to work?": {
+     "what": "This question is about how continuous quality improvement actually works: when the same problem shows up across a system, CQI treats it as a system problem — audit widely, find the pattern, fix it with training, then check again.",
+     "details": [
+      "CQI is a circle, not an event: review and audit, identify what needs improvement, fix it through remediation and training, then re-audit to see whether the fix worked",
+      "Why writing up the flagged EMTs fails: punishment teaches crews to hide problems, and a problem appearing at several stations was never one person's fault to begin with",
+      "Why the single-call review fails: one chart cannot show whether the problem is a person, a form design, or a training gap — the pattern only appears across many charts",
+      "Who runs it: the medical director owns clinical quality, working through a QI process that pulls run reports from across the system on a regular cycle",
+      "In practice this becomes a standing rhythm — charts reviewed after calls, trends tallied monthly, and the findings turned into in-service training and protocol or form fixes"
+     ]
+    },
+    "A student shrugs and says crews already know what works, so why does EMS need research at all? What's the best answer?": {
+     "what": "This question is about the point of EMS research: it is the only honest way to find out which treatments help patients, which do nothing, and which quietly harm them.",
+     "details": [
+      "The textbook's standard: research generates data that identify which treatments are beneficial or lifesaving and which are not, and care changes to match",
+      "Protocols are not a finish line — a treatment being in the protocol book means it was the best knowledge at the time, and new evidence can retire it",
+      "A standing example: long backboards were once used on nearly every trauma patient; research showing harm without benefit is why they were cut back to selective use",
+      "EMTs are part of the research machine, not just its audience: accurate run documentation is the raw data, and agencies participate in studies and registries that compare outcomes across systems",
+      "The student in the question has it backwards — 'we already know what works' is the claim research exists to test, and it has been wrong often enough to matter"
+     ],
+     "history": [
+      "The 1966 white paper that started modern EMS was itself an act of research — counting the dead and comparing civilian care to battlefield care is what made the case for a system at all"
+     ]
+    }
+   }
   }
  },
  "nremt-ch2-cases.json": {
