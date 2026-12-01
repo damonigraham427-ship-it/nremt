@@ -297,12 +297,13 @@
       "The Omnibus Rule also replaced the breach 'harm' threshold with a presumption of breach"
      ]
     },
-    "When HIPAA was new, its civil money penalty was one flat amount per violation, the same however blameworthy the conduct was. HITECH replaced that flat structure with tiers scaled to culpability. What did the top tier — willful neglect that goes uncorrected — carry per violation?": {
-     "what": "Civil penalties went from one flat fine to tiers scaled by how blameworthy the conduct was.",
+    "In 2011 the HHS Office for Civil Rights imposed HIPAA's first civil money penalty on Cignet Health — $4.3 million, after the company denied patients access to their own records and then refused to cooperate with the investigation. A penalty anywhere near that size was impossible under the penalty structure HIPAA started with in 1996. What changed to make it possible?": {
+     "what": "A $4.3 million penalty was impossible under the flat fine HIPAA started with. What made it possible was HITECH's 2009 tier system — penalties scaled to how blameworthy the conduct was.",
      "details": [
-      "HITECH created the tiered structure in 2009",
-      "State attorneys general were also authorized to sue",
-      "Separate criminal penalties for wrongful disclosure reach 10 years / $250,000 at the worst (commercial advantage, personal gain, or malicious harm)"
+      "Cignet Health, 2011: the company denied patients access to their own records and then refused to cooperate with the investigation — and received the first civil money penalty OCR ever imposed, $4.3M.",
+      "HITECH created the tiered structure in 2009 — a 2013 rule cannot explain a 2011 penalty.",
+      "State attorneys general were also authorized to sue.",
+      "Separate criminal penalties for wrongful disclosure reach 10 years / $250,000 at the worst (commercial advantage, personal gain, or malicious harm)."
      ],
      "economics": [
       "Old rule: flat $100 per violation, whatever the conduct",
@@ -310,6 +311,9 @@
       "Reasonable cause: $1,000 (annual cap $100k)",
       "Willful neglect, corrected: $10,000 (annual cap $250k)",
       "Willful neglect, uncorrected: $50,000 per violation (annual cap $1.5M)"
+     ],
+     "history": [
+      "The largest OCR settlement since rests on the same tiers: Anthem, 2018 — $16M after a breach exposing roughly 79 million people's information."
      ]
     }
    }
@@ -325,32 +329,6 @@
    "science": "In ventricular fibrillation the heart's electrical activity is chaotic: the muscle quivers instead of pumping, and no blood moves. A defibrillation shock passes current through the whole heart at once, stopping the chaos so the heart's own pacemaker can restart an organized rhythm. The shock does not move blood by itself — CPR does that, squeezing oxygenated blood toward the brain and heart until a shock can work. That is why 'no shock advised' means compressions, not waiting: the rhythm present cannot be fixed by electricity, so perfusion is the only treatment that helps.",
    "what": "An automated external defibrillator (AED) is a portable device that analyzes a pulseless patient's heart rhythm and delivers a shock when the rhythm is one a shock can fix. It talks the user through each step with voice prompts, and it is taught at every level of prehospital training, from EMR to paramedic.",
    "perQuestion": {
-    "Your AED analyzes a pulseless patient's rhythm, advises a shock, and delivers it the moment the button is pressed. A new EMT asks why the AED does not wait and time its shock to the heart's electrical cycle the way a hospital monitor does when it cardioverts a patient who still has a pulse. What is the best explanation?": {
-     "what": "Why the AED shocks right away instead of timing the shock the way a hospital cardioversion does.",
-     "details": [
-      "Every minute of delay costs survival — witnessed VF survival falls 7–10% per minute with no CPR.",
-      "Shock as soon as the AED advises; there is no better moment to wait for."
-     ],
-     "science": [
-      "VF has no organized electrical cycle — there is no R wave to time a shock to.",
-      "Cardioversion on a patient with a pulse is timed to the R wave to keep the shock off the T wave.",
-      "A shock landing on the T wave (R-on-T) can throw the heart into VF — that is the danger the timing avoids.",
-      "VF defibrillation is unsynchronized on purpose: there is nothing to synchronize with."
-     ]
-    },
-    "After a shock, your patient's disorganized rhythm converts and a pulse returns. Your partner says, \"Good thing that shock jump-started his heart.\" Why is that description wrong?": {
-     "what": "A shock does not restart the heart. It stops the chaos so the heart's own pacemaker can take over.",
-     "details": [
-      "Only VF and pulseless VT are shockable rhythms.",
-      "Asystole and PEA are not shocked — PEA is treated by finding and fixing the cause."
-     ],
-     "science": [
-      "In VF, thousands of heart muscle cells fire chaotically and independently.",
-      "The shock depolarizes a critical mass of heart muscle all at once, wiping out the fibrillation in one instant.",
-      "With the chaos cleared, the SA node — the heart's natural pacemaker — can resume an organized rhythm.",
-      "Asystole has no electrical activity at all, so there is nothing for a shock to reset."
-     ]
-    },
     "You are first on scene at a gym where a man in his 50s collapsed a minute ago. He does not respond when you shout and shake his shoulder. Every 20 seconds or so he lets out a slow, snorting gasp, but his chest is otherwise still. A bystander says, \"He's breathing — see?\" What should you do?": {
      "what": "Slow, snorting gasps in the first minutes of an arrest are agonal respirations — not breathing. Treat the patient as a cardiac arrest.",
      "details": [
@@ -359,20 +337,6 @@
       "Check breathing and pulse together, in no more than 10 seconds.",
       "Not sure you feel a pulse = treat it as no pulse.",
       "Waiting to see if the gasps become normal breathing spends the minutes when CPR and an early shock work best."
-     ]
-    },
-    "You have the AED pads in your hands over a pulseless adult's bare chest. Which placement is correct?": {
-     "what": "Adult pads go anterolateral — upper right chest, lower left side — so the heart sits between them.",
-     "details": [
-      "Pad 1: upper right chest, just below the collarbone, to the right of the breastbone.",
-      "Pad 2: lower left chest on the mid-axillary line — straight down from the middle of the armpit — a few inches below the armpit.",
-      "Pads must not touch each other.",
-      "Swapped or reversed pads still work — do not waste time repositioning them.",
-      "Chest with an implanted device: keep the pad at least 1 inch (2.5 cm) away from it."
-     ],
-     "science": [
-      "This placement puts the heart on the current path between the two pads.",
-      "If the pads touch, current can arc between them instead of passing through the heart."
      ]
     },
     "A man is pulled pulseless from a pool and laid on the wet deck. His chest is soaked, and you can see a medication patch stuck on his left chest right where the side pad needs to go. Before you place the pads, what should you do?": {
@@ -388,15 +352,6 @@
       "A patch under a pad blocks and distorts current delivery, and can burn the skin."
      ]
     },
-    "Your partner is doing compressions on a pulseless patient when the AED is carried in and set down beside you. Which sequence follows the standard protocol?": {
-     "what": "The sequence: power on, pads on, stand clear to analyze, shock if advised, then straight back to CPR for a full 2 minutes.",
-     "details": [
-      "Turn the AED on first — it begins prompting as soon as it is on, so no time is lost.",
-      "Everyone stands clear during analysis — touching the patient corrupts the reading.",
-      "After the shock, resume compressions immediately and run a full 2 minutes before the next analysis.",
-      "No long pulse check after a shock — the next analysis sorts out the rhythm."
-     ]
-    },
     "A 5-year-old is in cardiac arrest and the AED your crew carries has only adult pads in the case — the pediatric pads were used last week and never replaced. The AED advises a shock. What should you do?": {
      "what": "No pediatric pads? Use the adult pads and deliver the shock now. An on-time shock beats a perfect shock delivered late.",
      "details": [
@@ -407,6 +362,62 @@
      "science": [
       "A pediatric pad set or dose attenuator cuts the shock to about 50 J for a child 8 or younger, or under 25 kg.",
       "Adult biphasic shocks run 120–200 J — more than a child needs, but far better than no shock while the minutes run out."
+     ]
+    },
+    "Your partner has been doing compressions for about 3 minutes on a pulseless man while you got the AED pads on him. The AED analyzes, advises a shock, and delivers it the instant you press the button. A new EMT asks why the AED does not wait and time its shock to the heart's electrical cycle the way a hospital monitor does when it cardioverts a patient who still has a pulse. What is the best explanation?": {
+     "what": "Why the AED shocks right away instead of timing the shock the way a hospital cardioversion does — with the clock in it: this patient has already had about 3 minutes of compressions, and every further minute of delay costs survival even with CPR running.",
+     "details": [
+      "Shock as soon as the AED advises; there is no better moment to wait for.",
+      "The compressions running during those 3 minutes slowed the loss — they did not stop it."
+     ],
+     "science": [
+      "VF has no organized electrical cycle — there is no R wave to time a shock to.",
+      "Cardioversion on a patient with a pulse is timed to the R wave to keep the shock off the T wave.",
+      "A shock landing on the T wave (R-on-T) can throw the heart into VF — that is the danger the timing avoids.",
+      "Survival from witnessed VF falls about 7–10% for every minute with no CPR, and about 3–4% per minute with CPR running — roughly 10% across the 3 minutes already spent getting the pads on.",
+      "VF defibrillation is unsynchronized on purpose: there is nothing to synchronize with."
+     ]
+    },
+    "Defibrillation's first recorded success came in 1947, when Cleveland surgeon Claude Beck shocked the exposed heart of a 14-year-old whose heart had fibrillated during surgery — and ever since, people have described the shock as 'restarting' the heart. After a shock on your call, your patient's disorganized rhythm converts and a pulse returns. Your partner says, \"Good thing that shock jump-started his heart.\" Why is that description wrong?": {
+     "what": "A shock does not restart the heart — it never has. It stops the chaos so the heart's own pacemaker can take over. Beck's 1947 shock worked on a heart that was fibrillating, not on a silent one.",
+     "details": [
+      "Only VF and pulseless VT are shockable rhythms.",
+      "Asystole and PEA are not shocked — PEA is treated by finding and fixing the cause."
+     ],
+     "science": [
+      "In VF, thousands of heart muscle cells fire chaotically and independently.",
+      "The shock depolarizes a critical mass of heart muscle all at once, wiping out the fibrillation in one instant.",
+      "With the chaos cleared, the SA node — the heart's natural pacemaker — can resume an organized rhythm.",
+      "Asystole has no electrical activity at all, so there is nothing for a shock to reset."
+     ],
+     "history": [
+      "1947: Cleveland surgeon Claude Beck defibrillated the exposed heart of a 14-year-old whose heart had fibrillated during surgery — the first recorded success.",
+      "1956: Paul Zoll achieved the first external defibrillation through the closed chest. The physics was unchanged — terminate the chaos and let the heart's own pacemaker resume.",
+      "The modern AED is that lineage miniaturized; the shock has never started anything."
+     ]
+    },
+    "You are doing compressions on a pulseless adult while your partner sets up the AED. Glancing over, you see she has stuck one pad in the center of his chest, over the breastbone, and the second pad directly below it — so close that the two pads nearly touch. She reaches for the analyze button. What should happen first?": {
+     "what": "Stop her before she analyzes. Both pads stacked over the breastbone, nearly touching, is a real error — the heart is not between them. Correct adult placement is anterolateral: upper right chest, lower left side, so the heart sits in the current's path.",
+     "details": [
+      "Pad 1: upper right chest, just below the collarbone, to the right of the breastbone.",
+      "Pad 2: lower left chest on the mid-axillary line — straight down from the middle of the armpit — a few inches below the armpit.",
+      "Peeling the lower pad down a few inches fixes only the touching — the heart still is not between the pads.",
+      "Turning the energy up does not fix placement either — the current still crosses the wrong path.",
+      "The one placement mistake you do not stop for: pads merely reversed, left and right swapped, still work — do not waste time repositioning them.",
+      "Chest with an implanted device: keep the pad at least 1 inch (2.5 cm) away from it."
+     ],
+     "science": [
+      "The shock only works on the muscle the current actually crosses — anterolateral placement puts the heart on that path.",
+      "If the pads nearly touch, current can arc between them across the skin instead of passing through the heart."
+     ]
+    },
+    "Your partner is doing compressions on a pulseless patient when the AED is carried in and set down beside you. Which sequence follows the standard AHA BLS protocol?": {
+     "what": "The sequence: power on, pads on, stand clear to analyze, shock if advised, then straight back to CPR for a full 2 minutes.",
+     "details": [
+      "Turn the AED on first — it begins prompting as soon as it is on, so no time is lost.",
+      "Everyone stands clear during analysis — touching the patient corrupts the reading.",
+      "After the shock, resume compressions immediately and run a full 2 minutes before the next analysis.",
+      "No long pulse check after a shock — the next analysis sorts out the rhythm."
      ]
     }
    }
@@ -533,32 +544,6 @@
    "history": "Two cases show what medical control depends on. In Washington, DC, in 2006, crews assumed an assaulted man was drunk, recorded no vital signs, and took him to a more distant hospital instead of the closest one their protocol required; he died of a head injury — a failure of off-line control, the written protocol nobody followed. In Southfield, Michigan, in 2020, a physician declared a woman dead by phone based on a crew's report that regulators later found inaccurate; she was found breathing at a funeral home. On-line orders are only as good as the report behind them.",
    "what": "Medical control is physician direction of the care EMTs give in the field. It comes in two forms: on-line, where a physician gives orders directly by radio or phone during a call, and off-line, where direction is given in advance through written protocols and standing orders.",
    "perQuestion": {
-    "You're in orientation as a new HFD hire, and the instructor asks the class a simple question before anyone touches a protocol book: who currently serves as the department's EMS Physician Director — the Medical Director, MD-1 — the physician every standing order and every on-line order ultimately traces back to?": {
-     "what": "One physician holds medical control at HFD: the EMS Physician Director, MD-1. Every standing order and every on-line order traces back to this office.",
-     "details": [
-      "Current holder: Kevin Schulz, MD — in the role since July 4, 2026.",
-      "Schulz served as an HFD Assistant Medical Director from 2012 before stepping up.",
-      "Off-line direction flows from this office: the standing orders are the director's orders, written in advance."
-     ],
-     "history": [
-      "David Persse, MD held the role for 29 years — director since 1996.",
-      "Persse retired in April 2026 and died Sept 28, 2026.",
-      "The current printed protocol edition still carries Persse's name — it was signed before he retired.",
-      "The City's old mayor/EMS bio page still names Persse. It is outdated."
-     ]
-    },
-    "Your partner is new and keeps asking where 'the protocols' actually live — not the idea of them, the actual book you'd open on the truck to check what you're allowed to do without calling anyone. What is the document?": {
-     "what": "HFD's protocols live in one book: Patient Care Guidelines and Standing Orders for BLS and ALS Units, Reference No. III-01. That is the book you open on the truck to check what you can do without calling anyone.",
-     "details": [
-      "Volume III (Command: EMS), issued by the Office of the Medical Director.",
-      "§7 = Skills: 7.01 Patient Assessment through 7.11 Radio Report.",
-      "§8 = the standing orders themselves: 8.02 Cardiac Arrest, 8.03 Medical, 8.04 Trauma Emergencies.",
-      "§9.01 = the Pharmacology Guide.",
-      "Everything in the book is pre-authorized — that is off-line medical control.",
-      "Latest public edition: published Nov 10, 2025, stated expiration Sept 30, 2026.",
-      "Crews use the guidelines only under the medical director's direction, on duty, within Houston city limits, mutual aid, regional deployments, and transfers."
-     ]
-    },
     "You're working a chest-pain call and your patient has a ventricular assist device — a VAD. Your partner reaches for the nitroglycerin, but you remember this guideline treats that drug, for this kind of patient, differently from the usual standing-order medications. What's the right move?": {
      "what": "An exception to the standing orders: for a VAD patient, nitroglycerin is given only on the on-line physician's order. Call first, then give — the guideline gives a path, it just runs through the physician.",
      "details": [
@@ -590,22 +575,6 @@
       "You give the report on every transport without asking permission: it is an off-line skill, the off-line half of medical control doing its work."
      ]
     },
-    "You key your portable and wait for the short tone before you start talking — your partner, who came from a small department, asks why you can't just talk the second you press the button like on their old radios. The honest answer starts with the system HFD actually runs on. Which one is it?": {
-     "what": "HFD runs on TxWARN, the Texas Wide Area Radio Network — a P25 digital trunked system. The tone you wait for after keying up means the system has assigned you a channel.",
-     "details": [
-      "700/800 MHz bands, Phase 2 (TDMA).",
-      "Dispatch runs through the Houston Emergency Center, the city's combined 911 and police/fire/EMS dispatch facility — the same center your radio checks and dispatches come from.",
-      "HFD's radio operations have their own written guideline: Mobile and Portable Radio Operations.",
-      "Talkgroup names and channel plans are not public."
-     ],
-     "history": [
-      "HFD left its legacy UHF analog conventional system behind in spring 2013."
-     ],
-     "science": [
-      "Trunking means no dedicated channel sits open waiting for you — the system assigns one when you key up.",
-      "Talk before the assignment tone and the start of your transmission is not carried — that is why you key, wait for the tone, then talk."
-     ]
-    },
     "It's the start of your shift and you're going through your gear before the first call. When it comes to your portable radio, what does 'ready' actually mean before you mark in service?": {
      "what": "A radio you have not checked is a medical control problem, not just an equipment problem: on-line orders, hospital reports, and dispatch traffic all ride on that one link. Ready is checked at the start of the shift, before a patient's care depends on it.",
      "details": [
@@ -615,6 +584,52 @@
       "The book builds readiness into the run itself — §6.08 is titled Equipment and Actions on Each Run.",
       "Radio operations have their own written guideline: Mobile and Portable Radio Operations.",
       "What rides on the radio: on-line physician orders, the §7.11 hospital radio report, and dispatch traffic."
+     ]
+    },
+    "It's the fall of 2026, and on a slow shift a crew member pulls up an older City of Houston web page that names David Persse, MD, as HFD's EMS Medical Director. He asks why the standing orders on the truck trace back to a different office now. Which explanation gets the succession right — and names the physician whose direction the crew is actually working under?": {
+     "what": "A stale city web page still names Persse, but the office changed hands in 2026: Kevin Schulz, MD is the EMS Physician Director — MD-1 — and it is his office's direction the standing orders on the truck now carry.",
+     "details": [
+      "Current holder: Kevin Schulz, MD — in the role since July 4, 2026; the appointment was announced July 28, 2026.",
+      "Schulz served as an HFD Assistant Medical Director from 2012 before stepping up.",
+      "The role did not move: neither the fire chief nor the county health authority absorbed medical direction — it stayed with a physician in the Office of the Medical Director.",
+      "Why a crew member should care: off-line direction is the director's orders written in advance (the standing orders), and on-line direction is that office's physicians answering around the clock — when the person at the top changes, the authority behind every protocol changes with him."
+     ],
+     "history": [
+      "David Persse, MD held the role for 29 years — director since 1996.",
+      "Persse retired in April 2026 and died Sept 28, 2026.",
+      "The current printed protocol edition still carries Persse's name — it was signed before he retired.",
+      "The City's old mayor/EMS bio page still names Persse. It is outdated."
+     ]
+    },
+    "Mid-shift, your partner wants to settle two things without calling anyone: whether the trauma care he just gave matches the standing order for it, and what dose the pharmacology guide lists for a medication he is about to draw up. Both answers live in the same book — the document that is the off-line half of medical control at HFD. Which document is he opening?": {
+     "what": "One book holds both answers: Patient Care Guidelines and Standing Orders for BLS and ALS Units, Reference No. III-01. The standing orders live in §8 and the drug doses in the §9.01 Pharmacology Guide — and everything in the book is pre-authorized, which is what makes it the off-line half of medical control.",
+     "details": [
+      "Volume III (Command: EMS), issued by the Office of the Medical Director.",
+      "§7 = Skills: 7.01 Patient Assessment through 7.11 Radio Report.",
+      "§8 = the standing orders themselves: 8.02 Cardiac Arrest, 8.03 Medical, 8.04 Trauma Emergencies — the trauma standing order is where he checks the care he just gave.",
+      "§9.01 = the Pharmacology Guide — the dose list he draws the medication from.",
+      "The distractors fail on scope: General Orders Volume I is administration, and Mobile and Portable Radio Operations is a real HFD guideline but governs radios, not patient care.",
+      "There is no single Texas state treatment protocol book — in Texas, protocols are set by each system's medical director, which is the whole reason this document exists.",
+      "Latest public edition: published Nov 10, 2025, stated expiration Sept 30, 2026.",
+      "Crews use the guidelines only under the medical director's direction, on duty, within Houston city limits, mutual aid, regional deployments, and transfers."
+     ]
+    },
+    "HFD runs on TxWARN, a P25 digital trunked radio network, and every HFD crew learns the habit early: key the portable, wait for the short tone, then talk. Your partner, who came from a small department on old conventional radios, asks why he can't just start talking the instant he presses the button the way he used to. What is actually happening in that pause?": {
+     "what": "The pause is the system working. TxWARN is a trunked network, so no channel sits assigned to your talkgroup in advance — when you key up, the system assigns one from a shared pool, and the short tone is the grant telling you the channel is yours. Talk before it and your first words have no channel to ride on.",
+     "details": [
+      "TxWARN = Texas Wide Area Radio Network — P25 digital trunked, 700/800 MHz, Phase 2 (TDMA).",
+      "On the partner's old conventional system, one repeater frequency sat dedicated and always available — pressing the button meant talking.",
+      "Dispatch runs through the Houston Emergency Center, the city's combined 911 and police/fire/EMS dispatch facility — the same center your radio checks and dispatches come from.",
+      "HFD's radio operations have their own written guideline: Mobile and Portable Radio Operations.",
+      "Talkgroup names and channel plans are not public."
+     ],
+     "history": [
+      "HFD left its legacy UHF analog conventional system behind in spring 2013."
+     ],
+     "science": [
+      "Trunking means no dedicated channel sits open waiting for you — the system assigns one from the pool when you key up.",
+      "Talk before the assignment tone and the start of your transmission is not carried — that is why you key, wait for the tone, then talk.",
+      "Everything medical control depends on rides on that grant — on-line physician orders, the §7.11 hospital radio report, and dispatch traffic — which is what the start-of-shift radio check is really protecting."
      ]
     }
    }

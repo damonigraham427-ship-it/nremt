@@ -3,13 +3,13 @@
   {
    "answer": 1,
    "choices": [
-    "David Persse, MD",
-    "Kevin Schulz, MD",
-    "The HFD fire chief, who holds the role by position",
-    "A rotating on-call physician, so the role has no single holder"
+    "The page is current — Persse still holds the role, and any other name attached to the office is just a title change",
+    "Persse retired in April 2026 after 29 years as director; Kevin Schulz, MD — an HFD assistant medical director since 2012 — became EMS Physician Director (MD-1) on July 4, 2026, so it is his office's direction the standing orders carry",
+    "The fire chief absorbed the medical director role in 2026, so physician direction now runs through the chief's office",
+    "Medical direction transferred to the county health authority in 2026, and HFD crews now work under the county's medical director"
    ],
-   "explanation": "Kevin Schulz, MD, became HFD's EMS Physician Director — the role the department calls its Medical Director, or MD-1 — effective July 4, 2026. He had served as an HFD Assistant Medical Director since 2012. David Persse held the role for 29 years before retiring in April 2026, which is why older pages and the current printed protocol edition still carry his name. The distinction matters because off-line direction flows from this one office: the standing orders you work under are the medical director's orders, written in advance.",
-   "question": "You're in orientation as a new HFD hire, and the instructor asks the class a simple question before anyone touches a protocol book: who currently serves as the department's EMS Physician Director — the Medical Director, MD-1 — the physician every standing order and every on-line order ultimately traces back to?",
+   "explanation": "The old city bio page is simply out of date. David Persse directed HFD EMS from 1996 until he retired in April 2026; Kevin Schulz, MD, who had served as an assistant medical director since 2012, took over as EMS Physician Director — MD-1 — effective July 4, 2026. The succession matters to a crew member because of what flows from that one office: off-line direction is the medical director's orders written in advance (the standing orders), and on-line direction is that office's physicians answering around the clock. When the person at the top changes, the authority behind every protocol on the truck changes with him — which is why a stale web page naming the previous director is a real problem, not a trivia miss.",
+   "question": "It's the fall of 2026, and on a slow shift a crew member pulls up an older City of Houston web page that names David Persse, MD, as HFD's EMS Medical Director. He asks why the standing orders on the truck trace back to a different office now. Which explanation gets the succession right — and names the physician whose direction the crew is actually working under?",
    "source": "City of Houston / UTHealth Houston, 2026",
    "topic": "medical control",
    "topic_n": 1,
@@ -24,8 +24,8 @@
     "Patient Care Guidelines and Standing Orders for BLS and ALS Units, Reference No. III-01",
     "Mobile and Portable Radio Operations"
    ],
-   "explanation": "HFD's written protocols live in one document: Patient Care Guidelines and Standing Orders for BLS and ALS Units, Ref. III-01, Volume III (Command: EMS), issued by the Office of the Medical Director. Its structure is the off-line category spelled out: §7 covers skills (7.01 Patient Assessment through 7.11 Radio Report), §8 is the standing orders themselves — 8.02 Cardiac Arrest, 8.03 Medical, 8.04 Trauma Emergencies — and §9.01 is the Pharmacology Guide. Everything in those sections is pre-authorized: you work it without calling anyone. Mobile and Portable Radio Operations is a real HFD guideline, but it governs radios, not patient care.",
-   "question": "Your partner is new and keeps asking where 'the protocols' actually live — not the idea of them, the actual book you'd open on the truck to check what you're allowed to do without calling anyone. What is the document?",
+   "explanation": "Both of his needs map onto one book. Patient Care Guidelines and Standing Orders for BLS and ALS Units, Ref. III-01 (Volume III, Command: EMS), issued by the Office of the Medical Director, holds the standing orders in §8 — 8.02 Cardiac Arrest, 8.03 Medical, 8.04 Trauma Emergencies — and the Pharmacology Guide at §9.01, with the skills in §7. Everything in it is pre-authorized: that is what makes it the off-line category, worked without a phone call. The distractors fail on scope: General Orders Volume I is administration, and Mobile and Portable Radio Operations is a real HFD guideline but governs radios, not patient care. There is no single Texas state treatment protocol book — protocols in Texas are set by each system's medical director, which is the whole reason this document exists.",
+   "question": "Mid-shift, your partner wants to settle two things without calling anyone: whether the trauma care he just gave matches the standing order for it, and what dose the pharmacology guide lists for a medication he is about to draw up. Both answers live in the same book — the document that is the off-line half of medical control at HFD. Which document is he opening?",
    "source": "HFD Patient Care Guidelines and Standing Orders (Ref. III-01)",
    "topic": "medical control",
    "topic_n": 1,
@@ -33,15 +33,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "You're working a chest-pain call and your patient has a ventricular assist device — a VAD. Your partner reaches for the nitroglycerin, but you remember this guideline treats that drug, for this kind of patient, differently from the usual standing-order medications. What's the right move?",
    "choices": [
     "Contact on-line medical control and get the on-line physician's order before giving it",
     "Give it under standing orders, the way you would for a regular chest-pain patient",
     "Give it, then notify on-line medical control afterward so the chart matches",
     "Skip the nitroglycerin entirely and just transport — VAD patients should never get it"
    ],
+   "answer": 0,
    "explanation": "HFD's default is off-line: the §8 standing orders and §9.01 Pharmacology Guide cover most medications without a phone call. But the division isn't a single published list — the on-line requirement is written into individual guidelines, and the VAD guideline is one of the exceptions: nitroglycerin for a VAD patient is given only per orders of the on-line physician, and the same guideline has you consult the on-line physician before sedating a VAD patient for defibrillation. On-line control at HFD is staffed around the clock by Office of the Medical Director physicians, so the call is always available. 'Never give it' goes too far — the guideline provides a path, it just runs through the physician first.",
-   "question": "You're working a chest-pain call and your patient has a ventricular assist device — a VAD. Your partner reaches for the nitroglycerin, but you remember this guideline treats that drug, for this kind of patient, differently from the usual standing-order medications. What's the right move?",
    "source": "HFD Patient Care Guidelines and Standing Orders (Ref. III-01)",
    "topic": "medical control",
    "topic_n": 1,
@@ -49,15 +49,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "question": "Your partner has been doing compressions for about 3 minutes on a pulseless man while you got the AED pads on him. The AED analyzes, advises a shock, and delivers it the instant you press the button. A new EMT asks why the AED does not wait and time its shock to the heart's electrical cycle the way a hospital monitor does when it cardioverts a patient who still has a pulse. What is the best explanation?",
    "choices": [
     "The AED is waiting for the next R wave, but its sensors are slower than a hospital monitor's",
-    "In ventricular fibrillation there is no organized cycle and no R wave to time the shock to, so there is nothing to synchronize with — and every minute of delay costs survival",
+    "In ventricular fibrillation there is no organized cycle and no R wave to time the shock to, so there is nothing to synchronize with — and waiting costs survival by the minute: even with CPR running, the chance of survival falls about 3–4% for every minute of delay, roughly 10% across the 3 minutes already spent getting the pads on",
     "Synchronizing the shock would deliver too much energy to a heart that has no pulse",
     "AEDs leave synchronization off only because their batteries cannot power both functions at once"
    ],
-   "explanation": "Synchronized cardioversion exists for rhythms that are still organized: timing the shock to the R wave keeps it off the T wave, the vulnerable repolarization period, because a shock landing there (R-on-T) can throw the heart into ventricular fibrillation. A heart already in VF has no organized cycle to sync to — it is chaotic electrical activity with no R wave at all. Waiting would also burn the minutes that decide the outcome: survival from witnessed VF falls about 7–10% for every minute without CPR. So VF defibrillation is deliberately unsynchronized and immediate.",
-   "question": "Your AED analyzes a pulseless patient's rhythm, advises a shock, and delivers it the moment the button is pressed. A new EMT asks why the AED does not wait and time its shock to the heart's electrical cycle the way a hospital monitor does when it cardioverts a patient who still has a pulse. What is the best explanation?",
+   "answer": 1,
+   "explanation": "Synchronized cardioversion exists for rhythms that are still organized: timing the shock to the R wave keeps it off the T wave, the vulnerable repolarization period, because a shock landing there (R-on-T) can throw the heart into ventricular fibrillation. A heart already in VF has no organized cycle to sync to — it is chaotic electrical activity with no R wave at all. Waiting would also burn the minutes that decide the outcome: survival from witnessed VF falls about 7–10% for every minute without CPR, and still falls about 3–4% per minute with good compressions running — better, but a meter running against the patient. So VF defibrillation is deliberately unsynchronized and immediate.",
    "source": "AHA Guidelines — Electrical Therapies",
    "topic": "automated external defibrillator",
    "topic_n": 2,
@@ -65,15 +65,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "question": "Defibrillation's first recorded success came in 1947, when Cleveland surgeon Claude Beck shocked the exposed heart of a 14-year-old whose heart had fibrillated during surgery — and ever since, people have described the shock as 'restarting' the heart. After a shock on your call, your patient's disorganized rhythm converts and a pulse returns. Your partner says, \"Good thing that shock jump-started his heart.\" Why is that description wrong?",
    "choices": [
     "The shock actually slows the heart down, and the pulse returned on its own a few seconds later",
     "The shock works by pacing the heart with a steady rhythm until medics can take over",
     "The shock depolarizes a critical mass of heart muscle all at once, which stops the fibrillation and gives the heart's own pacemaker — the SA node — the chance to take over again",
     "The shock restarts a heart that had completely stopped, the same way it treats asystole"
    ],
-   "explanation": "A defibrillation shock does not start anything. In ventricular fibrillation, thousands of cells are firing chaotically and independently. The shock depolarizes a critical mass of the myocardium simultaneously, wiping out that chaos in one instant. With the fibrillation terminated, the SA node — the heart's natural pacemaker — can resume driving an organized rhythm. This is also why a shock cannot help asystole: a heart with no electrical activity has nothing for the shock to reset.",
-   "question": "After a shock, your patient's disorganized rhythm converts and a pulse returns. Your partner says, \"Good thing that shock jump-started his heart.\" Why is that description wrong?",
+   "answer": 2,
+   "explanation": "A defibrillation shock does not start anything. In ventricular fibrillation, thousands of cells are firing chaotically and independently. The shock depolarizes a critical mass of the myocardium simultaneously, wiping out that chaos in one instant. With the fibrillation terminated, the SA node — the heart's natural pacemaker — can resume driving an organized rhythm. This is also why a shock cannot help asystole: a heart with no electrical activity has nothing for the shock to reset. The history makes the same point: Beck's 1947 shock worked on a heart that was fibrillating, not on a silent one, and when Paul Zoll achieved the first external defibrillation through the closed chest in 1956, the physics was unchanged — terminate the chaos and let the heart's own pacemaker resume. The modern AED is that lineage miniaturized; the shock has never started anything.",
    "source": "AHA Guidelines — Electrical Therapies",
    "topic": "automated external defibrillator",
    "topic_n": 2,
@@ -81,15 +81,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "You are first on scene at a gym where a man in his 50s collapsed a minute ago. He does not respond when you shout and shake his shoulder. Every 20 seconds or so he lets out a slow, snorting gasp, but his chest is otherwise still. A bystander says, \"He's breathing — see?\" What should you do?",
    "choices": [
     "Treat him as a cardiac arrest patient: those gasps are agonal respirations, not breathing, so start CPR and get the AED on him",
     "Roll him into the recovery position and monitor him, since the gasps show his airway is working",
     "Wait 2 minutes to see whether the gasps turn into normal breathing before starting anything",
     "Give rescue breaths only, because the gasps mean his heart is still beating"
    ],
-   "explanation": "Agonal gasps are a reflex seen in the first minutes of cardiac arrest, and they fool bystanders constantly — they are not effective breathing and do not count as breathing. Unresponsive plus absent or abnormal breathing means you treat the patient as a cardiac arrest: start compressions and attach the AED. Checking for a pulse should take no more than 10 seconds, and if you are not sure you feel one, you treat it as no pulse. Waiting for the gasps to \"turn into\" real breathing spends the exact minutes when CPR and an early shock work best.",
-   "question": "You are first on scene at a gym where a man in his 50s collapsed a minute ago. He does not respond when you shout and shake his shoulder. Every 20 seconds or so he lets out a slow, snorting gasp, but his chest is otherwise still. A bystander says, \"He's breathing — see?\" What should you do?",
+   "answer": 0,
+   "explanation": "Agonal gasps are a reflex seen in the first minutes of cardiac arrest, and they fool bystanders constantly — they are not effective breathing and do not count as breathing. The gasps come from the medulla, the brainstem's gasping center, firing as a last reflex while the oxygen-starved brain shuts down; the thinking cortex is already offline, which is why he is unresponsive, and a brainstem reflex cannot sustain him. Unresponsive plus absent or abnormal breathing means you treat the patient as a cardiac arrest: start compressions and attach the AED. Checking for a pulse should take no more than 10 seconds, and if you are not sure you feel one, you treat it as no pulse. Waiting for the gasps to \"turn into\" real breathing spends the exact minutes when CPR and an early shock work best. The same recognition is a dispatch problem: emergency medical dispatchers are trained to ask callers whether the breathing is 'normal,' because callers report gasps as breathing — King County, Washington, built witnessed-arrest survival rates among the highest reported anywhere partly on catching exactly this over the phone and coaching CPR until crews arrive.",
    "source": "AHA BLS",
    "topic": "automated external defibrillator",
    "topic_n": 2,
@@ -97,15 +97,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "answer": 0,
    "choices": [
-    "Medical control",
-    "HIPAA enforcement",
-    "Continuous quality improvement",
-    "Off-line medical direction"
+    "Because when several providers miss the same step, the pattern points to a gap in training or in the process itself, and fixing that gap changes future calls; punishing individuals mainly teaches crews to hide mistakes instead of reporting them",
+    "Because discipline is never allowed in EMS, even when a provider deliberately ignores a protocol",
+    "Because the medical director is the only person permitted to look at run reports, and the refresher was the fastest option available to her",
+    "Because sending crews to a refresher course guarantees the step will never be missed again"
    ],
-   "explanation": "CQI is meant to find areas of improvement and provide remedial training, not punishment.",
-   "question": "A review of run reports shows several EMTs are missing the same assessment step, so the agency schedules extra training on it instead of disciplining them. What process produced this result?",
+   "explanation": "A miss repeated across different providers is a system signal, not five separate attitude problems. CQI answers it with education and a system fix, then keeps measuring — and a blame-free review keeps crews reporting errors honestly, which is what gives the system data to work with.",
+   "question": "Over three months, run reviews at an agency show five different EMTs skipping the same step during chest-pain assessments. The medical director treats it as a teaching problem: she adds a focused refresher for all crews and keeps watching the reports, rather than writing up the five EMTs. Why does this response fit how quality improvement is supposed to work?",
    "source": "Quiz-Style Slides — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3,
@@ -153,12 +153,12 @@
     "The Kennedy–Dole Act"
    ],
    "explanation": "The law is the Kennedy–Kassebaum Act, named for Sen. Nancy Kassebaum (R-KS), the committee chair who introduced the Senate bill, and Sen. Edward Kennedy (D-MA), its ranking member and lead Democratic co-sponsor. President Bill Clinton signed it on August 21, 1996, as Pub. L. 104–191.",
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1",
    "question": "Besides \"HIPAA,\" the 1996 law carries a second name built from the surnames of the two senators who carried it through the Senate — the committee chair from Kansas and her Democratic ranking member from Massachusetts. What is that name?",
    "source": "HIPAA, Pub. L. 104-191 (1996)",
    "topic": "HIPAA",
-   "topic_n": 4,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "topic_n": 4
   },
   {
    "answer": 0,
@@ -169,12 +169,12 @@
     "Eighteen months — changing jobs makes her a late enrollee"
    ],
    "explanation": "Title I capped a pre-existing condition exclusion at 12 months and reduced it day-for-day by prior creditable coverage. Coverage only stopped counting after a break of 63 days or more; her gap was 30 days, so all 8 months count: 12 − 8 = 4 months. The 18-month figure applied only to late enrollees, which she was not.",
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1",
    "question": "In 1998, a worker leaves a job where she had 8 months of continuous group coverage, takes 30 days between jobs, and enrolls in her new employer's plan. That plan excludes pre-existing conditions for the longest period the 1996 law allows. How long can the exclusion actually run against her?",
    "source": "HIPAA Title I, Pub. L. 104-191",
    "topic": "HIPAA",
-   "topic_n": 4,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "topic_n": 4
   },
   {
    "answer": 1,
@@ -185,23 +185,23 @@
     "The states refused to enforce federal privacy standards, so HHS took the job over"
    ],
    "explanation": "Section 264 of HIPAA gave Congress until August 21, 1999 to pass comprehensive health privacy legislation. Congress did not act, so the statute required the Secretary of HHS to issue privacy regulations by February 21, 2000 — which is why the Privacy Rule came from a department rather than from Congress.",
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1",
    "question": "The Privacy Rule is a regulation written by the Department of Health and Human Services instead of a statute passed by Congress. Why did it come out that way?",
    "source": "HIPAA §264, Title II, Subtitle F",
    "topic": "HIPAA",
-   "topic_n": 4,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "topic_n": 4
   },
   {
-   "answer": 2,
+   "question": "Your partner hangs a 1-liter bag of normal saline, fills the drip chamber about halfway, and runs the tubing down to the catheter hub in your patient's forearm. The order is to give the full 1,000 mL over 8 hours using a set that delivers 15 drops per milliliter. As you watch the drip chamber to set the roller clamp, how many drops per minute should you count?",
    "choices": [
     "About 15 drops per minute, matching the drop factor on the package",
     "About 60 drops per minute, one for every milliliter per hour",
     "About 31 drops per minute",
     "About 125 drops per minute, matching the hourly volume"
    ],
+   "answer": 2,
    "explanation": "Work it in two steps. First the hourly rate: 1,000 mL over 8 hours is 125 mL per hour. Then convert with the set's drop factor: gtt/min = (mL/hr × drop factor) ÷ 60 = (125 × 15) ÷ 60 = 31.25, so about 31 drops per minute. The drop factor alone (15) is not the rate, and 125 is the milliliters per hour, not the drops. For reference, macrodrip sets come in 10, 15, and 20 gtt/mL, and a microdrip set delivers 60 gtt/mL — with microdrip, drops per minute happen to equal milliliters per hour, which is exactly the trap in the 60-drops choice here.",
-   "question": "Your partner hangs a 1-liter bag of normal saline, fills the drip chamber about halfway, and runs the tubing down to the catheter hub in your patient's forearm. The order is to give the full 1,000 mL over 8 hours using a set that delivers 15 drops per milliliter. As you watch the drip chamber to set the roller clamp, how many drops per minute should you count?",
    "source": "IV Drip Rate Calculations",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -209,15 +209,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "A 70-kg man is stabbed once in the upper leg and abdomen, and by the time you load him, the crew estimates he has lost somewhere between 1,500 and 2,000 mL of blood. His heart rate is 132, his blood pressure is 88/54, and he is anxious and confused. His partner says, \"His pressure was fine at the scene — why is it falling now?\" Which answer is correct?",
    "choices": [
     "He is in Class III hemorrhagic shock: he has lost about 30–40% of his roughly 5 liters of blood, and blood pressure normally holds through Classes I and II, so a falling pressure means the loss has crossed into Class III",
     "He is in Class II hemorrhagic shock, because any patient whose pressure is still measurable has lost less than 30% of his blood volume",
     "He is in Class IV hemorrhagic shock, because a penetrating wound automatically puts a patient in the most severe class",
     "He is in Class I hemorrhagic shock, because a patient who is still awake and talking cannot have lost more than 15% of his blood volume"
    ],
+   "answer": 0,
    "explanation": "Do the math first: blood volume is about 70 mL per kilogram, so a 70-kg man carries roughly 4,900 mL — call it 5 liters. Losing 1,500–2,000 mL is 30–40% of that, which is Class III. The classic ATLS table: Class I is under 15% (under 750 mL, heart rate under 100, pressure normal); Class II is 15–30% (750–1,500 mL, heart rate 100–120, pressure still normal but pulse pressure narrows); Class III is 30–40% (1,500–2,000 mL, heart rate 120–140, pressure decreased); Class IV is over 40% (over 2,000 mL, heart rate over 140, lethargic). The teaching point his partner is missing: the body compensates — squeezing vessels and speeding the heart — so blood pressure is a LATE sign of blood loss. It holds steady through Classes I and II and only falls once roughly a third of the volume is gone. A normal pressure at the scene never meant the bleeding was small.",
-   "question": "A 70-kg man is stabbed once in the upper leg and abdomen, and by the time you load him, the crew estimates he has lost somewhere between 1,500 and 2,000 mL of blood. His heart rate is 132, his blood pressure is 88/54, and he is anxious and confused. His partner says, \"His pressure was fine at the scene — why is it falling now?\" Which answer is correct?",
    "source": "ATLS — Hemorrhagic Shock",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -225,15 +225,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "question": "Your patient has been vomiting for six hours, cannot keep even sips of water down, is dizzy when she sits up, and now needs both fluids and a medication that has to start working within a few minutes. Your partner reaches past the medicine cup and the syringe for an intramuscular shot and starts setting up a line instead. Why is the intravenous route the indicated choice for this patient?",
    "choices": [
     "Because IV is the only route permitted once a patient has vomited, regardless of what she needs",
     "Because she needs volume replaced, her gut cannot be used, and she needs a drug effect in minutes — the IV route covers all three, while oral is impossible and an IM shot cannot deliver fluids",
     "Because intramuscular medication stops working entirely in a dehydrated patient",
     "Because a pill would reach the bloodstream faster than a line, but pills are not carried on the ambulance"
    ],
+   "answer": 1,
    "explanation": "IV access is indicated by categories, and this patient hits several at once: (1) volume replacement — she is down fluid from six hours of vomiting and needs it replaced into the circulation; (2) medication and fluid delivery when the gut cannot be used — she cannot swallow or keep anything down, so the oral route is closed; (3) rapid onset — a drug given into a vein acts in seconds to about a minute, against 10–20 minutes for a muscle shot; and (4) vascular access before deterioration — a dizzy, volume-depleted patient is easier to stick now than after her veins collapse in shock. Notice what the distractors get wrong: IM medication still works in dehydration, just slowly and without any way to give fluid, and oral medication is the slowest route of all, not the fastest.",
-   "question": "Your patient has been vomiting for six hours, cannot keep even sips of water down, is dizzy when she sits up, and now needs both fluids and a medication that has to start working within a few minutes. Your partner reaches past the medicine cup and the syringe for an intramuscular shot and starts setting up a line instead. Why is the intravenous route the indicated choice for this patient?",
    "source": "Emergency Care — Medication Routes and IV Therapy",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -241,15 +241,15 @@
    "fromTest": "Set 1"
   },
   {
+   "question": "An EMS agency wants its EMTs to begin performing a skill that is not in their current protocols. The medical director says he likes the idea, but he has signed nothing, the EMTs have not been trained on the skill, and the state office of EMS has not approved it for EMTs. The crews are eager to start Monday. What has to happen before they legally can?",
+   "choices": [
+    "Nothing more — the medical director's verbal support is all the authorization EMTs need",
+    "The skill must fall inside the state-approved scope of practice, be written into the protocols the medical director signs, and be taught to the EMTs first",
+    "Each patient just has to consent to the new skill before the crew performs it",
+    "The fire chief can authorize it by department order while the paperwork catches up"
+   ],
    "answer": 1,
-   "choices": [
-    "The shift supervisor",
-    "The medical director",
-    "The continuous quality improvement committee",
-    "The receiving hospital's administrator"
-   ],
-   "explanation": "A medical director may expand an EMT's scope of practice only after proper training and state approval.",
-   "question": "An agency wants its EMTs to perform a new skill. It can only be added after the EMTs complete proper training and the state gives approval. Who may expand the EMTs' scope of practice this way?",
+   "explanation": "Scope of practice is set at the state level, and the medical director puts it into practice through written protocols and standing orders — his signature is the delegation. Verbal support delegates nothing: without state approval, a signed protocol, and training, an EMT performing the skill would be acting with no legal authority behind it. A chief's order and a patient's consent cannot create medical authority either.",
    "source": "Quiz-Style Slides — Set 1",
    "topic": "medical director",
    "topic_n": 6,
@@ -257,15 +257,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "question": "An EMT gives aspirin to a chest-pain patient under standing orders her medical director signed — no phone call needed, because he authorized that treatment in advance. On the next call she decides she can also give a medication the protocols never mention, reasoning that the director 'already approved medications.' Where does her reasoning break?",
    "choices": [
-    "The patient's spouse",
-    "The receiving nurse",
-    "The medical director",
-    "The fire chief"
+    "It doesn't — standing orders delegate medication authority as a whole, not drug by drug",
+    "Delegated authority is specific: the director authorizes the treatments named in the protocols, so a medication the book never covers carries no authorization at all",
+    "It breaks only because standing orders stop applying once a crew leaves its first-due area",
+    "It breaks because advance authorization expires after a single use and has to be renewed by phone"
    ],
-   "explanation": "An EMT gives aspirin for chest pain based on medical director approval.",
-   "question": "An EMT gives aspirin to a patient with chest pain, following authorization granted in advance for that treatment. Whose approval authorizes the EMT to give the aspirin?",
+   "answer": 1,
+   "explanation": "Off-line medical control works because the medical director pre-authorizes specific treatments in writing. Aspirin is lawful for her because the standing orders name it — the authority comes from his signature on that protocol, not from a general approval of medications. A drug outside the book was never delegated, so giving it would be practicing medicine with no physician authority behind it.",
    "source": "Quiz-Style Slides — Set 1",
    "topic": "medical director",
    "topic_n": 6,
@@ -273,15 +273,15 @@
    "fromTest": "Set 1"
   },
   {
+   "question": "Run reviews show one EMT repeatedly working outside the protocols, so the service pulls him from patient care until he completes retraining. Restricting the care an EMT is allowed to give under the service belongs to which role — and why that role?",
+   "choices": [
+    "The medical director — the EMT practices under his delegated authority, so he answers for that care and controls the privileges he delegates",
+    "The dispatch supervisor — he assigns the crews, so he decides who treats patients",
+    "The receiving hospital's administrator — the EMT's patients end up at her facility",
+    "The lead paramedic on the crew — he was the senior provider on the calls in question"
+   ],
    "answer": 0,
-   "choices": [
-    "Medical director",
-    "Dispatch supervisor",
-    "Lead paramedic",
-    "Hospital billing director"
-   ],
-   "explanation": "The medical director is the physician who authorizes EMTs to provide medical care in the field.",
-   "question": "Before an EMT crew can follow new treatment protocols, a physician reviews and signs off on them for the service. Which role is that physician filling?",
+   "explanation": "Delegation runs both ways. Because EMTs treat patients under the medical director's authority rather than a license of their own, the same physician who authorizes the care also oversees it — reviewing runs, setting training standards, and restricting or withdrawing the privileges he delegates. Dispatch assigns units and seniority runs a scene, but neither one holds the medical authority being restricted.",
    "source": "Quiz-Style Slides — Set 1",
    "topic": "medical director",
    "topic_n": 6,
@@ -289,15 +289,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 3,
+   "question": "You need an authorization order from on-line medical control for something the standing orders don't cover. Run through the call in your head — which sequence gets it right, start to finish?",
    "choices": [
     "State the order you're requesting, give the medication, then call back to confirm what you gave",
     "Identify your unit, give your report, carry out whatever the physician says, and document it when you clear the hospital",
     "Identify your unit, state the request, repeat the order back only if the physician asks you to",
     "Identify your unit and patient, state your findings and the order you're requesting, listen to the order and repeat it back word for word, then carry it out and document it"
    ],
+   "answer": 3,
    "explanation": "An on-line order is a verbal physician order, and the repeat-back is the safety step — it's where a misheard drug or dose gets caught before it reaches the patient. The full sequence: say who you are and which patient you're calling about, give your findings and name the order you're requesting, listen, repeat the order back word for word for confirmation, then carry it out and document it (§6.06 covers documentation). Notice what sits on either side of this process: everything in the §8 standing orders never needs this call at all — that's off-line control — while the exceptions written into individual guidelines, like the VAD medications, always do.",
-   "question": "You need an authorization order from on-line medical control for something the standing orders don't cover. Run through the call in your head — which sequence gets it right, start to finish?",
    "source": "HFD Patient Care Guidelines and Standing Orders (Ref. III-01)",
    "topic": "medical control",
    "topic_n": 1,
@@ -305,15 +305,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 3,
+   "question": "You are doing compressions on a pulseless adult while your partner sets up the AED. Glancing over, you see she has stuck one pad in the center of his chest, over the breastbone, and the second pad directly below it — so close that the two pads nearly touch. She reaches for the analyze button. What should happen first?",
    "choices": [
-    "One pad in the center of the chest over the breastbone, and the other directly below it so the two nearly touch",
-    "One pad on the upper left chest below the collarbone, and the other on the upper right side of the abdomen",
-    "One pad on each side of the neck, so the current passes straight down through the chest",
-    "One pad on the upper right chest, just below the collarbone and to the right of the breastbone, and the other on the lower left chest along the mid-axillary line, a few inches below the armpit"
+    "Nothing — let her analyze and shock. The current spreads through the chest on its own and will find the heart wherever the pads sit",
+    "Leave both pads on the front center of the chest, but peel the lower one down a few inches so the pads no longer nearly touch",
+    "Stop her and move the pads: one belongs on the upper right chest, just below the collarbone and to the right of the breastbone, and the other on the lower left chest along the mid-axillary line, a few inches below the armpit — so the heart sits between the two pads",
+    "Leave the pads where they are and turn the AED's energy up to its maximum setting to make up for the placement"
    ],
-   "explanation": "This is the standard adult anterolateral placement: first pad upper right chest, just below the clavicle, to the right of the sternum; second pad on the lower left chest in the mid-axillary line — picture a line straight down from the middle of the armpit — a few inches below the armpit. Placed this way, the heart sits between the two pads and the current path crosses it. The pads must never touch each other, or the current can arc between them instead of passing through the heart.",
-   "question": "You have the AED pads in your hands over a pulseless adult's bare chest. Which placement is correct?",
+   "answer": 2,
+   "explanation": "Pad placement decides what the current actually crosses. Stacked over the breastbone, the pads sit almost on top of each other: the heart is not between them, and current can arc pad-to-pad across the skin instead of driving through the heart. The standard adult anterolateral placement — upper right chest just below the clavicle and to the right of the sternum, second pad on the lower left chest in the mid-axillary line a few inches below the armpit — puts the heart squarely in the current's path. One exception worth knowing: if pads end up merely reversed, left and right swapped, they still work, so never burn time fixing that. Stacked pads are a real error; reversed pads are not.",
    "source": "AHA BLS",
    "topic": "automated external defibrillator",
    "topic_n": 2,
@@ -321,15 +321,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "answer": 0,
    "choices": [
-    "An on-line medical control system",
-    "A HIPAA enforcement mechanism",
-    "A continuous quality improvement tool",
-    "A standing-order protocol"
+    "Each agency measured only its own segment of the call, so the time lost in the handoffs between agencies appeared in nobody's numbers; only end-to-end data made the gap visible",
+    "The dispatchers had been deliberately falsifying their time records, and the registry exposed the false numbers",
+    "Hospital outcome data changed how quickly ambulances could be dispatched once the hospital joined the system",
+    "Once the registry was installed, its computers automatically re-routed the calls around the dispatchers"
    ],
-   "explanation": "CARES is an external data registry, a core CQI tool that exposed a dispatch delay no one had measured.",
-   "question": "Atlanta's CARES registry linked 911, EMS, and hospital data and revealed that each 911 call passed through police and a county dispatcher before reaching EMS. After the process changed, the average time from 911 call to ambulance dispatch fell from 107 to 43 seconds. CARES served Atlanta EMS as what kind of tool?",
+   "explanation": "Every agency's internal review stopped at its own borders, and the delay lived in the borders between them. CARES worked as a CQI tool because it measured the entire chain of survival end to end, which is what exposed a 64-second loss no internal audit could see.",
+   "question": "Atlanta joined CARES, a registry that links 911 call data, EMS run data, and hospital outcome data into one record for each cardiac arrest. Looking across that whole chain, the registry showed that each 911 call passed through police and a county dispatcher before reaching EMS — a handoff no single agency's own reports had ever timed. After the handoff was streamlined, the average time from 911 call to ambulance dispatch fell from 107 seconds to 43 seconds. Why did it take a linked registry to find a delay this large?",
    "source": "Case Studies — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3,
@@ -345,23 +345,23 @@
     "April 14, 2003 — the HHS Office for Civil Rights"
    ],
    "explanation": "The final Privacy Rule was published December 28, 2000, and most covered entities had to comply by April 14, 2003 (small health plans had until April 14, 2004). Enforcement was delegated to the HHS Office for Civil Rights in December 2000. The other dates belong to other Administrative Simplification milestones: October 16, 2002 was the Transactions and Code Sets compliance date, April 20, 2005 the Security Rule's, and February 21, 2000 the deadline HHS had been given to issue the privacy regulations.",
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1",
    "question": "The Privacy Rule was published in final form in late December 2000. Covered entities were then given until which date to comply with it, and which office was put in charge of enforcing it?",
    "source": "HHS Office for Civil Rights",
    "topic": "HIPAA",
-   "topic_n": 4,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "topic_n": 4
   },
   {
-   "answer": 1,
+   "question": "You're three minutes out from the hospital with a stroke patient and it's time to call in your report. A trainee in the back asks why the department bothers treating the radio report like a skill instead of just winging it. What does the report actually need to do?",
    "choices": [
     "It's a courtesy call so the hospital knows an ambulance is somewhere in the city",
     "It's a defined skill (§7.11) that gives the receiving hospital your unit, the patient's presentation, vitals, what you've done, and your ETA — early enough for them to prepare",
     "It's a report you give to dispatch at the Houston Emergency Center so the run can be closed out",
     "It replaces the written patient care report as long as you keep it detailed"
    ],
+   "answer": 1,
    "explanation": "The radio report is not small talk — HFD lists it as a skill in its own right, §7.11 Radio Report [BLS/ALS], sitting in §7 alongside Patient Assessment, Airway Management, and Hemorrhage Control. Its job is to hand the receiving hospital a working picture — who's coming, what's wrong, what the vitals are, what's been done, and when you'll arrive — in time for them to get a room, a team, or equipment ready. It doesn't replace the written report; documentation is its own guideline (§6.06). And like the rest of §7, the report itself is an off-line skill: you give it on every transport without asking permission, which is exactly the off-line half of medical control doing its work.",
-   "question": "You're three minutes out from the hospital with a stroke patient and it's time to call in your report. A trainee in the back asks why the department bothers treating the radio report like a skill instead of just winging it. What does the report actually need to do?",
    "source": "HFD Patient Care Guidelines and Standing Orders (Ref. III-01)",
    "topic": "medical control",
    "topic_n": 1,
@@ -369,15 +369,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "answer": 0,
    "choices": [
-    "HFD's legacy UHF analog conventional system, kept as the primary network",
-    "A single dedicated repeater frequency shared by every unit in the city",
-    "TxWARN, the regional P25 digital trunked network — the system assigns channels, and dispatch runs through the Houston Emergency Center",
-    "A cellular push-to-talk app the department adopted instead of radios"
+    "No channel sits assigned to your talkgroup in advance — when you key up, the trunked system assigns one, and the tone is that grant; start talking before it and the first part of your transmission has no channel to ride on and is cut off",
+    "The repeater needs a second to warm up, and the tone means its amplifier has reached full power",
+    "A dispatcher at the Houston Emergency Center is listening first, and the tone means someone there has acknowledged you and is ready to copy",
+    "Your radio is scanning the band for the quietest frequency, and the tone means it has picked one"
    ],
-   "explanation": "HFD operates on TxWARN — the Texas Wide Area Radio Network — a P25 digital trunked system in the 700/800 MHz bands, Phase 2. Trunking is why the radio behaves the way it does: there's no dedicated channel sitting open for you, so the system assigns one when you key up, and the tone tells you the assignment went through. HFD left its old UHF analog conventional system behind in 2013. Dispatch runs through the Houston Emergency Center, the city's combined 911 and police/fire/EMS dispatch facility — the same center your radio check and your dispatches come from.",
-   "question": "You key your portable and wait for the short tone before you start talking — your partner, who came from a small department, asks why you can't just talk the second you press the button like on their old radios. The honest answer starts with the system HFD actually runs on. Which one is it?",
+   "explanation": "Trunking is the whole difference. On the partner's old conventional system, one repeater frequency sat there dedicated and always available, so pressing the button meant talking. TxWARN — the Texas Wide Area Radio Network, P25 digital trunked in the 700/800 MHz bands — keeps a pool of channels instead: key up and the system assigns your talkgroup a channel from the pool, and the short tone is the talk-permit grant telling you the assignment went through. Talk before the grant and your first words go nowhere. HFD has run this way since leaving its UHF analog conventional system in spring 2013, with dispatch through the Houston Emergency Center. This is also why the radio half of medical control is fragile in a specific way: on-line orders, §7.11 hospital reports, and dispatch traffic all depend on that grant happening, which is what the start-of-shift radio check is really protecting.",
+   "question": "HFD runs on TxWARN, a P25 digital trunked radio network, and every HFD crew learns the habit early: key the portable, wait for the short tone, then talk. Your partner, who came from a small department on old conventional radios, asks why he can't just start talking the instant he presses the button the way he used to. What is actually happening in that pause?",
    "source": "HFD Patient Care Guidelines and Standing Orders (Ref. III-01); TxWARN",
    "topic": "medical control",
    "topic_n": 1,
@@ -385,15 +385,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "It's the start of your shift and you're going through your gear before the first call. When it comes to your portable radio, what does 'ready' actually mean before you mark in service?",
    "choices": [
     "Do a radio check with dispatch, confirm the correct talkgroup is selected, and make sure the battery is charged — all before the first call drops",
     "Skip the check if the radio worked yesterday; you'll find out fast enough on the first run",
     "Wait for the first call, then test the radio by answering dispatch",
     "Leave the portable at the station and use your personal cell phone as the primary radio"
    ],
+   "answer": 0,
    "explanation": "The protocol book builds readiness into the run itself — §6.08 is literally titled Equipment and Actions on Each Run — and radio operations have their own written guideline, Mobile and Portable Radio Operations. A radio you haven't checked is a medical control problem, not just an equipment problem: on-line orders, hospital reports under §7.11, and dispatch traffic all ride on that one link. So the check happens at the start of the shift — radio check with dispatch at the Houston Emergency Center, correct talkgroup selected, battery charged — before a patient's care depends on it. Finding out on the first call, or falling back on a personal phone, means discovering a dead link at the exact moment you need a physician's order.",
-   "question": "It's the start of your shift and you're going through your gear before the first call. When it comes to your portable radio, what does 'ready' actually mean before you mark in service?",
    "source": "HFD Patient Care Guidelines and Standing Orders (Ref. III-01)",
    "topic": "medical control",
    "topic_n": 1,
@@ -401,15 +401,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "question": "A man is pulled pulseless from a pool and laid on the wet deck. His chest is soaked, and you can see a medication patch stuck on his left chest right where the side pad needs to go. Before you place the pads, what should you do?",
    "choices": [
     "Place the pads anyway — water and the patch will not change how the shock is delivered",
     "Move him out of any standing water, wipe his chest dry, pull the patch off with a gloved hand and wipe the skin where it was, then place the pads",
     "Leave the patch in place and put the pad directly on top of it, so the medication keeps absorbing during the arrest",
     "Hold the AED until his chest has air-dried completely on its own, even if that takes several minutes"
    ],
+   "answer": 1,
    "explanation": "Two problems, two quick fixes, neither of which should delay the shock more than seconds. A wet chest lets current spread across the skin instead of through the heart, so get him out of standing water and wipe the chest dry. A medication patch under a pad blocks and distorts current delivery and can burn the skin, so remove it — with a gloved hand, so the medication does not absorb through your own skin — and wipe the residue off before the pad goes down. Then proceed with the AED normally.",
-   "question": "A man is pulled pulseless from a pool and laid on the wet deck. His chest is soaked, and you can see a medication patch stuck on his left chest right where the side pad needs to go. Before you place the pads, what should you do?",
    "source": "AHA BLS",
    "topic": "automated external defibrillator",
    "topic_n": 2,
@@ -417,15 +417,31 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "question": "Your partner is doing compressions on a pulseless patient when the AED is carried in and set down beside you. Which sequence follows the standard AHA BLS protocol?",
    "choices": [
     "Stop CPR, wait for the AED to finish charging before the pads are even opened, then attach the pads and analyze",
     "Attach the pads first, and turn the AED on only after both pads are stuck down and the cable is connected",
     "Turn the AED on first, attach the pads, stand clear while it analyzes, deliver the shock if advised, then immediately resume CPR for a full 2 minutes before the next analysis",
     "Deliver a shock as soon as the pads are on, skip the analysis to save time, and check for a pulse for 30 seconds after the shock"
    ],
+   "answer": 2,
    "explanation": "Power on comes first — the AED begins prompting and analyzing as soon as it is on, so turning it on first loses no time. Pads go on, everyone stands clear for the analysis (touching the patient corrupts it), and if a shock is advised it is delivered with everyone still clear. The step crews most often get wrong comes next: compressions resume immediately after the shock and run a full 2 minutes before the AED analyzes again. There is no long pulse check after a shock — you go straight back to CPR and let the next analysis sort out the rhythm.",
-   "question": "Your partner is doing compressions on a pulseless patient when the AED is carried in and set down beside you. Which sequence follows the standard protocol?",
+   "source": "AHA BLS",
+   "topic": "automated external defibrillator",
+   "topic_n": 2,
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1"
+  },
+  {
+   "question": "A 5-year-old is in cardiac arrest and the AED your crew carries has only adult pads in the case — the pediatric pads were used last week and never replaced. The AED advises a shock. What should you do?",
+   "choices": [
+    "Use the adult pads now and deliver the shock as advised, placing the pads front-and-back if they would touch on the child's chest — do not delay the shock hunting for pediatric pads",
+    "Withhold the shock and do CPR only until a unit with pediatric pads arrives",
+    "Cut one adult pad down to child size so the energy delivered is smaller",
+    "Deliver the shock at half strength by pressing the shock button only partway through the charge cycle"
+   ],
+   "answer": 0,
+   "explanation": "A shock delivered with adult pads beats a perfect shock delivered late — survival falls every minute, so you never delay defibrillation to find pediatric equipment. On a small chest, if the adult pads would touch each other in the usual positions, place them anteroposterior instead: one centered on the chest, one centered on the back between the shoulder blades. When a pediatric pad set or dose attenuator IS available for a child 8 or younger (or under 25 kg), use it — it cuts the dose to about 50 joules. The reverse is never allowed: pediatric pads must never be used on an adult, because the attenuated dose is too weak.",
    "source": "AHA BLS",
    "topic": "automated external defibrillator",
    "topic_n": 2,
@@ -435,29 +451,13 @@
   {
    "answer": 0,
    "choices": [
-    "Use the adult pads now and deliver the shock as advised, placing the pads front-and-back if they would touch on the child's chest — do not delay the shock hunting for pediatric pads",
-    "Withhold the shock and do CPR only until a unit with pediatric pads arrives",
-    "Cut one adult pad down to child size so the energy delivered is smaller",
-    "Deliver the shock at half strength by pressing the shock button only partway through the charge cycle"
+    "Review run data to find the pattern, then change the protocol and retrain crews, then measure on-scene times again to see whether the change worked",
+    "Change the protocol and retrain crews, then review run data to find the pattern, then measure on-scene times again",
+    "Measure on-scene times a second time, then change the protocol, then review run data to find the pattern",
+    "Retrain the crews, then measure on-scene times once, then close the problem without reviewing the run data"
    ],
-   "explanation": "A shock delivered with adult pads beats a perfect shock delivered late — survival falls every minute, so you never delay defibrillation to find pediatric equipment. On a small chest, if the adult pads would touch each other in the usual positions, place them anteroposterior instead: one centered on the chest, one centered on the back between the shoulder blades. When a pediatric pad set or dose attenuator IS available for a child 8 or younger (or under 25 kg), use it — it cuts the dose to about 50 joules. The reverse is never allowed: pediatric pads must never be used on an adult, because the attenuated dose is too weak.",
-   "question": "A 5-year-old is in cardiac arrest and the AED your crew carries has only adult pads in the case — the pediatric pads were used last week and never replaced. The AED advises a shock. What should you do?",
-   "source": "AHA BLS",
-   "topic": "automated external defibrillator",
-   "topic_n": 2,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
-  },
-  {
-   "answer": 3,
-   "choices": [
-    "The agency bought newer equipment for the ambulances",
-    "One supervisor counseled the crew with the worst record",
-    "The medical director signed the new protocol",
-    "It reviews the whole system, changes practice based on the data, and keeps measuring the result"
-   ],
-   "explanation": "CQI is a cycle: review the whole system, change what the data points to, then measure again. A signature, new gear, or counseling one crew does not close that loop.",
-   "question": "A year of run reports shows that crews across the whole agency keep missing the same assessment step. The agency rewrites its protocol, retrains every crew, and keeps tracking the numbers to see whether the miss rate drops. What makes this continuous quality improvement rather than a one-time fix?",
+   "explanation": "The CQI cycle runs in order: data first, so the fix targets a real pattern; then the change; then re-measurement, so the committee knows the change worked instead of assuming it. Starting with the fix, or skipping the data, breaks the cycle.",
+   "question": "An agency's quality committee is tackling long on-scene times for respiratory calls. Which sequence puts the committee's work in proper continuous quality improvement order?",
    "source": "Flashcard Slides — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3,
@@ -481,15 +481,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "answer": 0,
    "choices": [
-    "Online medical control",
-    "The CQI cycle: measure outcomes, feed them back, change practice, and re-measure",
-    "A HIPAA enforcement action",
-    "Public-access defibrillation"
+    "The pressure that pushes blood through the heart muscle itself builds up gradually over a run of compressions and falls off quickly when compressions stop, so long, frequent pauses leave the heart under-perfused for much of the arrest",
+    "Pausing lets the heart muscle rest and recover, so longer pauses should have raised survival rather than lowered it",
+    "Pauses matter only because they delay the ambulance's arrival at the hospital, where real treatment begins",
+    "Blood keeps flowing at full pressure for several minutes after compressions stop, so brief pauses are harmless at any length"
    ],
-   "explanation": "King County's program is the classic CQI cycle — measure, feed back, change practice, re-measure — and survival rose as a result.",
-   "question": "Seattle/King County's Medic One system tracks every cardiac arrest and gives crews case-by-case feedback; after reviews exposed long CPR pauses, protocols changed in 2005 to limit pauses and about 2,500 EMTs were retrained, and witnessed-VF survival climbed from about 33% to over 50%. This is an example of what?",
+   "explanation": "Coronary perfusion pressure — the pressure gradient that feeds the heart muscle during CPR — climbs slowly while compressions continue and collapses within seconds of a pause, and it takes many compressions to build back. King County's data-driven review found the pauses, the physiology explained why they were killing patients, and shortening them raised survival.",
+   "question": "Seattle/King County's Medic One system reviews every cardiac arrest and feeds the results back to the crews involved. The reviews showed rescuers were pausing chest compressions too long and too often, so in 2005 the protocols changed to keep pauses as short as possible and about 2,500 EMTs were retrained; witnessed ventricular-fibrillation survival climbed from about 33% to over 50%. The pause problem mattered because of what a pause does to blood flow. Which statement explains it?",
    "source": "Flashcard Case Studies — Set 1",
    "topic": "continuous quality improvement",
    "topic_n": 3,
@@ -505,12 +505,12 @@
     "Breaches only had to be announced in a local newspaper within 90 days"
    ],
    "explanation": "The HITECH Act, enacted February 17, 2009 as Title XIII of the American Recovery and Reinvestment Act, created the first federal breach-notification duty: individuals whose unsecured PHI is breached must be notified without unreasonable delay and no later than 60 days after discovery. HHS issued the interim rule in August 2009, effective September 23, 2009.",
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1",
    "question": "For HIPAA's first thirteen years, the law imposed no duty to tell patients when their unsecured health information had been breached. A 2009 law changed that. What did the change require?",
    "source": "HITECH Act, Title XIII of ARRA (2009)",
    "topic": "HIPAA",
-   "topic_n": 4,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "topic_n": 4
   },
   {
    "answer": 2,
@@ -521,39 +521,39 @@
     "The 2013 Omnibus Rule removed business associates from HIPAA's reach altogether"
    ],
    "explanation": "Before HITECH, a business associate's HIPAA duties ran only through its business associate agreement. The HITECH Act (effective for these provisions February 17, 2010) applied the rules to business associates directly by statute, with civil and criminal penalties of their own. The 2013 Omnibus Rule then expanded the definition of business associate to include subcontractors of business associates, among others.",
+   "fromFile": "nremt-ch1-set1.json",
+   "fromTest": "Set 1",
    "question": "A billing company that handles patient information for a hospital was once reachable by HIPAA only through its contract with the hospital — the statute itself did not bind it. How did that legal position change between 2009 and 2013?",
    "source": "HITECH Act (2009); HIPAA Omnibus Rule (2013)",
    "topic": "HIPAA",
-   "topic_n": 4,
-   "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "topic_n": 4
   },
   {
-   "answer": 0,
+   "answer": 1,
    "choices": [
-    "$50,000",
-    "$100",
-    "$1,000",
-    "$10,000"
+    "The 2013 Omnibus Rule created the tiered penalty system, raising the maximum per-violation penalty to $50,000",
+    "HITECH replaced the flat $100-per-violation penalty with tiers scaled to how blameworthy the conduct was, topping out at $50,000 per violation for willful neglect left uncorrected, with annual caps reaching $1.5 million",
+    "The Privacy Rule's 2003 compliance date gave the Office for Civil Rights penalty authority for the first time",
+    "Congress abolished per-violation penalties altogether and let HHS set whatever total it judged fair in each case"
    ],
-   "explanation": "The original penalty was a flat $100 per violation. HITECH's tiers run from $100 for a violation the entity did not know about, through $1,000 for reasonable cause and $10,000 for willful neglect that is corrected, up to $50,000 per violation for willful neglect left uncorrected, with a $1.5 million annual cap at that tier.",
-   "question": "When HIPAA was new, its civil money penalty was one flat amount per violation, the same however blameworthy the conduct was. HITECH replaced that flat structure with tiers scaled to culpability. What did the top tier — willful neglect that goes uncorrected — carry per violation?",
-   "source": "HITECH Act §13410(d) (2009)",
-   "topic": "HIPAA",
-   "topic_n": 4,
+   "explanation": "As enacted in 1996, HIPAA's civil money penalty was a flat $100 per violation — the same for an honest mistake as for deliberate defiance — so penalties stayed small. The HITECH Act (2009) swapped that flat amount for four tiers scaled to culpability: $100 for a violation the entity did not know about, $1,000 for reasonable cause, $10,000 for willful neglect that gets corrected, and $50,000 per violation for willful neglect left uncorrected, capped at $1.5 million a year for the same requirement. Cignet's $4.3 million penalty in 2011 — the first ever imposed — was a product of that tiered structure, which a 2013 rule cannot explain. The largest OCR settlement since, Anthem's $16 million in 2018 after a breach exposing roughly 79 million people's information, rests on the same tiers.",
    "fromFile": "nremt-ch1-set1.json",
-   "fromTest": "Set 1"
+   "fromTest": "Set 1",
+   "question": "In 2011 the HHS Office for Civil Rights imposed HIPAA's first civil money penalty on Cignet Health — $4.3 million, after the company denied patients access to their own records and then refused to cooperate with the investigation. A penalty anywhere near that size was impossible under the penalty structure HIPAA started with in 1996. What changed to make it possible?",
+   "source": "HITECH Act §13410(d) (2009); HHS OCR enforcement (Cignet Health, 2011)",
+   "topic": "HIPAA",
+   "topic_n": 4
   },
   {
-   "answer": 3,
+   "question": "A patient's condition is sliding fast, and the medication he needs has to be working in under two minutes or it will not matter. Your partner lays out the realistic options — a vein, the marrow space, a muscle, or a pill — and picks the one route that beats the clock. Which route is it, and why does it win the race?",
    "choices": [
     "The intramuscular route, because muscle has a rich blood supply that puts a drug to work in about a minute",
     "The oral route, because a swallowed drug passes the liver and reaches full strength fastest",
     "The intraosseous route would win, but it is always slower than a muscle injection by several minutes",
     "The intravenous route, because the drug goes straight into the bloodstream with no absorption step, so it acts in seconds to about a minute"
    ],
+   "answer": 3,
    "explanation": "This is a race between how fast a drug can get in and how fast the patient is going down, so compare the routes minute by minute. Intravenous: seconds to about 1 minute — the drug is already in the blood, nothing has to absorb. Intraosseous: comparable to IV, because the marrow drains straight into the circulation — it ties for first, it does not trail an injection. Sublingual: about 1–5 minutes. Inhaled: seconds to minutes, but only for drugs meant for the lungs. Intramuscular: roughly 10–20 minutes to onset, with the peak later still — muscle must absorb the drug into its blood flow first. Oral: 30–60 minutes, the slowest of all, and it goes through the liver before it circulates. When the window is two minutes, only a route with no absorption step — IV, or IO as its equal — makes it.",
-   "question": "A patient's condition is sliding fast, and the medication he needs has to be working in under two minutes or it will not matter. Your partner lays out the realistic options — a vein, the marrow space, a muscle, or a pill — and picks the one route that beats the clock. Which route is it, and why does it win the race?",
    "source": "Pharmacology — Routes of Administration and Onset",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -561,15 +561,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "Your paramedic partner has made two good attempts and cannot land a vein on a patient who needs epinephrine now, so she says, \"Forget the line for a second — I'm giving it in the muscle while you set up again.\" Which list names the sites she is choosing from?",
    "choices": [
     "The deltoid in the upper arm, the vastus lateralis on the outer thigh, and the ventrogluteal site at the hip",
     "The antecubital fossa at the elbow, the cephalic vein along the thumb side of the forearm, and the basilic vein up the inner arm",
     "The external jugular in the neck, the median cubital vein, and the veins on the back of the hand",
     "The deltoid in the upper arm, the antecubital fossa, and the external jugular in the neck"
    ],
+   "answer": 0,
    "explanation": "Sort the anatomy by what is being entered — muscle or vein. Intramuscular sites are muscle bellies with room for a depot of medication: the deltoid of the upper arm, the vastus lateralis on the outer thigh (the workhorse site for epinephrine in anaphylaxis), and the ventrogluteal site at the hip. The other lists are veins used for IV catheters: the antecubital fossa, the cephalic and basilic veins of the arm, the median cubital, the hand veins, and the external jugular. The mixed list is the trap — the deltoid belongs, but the antecubital fossa and external jugular are places you put a catheter, not a shot. When access fails and the drug cannot wait, the muscle list is where the medication goes.",
-   "question": "Your paramedic partner has made two good attempts and cannot land a vein on a patient who needs epinephrine now, so she says, \"Forget the line for a second — I'm giving it in the muscle while you set up again.\" Which list names the sites she is choosing from?",
    "source": "Emergency Care — Intramuscular Injection Sites",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -577,15 +577,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "question": "You are the EMT on a paramedic unit, and your partner is about to start a line on a sick patient. She starts delegating so the two of you move in parallel. Which list of tasks is actually yours to take?",
    "choices": [
     "Start the line yourself if her first attempt fails, then push the first medication while she documents",
     "Draw up and push the IV medications, since she directed you to and direction transfers her scope to you",
     "Spike and prime the bag and tubing, have the catheter and dressing ready, then monitor the IV site and drip and keep taking vital signs — all under her direction",
     "Work independently of her: your own assessment, your own line, your own drug decisions, reported to her afterward"
    ],
+   "answer": 2,
    "explanation": "The scope line on a paramedic truck runs like this. The paramedic starts the IV line and pushes IV medications — cannulating a vein and giving drugs through it are ALS skills. A paramedic can direct the EMT to: spike and prime the fluid bag and tubing, set up and hand over equipment, monitor the IV site and the drip once the line is running, and take and recheck vital signs. What the EMT does not do: independently start IV lines or push IV medications — and a paramedic's direction does not transfer her scope, so \"she told me to\" does not make pushing a drug an EMT skill. The EMT's real value in IV therapy is everything around the stick that keeps it fast and safe.",
-   "question": "You are the EMT on a paramedic unit, and your partner is about to start a line on a sick patient. She starts delegating so the two of you move in parallel. Which list of tasks is actually yours to take?",
    "source": "EMS Scope of Practice — EMT and Paramedic Roles",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -593,15 +593,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "question": "A man is stabbed in the abdomen and is bleeding inside, where no pressure you apply can reach it. His pressure is drifting down. A firefighter on scene says, \"Let's hang two liters wide open and get his pressure back to normal before we roll.\" Based on the evidence, what should the crew do instead?",
    "choices": [
     "Run the two liters wide open — restoring a normal blood pressure is always the first goal in bleeding",
     "Give fluid sparingly, just enough to hold his systolic pressure around 80–90, and move him to an operating room fast — the surgeon is the only one who can stop this bleeding",
     "Give no IV access at all, because fluids have no role in any trauma patient",
     "Stay on scene until a second large-bore line is placed, because access matters more than the clock"
    ],
+   "answer": 1,
    "explanation": "Follow the chain. The wound is inside the torso, so the bleeding is noncompressible — no hand, dressing, or tourniquet can reach it, and noncompressible torso bleeding accounts for roughly 60–70% of deaths in otherwise survivable civilian injuries. Only an operating room (or embolization) can clamp, tie off, or pack that vessel. Meanwhile his blood pressure is the visible end of the blood-loss math: as volume falls, pressure eventually falls with it. Pouring in liters of room-temperature salt water before the bleeding is stopped attacks him three ways — the higher pressure pops the soft clot off the vessel and restarts the bleeding, the fluid dilutes his remaining clotting factors and platelets (dilutional coagulopathy), and it cools him, completing the lethal triad of hypothermia, acidosis, and coagulopathy. That is not theory: in the 1994 Bickell trial in Houston, 598 penetrating-torso patients did better when fluids were delayed until operative control than when they were poured in immediately. So the target is permissive hypotension — systolic around 80–90 (unless there is a brain injury, which needs 100–110) — enough to perfuse, not enough to re-bleed, while the ambulance does the one thing that saves him: shortening the distance to a surgeon. Field bleeding control still matters enormously where it can reach: a tourniquet placed before shock sets in carries about 94% survival, against about 17% once the patient is already in shock — control what you can reach, buy minutes with restraint on what you cannot, and spend those minutes on transport.",
-   "question": "A man is stabbed in the abdomen and is bleeding inside, where no pressure you apply can reach it. His pressure is drifting down. A firefighter on scene says, \"Let's hang two liters wide open and get his pressure back to normal before we roll.\" Based on the evidence, what should the crew do instead?",
    "source": "Bickell 1994 / TCCC Guidelines — Damage-Control Resuscitation",
    "topic": "intravenous therapy",
    "topic_n": 5,
@@ -609,15 +609,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "question": "An EMT's legal authority to treat patients in the field travels down a chain before it reaches the patient. Which chain is in the right order?",
    "choices": [
-    "Medical control",
-    "Medical director",
-    "Health Insurance Portability and Accountability Act (HIPAA)",
-    "Continuous quality improvement"
+    "National certification licenses the EMT → the EMT writes his own protocols → the medical director approves them afterward",
+    "The state sets the scope of practice → the medical director delegates his authority through signed protocols and standing orders → the EMT treats patients under that delegation",
+    "The agency's operating certificate authorizes each EMT → the receiving hospital extends its license to the crew → the state reviews the care later",
+    "The medical director creates the scope of practice → the state adopts it as law → the medical director licenses each EMT"
    ],
-   "explanation": "The medical director is the physician who authorizes or delegates to EMTs the authority to provide medical care in the field.",
-   "question": "Which term is defined as: the physician who authorizes or delegates to the EMT the authority to provide medical care in the field?",
+   "answer": 1,
+   "explanation": "The medical director is the physician who authorizes or delegates to EMTs the authority to provide medical care in the field — but his delegation sits inside a chain. The state first defines what EMTs may do; the director turns that scope into the protocols and standing orders he signs; the EMT then practices under his delegation, never under a personal medical license. Certification only records a passed exam, and an operating certificate authorizes the service to run, not the EMT to practice medicine.",
    "source": "Flashcard Slides — Set 1",
    "topic": "medical director",
    "topic_n": 6,
@@ -625,15 +625,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 2,
+   "question": "During a quality review, a new EMT is asked how she can legally give medications and perform treatments in the field when she holds no medical license of her own. Which explanation is correct?",
    "choices": [
     "The receiving hospital extends its medical license to any crew that transports patients there",
     "Her national certification is itself a license to practice medicine in the field",
     "She practices under the medical director's delegated authority, through the protocols and standing orders he signed",
     "Her agency's operating certificate gives each of its EMTs independent authority to treat"
    ],
+   "answer": 2,
    "explanation": "EMTs do not practice medicine independently. A physician medical director delegates his medical authority to them through written protocols and standing orders — that delegation is what makes field treatment legal. Certification only records that she passed an exam, a hospital's license covers its own facility, and an agency's operating certificate authorizes the service to run, not the EMT to practice medicine.",
-   "question": "During a quality review, a new EMT is asked how she can legally give medications and perform treatments in the field when she holds no medical license of her own. Which explanation is correct?",
    "source": "Flashcard Slides — Set 1",
    "topic": "medical director",
    "topic_n": 6,
@@ -641,15 +641,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 1,
+   "question": "In February 2023, the medical director of the Town of Eagle Point, Wisconsin EMS service resigned after complaining that providers were not following protocol; because state law requires a licensed medical director, the town had to suspend its EMS service until a new one was found. What does this case demonstrate?",
    "choices": [
     "Medical directors are optional for small services",
     "Without a medical director there is no legal authority to practice, so protocol compliance protects the service itself",
     "A service can keep running indefinitely on standing orders alone",
     "Protocol disputes have no effect on patient care"
    ],
+   "answer": 1,
    "explanation": "No medical director means no legal authority to practice; Eagle Point's protocol dispute became a service outage.",
-   "question": "In February 2023, the medical director of the Town of Eagle Point, Wisconsin EMS service resigned after complaining that providers were not following protocol; because state law requires a licensed medical director, the town had to suspend its EMS service until a new one was found. What does this case demonstrate?",
    "source": "Flashcard Case Studies — Set 1",
    "topic": "medical director",
    "topic_n": 6,
@@ -657,15 +657,15 @@
    "fromTest": "Set 1"
   },
   {
-   "answer": 0,
+   "question": "Seattle's Medic One program began after cardiologist Dr. Leonard Cobb set the training standard for firefighters in 1969, personally authorized the advanced skills they would use, and reviewed care from the first patient onward; the first paramedic class answered its first call in 1970. A modern medical director reviews a paramedic's recent calls, finds a pattern she doesn't like, and orders retraining before he works another shift. Which part of Cobb's original model is she carrying on?",
    "choices": [
-    "It shows a physician setting training standards, authorizing skills, and reviewing care — the origin of the medical director role",
-    "It shows the first use of an AED by bystanders",
-    "It shows a HIPAA enforcement action against a hospital",
-    "It shows why IV fluids should be delayed in trauma"
+    "The oversight half of the role — the physician who authorizes care also reviews it and enforces the training standard",
+    "The dispatch half of the role — assigning the closest available unit to each call",
+    "The certification half of the role — issuing and renewing the paramedic's state license",
+    "The transport half of the role — choosing which hospital each patient goes to"
    ],
-   "explanation": "Cobb's role — setting training standards, authorizing advanced skills, and reviewing care — is the origin of the medical director role in EMS.",
-   "question": "Seattle's Medic One program began after cardiologist Dr. Leonard Cobb set the training standard for firefighters in 1969, authorized advanced skills, and reviewed care from the first patient onward; the first paramedic class answered its first call in 1970. Why is this case tied to the medical director topic?",
+   "answer": 0,
+   "explanation": "Cobb joined the two halves of medical direction together: he set the training standard and authorized the skills, and then he reviewed the care that followed from the very first patient. A director who audits calls and orders retraining is exercising that same oversight — which is why Medic One is treated as the origin of the medical director role, not just of paramedic training.",
    "source": "Flashcard Case Studies — Set 1",
    "topic": "medical director",
    "topic_n": 6,
