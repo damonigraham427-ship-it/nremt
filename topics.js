@@ -74,7 +74,7 @@
     // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
-    if (String(chParam) === '1') { renderDiagPie(macro); return; }
+    if (String(chParam) === '1') { renderDiagPie(); return; }
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
     document.getElementById('tp-chapters').textContent = 'Could not load the exam list.';
@@ -155,17 +155,12 @@
   // fact. Nothing here reads attempt history; the diagnostic stays
   // unscored.
   var DG_BASE_COMMENTED = { 'medical control': 1, 'automated external defibrillator': 1, 'HIPAA': 1, 'intravenous therapy': 1 };
-  function renderDiagPie(macro) {
+  function renderDiagPie() {
     document.getElementById('tp-title').textContent = 'Chapter 1 \u2014 Diagnostic pie';
     document.getElementById('tp-note').textContent = 'This pie fills in from the diagnostic: a slice turns faded color once you leave a comment sheet on that topic in the diagnostic, and solid when you mark it Done there. The original Chapter 1 pie is retired; your attempt history is kept in storage, untouched.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
     if (hint) hint.textContent = 'Each slice is one diagnostic topic. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.';
-    if (macro) {
-      var mb = document.createElement('p');
-      mb.innerHTML = '<a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(macro.file) + '">Chapter 1 macro exam \u2014 all questions</a>';
-      document.getElementById('tp-main').insertBefore(mb, document.getElementById('tp-main').children[1]);
-    }
     var dg = document.createElement('p');
     dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets</a>';
     document.getElementById('tp-main').insertBefore(dg, document.getElementById('tp-main').children[1]);

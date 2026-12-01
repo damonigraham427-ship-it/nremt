@@ -44,13 +44,6 @@
   },
   {
    "category": "NREMT",
-   "file": "nremt-ch1-macro.json",
-   "note": "252 questions · shuffled",
-   "title": "NREMT — Chapter 1, Macro Exam (All Questions)",
-   "chapter": 1
-  },
-  {
-   "category": "NREMT",
    "file": "nremt-ch1-cases.json",
    "note": "14 questions",
    "title": "NREMT — Chapter 1, Case Study & Assessment in Action",
