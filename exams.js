@@ -239,6 +239,14 @@ function renderChapters() {
       wrap.appendChild(navCard(label, 'topic circle \u00B7 practice by topic', PALETTE[i % PALETTE.length], () => {
         location.href = 'topics.html?ch=' + encodeURIComponent(ch);
       }));
+      if (ch === '1') {
+        // New Chapter 1 (Damoni, Nov 30, 2026): its own entry in the flat
+        // chapter sequence, between Chapter 1 and Chapter 2 \u2014 the
+        // diagnostic pie lives behind it.
+        wrap.appendChild(navCard('New Chapter 1', 'the pie that fills in from your diagnostic comments', '#0f766e', () => {
+          location.href = 'topics.html?ch=1';
+        }));
+      }
       return;
     }
     if (selCategory === 'Workout Elements') {
@@ -262,19 +270,6 @@ function renderChapters() {
       setView();
     }));
   });
-  if (selCategory === 'NREMT') {
-    // Chapter selection layout (Damoni, Nov 30, 2026): under the
-    // normal chapter cards, a Diagnostic Chapter 1 entry, then a
-    // section marked "New Chapter 1" holding the diagnostic pie.
-    wrap.appendChild(navCard('Diagnostic Chapter 1', 'every question \u00B7 comment sheets', '#0f766e', () => {
-      location.href = 'diagnostic.html';
-    }));
-    const nc1 = document.createElement('div');
-    nc1.className = 'nc1-section';
-    nc1.innerHTML = '<h2>New Chapter 1</h2><div class="nc1-mount"></div>';
-    wrap.appendChild(nc1);
-    if (window.renderDiagPieInto) window.renderDiagPieInto(nc1.querySelector('.nc1-mount'));
-  }
 }
 
 function buildCards() {
