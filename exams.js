@@ -240,11 +240,12 @@ function renderChapters() {
         location.href = 'topics.html?ch=' + encodeURIComponent(ch);
       }));
       if (ch === '1') {
-        // New Chapter 1 (Damoni, Nov 30, 2026): its own entry in the flat
-        // chapter sequence, between Chapter 1 and Chapter 2 \u2014 the
-        // diagnostic pie lives behind it.
-        wrap.appendChild(navCard('New Chapter 1', 'the pie that fills in from your diagnostic comments', '#0f766e', () => {
-          location.href = 'topics.html?ch=1';
+        // New Chapter 1 (Damoni, Nov 30, 2026; exam form Dec 1, 2026):
+        // its own entry in the flat chapter sequence, between Chapter 1
+        // and Chapter 2 — a real exam pie of the rebuilt sets. The
+        // diagnostic stays behind the original Chapter 1 entry only.
+        wrap.appendChild(navCard('New Chapter 1', 'topic circle \u00B7 practice by topic', '#0f766e', () => {
+          location.href = 'topics.html?ch=1&form=exam';
         }));
       }
       return;

@@ -74,6 +74,7 @@
     // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
+    if (String(chParam) === '1' && params.get('form') === 'exam') { renderNewCh1Pie(entries.filter(function (e) { return String(e.chapter) === '1'; })); return; }
     if (String(chParam) === '1') { renderDiagPie(); return; }
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
@@ -239,6 +240,123 @@
       drawDetail();
     }).catch(function () {
       document.getElementById('tp-detail').textContent = 'Could not load the diagnostic questions.';
+    });
+  }
+
+  // New Chapter 1 (Damoni, Dec 1, 2026): a REAL exam pie — one slice per
+  // topic (33), sized by question count, holding the rebuilt Sets 1-6.
+  // Status is the ordinary exam status (latest attempt per topic, plus
+  // "Done with this slice" marks); the center shows the mastered share.
+  // A slice's panel starts that topic's exam from its set file. No
+  // diagnostic label and no comment coverage here — the diagnostic lives
+  // only under the original Chapter 1 entry (renderDiagPie, untouched).
+  function renderNewCh1Pie(chEntries) {
+    document.getElementById('tp-title').textContent = 'New Chapter 1 \u2014 Topics';
+    document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share.';
+    document.getElementById('tp-main').hidden = false;
+    var hint = document.querySelector('.tp-center-hint');
+    if (hint) hint.textContent = 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
+    var setEntries = chEntries.filter(function (e) { return /nremt-ch1-set\d+\.json/.test(e.file); });
+    Promise.all(setEntries.map(function (e) {
+      return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+        return { entry: e, questions: d.questions || [] };
+      }).catch(function () { return { entry: e, questions: [] }; });
+    })).then(function (groups) {
+      var topics = [];
+      groups.forEach(function (g) {
+        var per = statusFor(g.entry.file, g.questions);
+        var byTopic = {};
+        g.questions.forEach(function (q) {
+          if (!q.topic) return;
+          var t = byTopic[q.topic] || (byTopic[q.topic] = { topic: q.topic, n: q.topic_n || 0, file: g.entry.file, setName: shortTitle(g.entry), questions: [] });
+          t.questions.push(q);
+        });
+        Object.keys(byTopic).forEach(function (k) {
+          var t = byTopic[k];
+          var s = per && per[t.topic];
+          if (!s) { t.status = 'Ready to Learn'; t.pct = 0; }
+          else { t.pct = Math.round(100 * s.correct / s.n); t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
+          t._auto = t.status;
+          if (sliceIsDone(t.file, t.topic)) t.status = 'Mastered';
+          topics.push(t);
+        });
+      });
+      topics.sort(function (a, b) { return a.n - b.n; });
+      var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
+      var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
+      var overallPct = topics.length ? Math.round(100 * mastered / topics.length) : 0;
+
+      var svg = document.getElementById('tp-pie');
+      var detail = document.getElementById('tp-detail');
+      var CX = 210, CY = 210, R = 198;
+      var locked = -1;
+      function drawPie() {
+        var parts = [];
+        var ang = -Math.PI / 2;
+        topics.forEach(function (t, i) {
+          var sweep = (Math.PI * 2) * (t.questions.length / totalQ);
+          var a0 = ang, a1 = ang + sweep; ang = a1;
+          var fill, op;
+          if (t.status === 'Mastered') { fill = PALETTE[i % PALETTE.length]; op = '1'; }
+          else if (t.status === 'Learning') { fill = PALETTE[i % PALETTE.length]; op = '0.45'; }
+          else { fill = '#e2e8f0'; op = '1'; }
+          var dim = (locked >= 0 && i !== locked) ? ';opacity:0.55' : '';
+          parts.push('<path d="' + wedge(CX, CY, R, a0, a1) + '" fill="' + fill + '" fill-opacity="' + op + '" stroke="#fff" stroke-width="2" data-i="' + i + '" style="cursor:pointer' + dim + '"><title>' + esc(t.topic) + '</title></path>');
+        });
+        var cNum, cLab, cFill;
+        if (locked >= 0) {
+          var lt = topics[locked];
+          cNum = lt.pct + '%'; cLab = 'on this topic'; cFill = PALETTE[locked % PALETTE.length];
+          if (lt.status === 'Mastered' && sliceIsDone(lt.file, lt.topic)) { cNum = '100%'; }
+        } else { cNum = overallPct + '%'; cLab = 'mastered'; cFill = '#0f172a'; }
+        parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
+        parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="' + cFill + '">' + cNum + '</text>');
+        parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="13" fill="#475569">' + cLab + '</text>');
+        svg.innerHTML = parts.join('');
+        svg.querySelectorAll('path[data-i]').forEach(function (p) {
+          p.addEventListener('click', function () {
+            locked = +p.getAttribute('data-i');
+            drawPie();
+            drawDetail();
+          });
+        });
+        var bg = document.getElementById('tp-center-bg');
+        if (bg) bg.addEventListener('click', function () { locked = -1; drawPie(); drawDetail(); });
+      }
+      function drawDetail() {
+        if (locked < 0) {
+          var lc = topics.filter(function (t) { return t.status === 'Learning'; }).length;
+          var rc = topics.filter(function (t) { return t.status === 'Ready to Learn'; }).length;
+          detail.innerHTML = '<p class="tp-detail-head">New Chapter 1 \u2014 exam standing</p>' +
+            '<p class="tp-detail-counts">' + mastered + ' of 33 topics mastered \u00B7 ' + lc + ' learning \u00B7 ' + rc + ' ready to learn \u00B7 ' + totalQ + ' questions</p>' +
+            '<p class="tp-detail-hint">Tap a slice to see that topic\u2019s standing and start its exam.</p>';
+          return;
+        }
+        var t = topics[locked];
+        var done = sliceIsDone(t.file, t.topic);
+        var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered \u2014 80%+ on your latest attempt.') :
+          (t.status === 'Learning' ? 'Learning \u2014 latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn \u2014 no finished attempt on this topic yet.');
+        detail.innerHTML =
+          '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[locked % PALETTE.length] + '"></span> ' + esc(t.topic) + '</p>' +
+          '<p class="tp-detail-counts">Topic ' + (locked + 1) + ' of 33 \u00B7 ' + t.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(t.setName) + '</p>' +
+          '<p>' + esc(state) + '</p>' +
+          '<p><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">Start this topic exam</a></p>' +
+          '<p><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(t.file) + '">Open the full set</a></p>' +
+          '<p><button type="button" class="tp-done-btn">' + (done ? 'Undo \u2014 not done with this slice' : 'Done with this slice') + '</button></p>';
+        var btn = detail.querySelector('.tp-done-btn');
+        if (btn) btn.addEventListener('click', function () {
+          setSliceDone(t.file, t.topic, !done);
+          t.status = sliceIsDone(t.file, t.topic) ? 'Mastered' : t._auto;
+          mastered = topics.filter(function (x) { return x.status === 'Mastered'; }).length;
+          overallPct = topics.length ? Math.round(100 * mastered / topics.length) : 0;
+          drawPie();
+          drawDetail();
+        });
+      }
+      drawPie();
+      drawDetail();
+    }).catch(function () {
+      document.getElementById('tp-detail').textContent = 'Could not load the Chapter 1 questions.';
     });
   }
 
