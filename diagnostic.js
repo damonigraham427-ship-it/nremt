@@ -29,10 +29,12 @@
   // Two diagnostics share this page code (Damoni, Dec 1, 2026):
   // diagnostic.html = old Chapter 1 (older questions, diagDone);
   // diagnostic-new.html = New Chapter 1 (rebuilt questions, diag2Done).
-  var IS_NEW = (location.pathname || '').indexOf('diagnostic-new') >= 0;
-  var CFG = IS_NEW
-    ? { file: 'nremt-ch1-new-diagnostic.json', doneKey: 'diag2Done', label: 'New Chapter 1' }
-    : { file: 'nremt-ch1-diagnostic.json', doneKey: 'diagDone', label: 'Chapter 1' };
+  var P = location.pathname || '';
+  var CFG = P.indexOf('diagnostic-draft2') >= 0
+    ? { file: 'nremt-ch1-draft2.json', doneKey: 'diag3Done', label: 'Chapter 1 Draft 2' }
+    : (P.indexOf('diagnostic-new') >= 0
+      ? { file: 'nremt-ch1-new-diagnostic.json', doneKey: 'diag2Done', label: 'New Chapter 1' }
+      : { file: 'nremt-ch1-diagnostic.json', doneKey: 'diagDone', label: 'Chapter 1' });
   function openHref(topic) {
     return 'exam.html?exam=' + CFG.file + '&topic=' + encodeURIComponent(topic);
   }

@@ -76,6 +76,7 @@
     // as before; Macro and Case Study pies too.
     if (String(chParam) === '1' && (location.pathname || '').indexOf('chapter1-exam-pie') >= 0) { renderNewCh1Pie(entries.filter(function (e) { return String(e.chapter) === '1'; })); return; }
     if (String(chParam) === '1' && params.get('form') === 'exam') { renderNewDiagPie(); return; }
+    if (String(chParam) === '1' && params.get('form') === 'draft2') { renderDraft2Pie(); return; }
     if (String(chParam) === '1') { renderDiagPie(); return; }
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
@@ -269,6 +270,22 @@
       listHref: 'diagnostic-new.html', listLabel: 'New Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets',
       file: 'nremt-ch1-new-diagnostic.json', doneKey: 'diag2Done', commentedKey: 'diag2Commented', seed: null,
       headLabel: 'New Chapter 1 \u2014 diagnostic standing', fromPrefix: 'from New Chapter 1, '
+    });
+  }
+
+  // Chapter 1 Draft 2 (Damoni, Dec 1, 2026, via the Cognitive
+  // Psychology Bot): a third diagnostic in the Chapter 1 structure —
+  // the rebuilt questions again, with its own state keys (diag3Done /
+  // diag3Commented) and its own sentence layer, so a second drafting
+  // pass never disturbs the New Chapter 1 diagnostic's proofing state.
+  function renderDraft2Pie() {
+    renderDiagPieCfg({
+      title: 'Chapter 1 Draft 2 \u2014 Diagnostic pie',
+      note: 'This pie fills in from the Chapter 1 Draft 2 diagnostic: a slice turns faded color once you leave a comment sheet on that topic there, and solid when you mark it Done there. Nothing here is scored \u2014 a second drafting pass over the rebuilt sets.',
+      hint: 'Each slice is one diagnostic topic of the rebuilt sets. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.',
+      listHref: 'diagnostic-draft2.html', listLabel: 'Chapter 1 Draft 2 \u2014 Diagnostic \u2014 every question, with comment sheets',
+      file: 'nremt-ch1-draft2.json', doneKey: 'diag3Done', commentedKey: 'diag3Commented', seed: null,
+      headLabel: 'Chapter 1 Draft 2 \u2014 diagnostic standing', fromPrefix: 'from Chapter 1 Draft 2, '
     });
   }
 

@@ -253,6 +253,12 @@ function renderChapters() {
         wrap.appendChild(navCard('Chapter 1 \u2014 Exam pie', 'the rebuilt sets\u2019 pie \u00B7 inside Chapter 1', PALETTE[i % PALETTE.length], () => {
           location.href = 'chapter1-exam-pie.html?ch=1&form=exam';
         }));
+        // Chapter 1 Draft 2 (Damoni via Cognitive Psychology Bot,
+        // Dec 1, 2026): a third diagnostic — a second drafting pass
+        // over the rebuilt sets, its own state.
+        wrap.appendChild(navCard('Chapter 1 Draft 2', 'diagnostic \u00B7 second draft of the rebuilt sets', PALETTE[i % PALETTE.length], () => {
+          location.href = 'topics.html?ch=1&form=draft2';
+        }));
       }
       return;
     }
