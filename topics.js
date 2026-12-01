@@ -252,7 +252,7 @@
   // only under the original Chapter 1 entry (renderDiagPie, untouched).
   function renderNewCh1Pie(chEntries) {
     document.getElementById('tp-title').textContent = 'New Chapter 1 \u2014 Topics';
-    document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share.';
+    document.getElementById('tp-note').textContent = 'Status from your attempts on the REBUILT sets only \u2014 attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct. The % is your mastered share.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
     if (hint) hint.textContent = 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
@@ -263,6 +263,21 @@
       }).catch(function () { return { entry: e, questions: [] }; });
     })).then(function (groups) {
       var topics = [];
+      // Rebuild cutoff (Damoni, Dec 1, 2026): the rebuilt sets replaced
+      // the questions under the SAME file/topic keys, so legacy attempts
+      // would otherwise score against questions they never faced (their
+      // missed lists name the old texts) and show false mastery. Only
+      // attempts and slice marks at or after the final rebuilt content
+      // (Dec 1, 2026, 08:15 CST) count on this pie. Stored history is
+      // NOT touched \u2014 the filter applies only while this pie computes.
+      var NEW_CH1_CUTOFF = Date.parse('2026-12-01T14:15:00Z');
+      function newDone(f, topic) { var r = sliceDone[f + '|' + topic]; return !!(r && r.done && (+r.ts || 0) >= NEW_CH1_CUTOFF); }
+      var fullHist = hist;
+      var cutHist = {};
+      Object.keys(fullHist || {}).forEach(function (k) {
+        cutHist[k] = (fullHist[k] || []).filter(function (a) { return a && (Date.parse(a.ts || '') || 0) >= NEW_CH1_CUTOFF; });
+      });
+      hist = cutHist;
       groups.forEach(function (g) {
         var per = statusFor(g.entry.file, g.questions);
         var byTopic = {};
@@ -277,10 +292,11 @@
           if (!s) { t.status = 'Ready to Learn'; t.pct = 0; }
           else { t.pct = Math.round(100 * s.correct / s.n); t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
           t._auto = t.status;
-          if (sliceIsDone(t.file, t.topic)) t.status = 'Mastered';
+          if (newDone(t.file, t.topic)) t.status = 'Mastered';
           topics.push(t);
         });
       });
+      hist = fullHist;
       topics.sort(function (a, b) { return a.n - b.n; });
       var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
       var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
@@ -307,7 +323,7 @@
         if (locked >= 0) {
           var lt = topics[locked];
           cNum = lt.pct + '%'; cLab = 'on this topic'; cFill = PALETTE[locked % PALETTE.length];
-          if (lt.status === 'Mastered' && sliceIsDone(lt.file, lt.topic)) { cNum = '100%'; }
+          if (lt.status === 'Mastered' && newDone(lt.file, lt.topic)) { cNum = '100%'; }
         } else { cNum = overallPct + '%'; cLab = 'mastered'; cFill = '#0f172a'; }
         parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
         parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="' + cFill + '">' + cNum + '</text>');
@@ -333,7 +349,7 @@
           return;
         }
         var t = topics[locked];
-        var done = sliceIsDone(t.file, t.topic);
+        var done = newDone(t.file, t.topic);
         var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered \u2014 80%+ on your latest attempt.') :
           (t.status === 'Learning' ? 'Learning \u2014 latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn \u2014 no finished attempt on this topic yet.');
         detail.innerHTML =
@@ -346,7 +362,7 @@
         var btn = detail.querySelector('.tp-done-btn');
         if (btn) btn.addEventListener('click', function () {
           setSliceDone(t.file, t.topic, !done);
-          t.status = sliceIsDone(t.file, t.topic) ? 'Mastered' : t._auto;
+          t.status = newDone(t.file, t.topic) ? 'Mastered' : t._auto;
           mastered = topics.filter(function (x) { return x.status === 'Mastered'; }).length;
           overallPct = topics.length ? Math.round(100 * mastered / topics.length) : 0;
           drawPie();
