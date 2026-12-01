@@ -262,6 +262,19 @@ function renderChapters() {
       setView();
     }));
   });
+  if (selCategory === 'NREMT') {
+    // Chapter selection layout (Damoni, Nov 30, 2026): under the
+    // normal chapter cards, a Diagnostic Chapter 1 entry, then a
+    // section marked "New Chapter 1" holding the diagnostic pie.
+    wrap.appendChild(navCard('Diagnostic Chapter 1', 'every question \u00B7 comment sheets', '#0f766e', () => {
+      location.href = 'diagnostic.html';
+    }));
+    const nc1 = document.createElement('div');
+    nc1.className = 'nc1-section';
+    nc1.innerHTML = '<h2>New Chapter 1</h2><div class="nc1-mount"></div>';
+    wrap.appendChild(nc1);
+    if (window.renderDiagPieInto) window.renderDiagPieInto(nc1.querySelector('.nc1-mount'));
+  }
 }
 
 function buildCards() {
