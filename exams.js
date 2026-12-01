@@ -247,17 +247,20 @@ function renderChapters() {
         wrap.appendChild(navCard('New Chapter 1', 'diagnostic \u00B7 proof the rebuilt sets', '#0f766e', () => {
           location.href = 'topics.html?ch=1&form=exam';
         }));
+        // Chapter 1 Draft 2 (Damoni, Dec 1, 2026, corrected via the
+        // Cognitive Psychology Bot): a standalone NEW section under
+        // New Chapter 1 — NOT a copy of anything. It starts empty;
+        // its own page, its own state keys (diag3Done / diag3Commented
+        // / diagSentences under nremt-ch1-draft2.json) are reserved so
+        // the diagnostic form applies the moment it holds questions.
+        wrap.appendChild(navCard('Chapter 1 Draft 2', 'new section \u00B7 empty \u00B7 drafting starts here', PALETTE[i % PALETTE.length], () => {
+          location.href = 'draft2.html';
+        }));
         // Chapter 1 exam-pie duplicate (Damoni via Cognitive Psychology
         // Bot, Dec 1, 2026): old Chapter 1 also carries the rebuilt exam
         // pie on its own page. The diagnostic page is untouched.
         wrap.appendChild(navCard('Chapter 1 \u2014 Exam pie', 'the rebuilt sets\u2019 pie \u00B7 inside Chapter 1', PALETTE[i % PALETTE.length], () => {
           location.href = 'chapter1-exam-pie.html?ch=1&form=exam';
-        }));
-        // Chapter 1 Draft 2 (Damoni via Cognitive Psychology Bot,
-        // Dec 1, 2026): a third diagnostic — a second drafting pass
-        // over the rebuilt sets, its own state.
-        wrap.appendChild(navCard('Chapter 1 Draft 2', 'diagnostic \u00B7 second draft of the rebuilt sets', PALETTE[i % PALETTE.length], () => {
-          location.href = 'topics.html?ch=1&form=draft2';
         }));
       }
       return;
