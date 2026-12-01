@@ -74,8 +74,7 @@
     // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
-    if (String(chParam) === '1' && (location.pathname || '').indexOf('chapter1-exam-pie') >= 0) { renderNewCh1Pie(entries.filter(function (e) { return String(e.chapter) === '1'; })); return; }
-    if (String(chParam) === '1' && params.get('form') === 'exam') { renderNewDiagPie(); return; }
+    if (String(chParam) === '1' && params.get('form') === 'exam') { renderNewCh1Pie(entries.filter(function (e) { return String(e.chapter) === '1'; })); return; }
     if (String(chParam) === '1') { renderDiagPie(); return; }
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
@@ -157,24 +156,24 @@
   // fact. Nothing here reads attempt history; the diagnostic stays
   // unscored.
   var DG_BASE_COMMENTED = { 'medical control': 1, 'automated external defibrillator': 1, 'HIPAA': 1, 'intravenous therapy': 1 };
-  function renderDiagPieCfg(cfg) {
-    document.getElementById('tp-title').textContent = cfg.title;
-    document.getElementById('tp-note').textContent = cfg.note;
+  function renderDiagPie() {
+    document.getElementById('tp-title').textContent = 'Chapter 1 \u2014 Diagnostic pie';
+    document.getElementById('tp-note').textContent = 'This pie fills in from the diagnostic: a slice turns faded color once you leave a comment sheet on that topic in the diagnostic, and solid when you mark it Done there. The original Chapter 1 pie is retired; your attempt history is kept in storage, untouched.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.textContent = cfg.hint;
+    if (hint) hint.textContent = 'Each slice is one diagnostic topic. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.';
     var dg = document.createElement('p');
-    dg.innerHTML = '<a class="tp-practice" href="' + cfg.listHref + '">' + cfg.listLabel + '</a>';
+    dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets</a>';
     document.getElementById('tp-main').insertBefore(dg, document.getElementById('tp-main').children[1]);
 
     var doneMap = {};
-    try { doneMap = JSON.parse(localStorage.getItem(cfg.doneKey) || '{}') || {}; } catch (e) { doneMap = {}; }
+    try { doneMap = JSON.parse(localStorage.getItem('diagDone') || '{}') || {}; } catch (e) { doneMap = {}; }
     var commentedMap = {};
-    try { commentedMap = JSON.parse(localStorage.getItem(cfg.commentedKey) || '{}') || {}; } catch (e) { commentedMap = {}; }
+    try { commentedMap = JSON.parse(localStorage.getItem('diagCommented') || '{}') || {}; } catch (e) { commentedMap = {}; }
     function isDone(t) { var r = doneMap[t]; return !!(r && r.done); }
-    function hasCommented(t) { return !!((cfg.seed && cfg.seed[t]) || commentedMap[t]); }
+    function hasCommented(t) { return !!DG_BASE_COMMENTED[t] || !!commentedMap[t]; }
 
-    fetch(cfg.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
       var topics = [];
       var byTopic = {};
       (d.questions || []).forEach(function (q) {
@@ -233,9 +232,9 @@
           (hasCommented(t.topic) ? 'You have commented on this slice in the diagnostic.' : 'Not covered yet \u2014 no comment on it, and not marked Done.');
         detail.innerHTML =
           '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[locked % PALETTE.length] + '"></span> ' + esc(t.topic) + '</p>' +
-          '<p class="tp-detail-counts">Topic ' + (locked + 1) + ' of 33 \u00B7 ' + t.questions.length + ' questions \u00B7 ' + cfg.fromPrefix + esc(t.fromTest) + '</p>' +
+          '<p class="tp-detail-counts">Topic ' + (locked + 1) + ' of 33 \u00B7 ' + t.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(t.fromTest) + '</p>' +
           '<p>' + esc(state) + '</p>' +
-          '<p><a class="tp-practice" href="exam.html?exam=' + cfg.file + '&topic=' + encodeURIComponent(t.topic) + '">Open this slice in the diagnostic</a></p>';
+          '<p><a class="tp-practice" href="exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(t.topic) + '">Open this slice in the diagnostic</a></p>';
       }
       drawPie();
       drawDetail();
@@ -244,35 +243,7 @@
     });
   }
 
-  
-  function renderDiagPie() {
-    renderDiagPieCfg({
-      title: 'Chapter 1 \u2014 Diagnostic pie',
-      note: 'This pie fills in from the diagnostic: a slice turns faded color once you leave a comment sheet on that topic in the diagnostic, and solid when you mark it Done there. The original Chapter 1 pie is retired; your attempt history is kept in storage, untouched.',
-      hint: 'Each slice is one diagnostic topic. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.',
-      listHref: 'diagnostic.html', listLabel: 'Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets',
-      file: 'nremt-ch1-diagnostic.json', doneKey: 'diagDone', commentedKey: 'diagCommented', seed: DG_BASE_COMMENTED,
-      headLabel: 'Chapter 1 \u2014 diagnostic standing', fromPrefix: 'from Chapter 1, '
-    });
-  }
-
-  // New Chapter 1 as a diagnostic (Damoni, Dec 1, 2026, via the
-  // Cognitive Psychology Bot): the rebuilt sets in proofing form — same
-  // diagnostic mechanics as old Chapter 1 (comment sheets, Done marks,
-  // nothing scored), over the rebuilt questions, with its OWN state
-  // keys (diag2Done / diag2Commented) so the two diagnostics never mix.
-  function renderNewDiagPie() {
-    renderDiagPieCfg({
-      title: 'New Chapter 1 \u2014 Diagnostic pie',
-      note: 'This pie fills in from the New Chapter 1 diagnostic: a slice turns faded color once you leave a comment sheet on that topic there, and solid when you mark it Done there. Nothing here is scored \u2014 the rebuilt Chapter 1 sets, in proofing form.',
-      hint: 'Each slice is one diagnostic topic of the rebuilt sets. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.',
-      listHref: 'diagnostic-new.html', listLabel: 'New Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets',
-      file: 'nremt-ch1-new-diagnostic.json', doneKey: 'diag2Done', commentedKey: 'diag2Commented', seed: null,
-      headLabel: 'New Chapter 1 \u2014 diagnostic standing', fromPrefix: 'from New Chapter 1, '
-    });
-  }
-
-// New Chapter 1 (Damoni, Dec 1, 2026): a REAL exam pie — one slice per
+  // New Chapter 1 (Damoni, Dec 1, 2026): a REAL exam pie — one slice per
   // topic (33), sized by question count, holding the rebuilt Sets 1-6.
   // Status is the ordinary exam status (latest attempt per topic, plus
   // "Done with this slice" marks); the center shows the mastered share.

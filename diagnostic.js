@@ -26,18 +26,11 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
     });
   }
-  // Two diagnostics share this page code (Damoni, Dec 1, 2026):
-  // diagnostic.html = old Chapter 1 (older questions, diagDone);
-  // diagnostic-new.html = New Chapter 1 (rebuilt questions, diag2Done).
-  var IS_NEW = (location.pathname || '').indexOf('diagnostic-new') >= 0;
-  var CFG = IS_NEW
-    ? { file: 'nremt-ch1-new-diagnostic.json', doneKey: 'diag2Done', label: 'New Chapter 1' }
-    : { file: 'nremt-ch1-diagnostic.json', doneKey: 'diagDone', label: 'Chapter 1' };
   function openHref(topic) {
-    return 'exam.html?exam=' + CFG.file + '&topic=' + encodeURIComponent(topic);
+    return 'exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(topic);
   }
 
-  fetch(CFG.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
     var all = d.questions || [];
     // Group by topic, in chapter topic order (topic_n of the first question).
     var topics = [];
@@ -53,7 +46,7 @@
 
     // Done marks for diagnostic slices (see header): keyed by topic,
     // one small record per slice.
-    var DONE_KEY = CFG.doneKey;
+    var DONE_KEY = 'diagDone';
     function loadDone() { try { return JSON.parse(localStorage.getItem(DONE_KEY) || '{}') || {}; } catch (e) { return {}; } }
     function sliceIsDone(topic) { var r = loadDone()[topic]; return !!(r && r.done); }
     function setSliceDone(topic, done) {

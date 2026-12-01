@@ -142,12 +142,3 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .cl-done { text-decoration: line-through; color: #64748b; }
 .cl-empty { color: #64748b; }
 .cl-add { display: flex; gap: 0.5em; margin-top: 0.6em; }
-.sent-list { list-style: disc; padding-left: 1.4rem; margin: 0.4rem 0; }
-.sent-row { padding: 0.2rem 0; }
-.sent-text { }
-.sent-btns { display: inline-flex; gap: 0.25rem; margin-left: 0.5rem; vertical-align: top; }
-.sent-btns button { padding: 0.1rem 0.4rem; }
-.sent-saved { font-size: 0.85rem; color: #475569; padding: 0.15rem 0; }
-.sent-editor { padding: 0.25rem 0; }
-.sent-hint { color: #475569; font-size: 0.9rem; }
-.sent-addrow { margin-top: 0.5rem; }
