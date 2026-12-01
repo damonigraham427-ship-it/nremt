@@ -215,7 +215,104 @@
    ],
    "economics": "Breaches are billed to the agency. The lost Georgia laptop cost a $65,000 federal settlement plus a corrective agreement requiring encryption across the fleet — far more than encrypting the devices would have cost up front. Agencies pay for encryption, secured devices, and privacy training as prevention; the alternative is fines, settlements, and the work of notifying every patient whose information was exposed. The cheapest HIPAA program is the one that keeps the device on the truck and the patient's details off social media.",
    "history": "Congress passed HIPAA in 1996, and its privacy rules reach the ambulance. In 2006, a Missouri EMT posted photos from an ATV-crash call on a public web forum and commented that the patient 'is in rehab.' The patient was not identifiable in the photos, yet the EMT was fired: condition and location are protected health information even without a name or face. In Carroll County, Georgia, an unencrypted ambulance laptop holding the information of about 500 patients fell off a unit's back bumper and was never recovered; the agency paid HHS $65,000 and agreed to encrypt all its computers.",
-   "what": "HIPAA — the Health Insurance Portability and Accountability Act — is the 1996 federal law that protects patients' health information. Its main effect in EMS is limiting who can see or hear a patient's information and penalizing violations of patient privacy."
+   "what": "HIPAA — the Health Insurance Portability and Accountability Act — is the 1996 federal law that protects patients' health information. Its main effect in EMS is limiting who can see or hear a patient's information and penalizing violations of patient privacy.",
+   "perQuestion": {
+    "Besides \"HIPAA,\" the 1996 law carries a second name built from the surnames of the two senators who carried it through the Senate — the committee chair from Kansas and her Democratic ranking member from Massachusetts. What is that name?": {
+     "what": "HIPAA's second name honors the two senators who carried the bill through the Senate.",
+     "details": [
+      "Full name: Health Insurance Portability and Accountability Act of 1996",
+      "Sen. Nancy Kassebaum (R-KS) — committee chair; introduced the Senate bill",
+      "Sen. Edward Kennedy (D-MA) — ranking member; lead Democratic co-sponsor"
+     ],
+     "history": [
+      "Signed by President Bill Clinton — August 21, 1996",
+      "Public Law 104–191",
+      "The privacy part lives in Title II, Subtitle F (§§261–264)"
+     ]
+    },
+    "In 1998, a worker leaves a job where she had 8 months of continuous group coverage, takes 30 days between jobs, and enrolls in her new employer's plan. That plan excludes pre-existing conditions for the longest period the 1996 law allows. How long can the exclusion actually run against her?": {
+     "what": "Title I fixed 'job lock' — coverage you already had counts against a new plan's exclusion period.",
+     "details": [
+      "Pre-existing condition: advice, diagnosis, or care in the 6 months before enrollment",
+      "Exclusion cap: 12 months (18 months for late enrollees)",
+      "Prior creditable coverage cuts the exclusion day-for-day",
+      "Coverage stops counting only after a break of 63 days or more",
+      "Her math: 12-month cap − 8 months of credit = 4 months"
+     ],
+     "history": [
+      "Before 1996, changing jobs could mean a new plan excluding your conditions",
+      "Certificates of creditable coverage were issued free when coverage was lost"
+     ]
+    },
+    "The Privacy Rule is a regulation written by the Department of Health and Human Services instead of a statute passed by Congress. Why did it come out that way?": {
+     "what": "The Privacy Rule is a regulation, not a statute — because Congress missed its own deadline.",
+     "details": [
+      "§264 gave Congress until August 21, 1999 to pass a comprehensive privacy law",
+      "Congress missed it — so the HHS Secretary had to issue privacy regulations",
+      "HHS deadline to issue them: February 21, 2000"
+     ],
+     "history": [
+      "Privacy sits in Title II, Subtitle F — Administrative Simplification",
+      "HHS wrote the Privacy Rule itself under the law's own terms"
+     ]
+    },
+    "The Privacy Rule was published in final form in late December 2000. Covered entities were then given until which date to comply with it, and which office was put in charge of enforcing it?": {
+     "what": "Covered entities got a set date to comply, and one office was put in charge of enforcement.",
+     "details": [
+      "Final Privacy Rule published: December 28, 2000",
+      "Compliance date: April 14, 2003 (small health plans: April 14, 2004)",
+      "Enforcer: HHS Office for Civil Rights (OCR) — delegated in December 2000",
+      "Codified at 45 CFR Parts 160/164"
+     ],
+     "history": [
+      "Nearby milestones from the same law: Transactions & Code Sets compliance — Oct 16, 2002",
+      "Security Rule compliance — April 20, 2005",
+      "NPI compliance — May 23, 2007"
+     ]
+    },
+    "For HIPAA's first thirteen years, the law imposed no duty to tell patients when their unsecured health information had been breached. A 2009 law changed that. What did the change require?": {
+     "what": "For HIPAA's first 13 years, no one had to tell patients about a breach. HITECH created that duty.",
+     "details": [
+      "Notify affected individuals without unreasonable delay",
+      "Hard limit: no later than 60 days after the breach was discovered",
+      "Applies to breaches of unsecured protected health information",
+      "Interim rule issued Aug 24, 2009; effective Sept 23, 2009"
+     ],
+     "history": [
+      "HITECH Act = Title XIII of the American Recovery and Reinvestment Act (Pub. L. 111-5)",
+      "Enacted February 17, 2009",
+      "Subtitle D is the part that strengthened HIPAA"
+     ]
+    },
+    "A billing company that handles patient information for a hospital was once reachable by HIPAA only through its contract with the hospital — the statute itself did not bind it. How did that legal position change between 2009 and 2013?": {
+     "what": "Vendors handling patient information went from contract-only duties to being bound by the law itself.",
+     "details": [
+      "Before: a business associate's HIPAA duties ran only through its contract with the covered entity",
+      "HITECH made business associates directly liable under the statute — effective Feb 17, 2010",
+      "2013 Omnibus Rule widened the definition to reach their subcontractors too"
+     ],
+     "history": [
+      "Omnibus Rule published January 25, 2013",
+      "Omnibus compliance date: September 23, 2013",
+      "The Omnibus Rule also replaced the breach 'harm' threshold with a presumption of breach"
+     ]
+    },
+    "When HIPAA was new, its civil money penalty was one flat amount per violation, the same however blameworthy the conduct was. HITECH replaced that flat structure with tiers scaled to culpability. What did the top tier — willful neglect that goes uncorrected — carry per violation?": {
+     "what": "Civil penalties went from one flat fine to tiers scaled by how blameworthy the conduct was.",
+     "details": [
+      "HITECH created the tiered structure in 2009",
+      "State attorneys general were also authorized to sue",
+      "Separate criminal penalties for wrongful disclosure reach 10 years / $250,000 at the worst (commercial advantage, personal gain, or malicious harm)"
+     ],
+     "economics": [
+      "Old rule: flat $100 per violation, whatever the conduct",
+      "Did not know: $100 per violation (annual cap $25k)",
+      "Reasonable cause: $1,000 (annual cap $100k)",
+      "Willful neglect, corrected: $10,000 (annual cap $250k)",
+      "Willful neglect, uncorrected: $50,000 per violation (annual cap $1.5M)"
+     ]
+    }
+   }
   },
   "automated external defibrillator": {
    "details": [
@@ -226,7 +323,93 @@
    ],
    "history": "In a 2000 study, casino security officers were trained to use AEDs placed so a shock could be given within 3 minutes of collapse. Of patients in ventricular fibrillation, 74% survived when the first shock came within 3 minutes, against 49% when it came later — landmark proof that minutes to the first shock drive survival, and that trained non-medical responders save lives. In 2023, Buffalo Bills safety Damar Hamlin collapsed during a game in Cincinnati; trainers reached him within seconds, started CPR, and shocked him once on the field, and he recovered with intact neurologic function.",
    "science": "In ventricular fibrillation the heart's electrical activity is chaotic: the muscle quivers instead of pumping, and no blood moves. A defibrillation shock passes current through the whole heart at once, stopping the chaos so the heart's own pacemaker can restart an organized rhythm. The shock does not move blood by itself — CPR does that, squeezing oxygenated blood toward the brain and heart until a shock can work. That is why 'no shock advised' means compressions, not waiting: the rhythm present cannot be fixed by electricity, so perfusion is the only treatment that helps.",
-   "what": "An automated external defibrillator (AED) is a portable device that analyzes a pulseless patient's heart rhythm and delivers a shock when the rhythm is one a shock can fix. It talks the user through each step with voice prompts, and it is taught at every level of prehospital training, from EMR to paramedic."
+   "what": "An automated external defibrillator (AED) is a portable device that analyzes a pulseless patient's heart rhythm and delivers a shock when the rhythm is one a shock can fix. It talks the user through each step with voice prompts, and it is taught at every level of prehospital training, from EMR to paramedic.",
+   "perQuestion": {
+    "Your AED analyzes a pulseless patient's rhythm, advises a shock, and delivers it the moment the button is pressed. A new EMT asks why the AED does not wait and time its shock to the heart's electrical cycle the way a hospital monitor does when it cardioverts a patient who still has a pulse. What is the best explanation?": {
+     "what": "Why the AED shocks right away instead of timing the shock the way a hospital cardioversion does.",
+     "details": [
+      "Every minute of delay costs survival — witnessed VF survival falls 7–10% per minute with no CPR.",
+      "Shock as soon as the AED advises; there is no better moment to wait for."
+     ],
+     "science": [
+      "VF has no organized electrical cycle — there is no R wave to time a shock to.",
+      "Cardioversion on a patient with a pulse is timed to the R wave to keep the shock off the T wave.",
+      "A shock landing on the T wave (R-on-T) can throw the heart into VF — that is the danger the timing avoids.",
+      "VF defibrillation is unsynchronized on purpose: there is nothing to synchronize with."
+     ]
+    },
+    "After a shock, your patient's disorganized rhythm converts and a pulse returns. Your partner says, \"Good thing that shock jump-started his heart.\" Why is that description wrong?": {
+     "what": "A shock does not restart the heart. It stops the chaos so the heart's own pacemaker can take over.",
+     "details": [
+      "Only VF and pulseless VT are shockable rhythms.",
+      "Asystole and PEA are not shocked — PEA is treated by finding and fixing the cause."
+     ],
+     "science": [
+      "In VF, thousands of heart muscle cells fire chaotically and independently.",
+      "The shock depolarizes a critical mass of heart muscle all at once, wiping out the fibrillation in one instant.",
+      "With the chaos cleared, the SA node — the heart's natural pacemaker — can resume an organized rhythm.",
+      "Asystole has no electrical activity at all, so there is nothing for a shock to reset."
+     ]
+    },
+    "You are first on scene at a gym where a man in his 50s collapsed a minute ago. He does not respond when you shout and shake his shoulder. Every 20 seconds or so he lets out a slow, snorting gasp, but his chest is otherwise still. A bystander says, \"He's breathing — see?\" What should you do?": {
+     "what": "Slow, snorting gasps in the first minutes of an arrest are agonal respirations — not breathing. Treat the patient as a cardiac arrest.",
+     "details": [
+      "Agonal gasps are a reflex, not effective breathing — they do not count as breathing.",
+      "Unresponsive + absent or abnormal breathing = start CPR and get the AED on.",
+      "Check breathing and pulse together, in no more than 10 seconds.",
+      "Not sure you feel a pulse = treat it as no pulse.",
+      "Waiting to see if the gasps become normal breathing spends the minutes when CPR and an early shock work best."
+     ]
+    },
+    "You have the AED pads in your hands over a pulseless adult's bare chest. Which placement is correct?": {
+     "what": "Adult pads go anterolateral — upper right chest, lower left side — so the heart sits between them.",
+     "details": [
+      "Pad 1: upper right chest, just below the collarbone, to the right of the breastbone.",
+      "Pad 2: lower left chest on the mid-axillary line — straight down from the middle of the armpit — a few inches below the armpit.",
+      "Pads must not touch each other.",
+      "Swapped or reversed pads still work — do not waste time repositioning them.",
+      "Chest with an implanted device: keep the pad at least 1 inch (2.5 cm) away from it."
+     ],
+     "science": [
+      "This placement puts the heart on the current path between the two pads.",
+      "If the pads touch, current can arc between them instead of passing through the heart."
+     ]
+    },
+    "A man is pulled pulseless from a pool and laid on the wet deck. His chest is soaked, and you can see a medication patch stuck on his left chest right where the side pad needs to go. Before you place the pads, what should you do?": {
+     "what": "Before the pads go on: out of standing water, chest wiped dry, medication patch off — with a gloved hand.",
+     "details": [
+      "Move the patient out of any standing water and wipe the chest dry.",
+      "Pull the patch off with a gloved hand, then wipe the skin where it was.",
+      "The glove protects you — the medication can absorb through your own skin.",
+      "Both fixes take seconds; then place the pads and use the AED normally."
+     ],
+     "science": [
+      "A wet chest lets current spread across the skin instead of passing through the heart.",
+      "A patch under a pad blocks and distorts current delivery, and can burn the skin."
+     ]
+    },
+    "Your partner is doing compressions on a pulseless patient when the AED is carried in and set down beside you. Which sequence follows the standard protocol?": {
+     "what": "The sequence: power on, pads on, stand clear to analyze, shock if advised, then straight back to CPR for a full 2 minutes.",
+     "details": [
+      "Turn the AED on first — it begins prompting as soon as it is on, so no time is lost.",
+      "Everyone stands clear during analysis — touching the patient corrupts the reading.",
+      "After the shock, resume compressions immediately and run a full 2 minutes before the next analysis.",
+      "No long pulse check after a shock — the next analysis sorts out the rhythm."
+     ]
+    },
+    "A 5-year-old is in cardiac arrest and the AED your crew carries has only adult pads in the case — the pediatric pads were used last week and never replaced. The AED advises a shock. What should you do?": {
+     "what": "No pediatric pads? Use the adult pads and deliver the shock now. An on-time shock beats a perfect shock delivered late.",
+     "details": [
+      "Never delay a shock to hunt for pediatric pads.",
+      "If the adult pads would touch on a small chest, place them front-and-back: one centered on the chest, one centered on the back between the shoulder blades.",
+      "Pediatric pads must never be used on an adult — the reduced dose is too weak."
+     ],
+     "science": [
+      "A pediatric pad set or dose attenuator cuts the shock to about 50 J for a child 8 or younger, or under 25 kg.",
+      "Adult biphasic shocks run 120–200 J — more than a child needs, but far better than no shock while the minutes run out."
+     ]
+    }
+   }
   },
   "continuous quality improvement": {
    "details": [
@@ -247,7 +430,98 @@
    ],
    "history": "A 1994 Houston trial of 598 penetrating-trauma patients with low blood pressure compared giving IV fluids immediately with placing access but holding fluids until the operating room. The delayed-fluid group survived to discharge at 70%, against 62% for the immediate-fluid group. The trial shifted trauma care away from 'more fluid, faster': do not delay transport to start IVs, control bleeding, and follow protocol fluid targets. It remains the standing warning that an IV line is a tool, not a treatment goal by itself.",
    "science": "Routes differ because of absorption. A swallowed drug must survive the gut and pass through the liver before reaching the circulation, and a drug injected into muscle must be picked up by local blood flow — slow and uneven, and worse when shock shuts down circulation to the limbs. An IV drug skips all of that: it enters the vein directly, reaches full effect in moments, and can be titrated. The same directness makes IV errors fast and unforgiving — a wrong concentration given IV arrives at the heart at full strength, which is why label checks matter most on this route.",
-   "what": "Intravenous therapy delivers fluids and medications through a catheter placed in a vein, directly into the bloodstream. It is an AEMT- and paramedic-level skill — starting IV lines and giving IV medications are outside the EMT scope of practice."
+   "what": "Intravenous therapy delivers fluids and medications through a catheter placed in a vein, directly into the bloodstream. It is an AEMT- and paramedic-level skill — starting IV lines and giving IV medications are outside the EMT scope of practice.",
+   "perQuestion": {
+    "Your partner hangs a 1-liter bag of normal saline, fills the drip chamber about halfway, and runs the tubing down to the catheter hub in your patient's forearm. The order is to give the full 1,000 mL over 8 hours using a set that delivers 15 drops per milliliter. As you watch the drip chamber to set the roller clamp, how many drops per minute should you count?": {
+     "what": "The roller clamp is set by counting drops per minute. The number on the package (15) is the drop factor, not the rate.",
+     "science": [
+      "Step 1 — hourly rate: 1,000 mL ÷ 8 hr = 125 mL/hr.",
+      "Step 2 — convert: gtt/min = (mL/hr × drop factor) ÷ 60 = (125 × 15) ÷ 60 = 31.25 → about 31 gtt/min.",
+      "Macrodrip sets: 10, 15, or 20 gtt/mL. Microdrip: 60 gtt/mL.",
+      "Microdrip shortcut: gtt/min equals mL/hr — that is the trap in the 60-drops answer here, because this set is a 15 gtt/mL macrodrip."
+     ],
+     "details": [
+      "The parts in your hands: bag → drip chamber (filled about halfway so drops can be counted) → tubing → catheter hub.",
+      "You set the rate by watching drops fall in the chamber while you adjust the roller clamp."
+     ]
+    },
+    "A 70-kg man is stabbed once in the upper leg and abdomen, and by the time you load him, the crew estimates he has lost somewhere between 1,500 and 2,000 mL of blood. His heart rate is 132, his blood pressure is 88/54, and he is anxious and confused. His partner says, \"His pressure was fine at the scene — why is it falling now?\" Which answer is correct?": {
+     "what": "Blood pressure is a late sign of blood loss. It holds steady through Classes I and II and only falls when roughly a third of the blood volume is gone.",
+     "science": [
+      "Blood volume ≈ 70 mL/kg. 70 kg × 70 mL/kg ≈ 4,900 mL — call it 5 liters.",
+      "His loss: 1,500–2,000 mL ÷ 5,000 mL = 30–40% → Class III.",
+      "Class I: under 15% (under 750 mL), heart rate under 100, pressure normal.",
+      "Class II: 15–30% (750–1,500 mL), heart rate 100–120, pressure still normal, pulse pressure narrows.",
+      "Class III: 30–40% (1,500–2,000 mL), heart rate 120–140, pressure decreased.",
+      "Class IV: over 40% (over 2,000 mL), heart rate over 140, patient lethargic.",
+      "The body compensates first — vessels squeeze, heart speeds up — so pressure is defended until compensation runs out."
+     ],
+     "details": [
+      "Earlier warnings than pressure: heart rate 132 and anxious, confused mentation.",
+      "A normal pressure at the scene never meant the bleeding was small."
+     ]
+    },
+    "Your patient has been vomiting for six hours, cannot keep even sips of water down, is dizzy when she sits up, and now needs both fluids and a medication that has to start working within a few minutes. Your partner reaches past the medicine cup and the syringe for an intramuscular shot and starts setting up a line instead. Why is the intravenous route the indicated choice for this patient?": {
+     "what": "One route covers all three of her needs at once: replace volume, bypass a gut that cannot be used, and get a drug working in minutes.",
+     "details": [
+      "Indication 1 — volume replacement: fluid lost to six hours of vomiting goes back into the circulation.",
+      "Indication 2 — the gut is closed: she cannot swallow or keep anything down, so the oral route is out.",
+      "Indication 3 — rapid onset: the medication has to act within minutes.",
+      "Indication 4 — access before deterioration: a dizzy, volume-depleted patient is easier to cannulate now than after her veins collapse in shock.",
+      "An IM shot can give a drug, slowly — it cannot deliver fluids at all."
+     ],
+     "science": [
+      "Onset: IV acts in seconds to about 1 minute; an IM shot takes about 10–20 minutes.",
+      "IM medication still works in a dehydrated patient — it is just slow, and carries no volume with it."
+     ]
+    },
+    "A patient's condition is sliding fast, and the medication he needs has to be working in under two minutes or it will not matter. Your partner lays out the realistic options — a vein, the marrow space, a muscle, or a pill — and picks the one route that beats the clock. Which route is it, and why does it win the race?": {
+     "what": "IV wins because there is no absorption step — the drug is already in the bloodstream the moment it is given.",
+     "science": [
+      "IV: seconds to about 1 minute.",
+      "IO: comparable to IV — the marrow space drains straight into the circulation, so it ties for first.",
+      "Sublingual: about 1–5 minutes. Inhaled: seconds to minutes, but only for drugs meant for the lungs.",
+      "IM: about 10–20 minutes to onset, peak later — muscle must absorb the drug into its blood flow first.",
+      "Oral: 30–60 minutes, the slowest route, and it passes the liver before it circulates.",
+      "With a two-minute window, only a no-absorption route — IV, or IO as its equal — makes it."
+     ]
+    },
+    "Your paramedic partner has made two good attempts and cannot land a vein on a patient who needs epinephrine now, so she says, \"Forget the line for a second — I'm giving it in the muscle while you set up again.\" Which list names the sites she is choosing from?": {
+     "what": "Sort the anatomy by what gets entered: intramuscular sites are muscle bellies; the other lists are veins for catheters.",
+     "details": [
+      "IM sites: deltoid (upper arm), vastus lateralis (outer thigh), ventrogluteal (hip).",
+      "The vastus lateralis is the workhorse site for epinephrine in anaphylaxis.",
+      "Veins, not muscles — where IV catheters go: antecubital fossa, cephalic and basilic veins, median cubital, veins on the back of the hand, external jugular.",
+      "The trap list mixes both: the deltoid belongs, but the antecubital fossa and external jugular are catheter sites, not shot sites."
+     ]
+    },
+    "You are the EMT on a paramedic unit, and your partner is about to start a line on a sick patient. She starts delegating so the two of you move in parallel. Which list of tasks is actually yours to take?": {
+     "what": "The paramedic owns the stick and the drugs. The EMT owns everything around them — and direction from a paramedic does not transfer her scope.",
+     "details": [
+      "Yours to take, under her direction: spike and prime the bag and tubing.",
+      "Yours: have the catheter and dressing ready to hand over.",
+      "Yours: monitor the IV site and the drip once the line is running.",
+      "Yours: take and recheck vital signs.",
+      "Hers alone: start the IV line and push IV medications — cannulating a vein and giving drugs through it are ALS skills.",
+      "\"She told me to\" does not make pushing a drug an EMT skill."
+     ]
+    },
+    "A man is stabbed in the abdomen and is bleeding inside, where no pressure you apply can reach it. His pressure is drifting down. A firefighter on scene says, \"Let's hang two liters wide open and get his pressure back to normal before we roll.\" Based on the evidence, what should the crew do instead?": {
+     "what": "For bleeding no one can reach: give fluid sparingly, hold systolic around 80–90, and spend the minutes on transport — the surgeon is the only one who can stop it.",
+     "science": [
+      "Permissive hypotension target: systolic 80–90 until surgical control. Brain injury is the exception: 100–110.",
+      "Why big fluid hurts, three ways: higher pressure pops the soft clot off the vessel; the fluid dilutes clotting factors and platelets (dilutional coagulopathy); it cools the patient.",
+      "Those feed the lethal triad: hypothermia, acidosis, coagulopathy.",
+      "Noncompressible torso bleeding accounts for roughly 60–70% of deaths after otherwise survivable civilian injuries — only the OR (or embolization) can clamp, tie off, or pack the source.",
+      "Where bleeding CAN be reached, minutes are math: a tourniquet placed before shock onset carries about 94% survival, against about 17% once the patient is already in shock."
+     ],
+     "history": [
+      "Bickell 1994, Houston (Ben Taub): 598 patients with penetrating torso injuries.",
+      "Delaying IV fluids until operative control improved survival versus pouring in large-volume fluids immediately.",
+      "That trial is the evidence base for damage-control resuscitation: restrain the fluid, move to the surgeon."
+     ]
+    }
+   }
   },
   "medical control": {
    "details": [
@@ -257,7 +531,93 @@
     "A physician's order is only as reliable as the findings the crew reports — an incomplete or inaccurate report produces a wrong order."
    ],
    "history": "Two cases show what medical control depends on. In Washington, DC, in 2006, crews assumed an assaulted man was drunk, recorded no vital signs, and took him to a more distant hospital instead of the closest one their protocol required; he died of a head injury — a failure of off-line control, the written protocol nobody followed. In Southfield, Michigan, in 2020, a physician declared a woman dead by phone based on a crew's report that regulators later found inaccurate; she was found breathing at a funeral home. On-line orders are only as good as the report behind them.",
-   "what": "Medical control is physician direction of the care EMTs give in the field. It comes in two forms: on-line, where a physician gives orders directly by radio or phone during a call, and off-line, where direction is given in advance through written protocols and standing orders."
+   "what": "Medical control is physician direction of the care EMTs give in the field. It comes in two forms: on-line, where a physician gives orders directly by radio or phone during a call, and off-line, where direction is given in advance through written protocols and standing orders.",
+   "perQuestion": {
+    "You're in orientation as a new HFD hire, and the instructor asks the class a simple question before anyone touches a protocol book: who currently serves as the department's EMS Physician Director — the Medical Director, MD-1 — the physician every standing order and every on-line order ultimately traces back to?": {
+     "what": "One physician holds medical control at HFD: the EMS Physician Director, MD-1. Every standing order and every on-line order traces back to this office.",
+     "details": [
+      "Current holder: Kevin Schulz, MD — in the role since July 4, 2026.",
+      "Schulz served as an HFD Assistant Medical Director from 2012 before stepping up.",
+      "Off-line direction flows from this office: the standing orders are the director's orders, written in advance."
+     ],
+     "history": [
+      "David Persse, MD held the role for 29 years — director since 1996.",
+      "Persse retired in April 2026 and died Sept 28, 2026.",
+      "The current printed protocol edition still carries Persse's name — it was signed before he retired.",
+      "The City's old mayor/EMS bio page still names Persse. It is outdated."
+     ]
+    },
+    "Your partner is new and keeps asking where 'the protocols' actually live — not the idea of them, the actual book you'd open on the truck to check what you're allowed to do without calling anyone. What is the document?": {
+     "what": "HFD's protocols live in one book: Patient Care Guidelines and Standing Orders for BLS and ALS Units, Reference No. III-01. That is the book you open on the truck to check what you can do without calling anyone.",
+     "details": [
+      "Volume III (Command: EMS), issued by the Office of the Medical Director.",
+      "§7 = Skills: 7.01 Patient Assessment through 7.11 Radio Report.",
+      "§8 = the standing orders themselves: 8.02 Cardiac Arrest, 8.03 Medical, 8.04 Trauma Emergencies.",
+      "§9.01 = the Pharmacology Guide.",
+      "Everything in the book is pre-authorized — that is off-line medical control.",
+      "Latest public edition: published Nov 10, 2025, stated expiration Sept 30, 2026.",
+      "Crews use the guidelines only under the medical director's direction, on duty, within Houston city limits, mutual aid, regional deployments, and transfers."
+     ]
+    },
+    "You're working a chest-pain call and your patient has a ventricular assist device — a VAD. Your partner reaches for the nitroglycerin, but you remember this guideline treats that drug, for this kind of patient, differently from the usual standing-order medications. What's the right move?": {
+     "what": "An exception to the standing orders: for a VAD patient, nitroglycerin is given only on the on-line physician's order. Call first, then give — the guideline gives a path, it just runs through the physician.",
+     "details": [
+      "The HFD default is off-line: most medications in the §8 standing orders and the §9.01 Pharmacology Guide need no phone call.",
+      "There is no single published on-line list — the requirement is written into individual guidelines.",
+      "Same VAD guideline: consult the on-line physician before midazolam sedation for defibrillation.",
+      "On-line medical control is staffed 24/7 by Office of the Medical Director physicians, so the call is always available.",
+      "Other verified on-line examples in the book: CPAP sedation consult, transcutaneous pacing in pediatric patients, patient refusals (EMS Supervisor or on-line medical control), diving/submersion orders."
+     ]
+    },
+    "You need an authorization order from on-line medical control for something the standing orders don't cover. Run through the call in your head — which sequence gets it right, start to finish?": {
+     "what": "An on-line order is a verbal physician order, and the repeat-back is the safety step — it is where a misheard drug or dose gets caught before it reaches the patient.",
+     "details": [
+      "1. Identify your unit and the patient.",
+      "2. State your findings and the order you are requesting.",
+      "3. Listen to the physician's order.",
+      "4. Repeat the order back word for word, for confirmation.",
+      "5. Carry the order out.",
+      "6. Document it — documentation is its own guideline, §6.06.",
+      "The contrast on either side: everything in the §8 standing orders never needs this call; the exceptions written into individual guidelines, like the VAD medications, always do."
+     ]
+    },
+    "You're three minutes out from the hospital with a stroke patient and it's time to call in your report. A trainee in the back asks why the department bothers treating the radio report like a skill instead of just winging it. What does the report actually need to do?": {
+     "what": "The radio report is a listed skill — §7.11 Radio Report [BLS/ALS] — not a courtesy call. Its job is to hand the receiving hospital a working picture early enough for them to prepare.",
+     "details": [
+      "The report carries: your unit, the patient's presentation, vitals, what you have done, and your ETA.",
+      "§7.11 sits in the skills section alongside Patient Assessment, Airway Management, and Hemorrhage Control.",
+      "It does not replace the written patient care report — documentation is its own guideline, §6.06.",
+      "You give the report on every transport without asking permission: it is an off-line skill, the off-line half of medical control doing its work."
+     ]
+    },
+    "You key your portable and wait for the short tone before you start talking — your partner, who came from a small department, asks why you can't just talk the second you press the button like on their old radios. The honest answer starts with the system HFD actually runs on. Which one is it?": {
+     "what": "HFD runs on TxWARN, the Texas Wide Area Radio Network — a P25 digital trunked system. The tone you wait for after keying up means the system has assigned you a channel.",
+     "details": [
+      "700/800 MHz bands, Phase 2 (TDMA).",
+      "Dispatch runs through the Houston Emergency Center, the city's combined 911 and police/fire/EMS dispatch facility — the same center your radio checks and dispatches come from.",
+      "HFD's radio operations have their own written guideline: Mobile and Portable Radio Operations.",
+      "Talkgroup names and channel plans are not public."
+     ],
+     "history": [
+      "HFD left its legacy UHF analog conventional system behind in spring 2013."
+     ],
+     "science": [
+      "Trunking means no dedicated channel sits open waiting for you — the system assigns one when you key up.",
+      "Talk before the assignment tone and the start of your transmission is not carried — that is why you key, wait for the tone, then talk."
+     ]
+    },
+    "It's the start of your shift and you're going through your gear before the first call. When it comes to your portable radio, what does 'ready' actually mean before you mark in service?": {
+     "what": "A radio you have not checked is a medical control problem, not just an equipment problem: on-line orders, hospital reports, and dispatch traffic all ride on that one link. Ready is checked at the start of the shift, before a patient's care depends on it.",
+     "details": [
+      "Do a radio check with dispatch at the Houston Emergency Center.",
+      "Confirm the correct talkgroup is selected.",
+      "Make sure the battery is charged.",
+      "The book builds readiness into the run itself — §6.08 is titled Equipment and Actions on Each Run.",
+      "Radio operations have their own written guideline: Mobile and Portable Radio Operations.",
+      "What rides on the radio: on-line physician orders, the §7.11 hospital radio report, and dispatch traffic."
+     ]
+    }
+   }
   },
   "medical director": {
    "details": [
