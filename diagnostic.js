@@ -27,10 +27,10 @@
     });
   }
   function openHref(topic) {
-    return 'exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(topic);
+    return 'exam.html?exam=nremt-ch1-new-diagnostic.json&topic=' + encodeURIComponent(topic);
   }
 
-  fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('nremt-ch1-new-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
     var all = d.questions || [];
     // Group by topic, in chapter topic order (topic_n of the first question).
     var topics = [];
@@ -46,7 +46,7 @@
 
     // Done marks for diagnostic slices (see header): keyed by topic,
     // one small record per slice.
-    var DONE_KEY = 'diagDone';
+    var DONE_KEY = 'diagCh1Done';
     function loadDone() { try { return JSON.parse(localStorage.getItem(DONE_KEY) || '{}') || {}; } catch (e) { return {}; } }
     function sliceIsDone(topic) { var r = loadDone()[topic]; return !!(r && r.done); }
     function setSliceDone(topic, done) {

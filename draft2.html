@@ -8,11 +8,26 @@
 </head>
 <body>
 <main class="wrap">
-<p><a href="exams.html?cat=NREMT">&larr; NREMT chapters</a></p>
+<p><a href="exams.html?cat=NREMT">&larr; Back — NREMT chapters</a></p>
 <h1>Chapter 1 Draft 2</h1>
-<p>New section. Empty for now — Draft 2 work starts here.</p>
-<p>When this section holds questions, they run in the same diagnostic form as the other Chapter 1 diagnostics: every sentence its own bullet in a single column, each bullet movable, deletable, and commentable; Back and Forward, Supporting info, "What I don't know", "Done with slice", and "Needs more work"; no Quality review and no Further research; and every comment and mark submits to the Cognitive Psychology Bot.</p>
+<p>New section — a blank space under New Chapter 1, yours to fill. Add your own entries below; each one is a bullet you can move, delete, and attach a comment to. Comments and marks submit to the Cognitive Psychology Bot.</p>
+<p>
+<button type="button" id="d2-done">Done with slice</button>
+<button type="button" id="d2-needs">☆ Needs more work</button>
+</p>
+<p id="d2-empty">Nothing here yet. Add your first entry below.</p>
+<ul class="sent-list" id="d2-list"></ul>
+<div class="sent-addrow">
+<textarea id="d2-add-text" class="note-area" rows="2" placeholder="Write an entry…"></textarea>
+<button type="button" id="d2-add-btn">+ Add</button>
+</div>
+<h3>What I don't know</h3>
+<p>Terms or names to overhaul. Each entry saves to your list and is sent.</p>
+<input id="d2-nom-text" type="text" placeholder="Term or name">
+<button type="button" id="d2-nom-btn">Add</button>
+<p id="d2-nom-status" role="status"></p>
 </main>
-<script src="sync.js?v=7"></script>
+<script src="draft2.js?v=1"></script>
+<script src="sync.js?v=8"></script>
 </body>
 </html>

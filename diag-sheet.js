@@ -20,7 +20,38 @@
 // regular exams are untouched.
 (function () {
   var params = new URLSearchParams(location.search);
-  if (params.get('exam') !== 'nremt-ch1-diagnostic.json') return;
+  if (params.get('exam') !== 'nremt-ch1-new-diagnostic.json') return;
+
+  // Diagnostic Chapter 1 form (Damoni, Dec 1, 2026, via the Cognitive
+  // Psychology Bot): on THIS diagnostic's runs, four buttons come OFF
+  // — Supporting info, "What I don't know", "Done with this slice",
+  // "Needs more work" — and the runner's Next stays visible so he can
+  // scan forward through the questions without answering (Back already
+  // stays). The comment sheet stays: it is the diagnostic's core, and
+  // its submissions route to the Cognitive Psychology Bot (routeTo).
+  var killStyle = document.createElement('style');
+  killStyle.textContent = '#supporting-btn, #nom-btn, #supporting-panel, #nomenclature-panel, #slice-done-btn, #flag-btn { display: none !important; }';
+  document.head.appendChild(killStyle);
+  (function tagRoute() {
+    if (window.examSync && window.examSync.sendReport && !window.examSync.__diagTagged) {
+      var orig = window.examSync.sendReport;
+      window.examSync.sendReport = function (report) {
+        if (report && (report.type === 'diagnostic' || report.type === 'nomenclature')) {
+          try { report = Object.assign({}, report, { routeTo: 'cogpsych' }); } catch (e) {}
+        }
+        return orig.call(window.examSync, report);
+      };
+      window.examSync.__diagTagged = true;
+    } else if (!window.examSync || !window.examSync.sendReport) {
+      setTimeout(tagRoute, 300);
+    }
+  })();
+  setInterval(function () {
+    var qb = document.getElementById('question-box');
+    var nx = document.getElementById('next-btn');
+    var pr = document.getElementById('progress');
+    if (qb && !qb.hidden && nx && pr && pr.textContent.indexOf('Question') === 0) nx.hidden = false;
+  }, 300);
 
   var byQuestion = {};
   var posInRun = {}; // question text -> {pos, total} within its topic slice
@@ -32,11 +63,11 @@
     });
   }
 
-  fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+  fetch('nremt-ch1-new-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
     var groups = {};
     (d.questions || []).forEach(function (q) {
       byQuestion[q.question] = {
-        fromFile: q.fromFile || 'nremt-ch1-diagnostic.json',
+        fromFile: q.fromFile || 'nremt-ch1-new-diagnostic.json',
         fromTest: q.fromTest || '',
         topic: q.topic || '',
         question: q.question,
@@ -132,7 +163,7 @@
       type: 'diagnostic',
       file: ctx.fromFile,
       groups: [{
-        title: 'Chapter 1 Diagnostic \u2014 ' + ctx.fromTest + ' \u00B7 ' + ctx.topic,
+        title: 'Diagnostic Chapter 1 \u2014 ' + ctx.fromTest + ' \u00B7 ' + ctx.topic,
         items: [{ question: ctx.question, topic: ctx.topic, correct: ctx.correct, explanation: ctx.explanation, comment: text }]
       }]
     };
@@ -146,9 +177,9 @@
           // Record the comment for the diagnostic pie (Damoni,
           // Nov 29, 2026): this slice now counts as commented.
           try {
-            var dc = JSON.parse(localStorage.getItem('diagCommented') || '{}') || {};
+            var dc = JSON.parse(localStorage.getItem('diagCh1Commented') || '{}') || {};
             dc[ctx.topic] = { ts: Date.now() };
-            localStorage.setItem('diagCommented', JSON.stringify(dc));
+            localStorage.setItem('diagCh1Commented', JSON.stringify(dc));
           } catch (e) {}
           statusEl.textContent = 'Sent \u2713 \u2014 Edison will discuss it with you.';
           sendBtn.disabled = false;

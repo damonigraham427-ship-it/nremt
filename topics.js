@@ -75,7 +75,9 @@
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
     if (String(chParam) === '1' && params.get('form') === 'exam') { renderNewCh1Pie(entries.filter(function (e) { return String(e.chapter) === '1'; })); return; }
-    if (String(chParam) === '1') { renderDiagPie(); return; }
+    // Chapter 1 without the exam form IS Diagnostic Chapter 1 now
+    // (Damoni, Dec 1, 2026): its page is the diagnostic list.
+    if (String(chParam) === '1') { location.replace('diagnostic.html'); return; }
     renderChapter(entries.filter(function (e) { return String(e.chapter) === String(chParam); }), chParam, macro);
   }).catch(function () {
     document.getElementById('tp-chapters').textContent = 'Could not load the exam list.';
@@ -140,127 +142,19 @@
     return out;
   }
 
-  // Chapter 1's pie (Damoni, Nov 29, 2026, as corrected the same day):
-  // a SECOND pie in the original pie's place, populated by the
-  // diagnostic — NOT a pie on the diagnostic page (that page stays
-  // list-only). One slice per diagnostic topic (33), sized by question
-  // count. Solid color = marked Done in the diagnostic (diagDone);
-  // faded color = he has left a comment sheet on the topic
-  // (diagCommented, written by diag-sheet.js on each successful send);
-  // pale = neither. Comments the diagCommented key cannot prove are
-  // seeded: medical control (x2), automated external defibrillator,
-  // HIPAA — all Set 1, sent before the key existed — plus intravenous
-  // therapy (Nov 29, 2026, report dg1795989012229; seeded because
-  // whether his phone ran the recording build for that send is
-  // unconfirmed). The outbox holds them permanently, so the seed is a
-  // fact. Nothing here reads attempt history; the diagnostic stays
-  // unscored.
-  var DG_BASE_COMMENTED = { 'medical control': 1, 'automated external defibrillator': 1, 'HIPAA': 1, 'intravenous therapy': 1 };
-  function renderDiagPie() {
-    document.getElementById('tp-title').textContent = 'Chapter 1 \u2014 Diagnostic pie';
-    document.getElementById('tp-note').textContent = 'This pie fills in from the diagnostic: a slice turns faded color once you leave a comment sheet on that topic in the diagnostic, and solid when you mark it Done there. The original Chapter 1 pie is retired; your attempt history is kept in storage, untouched.';
-    document.getElementById('tp-main').hidden = false;
-    var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.textContent = 'Each slice is one diagnostic topic. Solid color = Done \u00B7 faded color = commented \u00B7 pale = not yet. Tap a slice to see its standing.';
-    var dg = document.createElement('p');
-    dg.innerHTML = '<a class="tp-practice" href="diagnostic.html">Chapter 1 \u2014 Diagnostic \u2014 every question, with comment sheets</a>';
-    document.getElementById('tp-main').insertBefore(dg, document.getElementById('tp-main').children[1]);
-
-    var doneMap = {};
-    try { doneMap = JSON.parse(localStorage.getItem('diagDone') || '{}') || {}; } catch (e) { doneMap = {}; }
-    var commentedMap = {};
-    try { commentedMap = JSON.parse(localStorage.getItem('diagCommented') || '{}') || {}; } catch (e) { commentedMap = {}; }
-    function isDone(t) { var r = doneMap[t]; return !!(r && r.done); }
-    function hasCommented(t) { return !!DG_BASE_COMMENTED[t] || !!commentedMap[t]; }
-
-    fetch('nremt-ch1-diagnostic.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
-      var topics = [];
-      var byTopic = {};
-      (d.questions || []).forEach(function (q) {
-        if (!byTopic[q.topic]) {
-          byTopic[q.topic] = { topic: q.topic, fromTest: q.fromTest || '', n: q.topic_n || 0, questions: [] };
-          topics.push(byTopic[q.topic]);
-        }
-        byTopic[q.topic].questions.push(q);
-      });
-      topics.sort(function (a, b) { return a.n - b.n; });
-      var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
-      var covered = topics.filter(function (t) { return isDone(t.topic) || hasCommented(t.topic); }).length;
-
-      var svg = document.getElementById('tp-pie');
-      var detail = document.getElementById('tp-detail');
-      var CX = 210, CY = 210, R = 198;
-      var locked = -1;
-      function drawPie() {
-        var parts = [];
-        var ang = -Math.PI / 2;
-        topics.forEach(function (t, i) {
-          var sweep = (Math.PI * 2) * (t.questions.length / totalQ);
-          var a0 = ang, a1 = ang + sweep; ang = a1;
-          var fill, op;
-          if (isDone(t.topic)) { fill = PALETTE[i % PALETTE.length]; op = '1'; }
-          else if (hasCommented(t.topic)) { fill = PALETTE[i % PALETTE.length]; op = '0.45'; }
-          else { fill = '#e2e8f0'; op = '1'; }
-          var dim = (locked >= 0 && i !== locked) ? ';opacity:0.55' : '';
-          parts.push('<path d="' + wedge(CX, CY, R, a0, a1) + '" fill="' + fill + '" fill-opacity="' + op + '" stroke="#fff" stroke-width="2" data-i="' + i + '" style="cursor:pointer' + dim + '"><title>' + esc(t.topic) + '</title></path>');
-        });
-        parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
-        parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">' + covered + ' / 33</text>');
-        parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="13" fill="#475569">topics covered</text>');
-        svg.innerHTML = parts.join('');
-        svg.querySelectorAll('path[data-i]').forEach(function (p) {
-          p.addEventListener('click', function () {
-            locked = +p.getAttribute('data-i');
-            drawPie();
-            drawDetail();
-          });
-        });
-        var bg = document.getElementById('tp-center-bg');
-        if (bg) bg.addEventListener('click', function () { locked = -1; drawPie(); drawDetail(); });
-      }
-      function drawDetail() {
-        if (locked < 0) {
-          var dc = topics.filter(function (t) { return isDone(t.topic); }).length;
-          var cc = topics.filter(function (t) { return !isDone(t.topic) && hasCommented(t.topic); }).length;
-          detail.innerHTML = '<p class="tp-detail-head">Chapter 1 \u2014 diagnostic standing</p>' +
-            '<p class="tp-detail-counts">' + covered + ' of 33 topics covered \u00B7 ' + cc + ' commented \u00B7 ' + dc + ' marked Done</p>' +
-            '<p class="tp-detail-hint">Tap a slice to see that topic\u2019s standing. Work the slices in the diagnostic \u2014 this pie updates from there.</p>';
-          return;
-        }
-        var t = topics[locked];
-        var state = isDone(t.topic) ? 'Marked Done in the diagnostic.' :
-          (hasCommented(t.topic) ? 'You have commented on this slice in the diagnostic.' : 'Not covered yet \u2014 no comment on it, and not marked Done.');
-        detail.innerHTML =
-          '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[locked % PALETTE.length] + '"></span> ' + esc(t.topic) + '</p>' +
-          '<p class="tp-detail-counts">Topic ' + (locked + 1) + ' of 33 \u00B7 ' + t.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(t.fromTest) + '</p>' +
-          '<p>' + esc(state) + '</p>' +
-          '<p><a class="tp-practice" href="exam.html?exam=nremt-ch1-diagnostic.json&topic=' + encodeURIComponent(t.topic) + '">Open this slice in the diagnostic</a></p>';
-      }
-      drawPie();
-      drawDetail();
-    }).catch(function () {
-      document.getElementById('tp-detail').textContent = 'Could not load the diagnostic questions.';
-    });
-  }
-
   // New Chapter 1 (Damoni, Dec 1, 2026): a REAL exam pie — one slice per
   // topic (33), sized by question count, holding the rebuilt Sets 1-6.
   // Status is the ordinary exam status (latest attempt per topic, plus
   // "Done with this slice" marks); the center shows the mastered share.
   // A slice's panel starts that topic's exam from its set file. No
-  // diagnostic label and no comment coverage here — the diagnostic lives
-  // only under the original Chapter 1 entry (renderDiagPie, untouched).
+  // diagnostic label and no comment coverage here — the diagnostic is
+  // its own entry now (Diagnostic Chapter 1, the list page).
   function renderNewCh1Pie(chEntries) {
-    // Duplicate page (Damoni via Cognitive Psychology Bot, Dec 1, 2026):
-    // chapter1-exam-pie.html renders THIS SAME pie inside old Chapter 1 —
-    // same renderer, same rebuilt-only cutoff, same storage, so its state
-    // can never drift from New Chapter 1's. Only the heading differs.
-    var isDupPage = (location.pathname || '').indexOf('chapter1-exam-pie') >= 0;
-    document.getElementById('tp-title').textContent = isDupPage ? 'Chapter 1 \u2014 Exam pie' : 'New Chapter 1 \u2014 Topics';
+    document.getElementById('tp-title').textContent = 'New Chapter 1 \u2014 Topics';
     document.getElementById('tp-note').textContent = 'Status from your attempts on the REBUILT sets only \u2014 attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct. The % is your mastered share.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.textContent = isDupPage ? 'The rebuilt Chapter 1 exam pie, duplicated inside Chapter 1. It reads the same attempts as New Chapter 1.' : 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
+    if (hint) hint.textContent = 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
     var setEntries = chEntries.filter(function (e) { return /nremt-ch1-set\d+\.json/.test(e.file); });
     Promise.all(setEntries.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {

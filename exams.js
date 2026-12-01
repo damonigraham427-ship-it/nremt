@@ -236,9 +236,19 @@ function renderChapters() {
     const n = inCat.filter(e => (e.chapter === undefined ? 'Other' : String(e.chapter)) === ch).length;
     const label = chapterLabel(ch);
     if (selCategory === 'NREMT' && ch !== 'Other') {
-      wrap.appendChild(navCard(label, 'topic circle \u00B7 practice by topic', PALETTE[i % PALETTE.length], () => {
-        location.href = 'topics.html?ch=' + encodeURIComponent(ch);
-      }));
+      if (ch === '1') {
+        // Diagnostic Chapter 1 (Damoni, Dec 1, 2026, via the Cognitive
+        // Psychology Bot): the OLD Chapter 1 exam entry is gone; in its
+        // place, a diagnostic over the REBUILT questions (a copy of New
+        // Chapter 1 in diagnostic form). The list page is the entrance.
+        wrap.appendChild(navCard('Diagnostic Chapter 1', 'the rebuilt questions \u00B7 not scored', PALETTE[i % PALETTE.length], () => {
+          location.href = 'diagnostic.html';
+        }));
+      } else {
+        wrap.appendChild(navCard(label, 'topic circle \u00B7 practice by topic', PALETTE[i % PALETTE.length], () => {
+          location.href = 'topics.html?ch=' + encodeURIComponent(ch);
+        }));
+      }
       if (ch === '1') {
         // New Chapter 1 (Damoni, Nov 30, 2026; exam form Dec 1, 2026):
         // its own entry in the flat chapter sequence, between Chapter 1
@@ -255,12 +265,6 @@ function renderChapters() {
         // holds questions.
         wrap.appendChild(navCard('Chapter 1 Draft 2', 'new section \u00B7 empty \u00B7 drafting starts here', PALETTE[i % PALETTE.length], () => {
           location.href = 'draft2.html';
-        }));
-        // Chapter 1 exam-pie duplicate (Damoni via Cognitive Psychology
-        // Bot, Dec 1, 2026): old Chapter 1 also carries the rebuilt exam
-        // pie on its own page. The diagnostic page is untouched.
-        wrap.appendChild(navCard('Chapter 1 \u2014 Exam pie', 'the rebuilt sets\u2019 pie \u00B7 inside Chapter 1', PALETTE[i % PALETTE.length], () => {
-          location.href = 'chapter1-exam-pie.html?ch=1&form=exam';
         }));
       }
       return;
