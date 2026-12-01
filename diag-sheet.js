@@ -30,8 +30,22 @@
   // stays). The comment sheet stays: it is the diagnostic's core, and
   // its submissions route to the Cognitive Psychology Bot (routeTo).
   var killStyle = document.createElement('style');
-  killStyle.textContent = '#supporting-btn, #nom-btn, #supporting-panel, #nomenclature-panel, #slice-done-btn, #flag-btn, #quality-btn, #research-btn, #quality-panel, #research-panel { display: none !important; }';
+  killStyle.textContent = '#supporting-btn, #nom-btn, #supporting-panel, #nomenclature-panel, #slice-done-btn, #flag-btn, #quality-btn, #research-btn, #quality-panel, #research-panel, #cogpsych-btn, #cogpsych-panel { display: none !important; }';
   document.head.appendChild(killStyle);
+  // ONE comments section on this diagnostic (Damoni, Dec 1, 2026):
+  // the Cognitive Psychology Bot button + panel from supporting.js
+  // come OFF this page entirely — the comment sheet below is the only
+  // comments section, and it already routes to that bot. The cogpsych
+  // panel is a single global panel that never closes on send and
+  // never hides on question change, which is why one sent comment
+  // ("Sent.") showed up under every later question. supporting.js may
+  // build its row after this script runs, so sweep for the elements.
+  setInterval(function () {
+    ['cogpsych-btn', 'cogpsych-panel'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el && el.parentNode) el.parentNode.removeChild(el);
+    });
+  }, 300);
   (function tagRoute() {
     if (window.examSync && window.examSync.sendReport && !window.examSync.__diagTagged) {
       var orig = window.examSync.sendReport;
@@ -141,9 +155,16 @@
   var textEl = panel.querySelector('#diag-comment');
   var statusEl = panel.querySelector('#diag-status');
 
+  var lastQText = '';
   function refreshCtx() {
     var qt = document.getElementById('question-text');
     var text = qt ? qt.textContent : '';
+    if (lastQText && text && text !== lastQText && !panel.hidden) {
+      panel.hidden = true;
+      textEl.value = '';
+      statusEl.textContent = '';
+    }
+    if (text) lastQText = text;
     var hit = byQuestion[text];
     if (hit) ctx = hit;
     if (ctx) contextEl.textContent = 'Chapter 1, ' + ctx.fromTest + ' \u00B7 Topic: ' + ctx.topic;
@@ -194,8 +215,9 @@
             dc[ctx.topic] = { ts: Date.now() };
             localStorage.setItem('diagCh1Commented', JSON.stringify(dc));
           } catch (e) {}
-          statusEl.textContent = 'Sent \u2713 \u2014 Edison will discuss it with you.';
+          statusEl.textContent = 'Sent \u2713';
           sendBtn.disabled = false;
+          setTimeout(function () { panel.hidden = true; textEl.value = ''; statusEl.textContent = ''; }, 900);
         }).catch(function () {
           statusEl.textContent = 'Could not send \u2014 sign in to sync first (blue bar at the top), then try again.';
           sendBtn.disabled = false;
