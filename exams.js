@@ -267,6 +267,14 @@ function renderChapters() {
           location.href = 'draft2.html';
         }));
       }
+      if (ch === '2') {
+        // Chapter 2 Draft 2 (Damoni, Dec 1, 2026, via the main chat):
+        // just the chapter door, like Chapter 1 Draft 2 — a blank
+        // section under Chapter 2. No exam, no content yet.
+        wrap.appendChild(navCard('Chapter 2 Draft 2', 'new section \u00B7 empty \u00B7 drafting starts here', PALETTE[i % PALETTE.length], () => {
+          location.href = 'draft2-ch2.html';
+        }));
+      }
       return;
     }
     if (selCategory === 'Workout Elements') {
