@@ -746,14 +746,18 @@ function writeBackPopulation() {
 }
 
 
-// "Done with this slice" (Damoni, Nov 28, 2026): a button on EVERY question,
-// in the per-question button row. Pressing it completes the slice the
-// current question belongs to — its topic in this set — by writing a
-// sliceDone record keyed file|topic (synced; the mark stands over attempts
-// until tapped again). It writes only that record: the run, the answers,
-// and his place in the exam are untouched. The button element exists only
-// on pages that opt in (NREMT), and it hides on questions with no topic
-// and on population runs (questions there come from many sets).
+// "Done with this slice" (Damoni, Nov 28, 2026; REDEFINED Dec 2, 2026):
+// the FINISH control for a run. It sits on every question, and clicking
+// it at ANY point — early, mid-test, or at the end — ends the run right
+// there: the answers given so far are scored (unanswered questions
+// count as not correct), the attempt is written exactly like a full
+// finish (examHistory + the lastAttempts backup), and he is sent back
+// to the Baseline book at the same chapter with the tested topic's row
+// showing this run's count and %. The old behavior — flipping a
+// sliceDone mark and leaving him in the test with no score — is GONE:
+// there is no longer a done/mastered state without a percentage behind
+// it. (The Diagnostic Chapter 1 Complete button is a separate control
+// in diag-sheet.js and keeps its own behavior.)
 var sliceDoneBtn = document.getElementById('slice-done-btn');
 function sliceKey() {
   const q = exam && exam.questions ? exam.questions[idx] : null;
@@ -761,23 +765,19 @@ function sliceKey() {
 }
 function refreshSliceBtn() {
   if (!sliceDoneBtn) return;
-  const key = sliceKey();
-  sliceDoneBtn.hidden = isPopulation || !key;
+  sliceDoneBtn.hidden = isPopulation || !sliceKey();
   if (sliceDoneBtn.hidden) return;
-  let rec = null;
-  try { rec = (JSON.parse(localStorage.getItem('sliceDone') || '{}') || {})[key]; } catch (e) { rec = null; }
-  sliceDoneBtn.textContent = (rec && rec.done) ? '\u2713 Done with this slice \u2014 tap to undo' : 'Done with this slice';
+  sliceDoneBtn.textContent = 'Done with this slice';
 }
 if (sliceDoneBtn) {
   sliceDoneBtn.onclick = () => {
-    const key = sliceKey();
-    if (!key) return;
-    let all = {};
-    try { all = JSON.parse(localStorage.getItem('sliceDone') || '{}') || {}; } catch (e) { all = {}; }
-    const cur = !!((all[key] || {}).done);
-    all[key] = { done: !cur, ts: Date.now() };
-    try { localStorage.setItem('sliceDone', JSON.stringify(all)); } catch (e) {}
-    refreshSliceBtn();
+    if (!sliceKey()) return;
+    const q = exam.questions[idx];
+    const topicForUrl = topicParam || (q && q.topic) || null;
+    const chM = /(?:^|[^0-9])ch(\d+)/.exec(file || '');
+    const listUrl = 'topics.html?form=exam' + (chM ? '&open=' + chM[1] : '') + (topicForUrl ? '&topic=' + encodeURIComponent(topicForUrl) : '') + (chM ? '#ch' + chM[1] : '');
+    finish();
+    location.href = listUrl;
   };
   refreshSliceBtn();
 }

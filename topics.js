@@ -252,8 +252,12 @@
           var s = per && per[t.topic];
           if (!s) { t.status = 'Ready to Learn'; t.pct = 0; t.correctN = 0; }
           else { t.pct = Math.round(100 * s.correct / s.n); t.correctN = s.correct; t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
+          // Status comes from attempts ONLY (Damoni, Dec 2, 2026):
+          // a sliceDone mark no longer raises a topic to Mastered —
+          // the summary line and the rows must agree, and there is no
+          // done state without a percentage behind it. (Marks written
+          // earlier stay in storage; they just no longer drive status.)
           t._auto = t.status;
-          if (markDone(t.file, t.topic, CUTOFF)) t.status = 'Mastered';
           topics.push(t);
         });
       });
@@ -428,7 +432,7 @@
       // then apply any manual "Done with this slice" marks, topic by topic.
       g.topics.forEach(function (t) {
         t._auto = t.status;
-        if (sliceIsDone(g.entry.file, t.name)) t.status = 'Mastered';
+        // (sliceDone marks no longer raise status — attempts only, Dec 2, 2026.)
       });
       g.manualDone = g.topics.length > 0 && g.topics.every(function (t) { return sliceIsDone(g.entry.file, t.name); });
       recount(g);
