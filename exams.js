@@ -243,6 +243,9 @@ function renderChapters() {
     wrap.appendChild(navCard('Application book', 'Diagnostic Chapter 1 + Chapter 1 Draft 2 \u00B7 the extra books \u00B7 scroll format', '#2563eb', () => {
       location.href = 'diagnostic.html';
     }));
+    wrap.appendChild(navCard('Questions I Missed', 'by chapter \u00B7 by test section \u00B7 latest attempt only', '#b45309', () => {
+      location.href = 'missed.html';
+    }));
   }
   const inCat = allExams.filter(e => (e.category || 'General') === selCategory);
   const chs = [];
