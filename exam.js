@@ -483,7 +483,11 @@ function show() {
     else tb.hidden = true;
   }
   document.getElementById('feedback').textContent = '';
-  document.getElementById('next-btn').hidden = true;
+  // Next is ALWAYS visible (Damoni, Dec 3, 2026): he can skip a
+  // question without answering it. A skipped question stays
+  // unanswered in the run's record and scores as not correct, the
+  // same rule "Done with this slice" already uses.
+  document.getElementById('next-btn').hidden = false;
   document.getElementById('back-btn').hidden = idx === 0;
   refreshFlagBtn();
   refreshQualityBtn();
