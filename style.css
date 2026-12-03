@@ -159,3 +159,10 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .rb-nav { padding: 6px 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; }
 .rb-ch { font-weight: 700; }
 .rb-list { max-height: 46vh; overflow-y: auto; margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+
+/* Scroll book (Damoni, Dec 2, 2026): Chapter 1 pages show every topic
+   as a section in one scrolling book — no pie, no row selection. */
+.tp-book { display: flex; flex-direction: column; gap: 10px; margin: 10px 0; }
+.tp-sec { border: 1px solid #cbd5e1; border-radius: 12px; background: #fff; padding: 10px 12px; }
+.tp-sec h3 { margin: 0 0 4px; font-size: 16px; }
+.tp-sec p { margin: 4px 0; }

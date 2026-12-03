@@ -74,7 +74,7 @@
     // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
-    if (String(chParam) === '1' && params.get('form') === 'exam') { renderNewCh1Pie(entries.filter(function (e) { return String(e.chapter) === '1'; })); return; }
+    if (params.get('form') === 'exam') { renderBook(entries, chapters, chParam); return; }
     // Chapter 1 without the exam form IS Diagnostic Chapter 1 now
     // (Damoni, Dec 1, 2026): its page is the diagnostic list.
     if (String(chParam) === '1') { location.replace('diagnostic.html'); return; }
@@ -96,7 +96,7 @@
       });
       var a = document.createElement('a');
       a.className = 'nav-card tp-card';
-      a.href = 'topics.html?ch=' + ch;
+      a.href = 'topics.html?ch=' + ch + '&form=exam';
       a.innerHTML = 'Chapter ' + ch + '<small>' + topics + ' topics \u00B7 ' + questions + ' questions</small>';
       box.appendChild(a);
     });
@@ -142,41 +142,65 @@
     return out;
   }
 
-  // New Chapter 1 (Damoni, Dec 1, 2026): a REAL exam pie — one slice per
-  // topic (33), sized by question count, holding the rebuilt Sets 1-6.
-  // Status is the ordinary exam status (latest attempt per topic, plus
-  // "Done with this slice" marks); the center shows the mastered share.
-  // A slice's panel starts that topic's exam from its set file. No
-  // diagnostic label and no comment coverage here — the diagnostic is
-  // its own entry now (Diagnostic Chapter 1, the list page).
-  function renderNewCh1Pie(chEntries) {
-    document.getElementById('tp-title').textContent = 'New Chapter 1 \u2014 Topics';
-    document.getElementById('tp-note').textContent = 'Status from your attempts on the REBUILT sets only \u2014 attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct. The % is your mastered share.';
+  // Baseline Book (Damoni, Dec 2, 2026, via the Cognitive Psychology
+  // Bot): ALL the normal chapters live in ONE book. The scroll
+  // buttons (Back / Forward) move through the book's chapters; each
+  // chapter's part is a scroll book — every topic a section in place,
+  // with its standing (latest attempt per topic, plus "Done with this
+  // slice" marks) and its exam links. No pies anywhere in the book.
+  // Chapter 1 keeps its Dec 1, 2026 rebuild cutoff (attempts and
+  // marks before Dec 1, 2026, 08:15 CST do not count — the rebuilt
+  // sets replaced the questions under the same keys).
+  function renderBook(entries, chapters, chParam) {
+    var ch = String(chParam);
+    document.getElementById('tp-title').textContent = ch === '1' ? 'Baseline Book — New Chapter 1' : 'Baseline Book — Chapter ' + ch;
+    document.getElementById('tp-note').textContent = ch === '1'
+      ? 'Status from your attempts on the REBUILT sets only — attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct.'
+      : 'Status from your attempts. Mastered = 80%+ correct.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.textContent = 'Each row is one topic of the rebuilt Chapter 1 sets. Tap a row to see its standing and start its exam.';
-    var setEntries = chEntries.filter(function (e) { return /nremt-ch1-set\d+\.json/.test(e.file); });
+    if (hint) hint.hidden = true;
+    // Scroll buttons: Back / Forward through the book's chapters.
+    var navBox = document.getElementById('tp-booknav');
+    if (!navBox) {
+      navBox = document.createElement('div');
+      navBox.id = 'tp-booknav';
+      navBox.className = 'rb-head';
+      var piebox = document.querySelector('.tp-piebox');
+      piebox.insertBefore(navBox, piebox.firstChild);
+    }
+    var pos = chapters.map(String).indexOf(ch);
+    var prevCh = pos > 0 ? chapters[pos - 1] : null;
+    var nextCh = pos >= 0 && pos < chapters.length - 1 ? chapters[pos + 1] : null;
+    navBox.innerHTML =
+      '<button type="button" class="rb-nav" id="tp-book-back"' + (prevCh === null ? ' disabled' : '') + '>&larr; Back</button>' +
+      '<span class="rb-ch">Chapter ' + ch + ' of ' + chapters.length + '</span>' +
+      '<button type="button" class="rb-nav" id="tp-book-fwd"' + (nextCh === null ? ' disabled' : '') + '>Forward &rarr;</button>' +
+      '<span class="rb-note">Scroll buttons move through the book</span>';
+    if (prevCh !== null) navBox.querySelector('#tp-book-back').addEventListener('click', function () { location.href = 'topics.html?ch=' + prevCh + '&form=exam'; });
+    if (nextCh !== null) navBox.querySelector('#tp-book-fwd').addEventListener('click', function () { location.href = 'topics.html?ch=' + nextCh + '&form=exam'; });
+
+    var chEntries = entries.filter(function (e) { return String(e.chapter) === ch; });
+    var setEntries = chEntries.filter(function (e) { return /-set\d+\.json$/.test(e.file); });
     Promise.all(setEntries.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
         return { entry: e, questions: d.questions || [] };
       }).catch(function () { return { entry: e, questions: [] }; });
     })).then(function (groups) {
       var topics = [];
-      // Rebuild cutoff (Damoni, Dec 1, 2026): the rebuilt sets replaced
-      // the questions under the SAME file/topic keys, so legacy attempts
-      // would otherwise score against questions they never faced (their
-      // missed lists name the old texts) and show false mastery. Only
-      // attempts and slice marks at or after the final rebuilt content
-      // (Dec 1, 2026, 08:15 CST) count on this pie. Stored history is
-      // NOT touched \u2014 the filter applies only while this pie computes.
-      var NEW_CH1_CUTOFF = Date.parse('2026-12-01T14:15:00Z');
-      function newDone(f, topic) { var r = sliceDone[f + '|' + topic]; return !!(r && r.done && (+r.ts || 0) >= NEW_CH1_CUTOFF); }
+      var CUTOFF = ch === '1' ? Date.parse('2026-12-01T14:15:00Z') : 0;
+      function markDone(f, topic) {
+        var r = sliceDone[f + '|' + topic];
+        return !!(r && r.done && (!CUTOFF || (+r.ts || 0) >= CUTOFF));
+      }
       var fullHist = hist;
-      var cutHist = {};
-      Object.keys(fullHist || {}).forEach(function (k) {
-        cutHist[k] = (fullHist[k] || []).filter(function (a) { return a && (Date.parse(a.ts || '') || 0) >= NEW_CH1_CUTOFF; });
-      });
-      hist = cutHist;
+      if (CUTOFF) {
+        var cutHist = {};
+        Object.keys(fullHist || {}).forEach(function (k) {
+          cutHist[k] = (fullHist[k] || []).filter(function (a) { return a && (Date.parse(a.ts || '') || 0) >= CUTOFF; });
+        });
+        hist = cutHist;
+      }
       groups.forEach(function (g) {
         var per = statusFor(g.entry.file, g.questions);
         var byTopic = {};
@@ -191,7 +215,7 @@
           if (!s) { t.status = 'Ready to Learn'; t.pct = 0; t.correctN = 0; }
           else { t.pct = Math.round(100 * s.correct / s.n); t.correctN = s.correct; t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
           t._auto = t.status;
-          if (newDone(t.file, t.topic)) t.status = 'Mastered';
+          if (markDone(t.file, t.topic)) t.status = 'Mastered';
           topics.push(t);
         });
       });
@@ -199,83 +223,58 @@
       topics.sort(function (a, b) { return a.n - b.n; });
       var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
       var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
-      var overallPct = topics.length ? Math.round(100 * mastered / topics.length) : 0;
 
-      var svg = document.getElementById('tp-pie');
-      var detail = document.getElementById('tp-detail');
-      var CX = 210, CY = 210, R = 198;
-      var locked = -1;
       var svgEl = document.getElementById('tp-pie');
       if (svgEl) svgEl.style.display = 'none';
-      var rowsBox = document.getElementById('tp-rows');
-      if (!rowsBox) {
-        rowsBox = document.createElement('div');
-        rowsBox.id = 'tp-rows';
-        rowsBox.className = 'tp-rows';
-        detail.parentNode.insertBefore(rowsBox, detail);
+      var detail = document.getElementById('tp-detail');
+      var bookBox = document.getElementById('tp-book');
+      if (!bookBox) {
+        bookBox = document.createElement('div');
+        bookBox.id = 'tp-book';
+        bookBox.className = 'tp-book';
+        detail.parentNode.insertBefore(bookBox, detail);
       }
-      function drawRows() {
+      function drawBook() {
+        var lc = topics.filter(function (x) { return x._auto === 'Learning'; }).length;
+        var rc = topics.filter(function (x) { return x._auto === 'Ready to Learn'; }).length;
+        detail.innerHTML =
+          '<p class="tp-detail-counts">' + mastered + ' of ' + topics.length + ' topics mastered · ' + lc + ' learning · ' + rc + ' ready to learn · ' + totalQ + ' questions</p>' +
+          '<p class="tp-detail-hint">Scroll the book: every topic is a section with its standing and its exam.</p>';
         var parts = [];
         topics.forEach(function (t, i) {
-          parts.push('<button type="button" class="tp-row' + (i === locked ? ' tp-row-locked' : '') + '" data-i="' + i + '">' +
-            '<span class="tp-row-n">' + (i + 1) + '.</span>' +
-            '<span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span>' +
-            '<span class="tp-row-name">' + esc(t.topic) + '</span>' +
-            '<span class="tp-row-count">' + t.correctN + ' of ' + t.questions.length + ' complete</span>' +
-            '<span class="tp-row-status">' + esc(t.status) + '</span></button>');
+          var done = markDone(t.file, t.topic);
+          var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered — 80%+ on your latest attempt.') :
+            (t.status === 'Learning' ? 'Learning — latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn — no finished attempt on this topic yet.');
+          parts.push('<div class="tp-sec"><h3><span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span> ' + (i + 1) + '. <a href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + esc(t.topic) + '</a> <span class="tp-row-count">' + t.pct + '%</span></h3>' +
+            '<p>' + t.pct + '% · ' + t.correctN + ' of ' + t.questions.length + ' complete · from ' + esc(t.setName) + '</p>' +
+            '<p>' + esc(state) + '</p>' +
+            '<p><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(t.file) + '">Open the full set</a></p>' +
+            '<p><button type="button" class="tp-done-btn" data-i="' + i + '">' + (done ? 'Undo — not done with this slice' : 'Done with this slice') + '</button></p></div>');
         });
-        rowsBox.innerHTML = parts.join('');
-        rowsBox.querySelectorAll('.tp-row').forEach(function (r) {
-          r.addEventListener('click', function () {
-            var i = +r.getAttribute('data-i');
-            locked = (locked === i) ? -1 : i;
-            drawRows();
-            drawDetail();
+        bookBox.innerHTML = parts.join('');
+        bookBox.querySelectorAll('.tp-done-btn').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var t = topics[+b.getAttribute('data-i')];
+            setSliceDone(t.file, t.topic, !markDone(t.file, t.topic));
+            t.status = markDone(t.file, t.topic) ? 'Mastered' : t._auto;
+            mastered = topics.filter(function (x) { return x.status === 'Mastered'; }).length;
+            drawBook();
           });
         });
       }
-      function drawDetail() {
-        if (locked < 0) {
-          var lc = topics.filter(function (t) { return t.status === 'Learning'; }).length;
-          var rc = topics.filter(function (t) { return t.status === 'Ready to Learn'; }).length;
-          detail.innerHTML = '<p class="tp-detail-head">New Chapter 1 \u2014 exam standing</p>' +
-            '<p class="tp-detail-counts">' + mastered + ' of 33 topics mastered \u00B7 ' + lc + ' learning \u00B7 ' + rc + ' ready to learn \u00B7 ' + totalQ + ' questions</p>' +
-            '<p class="tp-detail-hint">Tap a slice to see that topic\u2019s standing and start its exam.</p>';
-          return;
-        }
-        var t = topics[locked];
-        var done = newDone(t.file, t.topic);
-        var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered \u2014 80%+ on your latest attempt.') :
-          (t.status === 'Learning' ? 'Learning \u2014 latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn \u2014 no finished attempt on this topic yet.');
-        detail.innerHTML =
-          '<p class="tp-detail-head"><span class="tp-chip-color" style="background:' + PALETTE[locked % PALETTE.length] + '"></span> ' + esc(t.topic) + '</p>' +
-          '<p class="tp-detail-counts">Topic ' + (locked + 1) + ' of 33 \u00B7 ' + t.questions.length + ' questions \u00B7 from Chapter 1, ' + esc(t.setName) + '</p>' +
-          '<p>' + esc(state) + '</p>' +
-          '<p><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">Start this topic exam</a></p>' +
-          '<p><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(t.file) + '">Open the full set</a></p>' +
-          '<p><button type="button" class="tp-done-btn">' + (done ? 'Undo \u2014 not done with this slice' : 'Done with this slice') + '</button></p>';
-        var btn = detail.querySelector('.tp-done-btn');
-        if (btn) btn.addEventListener('click', function () {
-          setSliceDone(t.file, t.topic, !done);
-          t.status = newDone(t.file, t.topic) ? 'Mastered' : t._auto;
-          mastered = topics.filter(function (x) { return x.status === 'Mastered'; }).length;
-          overallPct = topics.length ? Math.round(100 * mastered / topics.length) : 0;
-          drawRows();
-          drawDetail();
-        });
-      }
-      drawRows();
-      drawDetail();
+      drawBook();
     }).catch(function () {
-      document.getElementById('tp-detail').textContent = 'Could not load the Chapter 1 questions.';
+      document.getElementById('tp-detail').textContent = 'Could not load this chapter.';
     });
   }
 
   function renderChapter(es, ch, macro) {
     var _svg = document.getElementById('tp-pie');
     if (_svg) _svg.style.display = '';
-    var _rows = document.getElementById('tp-rows');
-    if (_rows && _rows.parentNode) _rows.parentNode.removeChild(_rows);
+    var _hint = document.querySelector('.tp-center-hint');
+    if (_hint) _hint.hidden = false;
+    var _book = document.getElementById('tp-book');
+    if (_book && _book.parentNode) _book.parentNode.removeChild(_book);
     document.getElementById('tp-title').textContent = 'Chapter ' + ch + ' \u2014 Topics';
     document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share. A set\u2019s panel has a \u201CDone with this slice\u201D button: it marks the whole set complete, and it stands until you tap it again.';
     document.getElementById('tp-main').hidden = false;

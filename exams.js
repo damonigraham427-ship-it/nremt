@@ -226,6 +226,24 @@ function renderCategories() {
 function renderChapters() {
   const wrap = document.getElementById('level-chapters');
   wrap.innerHTML = '';
+  if (selCategory === 'NREMT') {
+    // My Book List (Damoni, Dec 2, 2026, via the Cognitive Psychology
+    // Bot): NO portal entry step — the first thing on this screen is
+    // the Book List. Baseline book = New Chapter 1 (the main book).
+    // Application book = the extra books (Diagnostic Chapter 1 and
+    // Chapter 1 Draft 2), in scroll format, built to take more
+    // chapters' extras later. Chapter 1 has no cards in the chapter
+    // sequence below — the Book List is its door.
+    const bl = document.createElement('div');
+    bl.innerHTML = '<h2>My Book List</h2>';
+    wrap.appendChild(bl);
+    wrap.appendChild(navCard('Baseline book', 'New Chapter 1 \u00B7 the main book \u00B7 scroll format', '#0f766e', () => {
+      location.href = 'topics.html?ch=1&form=exam';
+    }));
+    wrap.appendChild(navCard('Application book', 'Diagnostic Chapter 1 + Chapter 1 Draft 2 \u00B7 the extra books \u00B7 scroll format', '#2563eb', () => {
+      location.href = 'diagnostic.html';
+    }));
+  }
   const inCat = allExams.filter(e => (e.category || 'General') === selCategory);
   const chs = [];
   inCat.forEach(e => {
@@ -236,45 +254,9 @@ function renderChapters() {
     const n = inCat.filter(e => (e.chapter === undefined ? 'Other' : String(e.chapter)) === ch).length;
     const label = chapterLabel(ch);
     if (selCategory === 'NREMT' && ch !== 'Other') {
-      if (ch === '1') {
-        // Diagnostic Chapter 1 (Damoni, Dec 1, 2026, via the Cognitive
-        // Psychology Bot): the OLD Chapter 1 exam entry is gone; in its
-        // place, a diagnostic over the REBUILT questions (a copy of New
-        // Chapter 1 in diagnostic form). The list page is the entrance.
-        wrap.appendChild(navCard('Diagnostic Chapter 1', 'the rebuilt questions \u00B7 not scored', PALETTE[i % PALETTE.length], () => {
-          location.href = 'diagnostic.html';
-        }));
-      } else {
-        wrap.appendChild(navCard(label, 'topic circle \u00B7 practice by topic', PALETTE[i % PALETTE.length], () => {
-          location.href = 'topics.html?ch=' + encodeURIComponent(ch);
-        }));
-      }
-      if (ch === '1') {
-        // New Chapter 1 (Damoni, Nov 30, 2026; exam form Dec 1, 2026):
-        // its own entry in the flat chapter sequence, between Chapter 1
-        // and Chapter 2 — a real exam pie of the rebuilt sets. The
-        // diagnostic stays behind the original Chapter 1 entry only.
-        wrap.appendChild(navCard('New Chapter 1', 'topic circle \u00B7 practice by topic', '#0f766e', () => {
-          location.href = 'topics.html?ch=1&form=exam';
-        }));
-        // Chapter 1 Draft 2 (Damoni, Dec 1, 2026): a standalone NEW
-        // section under New Chapter 1 — NOT a copy of anything. It
-        // starts empty; its own page, its own state keys (diag3Done /
-        // diag3Commented / diagSentences under nremt-ch1-draft2.json)
-        // are reserved so the diagnostic form applies the moment it
-        // holds questions.
-        wrap.appendChild(navCard('Chapter 1 Draft 2', 'new section \u00B7 empty \u00B7 drafting starts here', PALETTE[i % PALETTE.length], () => {
-          location.href = 'draft2.html';
-        }));
-      }
-      if (ch === '2') {
-        // Chapter 2 Draft 2 (Damoni, Dec 1, 2026, via the main chat):
-        // just the chapter door, like Chapter 1 Draft 2 — a blank
-        // section under Chapter 2. No exam, no content yet.
-        wrap.appendChild(navCard('Chapter 2 Draft 2', 'new section \u00B7 empty \u00B7 drafting starts here', PALETTE[i % PALETTE.length], () => {
-          location.href = 'draft2-ch2.html';
-        }));
-      }
+      // No chapter cards (Damoni, Dec 2, 2026): the normal chapters
+      // live in the Baseline book and the extras in the Application
+      // book — the Book List above is the only door on this screen.
       return;
     }
     if (selCategory === 'Workout Elements') {
