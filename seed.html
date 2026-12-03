@@ -57,9 +57,12 @@
     }
     var guard = 0;
     while (tryWrite() && guard < 800) { pad += chunk; guard++; }
-    // step back: shrink pad until the write fits again; if the bulk
-    // alone already overflows (small-quota browser), drop filler keys
-    while (!tryWrite() && pad.length > 0) { pad = pad.slice(0, pad.length - 2048); }
+    // step back in FINE steps: shrink pad until the write fits again,
+    // leaving under ~200 characters of headroom — less than any real
+    // attempt record, so the next finish-write cannot fit on top. (A
+    // coarse 2 KB step-back left enough slack for a small topic-run
+    // record to squeeze in, which is why the first run passed.)
+    while (!tryWrite() && pad.length > 0) { pad = pad.slice(0, pad.length - 100); }
     var fillerKeys = Object.keys(hist).filter(function (k) { return k.indexOf('#topic:seeded') !== -1; });
     while (!tryWrite() && fillerKeys.length) { delete hist[fillerKeys.pop()]; }
     tryWrite();
