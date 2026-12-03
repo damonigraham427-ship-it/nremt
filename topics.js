@@ -329,6 +329,28 @@
           if (body) body.style.display = body.style.display === 'none' ? '' : 'none';
         });
       });
+      // Return landing (Damoni, Dec 2, 2026): a finished test sends
+      // him back with ?open=<chapter>&topic=<name> — scroll that
+      // chapter's part into view and flash the tested topic's row so
+      // he lands on the updated %.
+      var openCh = params.get('open');
+      if (openCh) {
+        var head = shell.bookBox.querySelector('.tp-ch-head[data-ch="' + openCh + '"]');
+        var body2 = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + openCh + '"]');
+        if (body2) body2.style.display = '';
+        if (head) setTimeout(function () { head.scrollIntoView({ block: 'start' }); }, 60);
+        var topicWanted = params.get('topic');
+        if (topicWanted && body2) {
+          body2.querySelectorAll('a').forEach(function (a) {
+            if (a.textContent.replace(/^\s*\d+\.\s*/, '').trim() === topicWanted) {
+              var row = a.parentElement || a;
+              row.style.background = '#fef08a';
+              setTimeout(function () { row.style.background = ''; }, 2600);
+              setTimeout(function () { a.scrollIntoView({ block: 'center' }); }, 120);
+            }
+          });
+        }
+      }
     }).catch(function () {
       shell.detail.textContent = 'Could not load the book.';
     });

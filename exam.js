@@ -523,6 +523,15 @@ function finish() {
   document.getElementById('progress').textContent = '';
   document.getElementById('result-box').hidden = false;
   document.getElementById('score').textContent = 'Score: ' + score + ' of ' + exam.questions.length;
+  // Back to the topic set list (Damoni, Dec 2, 2026): a finished run's
+  // way forward is the Baseline book, opened at the chapter he tested
+  // with the tested topic's row in view — not a dead-end results page.
+  var toList = document.getElementById('to-list-btn');
+  if (toList) {
+    var chM = /(?:^|[^0-9])ch(\d+)/.exec(file || '');
+    var listUrl = 'topics.html?form=exam' + (chM ? '&open=' + chM[1] : '') + (topicParam ? '&topic=' + encodeURIComponent(topicParam) : '') + (chM ? '#ch' + chM[1] : '');
+    toList.onclick = function () { location.href = listUrl; };
+  }
 
   lastMissed = [];
   exam.questions.forEach((q, i) => {
