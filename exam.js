@@ -396,6 +396,7 @@ Promise.all([
 
 function refreshFlagBtn() {
   const btn = document.getElementById('flag-btn');
+  if (!btn) return;
   const on = flagged.has(idx);
   btn.textContent = on ? '\u2605 Flagged: needs more work' : '\u2606 Needs more work';
   btn.classList.toggle('flagged-on', on);
@@ -411,6 +412,7 @@ function refreshResearchBtn() {
 
 function refreshQualityBtn() {
   const btn = document.getElementById('quality-btn');
+  if (!btn) return;
   const on = quality.has(idx);
   btn.textContent = on ? '\u2691 In quality review' : '\u2691 Quality review';
   btn.classList.toggle('quality-on', on);
@@ -556,14 +558,6 @@ function finish() {
   // need review \u2014 a flagged question answered correctly is not listed here.
   // The saved attempt record keeps the full flagged list; this is display only.
   const reviewFlagged = lastFlagged.filter(m => m.result === 'answered incorrectly');
-  const flist = document.getElementById('flagged-list');
-  flist.innerHTML = '';
-  reviewFlagged.forEach(m => {
-    const li = document.createElement('li');
-    li.textContent = m.question + ' — Correct: ' + m.correct + ' · You ' + m.result + (m.source ? ' · Deck: ' + m.source : '') + (m.explanation ? ' · ' + m.explanation : '');
-    flist.appendChild(li);
-  });
-  document.getElementById('no-flagged').hidden = reviewFlagged.length !== 0;
 
   lastQuality = [...quality].sort((a, b) => a - b).map(i => {
     const q = exam.questions[i];
@@ -576,14 +570,6 @@ function finish() {
       result: answers[i] === q.answer ? 'answered correctly' : 'answered incorrectly'
     };
   });
-  const qlist = document.getElementById('quality-list');
-  qlist.innerHTML = '';
-  lastQuality.forEach(m => {
-    const li = document.createElement('li');
-    li.textContent = m.question + ' — Correct: ' + m.correct + ' · You ' + m.result + (m.source ? ' · Deck: ' + m.source : '') + (m.explanation ? ' · ' + m.explanation : '');
-    qlist.appendChild(li);
-  });
-  document.getElementById('no-quality').hidden = lastQuality.length !== 0;
 
   // Further research (Damoni, Nov 26, 2026): the question was RESOURCEFUL —
   // he wants the depth in its context turned into NEW questions. The full
@@ -602,16 +588,6 @@ function finish() {
       result: answers[i] === q.answer ? 'answered correctly' : 'answered incorrectly'
     };
   });
-  const rlist = document.getElementById('research-list');
-  if (rlist) {
-    rlist.innerHTML = '';
-    lastResearch.forEach(m => {
-      const li = document.createElement('li');
-      li.textContent = m.question + ' — Correct: ' + m.correct + (m.topic ? ' · Topic: ' + m.topic : '') + (m.explanation ? ' · ' + m.explanation : '');
-      rlist.appendChild(li);
-    });
-    document.getElementById('no-research').hidden = lastResearch.length !== 0;
-  }
 
   try {
     const all = JSON.parse(localStorage.getItem('examHistory') || '{}');
@@ -708,15 +684,6 @@ function writeBackPopulation() {
   });
 }
 
-document.getElementById('flag-btn').onclick = () => {
-  if (flagged.has(idx)) flagged.delete(idx); else flagged.add(idx);
-  refreshFlagBtn();
-  refreshQualityBtn();
-  refreshResearchBtn();
-  saveProgress();
-};
-document.getElementById('quality-btn').onclick = () => { openQualityPanel(); };
-document.getElementById('research-btn').onclick = () => { openResearchPanel(); };
 
 // "Done with this slice" (Damoni, Nov 28, 2026): a button on EVERY question,
 // in the per-question button row. Pressing it completes the slice the
@@ -766,55 +733,6 @@ function researchNotesAll() {
   try { return JSON.parse(localStorage.getItem('researchNotes') || '{}'); } catch (e) { return {}; }
 }
 function researchNoteKey() { return storageKey + '||' + exam.questions[idx].question; }
-function saveResearchComment() {
-  const ta = document.getElementById('research-comment');
-  if (!ta) return;
-  const notes = researchNotesAll();
-  notes[researchNoteKey()] = ta.value;
-  try { localStorage.setItem('researchNotes', JSON.stringify(notes)); } catch (e) { /* storage unavailable */ }
-}
-function openResearchPanel() {
-  if (!research.has(idx)) { research.add(idx); refreshResearchBtn(); saveProgress(); }
-  document.getElementById('research-q').textContent = exam.questions[idx].question;
-  document.getElementById('research-comment').value = researchNotesAll()[researchNoteKey()] || '';
-  document.getElementById('research-status').textContent = '';
-  document.getElementById('research-panel').hidden = false;
-}
-document.getElementById('research-comment').addEventListener('change', saveResearchComment);
-document.getElementById('research-close').onclick = () => { saveResearchComment(); document.getElementById('research-panel').hidden = true; };
-document.getElementById('research-unmark').onclick = () => {
-  saveResearchComment();
-  research.delete(idx);
-  refreshResearchBtn();
-  saveProgress();
-  document.getElementById('research-panel').hidden = true;
-};
-document.getElementById('research-send').onclick = () => {
-  saveResearchComment();
-  const status = document.getElementById('research-status');
-  const btn = document.getElementById('research-send');
-  const notes = researchNotesAll();
-  const items = buildLive().researchQs.map(function (m) {
-    return { n: m.n, question: m.question, topic: m.topic || '', correct: m.correct, explanation: m.explanation || '', comment: notes[storageKey + '||' + m.question] || '', result: m.result || '' };
-  });
-  if (!items.length) { status.textContent = 'Nothing to send yet.'; return; }
-  const report = { id: 'fr' + Date.now(), ts: new Date().toISOString(), page: 'research', type: 'research', file: storageKey, groups: [{ title: examTitle + ' \u2014 in progress', items: items }] };
-  btn.disabled = true;
-  status.textContent = 'Sending\u2026';
-  const wait = setInterval(function () {
-    if (window.examSync) {
-      clearInterval(wait);
-      window.examSync.sendReport(report).then(function () {
-        status.textContent = 'Sent \u2713 \u2014 Edison will message you to discuss.';
-        btn.disabled = false;
-      }).catch(function () {
-        status.textContent = 'Could not send \u2014 sign in to sync first (blue bar at the top), then try again.';
-        btn.disabled = false;
-      });
-    }
-  }, 200);
-  setTimeout(function () { clearInterval(wait); if (btn.disabled) { status.textContent = 'Could not send \u2014 sign in to sync first (blue bar at the top), then try again.'; btn.disabled = false; } }, 12000);
-};
 
 // Inline quality review (Damoni, Nov 25, 2026): the Quality review button
 // opens the form right here in the exam \u2014 no trip to the Quality page,
@@ -827,55 +745,6 @@ function qualityNotesAll() {
   try { return JSON.parse(localStorage.getItem('qualityNotes') || '{}'); } catch (e) { return {}; }
 }
 function qualityNoteKey() { return storageKey + '||' + exam.questions[idx].question; }
-function saveQualityComment() {
-  const ta = document.getElementById('quality-comment');
-  if (!ta) return;
-  const notes = qualityNotesAll();
-  notes[qualityNoteKey()] = ta.value;
-  try { localStorage.setItem('qualityNotes', JSON.stringify(notes)); } catch (e) { /* storage unavailable */ }
-}
-function openQualityPanel() {
-  if (!quality.has(idx)) { quality.add(idx); refreshQualityBtn(); saveProgress(); }
-  document.getElementById('quality-q').textContent = exam.questions[idx].question;
-  document.getElementById('quality-comment').value = qualityNotesAll()[qualityNoteKey()] || '';
-  document.getElementById('quality-status').textContent = '';
-  document.getElementById('quality-panel').hidden = false;
-}
-document.getElementById('quality-comment').addEventListener('change', saveQualityComment);
-document.getElementById('quality-close').onclick = () => { saveQualityComment(); document.getElementById('quality-panel').hidden = true; };
-document.getElementById('quality-unmark').onclick = () => {
-  saveQualityComment();
-  quality.delete(idx);
-  refreshQualityBtn();
-  saveProgress();
-  document.getElementById('quality-panel').hidden = true;
-};
-document.getElementById('quality-send').onclick = () => {
-  saveQualityComment();
-  const status = document.getElementById('quality-status');
-  const btn = document.getElementById('quality-send');
-  const notes = qualityNotesAll();
-  const items = buildLive().qualityQs.map(function (m) {
-    return { n: m.n, question: m.question, correct: m.correct, explanation: m.explanation || '', comment: notes[storageKey + '||' + m.question] || '', result: m.result || '' };
-  });
-  if (!items.length) { status.textContent = 'Nothing to send yet.'; return; }
-  const report = { id: 'r' + Date.now(), ts: new Date().toISOString(), page: 'quality', groups: [{ title: examTitle + ' \u2014 in progress', items: items }] };
-  btn.disabled = true;
-  status.textContent = 'Sending\u2026';
-  const wait = setInterval(function () {
-    if (window.examSync) {
-      clearInterval(wait);
-      window.examSync.sendReport(report).then(function () {
-        status.textContent = 'Sent \u2713 \u2014 Edison will message you to discuss.';
-        btn.disabled = false;
-      }).catch(function () {
-        status.textContent = 'Could not send \u2014 sign in to sync first (blue bar at the top), then try again.';
-        btn.disabled = false;
-      });
-    }
-  }, 200);
-  setTimeout(function () { clearInterval(wait); if (btn.disabled) { status.textContent = 'Could not send \u2014 sign in to sync first (blue bar at the top), then try again.'; btn.disabled = false; } }, 12000);
-};
 document.getElementById('next-btn').onclick = () => {
   idx++;
   if (idx < exam.questions.length) { show(); renderAnswered(); saveProgress(); return; }
