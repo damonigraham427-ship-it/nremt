@@ -21,9 +21,15 @@
     var entries = (data.exams || []).filter(function (e) { return e.category === 'NREMT' && e.chapter && e.chapter !== 'Other'; });
     var hist = histAll();
     var byChapter = {};
+    // Cutoff (Damoni, Dec 2, 2026): the booklet counts ONLY attempts
+    // made on or after today — Dec 2, 2026, 12:00 AM America/Chicago.
+    // Older attempts stay in storage untouched; they just never show.
+    var CUTOFF = Date.parse('2026-12-02T06:00:00Z');
     entries.forEach(function (e) {
       var runs = hist[e.file];
       if (!Array.isArray(runs) || !runs.length) return;
+      runs = runs.filter(function (a) { return a && (Date.parse(a.ts || '') || 0) >= CUTOFF; });
+      if (!runs.length) return;
       var latest = runs[0]; // history is newest-first per file key
       var missed = (latest && latest.missed) || [];
       if (!missed.length) return;
