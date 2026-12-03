@@ -238,7 +238,7 @@ function renderChapters() {
     bl.innerHTML = '<h2>My Book List</h2>';
     wrap.appendChild(bl);
     wrap.appendChild(navCard('Baseline book', 'New Chapter 1 \u00B7 the main book \u00B7 scroll format', '#0f766e', () => {
-      location.href = 'topics.html?ch=1&form=exam';
+      location.href = 'topics.html?form=exam';
     }));
     wrap.appendChild(navCard('Application book', 'Diagnostic Chapter 1 + Chapter 1 Draft 2 \u00B7 the extra books \u00B7 scroll format', '#2563eb', () => {
       location.href = 'diagnostic.html';

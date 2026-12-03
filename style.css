@@ -166,3 +166,4 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .tp-sec { border: 1px solid #cbd5e1; border-radius: 12px; background: #fff; padding: 10px 12px; }
 .tp-sec h3 { margin: 0 0 4px; font-size: 16px; }
 .tp-sec p { margin: 4px 0; }
+.tp-ch-head { cursor: pointer; margin: 18px 0 6px; }

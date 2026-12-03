@@ -67,14 +67,15 @@
     var chapters = [];
     entries.forEach(function (e) { if (chapters.indexOf(e.chapter) === -1) chapters.push(e.chapter); });
     chapters.sort(function (a, b) { return a - b; });
-    if (!chParam) return renderCards(entries, chapters);
+    if (!chParam && params.get('form') !== 'exam') return renderCards(entries, chapters);
     var macro = allNremt.filter(function (e) { return /macro/.test(e.file) && String(e.chapter) === String(chParam); })[0] || null;
     // Chapter 1 (Damoni, Nov 29, 2026): the ORIGINAL Ch 1 pie (the 6
     // sets) is removed. In its place sits a SECOND pie populated by
     // the diagnostic (see renderDiagPie). His Ch 1 attempt history and
     // the set files stay in storage untouched. Other chapters render
     // as before; Macro and Case Study pies too.
-    if (params.get('form') === 'exam') { renderBook(entries, chapters, chParam); return; }
+    if (params.get('form') === 'exam' && chParam) { renderBook(entries, chapters, chParam); return; }
+    if (params.get('form') === 'exam') { renderBookAll(entries, chapters); return; }
     // Chapter 1 without the exam form IS Diagnostic Chapter 1 now
     // (Damoni, Dec 1, 2026): its page is the diagnostic list.
     if (String(chParam) === '1') { location.replace('diagnostic.html'); return; }
@@ -143,56 +144,26 @@
   }
 
   // Baseline Book (Damoni, Dec 2, 2026, via the Cognitive Psychology
-  // Bot): ALL the normal chapters live in ONE book. The scroll
-  // buttons (Back / Forward) move through the book's chapters; each
-  // chapter's part is a scroll book — every topic a section in place,
-  // with its standing (latest attempt per topic, plus "Done with this
-  // slice" marks) and its exam links. No pies anywhere in the book.
-  // Chapter 1 keeps its Dec 1, 2026 rebuild cutoff (attempts and
-  // marks before Dec 1, 2026, 08:15 CST do not count — the rebuilt
-  // sets replaced the questions under the same keys).
-  function renderBook(entries, chapters, chParam) {
-    var ch = String(chParam);
-    document.getElementById('tp-title').textContent = ch === '1' ? 'Baseline Book — New Chapter 1' : 'Baseline Book — Chapter ' + ch;
-    document.getElementById('tp-note').textContent = ch === '1'
-      ? 'Status from your attempts on the REBUILT sets only — attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct.'
-      : 'Status from your attempts. Mastered = 80%+ correct.';
-    document.getElementById('tp-main').hidden = false;
-    var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.hidden = true;
-    // Scroll buttons: Back / Forward through the book's chapters.
-    var navBox = document.getElementById('tp-booknav');
-    if (!navBox) {
-      navBox = document.createElement('div');
-      navBox.id = 'tp-booknav';
-      navBox.className = 'rb-head';
-      var piebox = document.querySelector('.tp-piebox');
-      piebox.insertBefore(navBox, piebox.firstChild);
-    }
-    var pos = chapters.map(String).indexOf(ch);
-    var prevCh = pos > 0 ? chapters[pos - 1] : null;
-    var nextCh = pos >= 0 && pos < chapters.length - 1 ? chapters[pos + 1] : null;
-    navBox.innerHTML =
-      '<button type="button" class="rb-nav" id="tp-book-back"' + (prevCh === null ? ' disabled' : '') + '>&larr; Back</button>' +
-      '<span class="rb-ch">Chapter ' + ch + ' of ' + chapters.length + '</span>' +
-      '<button type="button" class="rb-nav" id="tp-book-fwd"' + (nextCh === null ? ' disabled' : '') + '>Forward &rarr;</button>' +
-      '<span class="rb-note">Scroll buttons move through the book</span>';
-    if (prevCh !== null) navBox.querySelector('#tp-book-back').addEventListener('click', function () { location.href = 'topics.html?ch=' + prevCh + '&form=exam'; });
-    if (nextCh !== null) navBox.querySelector('#tp-book-fwd').addEventListener('click', function () { location.href = 'topics.html?ch=' + nextCh + '&form=exam'; });
-
-    var chEntries = entries.filter(function (e) { return String(e.chapter) === ch; });
-    var setEntries = chEntries.filter(function (e) { return /-set\d+\.json$/.test(e.file); });
-    Promise.all(setEntries.map(function (e) {
+  // Bot; refined same day): ALL the normal chapters in ONE scrolling
+  // book. He scrolls between chapters — no Back/Forward buttons.
+  // Each chapter is a headed part; clicking the chapter heading opens
+  // or closes its part (the heading is the control, no extra button).
+  // Underneath each chapter, its topics are sections in place showing
+  // the topic's PERCENTAGE complete; clicking a topic's name opens
+  // that topic's test. "Done with this slice" lives inside the test,
+  // not in the sections. No pies anywhere in the book. Chapter 1
+  // keeps its Dec 1, 2026 rebuild cutoff (attempts and marks before
+  // Dec 1, 2026, 08:15 CST do not count — the rebuilt sets replaced
+  // the questions under the same keys).
+  function chapterTopics(entries, ch) {
+    var setEntries = entries.filter(function (e) { return String(e.chapter) === String(ch) && /-set\d+\.json$/.test(e.file); });
+    return Promise.all(setEntries.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
         return { entry: e, questions: d.questions || [] };
       }).catch(function () { return { entry: e, questions: [] }; });
     })).then(function (groups) {
       var topics = [];
-      var CUTOFF = ch === '1' ? Date.parse('2026-12-01T14:15:00Z') : 0;
-      function markDone(f, topic) {
-        var r = sliceDone[f + '|' + topic];
-        return !!(r && r.done && (!CUTOFF || (+r.ts || 0) >= CUTOFF));
-      }
+      var CUTOFF = String(ch) === '1' ? Date.parse('2026-12-01T14:15:00Z') : 0;
       var fullHist = hist;
       if (CUTOFF) {
         var cutHist = {};
@@ -215,56 +186,89 @@
           if (!s) { t.status = 'Ready to Learn'; t.pct = 0; t.correctN = 0; }
           else { t.pct = Math.round(100 * s.correct / s.n); t.correctN = s.correct; t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
           t._auto = t.status;
-          if (markDone(t.file, t.topic)) t.status = 'Mastered';
+          if (markDone(t.file, t.topic, CUTOFF)) t.status = 'Mastered';
           topics.push(t);
         });
       });
       hist = fullHist;
       topics.sort(function (a, b) { return a.n - b.n; });
-      var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
-      var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
-
-      var svgEl = document.getElementById('tp-pie');
-      if (svgEl) svgEl.style.display = 'none';
-      var detail = document.getElementById('tp-detail');
-      var bookBox = document.getElementById('tp-book');
-      if (!bookBox) {
-        bookBox = document.createElement('div');
-        bookBox.id = 'tp-book';
-        bookBox.className = 'tp-book';
-        detail.parentNode.insertBefore(bookBox, detail);
-      }
-      function drawBook() {
-        var lc = topics.filter(function (x) { return x._auto === 'Learning'; }).length;
-        var rc = topics.filter(function (x) { return x._auto === 'Ready to Learn'; }).length;
-        detail.innerHTML =
-          '<p class="tp-detail-counts">' + mastered + ' of ' + topics.length + ' topics mastered · ' + lc + ' learning · ' + rc + ' ready to learn · ' + totalQ + ' questions</p>' +
-          '<p class="tp-detail-hint">Scroll the book: every topic is a section with its standing and its exam.</p>';
-        var parts = [];
-        topics.forEach(function (t, i) {
-          var done = markDone(t.file, t.topic);
-          var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered — 80%+ on your latest attempt.') :
-            (t.status === 'Learning' ? 'Learning — latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn — no finished attempt on this topic yet.');
-          parts.push('<div class="tp-sec"><h3><span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span> ' + (i + 1) + '. <a href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + esc(t.topic) + '</a> <span class="tp-row-count">' + t.pct + '%</span></h3>' +
-            '<p>' + t.pct + '% · ' + t.correctN + ' of ' + t.questions.length + ' complete · from ' + esc(t.setName) + '</p>' +
-            '<p>' + esc(state) + '</p>' +
-            '<p><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(t.file) + '">Open the full set</a></p>' +
-            '<p><button type="button" class="tp-done-btn" data-i="' + i + '">' + (done ? 'Undo — not done with this slice' : 'Done with this slice') + '</button></p></div>');
-        });
-        bookBox.innerHTML = parts.join('');
-        bookBox.querySelectorAll('.tp-done-btn').forEach(function (b) {
-          b.addEventListener('click', function () {
-            var t = topics[+b.getAttribute('data-i')];
-            setSliceDone(t.file, t.topic, !markDone(t.file, t.topic));
-            t.status = markDone(t.file, t.topic) ? 'Mastered' : t._auto;
-            mastered = topics.filter(function (x) { return x.status === 'Mastered'; }).length;
-            drawBook();
-          });
-        });
-      }
-      drawBook();
+      return topics;
+    });
+  }
+  function markDone(f, topic, cutoff) {
+    var r = sliceDone[f + '|' + topic];
+    return !!(r && r.done && (!cutoff || (+r.ts || 0) >= cutoff));
+  }
+  function sectionsHTML(topics, ch) {
+    var CUTOFF = String(ch) === '1' ? Date.parse('2026-12-01T14:15:00Z') : 0;
+    var parts = [];
+    topics.forEach(function (t, i) {
+      var done = markDone(t.file, t.topic, CUTOFF);
+      var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered — 80%+ on your latest attempt.') :
+        (t.status === 'Learning' ? 'Learning — latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn — no finished attempt on this topic yet.');
+      parts.push('<div class="tp-sec"><h3><span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span> ' + (i + 1) + '. <a href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + esc(t.topic) + '</a> <span class="tp-row-count">' + t.pct + '%</span></h3>' +
+        '<p>' + t.pct + '% · ' + t.correctN + ' of ' + t.questions.length + ' complete · from ' + esc(t.setName) + '</p>' +
+        '<p>' + esc(state) + '</p></div>');
+    });
+    return parts.join('');
+  }
+  function standingLine(topics) {
+    var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
+    var lc = topics.filter(function (x) { return x._auto === 'Learning'; }).length;
+    var rc = topics.filter(function (x) { return x._auto === 'Ready to Learn'; }).length;
+    var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
+    return mastered + ' of ' + topics.length + ' topics mastered · ' + lc + ' learning · ' + rc + ' ready to learn · ' + totalQ + ' questions';
+  }
+  function bookShell() {
+    var svgEl = document.getElementById('tp-pie');
+    if (svgEl) svgEl.style.display = 'none';
+    var hint = document.querySelector('.tp-center-hint');
+    if (hint) hint.hidden = true;
+    document.getElementById('tp-main').hidden = false;
+    var detail = document.getElementById('tp-detail');
+    var bookBox = document.getElementById('tp-book');
+    if (!bookBox) {
+      bookBox = document.createElement('div');
+      bookBox.id = 'tp-book';
+      bookBox.className = 'tp-book';
+      detail.parentNode.insertBefore(bookBox, detail);
+    }
+    return { detail: detail, bookBox: bookBox };
+  }
+  function renderBook(entries, chapters, chParam) {
+    var ch = String(chParam);
+    document.getElementById('tp-title').textContent = ch === '1' ? 'Baseline Book — New Chapter 1' : 'Baseline Book — Chapter ' + ch;
+    document.getElementById('tp-note').textContent = ch === '1'
+      ? 'Status from your attempts on the REBUILT sets only — attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct.'
+      : 'Status from your attempts. Mastered = 80%+ correct.';
+    var shell = bookShell();
+    chapterTopics(entries, ch).then(function (topics) {
+      shell.detail.innerHTML = '<p class="tp-detail-counts">' + standingLine(topics) + '</p>';
+      shell.bookBox.innerHTML = sectionsHTML(topics, ch);
     }).catch(function () {
-      document.getElementById('tp-detail').textContent = 'Could not load this chapter.';
+      shell.detail.textContent = 'Could not load this chapter.';
+    });
+  }
+  function renderBookAll(entries, chapters) {
+    document.getElementById('tp-title').textContent = 'Baseline Book';
+    document.getElementById('tp-note').textContent = 'All the normal chapters in one book. Scroll between chapters; click a chapter heading to open or close its part. Click a topic to open its test. Mastered = 80%+ correct.';
+    var shell = bookShell();
+    shell.detail.innerHTML = '';
+    Promise.all(chapters.map(function (ch) {
+      return chapterTopics(entries, ch).then(function (topics) { return { ch: ch, topics: topics }; });
+    })).then(function (parts) {
+      shell.bookBox.innerHTML = parts.map(function (p) {
+        return '<h2 class="tp-ch-head" data-ch="' + p.ch + '">Chapter ' + p.ch + (String(p.ch) === '1' ? ' — New Chapter 1' : '') + '</h2>' +
+          '<div class="tp-ch-body" data-ch="' + p.ch + '"><p class="tp-detail-counts">' + standingLine(p.topics) + '</p>' + sectionsHTML(p.topics, p.ch) + '</div>';
+      }).join('');
+      shell.bookBox.querySelectorAll('.tp-ch-head').forEach(function (h) {
+        h.addEventListener('click', function () {
+          var body = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + h.getAttribute('data-ch') + '"]');
+          if (body) body.style.display = body.style.display === 'none' ? '' : 'none';
+        });
+      });
+    }).catch(function () {
+      shell.detail.textContent = 'Could not load the book.';
     });
   }
 
