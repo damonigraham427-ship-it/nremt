@@ -3,40 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NREMT — Exams</title>
+<title>NREMT — Book List</title>
 <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <main>
-<h1>Exams</h1>
-
-<nav id="crumb-nav">
-<button id="back-btn" class="back-btn" hidden></button>
-<p id="crumb" class="crumb">Exams</p>
-</nav>
-
-<p id="cat-links" hidden></p>
-
-<section id="level-categories"></section>
-<section id="level-chapters" hidden></section>
-<section id="level-exams" hidden>
-<div id="exam-cards"></div>
-<p id="empty" hidden>No exams yet.</p>
-</section>
-<section id="checklist-box" hidden>
-<h2 class="cl-title">Checklist notepad</h2>
-<ul id="cl-list" class="cl-list"></ul>
-<p id="cl-empty" class="cl-empty">No notes yet.</p>
-<p class="cl-add"><input id="cl-input" type="text" placeholder="Write a note\u2026" size="32"><button id="cl-add-btn" type="button">Add</button></p>
-</section>
-<section id="portal-box" hidden></section>
-<section id="tracker-box" hidden></section>
+<h1>My Book List</h1>
+<div id="book-list">
+<button class="nav-card" style="border-top-color:#0f766e" onclick="location.href='topics.html?form=exam'">Baseline book<small>New Chapter 1 · the main book · scroll format</small></button>
+<button class="nav-card" style="border-top-color:#2563eb" onclick="location.href='diagnostic.html'">Application book<small>Diagnostic Chapter 1 + Chapter 1 Draft 2 · the extra books · scroll format</small></button>
+<button class="nav-card" style="border-top-color:#b45309" onclick="location.href='missed.html'">Questions I Missed<small>by chapter · by test section · latest attempt only</small></button>
+</div>
 </main>
-<script>if(!location.search)history.replaceState(null,'','?cat=NREMT');</script>
-<script>window.NO_RETENTION=1;</script>
-<script src="exams.js?v=17"></script>
-<script src="portal.js"></script>
-<script src="timetracker.js"></script>
 <script src="sync.js?v=11"></script>
 </body>
 </html>
