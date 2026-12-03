@@ -197,32 +197,16 @@ function shuffleIdx(n) {
   return a;
 }
 
-// Population run (NREMT hub, Damoni, Nov 26, 2026): a virtual exam whose
-// questions were collected by population.js from many sets — new questions
-// and his ★ / ⚑ marks. Each question carries srcFile/srcIdx so finish()
-// can write the answers back into the source sets.
-const isPopulation = file === '__population__';
-const populationManifest = isPopulation ? (() => { try { return JSON.parse(localStorage.getItem('populationRun') || 'null'); } catch (e) { return null; } })() : null;
-
+// (The Population run and the back-link rewriting that lived here
+// were removed Dec 3, 2026: Population was taken off the site on
+// Nov 29, 2026, and the question page no longer carries any
+// exams.html anchors to rewrite.)
 Promise.all([
   fetch('index.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null),
-  isPopulation ? Promise.resolve(populationManifest) : fetch(file, { cache: 'no-store' }).then(r => r.json())
+  fetch(file, { cache: 'no-store' }).then(r => r.json())
 ]).then(([idxData, data]) => {
   entry = ((idxData && idxData.exams) || []).find(e => e.file === file) || null;
   if (entry) examTitle = entry.title;
-  if (isPopulation) examTitle = (data && data.title) || 'Population \u2014 new & marked';
-  // Back links return to this exam's own subject page, not the top-level
-  // list (Damoni, Nov 23, 2026): NREMT -> its chapter circle, the number
-  // series -> their circle pages, anything else -> its subject exam list.
-  if (entry) {
-    let back = 'exams.html';
-    if (entry.category === 'NREMT') back = 'topics.html?ch=' + encodeURIComponent(entry.chapter);
-    else if (entry.category === '60 Minutes') back = 'hour-topics.html';
-    else if (entry.category === 'Fraction Bases') back = 'fraction-topics.html';
-    else back = 'exams.html?cat=' + encodeURIComponent(entry.category || 'General') +
-      (entry.chapter !== undefined ? '&ch=' + encodeURIComponent(entry.chapter) : '');
-    document.querySelectorAll('a[href="exams.html"]').forEach(a => { a.href = back; });
-  }
   document.getElementById('exam-title').textContent = examTitle;
   exam = data;
   if (data.title) { examTitle = data.title; document.getElementById('exam-title').textContent = examTitle; }
@@ -394,29 +378,8 @@ Promise.all([
   renderAnswered();
 });
 
-function refreshFlagBtn() {
-  const btn = document.getElementById('flag-btn');
-  if (!btn) return;
-  const on = flagged.has(idx);
-  btn.textContent = on ? '\u2605 Flagged: needs more work' : '\u2606 Needs more work';
-  btn.classList.toggle('flagged-on', on);
-}
 
-function refreshResearchBtn() {
-  const btn = document.getElementById('research-btn');
-  if (!btn) return;
-  const on = research.has(idx);
-  btn.textContent = on ? '\uD83D\uDD0E Marked for further research' : '\uD83D\uDD0E Further research';
-  btn.classList.toggle('research-on', on);
-}
 
-function refreshQualityBtn() {
-  const btn = document.getElementById('quality-btn');
-  if (!btn) return;
-  const on = quality.has(idx);
-  btn.textContent = on ? '\u2691 In quality review' : '\u2691 Quality review';
-  btn.classList.toggle('quality-on', on);
-}
 
 const PKEY = 'examProgress';
 // Live marks: snapshots of flagged / quality / missed-so-far questions,
@@ -489,14 +452,7 @@ function show() {
   // same rule "Done with this slice" already uses.
   document.getElementById('next-btn').hidden = false;
   document.getElementById('back-btn').hidden = idx === 0;
-  refreshFlagBtn();
-  refreshQualityBtn();
-  refreshResearchBtn();
   refreshSliceBtn();
-  const qp = document.getElementById('quality-panel');
-  if (qp) qp.hidden = true;
-  const rp = document.getElementById('research-panel');
-  if (rp) rp.hidden = true;
   const box = document.getElementById('choices');
   box.innerHTML = '';
   q.choices.forEach((c, i) => {
@@ -666,89 +622,7 @@ function finish() {
     if (sc && sc.parentNode) sc.parentNode.insertBefore(warn, sc.nextSibling); else document.body.appendChild(warn);
   }
 
-  if (isPopulation) writeBackPopulation();
 }
-
-// Population write-back (NREMT hub, Damoni, Nov 26, 2026): answers given
-// in the population run land in each source set's own progress, exactly
-// as if answered in place. If a set ends up fully answered, a finished
-// attempt is recorded for it (score, missed, marks) and its saved place
-// clears — the chapter pie moves from there. Marks made in the
-// population run merge into the source sets' mark sets too.
-function writeBackPopulation() {
-  const byFile = {};
-  exam.questions.forEach((q, i) => {
-    if (q.srcFile) (byFile[q.srcFile] = byFile[q.srcFile] || []).push(i);
-  });
-  const files = Object.keys(byFile);
-  if (!files.length) return;
-  let hist = {};
-  let prog = {};
-  try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { /* ignore */ }
-  try { prog = JSON.parse(localStorage.getItem(PKEY) || '{}'); } catch (e) { /* ignore */ }
-  const notes = researchNotesAll();
-  files.forEach(srcFile => {
-    fetch(srcFile, { cache: 'no-store' }).then(r => r.json()).then(data => {
-      const qs = data.questions || [];
-      if (!qs.length) return;
-      const rec = prog[srcFile] || {};
-      const mergedAnswers = Array.isArray(rec.answers) ? rec.answers.slice() : [];
-      const fSet = new Set(rec.flagged || []), qSet = new Set(rec.quality || []), rSet = new Set(rec.research || []);
-      let srcTitle = srcFile;
-      byFile[srcFile].forEach(i => {
-        const q = exam.questions[i], si = q.srcIdx;
-        if (q.srcTitle) srcTitle = q.srcTitle;
-        if (answers[i] !== undefined) mergedAnswers[si] = answers[i];
-        if (flagged.has(i)) fSet.add(si);
-        if (quality.has(i)) qSet.add(si);
-        if (research.has(i)) rSet.add(si);
-      });
-      const snap = (si, extra) => {
-        const q = qs[si];
-        const o = { n: si + 1, question: q.question, source: q.source || '', correct: q.choices[q.answer], explanation: q.explanation || '' };
-        if (extra) Object.assign(o, extra);
-        return o;
-      };
-      const resOf = si => mergedAnswers[si] === qs[si].answer ? 'answered correctly' : 'answered incorrectly';
-      const markedFrom = set => [...set].sort((a, b) => a - b).map(si => snap(si, { result: resOf(si) }));
-      const complete = qs.every((_, si) => mergedAnswers[si] !== undefined);
-      if (complete) {
-        let sc = 0;
-        const missed = [];
-        qs.forEach((q, si) => {
-          if (mergedAnswers[si] === q.answer) sc++;
-          else missed.push(snap(si, { your: q.choices[mergedAnswers[si]] }));
-        });
-        const rl = [...rSet].sort((a, b) => a - b).map(si => snap(si, { topic: qs[si].topic || '', comment: notes[srcFile + '||' + qs[si].question] || '', result: resOf(si) }));
-        if (!Array.isArray(hist[srcFile])) hist[srcFile] = [];
-        hist[srcFile].unshift({ ts: new Date().toISOString(), title: srcTitle, score: sc, total: qs.length, secs: 0, missed: missed, flagged: markedFrom(fSet), quality: markedFrom(qSet), research: rl, asked: qs.map(q => q.question) });
-        hist[srcFile] = hist[srcFile].slice(0, 20);
-        delete prog[srcFile];
-      } else {
-        let sc = 0;
-        const missedQs = [];
-        qs.forEach((q, si) => {
-          if (mergedAnswers[si] === q.answer) sc++;
-          else if (mergedAnswers[si] !== undefined) missedQs.push(snap(si, { your: q.choices[mergedAnswers[si]] }));
-        });
-        const firstOpen = qs.findIndex((_, si) => mergedAnswers[si] === undefined);
-        prog[srcFile] = {
-          idx: firstOpen < 0 ? 0 : firstOpen, answers: mergedAnswers,
-          flagged: [...fSet], quality: [...qSet], research: [...rSet],
-          score: sc, total: qs.length, ts: Date.now(), secs: rec.secs || 0,
-          live: {
-            title: srcTitle, flaggedQs: markedFrom(fSet), qualityQs: markedFrom(qSet),
-            researchQs: [...rSet].sort((a, b) => a - b).map(si => snap(si, { topic: qs[si].topic || '', result: resOf(si) })),
-            missedQs: missedQs
-          }
-        };
-      }
-      try { localStorage.setItem('examHistory', JSON.stringify(hist)); } catch (e) { /* ignore */ }
-      try { localStorage.setItem(PKEY, JSON.stringify(prog)); } catch (e) { /* ignore */ }
-    }).catch(() => { /* a source file that fails to load keeps its old state */ });
-  });
-}
-
 
 // "Done with this slice" (Damoni, Nov 28, 2026; REDEFINED Dec 2, 2026):
 // the FINISH control for a run. It sits on every question, and clicking
@@ -769,7 +643,7 @@ function sliceKey() {
 }
 function refreshSliceBtn() {
   if (!sliceDoneBtn) return;
-  sliceDoneBtn.hidden = isPopulation || !sliceKey();
+  sliceDoneBtn.hidden = !sliceKey();
   if (sliceDoneBtn.hidden) return;
   sliceDoneBtn.textContent = 'Done with this slice';
 }
