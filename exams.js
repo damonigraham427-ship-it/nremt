@@ -25,12 +25,13 @@ function setView() {
     back.hidden = true;
     crumb.textContent = 'Exams';
   } else if (view === 'chapters') {
-    back.hidden = false;
-    back.textContent = '\u2190 Exams';
+    // No "Exams" back button on the NREMT portal (Damoni, Dec 2,
+    // 2026): both Exams-labeled controls are out. This view is the
+    // portal's home screen — there is nothing above it to go back to.
+    back.hidden = true;
     crumb.textContent = 'Exams / ' + selCategory;
   } else if (selChapter === 'Other') {
-    back.hidden = false;
-    back.textContent = '\u2190 Exams';
+    back.hidden = true;
     crumb.textContent = 'Exams / ' + selCategory;
   } else {
     back.hidden = false;
