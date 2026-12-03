@@ -200,24 +200,19 @@
     return !!(r && r.done && (!cutoff || (+r.ts || 0) >= cutoff));
   }
   function sectionsHTML(topics, ch) {
-    var CUTOFF = String(ch) === '1' ? Date.parse('2026-12-01T14:15:00Z') : 0;
+    // Compact one-line rows (Damoni, Dec 2, 2026): number, topic
+    // name, questions-complete count, % at the end of the row. No
+    // set names, no standing labels, no second line.
     var parts = [];
     topics.forEach(function (t, i) {
-      var done = markDone(t.file, t.topic, CUTOFF);
-      var state = t.status === 'Mastered' ? (done ? 'Marked done with this slice.' : 'Mastered — 80%+ on your latest attempt.') :
-        (t.status === 'Learning' ? 'Learning — latest attempt under 80% (' + t.pct + '%).' : 'Ready to Learn — no finished attempt on this topic yet.');
-      parts.push('<div class="tp-sec"><h3><span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span> ' + (i + 1) + '. <a href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + esc(t.topic) + '</a> <span class="tp-row-count">' + t.pct + '%</span></h3>' +
-        '<p>' + t.pct + '% · ' + t.correctN + ' of ' + t.questions.length + ' complete · from ' + esc(t.setName) + '</p>' +
-        '<p>' + esc(state) + '</p></div>');
+      parts.push('<div class="tp-row"><a class="tp-row-link" href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + (i + 1) + '. ' + esc(t.topic) + '</a><span class="tp-row-count">' + t.correctN + ' of ' + t.questions.length + ' · ' + t.pct + '%</span></div>');
     });
     return parts.join('');
   }
   function standingLine(topics) {
     var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
-    var lc = topics.filter(function (x) { return x._auto === 'Learning'; }).length;
-    var rc = topics.filter(function (x) { return x._auto === 'Ready to Learn'; }).length;
     var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
-    return mastered + ' of ' + topics.length + ' topics mastered · ' + lc + ' learning · ' + rc + ' ready to learn · ' + totalQ + ' questions';
+    return mastered + ' of ' + topics.length + ' topics mastered · ' + totalQ + ' questions';
   }
   function bookShell() {
     var svgEl = document.getElementById('tp-pie');
