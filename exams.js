@@ -43,7 +43,10 @@ function setView() {
 function renderCatLinks() {
   const el = document.getElementById('cat-links');
   if (!el) return;
-  if (view === 'categories' || !selCategory) { el.hidden = true; el.innerHTML = ''; return; }
+  // NREMT portal (Damoni, Dec 2, 2026): no Notepad / Quality review
+  // links at the top — links only removed; the pages and his saved
+  // data are untouched.
+  if (view === 'categories' || !selCategory || selCategory === 'NREMT') { el.hidden = true; el.innerHTML = ''; return; }
   el.hidden = false;
   el.innerHTML = '';
   const mk = (href, text) => { const a = document.createElement('a'); a.href = href; a.textContent = text; return a; };
