@@ -13,6 +13,23 @@
   };
   var hist = {};
   try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { hist = {}; }
+  // The book reads history ONCE at load — a test finished after the
+  // page loaded (or in a tab restored from before the test) never
+  // moved its row (Damoni, Dec 2, 2026: "I took a test but it won't
+  // show my percentage"). reloadState re-reads both state keys;
+  // refreshIfChanged re-renders the book when they actually changed.
+  var lastStateKey = '';
+  function stateKey() {
+    var h = '', d = '';
+    try { h = localStorage.getItem('examHistory') || ''; } catch (e) {}
+    try { d = localStorage.getItem('sliceDone') || ''; } catch (e) {}
+    return h.length + ':' + d.length + ':' + h.slice(0, 64) + ':' + d.slice(0, 64);
+  }
+  function reloadState() {
+    try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { hist = {}; }
+    try { sliceDone = JSON.parse(localStorage.getItem('sliceDone') || '{}'); } catch (e) { sliceDone = {}; }
+    lastStateKey = stateKey();
+  }
 
   // "Done with this slice" (Damoni, Nov 28, 2026): a manual completion mark
   // per slice — a topic in a set — stored in the sliceDone key and synced
@@ -61,6 +78,8 @@
   var params = new URLSearchParams(location.search);
   var chParam = params.get('ch');
 
+  function route() {
+  reloadState();
   fetch('index.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (idx) {
     var allNremt = (idx.exams || []).filter(function (e) { return e.category === 'NREMT'; });
     var entries = allNremt.filter(function (e) { return !/macro/.test(e.file); });
@@ -83,6 +102,24 @@
   }).catch(function () {
     document.getElementById('tp-chapters').textContent = 'Could not load the exam list.';
   });
+  }
+  route();
+  // Re-read on return: back-button restore, tab regaining focus, a
+  // test finished in another tab (storage event), and one delayed
+  // pass for a sync merge that lands just after first paint. The
+  // state-key guard makes each a no-op when nothing changed.
+  function refreshIfChanged() {
+    if (params.get('form') !== 'exam') return;
+    if (stateKey() === lastStateKey) return;
+    var y = window.scrollY || 0;
+    route();
+    setTimeout(function () { window.scrollTo(0, y); }, 900);
+  }
+  window.addEventListener('pageshow', refreshIfChanged);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) refreshIfChanged(); });
+  window.addEventListener('storage', function (e) { if (e.key === 'examHistory' || e.key === 'sliceDone') refreshIfChanged(); });
+  setTimeout(refreshIfChanged, 3000);
+  setTimeout(refreshIfChanged, 8000);
 
   function renderCards(entries, chapters) {
     var box = document.getElementById('tp-chapters');
