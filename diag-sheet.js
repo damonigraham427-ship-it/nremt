@@ -161,7 +161,6 @@
     try { localStorage.setItem('diagCh1Done', JSON.stringify(all)); } catch (e) {}
     refreshComplete();
     refreshFinish();
-    refreshFinish();
   });
 
   completeBtn.addEventListener('click', function () {
@@ -221,6 +220,7 @@
     if (ctx) contextEl.textContent = 'Chapter 1, ' + ctx.fromTest + ' \u00B7 Topic: ' + ctx.topic;
     var p = posInRun[text];
     refreshComplete();
+    refreshFinish();
   }
   // The runner swaps the question text in place; watch it, and also poll
   // cheaply in case a mutation is missed.
