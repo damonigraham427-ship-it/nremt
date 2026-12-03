@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented', 'diag3Done', 'diag3Commented', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented', 'diag3Done', 'diag3Commented', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed', 'lastAttempts'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -201,7 +201,18 @@
       var L = local ? local[k] : undefined, R = remote ? remote[k] : undefined;
       if (L === undefined) { out[k] = R; return; }
       if (R === undefined) { out[k] = L; return; }
-      if (k === 'examHistory') out[k] = mergeHistory(L, R);
+      if (k === 'lastAttempts') {
+        // union by key+ts, newest first, cap 30 (Dec 2, 2026)
+        var seen = {}, merged = [];
+        (Array.isArray(L) ? L : []).concat(Array.isArray(R) ? R : []).forEach(function (e) {
+          if (!e || !e.key || !e.ts) return;
+          var id = e.key + '|' + e.ts;
+          if (seen[id]) return; seen[id] = 1; merged.push(e);
+        });
+        merged.sort(function (a, b) { return String(a.ts) < String(b.ts) ? 1 : -1; });
+        out[k] = merged.slice(0, 30);
+      }
+      else if (k === 'examHistory') out[k] = mergeHistory(L, R);
       else if (k === 'examProgress') out[k] = mergeProgress(L, R);
       else if (k === 'notepadCleared' || k === 'qualityCleared') out[k] = mergeCleared(L, R);
       else if (k === 'backdoorLog') out[k] = mergeLog(L, R);

@@ -445,7 +445,11 @@ function saveProgress() {
     const rec = { idx: idx, answers: answers, flagged: [...flagged], quality: [...quality], research: [...research], score: score, total: exam.questions.length, ts: Date.now(), secs: elapsedSecs(), live: buildLive() };
     if (runOrder) rec.order = runOrder;
     all[storageKey] = rec;
-    localStorage.setItem(PKEY, JSON.stringify(all));
+    try { localStorage.setItem(PKEY, JSON.stringify(all)); }
+    catch (e2) {
+      const slim = {}; slim[storageKey] = rec;
+      try { localStorage.setItem(PKEY, JSON.stringify(slim)); } catch (e3) { /* storage unavailable */ }
+    }
   } catch (e) { /* storage unavailable */ }
 }
 function clearProgress() {
@@ -589,17 +593,65 @@ function finish() {
     };
   });
 
+  // Save the attempt — RESILIENTLY (Dec 2, 2026). The old code stored
+  // the full text of every asked question on every attempt and wrote
+  // examHistory inside a silent try/catch: on a device whose storage
+  // had filled up (months of attempts across every portal on this
+  // origin), the write threw, the catch swallowed it, the results
+  // screen still showed the score — and the attempt was never saved,
+  // so the book kept showing 0%. Fixes: (1) `asked` is stored only
+  // for draw-mode runs (the hour-series mapping that needs it); plain
+  // and topic runs store an empty list. (2) If the write still does
+  // not fit, older attempts are trimmed in stages and the write is
+  // retried — the just-finished attempt (index 0 of its key) is never
+  // trimmed. (3) If it still cannot save, the results screen SAYS so
+  // instead of failing silently.
+  var savedAttempt = false;
   try {
     const all = JSON.parse(localStorage.getItem('examHistory') || '{}');
     if (!Array.isArray(all[storageKey])) all[storageKey] = [];
-    // STAGED hour-fix: store the full asked set so draw-mode attempts
-    // (Hour series: Start/Coverage draw 20 of up to 365) can be mapped back
-    // to tiers/topics exactly. Without it, only missed/marked questions are
-    // recoverable from history. Harmless for NREMT full-set runs.
-    all[storageKey].unshift({ ts: new Date().toISOString(), title: examTitle, score: score, total: exam.questions.length, secs: elapsedSecs(), missed: lastMissed, flagged: lastFlagged, quality: lastQuality, research: lastResearch, asked: exam.questions.map(function (q) { return q.question; }) });
+    const drawMode = isMeta || isMeta10 || isCoverage || isRedund;
+    all[storageKey].unshift({ ts: new Date().toISOString(), title: examTitle, score: score, total: exam.questions.length, secs: elapsedSecs(), missed: lastMissed, flagged: lastFlagged, quality: lastQuality, research: lastResearch, asked: drawMode ? exam.questions.map(function (q) { return q.question; }) : [] });
     all[storageKey] = all[storageKey].slice(0, 20);
-    localStorage.setItem('examHistory', JSON.stringify(all));
-  } catch (e) { /* storage unavailable; results still shown on screen */ }
+    const trim = function (keep, dropAskedAll, dropMarksOld) {
+      Object.keys(all).forEach(function (k) {
+        all[k] = (all[k] || []).slice(0, keep);
+        all[k].forEach(function (a, i) {
+          if (!a) return;
+          if (dropAskedAll || i > 0) a.asked = [];
+          if (dropMarksOld && i > 0) { a.flagged = []; a.quality = []; a.research = []; }
+        });
+      });
+    };
+    const stages = [null, function () { trim(10, false, false); }, function () { trim(5, true, true); }, function () { trim(2, true, true); }];
+    for (var si = 0; si < stages.length && !savedAttempt; si++) {
+      if (stages[si]) stages[si]();
+      try { localStorage.setItem('examHistory', JSON.stringify(all)); savedAttempt = true; } catch (e2) { /* try the next trim stage */ }
+    }
+  } catch (e) { /* fall through to the visible warning */ }
+  // Dual-write (Dec 2, 2026): the newest attempts also land in a
+  // small dedicated key, lastAttempts (capped at 30 records, each
+  // tagged with its storage key). It is small enough to always fit,
+  // and the book reads it as an extra evidence source — so a finished
+  // attempt moves its book row even if the big examHistory write was
+  // crowded out or a later merge reordered the history arrays.
+  try {
+    {
+      const la = JSON.parse(localStorage.getItem('lastAttempts') || '[]');
+      const rec2 = (JSON.parse(localStorage.getItem('examHistory') || '{}')[storageKey] || [])[0];
+      const entry = rec2 && rec2.ts ? rec2 : { ts: new Date().toISOString(), title: examTitle, score: score, total: exam.questions.length, secs: elapsedSecs(), missed: lastMissed, flagged: lastFlagged, quality: lastQuality, research: lastResearch, asked: [] };
+      const filtered = (Array.isArray(la) ? la : []).filter(function (e) { return !(e && e.key === storageKey && e.ts === entry.ts); });
+      filtered.unshift(Object.assign({ key: storageKey }, entry));
+      localStorage.setItem('lastAttempts', JSON.stringify(filtered.slice(0, 30)));
+    }
+  } catch (e) { /* the main history write already landed */ }
+  if (!savedAttempt) {
+    const warn = document.createElement('p');
+    warn.style.cssText = 'color:#b91c1c;font-weight:700';
+    warn.textContent = 'This attempt could NOT be saved — this device\'s storage is full. The score above is real, but the book cannot show it until space frees up.';
+    const sc = document.getElementById('score');
+    if (sc && sc.parentNode) sc.parentNode.insertBefore(warn, sc.nextSibling); else document.body.appendChild(warn);
+  }
 
   if (isPopulation) writeBackPopulation();
 }

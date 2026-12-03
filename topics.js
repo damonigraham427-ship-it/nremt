@@ -28,6 +28,27 @@
   function reloadState() {
     try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { hist = {}; }
     try { sliceDone = JSON.parse(localStorage.getItem('sliceDone') || '{}'); } catch (e) { sliceDone = {}; }
+    // Normalize + rescue (Dec 2, 2026): (a) attempts whose ts was
+    // stored as a NUMBER (ms epoch) used to fail Date.parse and get
+    // filtered out of Chapter 1 entirely — coerce them to ISO text.
+    // (b) lastAttempts (the exam page's small dual-write of the
+    // newest finished attempts) is folded into the in-memory history:
+    // an attempt the book can see there counts even if the big
+    // examHistory write was crowded out on a full device or a merge
+    // reordered its arrays. In-memory only — storage is not rewritten.
+    Object.keys(hist || {}).forEach(function (k) {
+      (hist[k] || []).forEach(function (a) { if (a && typeof a.ts === 'number') a.ts = new Date(a.ts).toISOString(); });
+    });
+    try {
+      var la = JSON.parse(localStorage.getItem('lastAttempts') || '[]');
+      (Array.isArray(la) ? la : []).forEach(function (e) {
+        if (!e || !e.key || !e.ts) return;
+        var rec = {}; Object.keys(e).forEach(function (f) { if (f !== 'key') rec[f] = e[f]; });
+        if (typeof rec.ts === 'number') rec.ts = new Date(rec.ts).toISOString();
+        var arr = hist[e.key] || (hist[e.key] = []);
+        if (!arr.some(function (a) { return a && a.ts === rec.ts; })) arr.unshift(rec);
+      });
+    } catch (e) {}
     lastStateKey = stateKey();
   }
 
@@ -168,14 +189,23 @@
         out[topic] = { n: n, correct: correct, flagged: fl, ts: ts };
       }
     }
-    var setAttempts = hist[file] || [];
-    var latestSet = setAttempts.length ? setAttempts[0] : null;
+    // Newest attempt per key BY TIMESTAMP, not by array position —
+    // a merge or an older writer can leave an array out of order, and
+    // position [0] then hides the newest attempt (Dec 2, 2026).
+    function newest(arr) {
+      var best = null, bestTs = -1;
+      (arr || []).forEach(function (a) {
+        if (!a) return;
+        var ts = Date.parse(a.ts || '') || 0;
+        if (ts >= bestTs) { bestTs = ts; best = a; }
+      });
+      return best;
+    }
+    var latestSet = newest(hist[file] || []);
     Object.keys(byTopicQ).forEach(function (topic) {
       consider(topic, latestSet, byTopicQ[topic]);
       var key = file + '#topic:' + topic;
-      var tAttempts = hist[key] || [];
-      var latestTopic = tAttempts.length ? tAttempts[0] : null;
-      consider(topic, latestTopic, byTopicQ[topic]);
+      consider(topic, newest(hist[key] || []), byTopicQ[topic]);
     });
     return out;
   }
