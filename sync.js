@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented', 'diag3Done', 'diag3Commented', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed', 'lastAttempts'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed', 'lastAttempts'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -219,13 +219,9 @@
       else if (k === 'frontChecklist') out[k] = mergeChecklist(L, R);
       else if (k === 'nomenclatureList') out[k] = mergeNomenclature(L, R);
       else if (k === 'sliceDone') out[k] = mergeSliceDone(L, R);
-      else if (k === 'diagDone') out[k] = mergeDiagDone(L, R);
-      else if (k === 'diagCommented') out[k] = mergeDiagCommented(L, R);
       else if (k === 'diagCh1Done') out[k] = mergeDiagDone(L, R);
       else if (k === 'diagCh1Commented') out[k] = mergeDiagCommented(L, R);
       else if (k === 'diagCh1Viewed') out[k] = mergeDiagViewed(L, R);
-      else if (k === 'diag3Done') out[k] = mergeDiagDone(L, R);
-      else if (k === 'diag3Commented') out[k] = mergeDiagCommented(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
