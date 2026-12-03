@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seed — temporary test state</title>
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+<main>
+<h1>Seed test state</h1>
+<p id="seed-status">Seeding…</p>
+<div id="seed-key"></div>
+<p><a href="topics.html?form=exam">Open the Baseline book</a></p>
+</main>
+<script>
+(function () {
+  var status = document.getElementById('seed-status');
+  function attempt(ts, score, total, missed, asked) {
+    return { ts: ts, title: 'seeded', score: score, total: total, secs: 60, missed: missed, flagged: [], quality: [], research: [], asked: asked };
+  }
+  function missEntry(q, n) {
+    var wrong = q.choices[(q.answer + 1) % q.choices.length];
+    return { n: n, question: q.question, source: q.source || '', your: wrong, correct: q.choices[q.answer], explanation: q.explanation || '' };
+  }
+  fetch('nremt-ch1-set1.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+    var med = d.questions.filter(function (q) { return q.topic === 'medical control'; });
+    var allTexts = d.questions.map(function (q) { return q.question; });
+    var hist = {};
+    // His Nov 22, 2026 medical control attempts (pre-cutoff): 7/7, 7/7, 2/7
+    var key = 'nremt-ch1-set1.json#topic:medical control';
+    hist[key] = [
+      attempt('2026-11-22T18:00:00.000Z', 2, 7, med.slice(0, 5).map(function (q, i) { return missEntry(q, i + 1); }), allTexts),
+      attempt('2026-11-22T17:00:00.000Z', 7, 7, [], allTexts),
+      attempt('2026-11-22T16:00:00.000Z', 7, 7, [], allTexts)
+    ];
+    // Realistic bulk: attempts across many keys, each carrying full asked lists
+    for (var f = 2; f <= 6; f++) {
+      for (var t = 0; t < 8; t++) {
+        var k = 'nremt-ch1-set' + f + '.json#topic:seeded ' + t;
+        hist[k] = [];
+        for (var a = 0; a < 6; a++) hist[k].push(attempt('2026-11-2' + (a % 10) + 'T10:00:00.000Z', 3, 7, med.slice(0, 4).map(function (q, i) { return missEntry(q, i + 1); }), allTexts.concat(allTexts)));
+      }
+    }
+    var marks = {};
+    marks['nremt-ch1-set1.json|medical control'] = { done: true, ts: Date.parse('2026-12-01T20:00:00Z') };
+    try { localStorage.setItem('sliceDone', JSON.stringify(marks)); } catch (e) {}
+    // Fill remaining origin storage until a further write would fail,
+    // then back off ~2 KB: the seeded history fits, one more attempt
+    // record on top of it does not.
+    var pad = '';
+    var chunk = 'x'.repeat(1024 * 100);
+    function tryWrite() {
+      var h2 = JSON.parse(JSON.stringify(hist));
+      h2['pad-seed'] = [attempt('2026-11-20T00:00:00.000Z', 0, 1, [], [pad])];
+      try { localStorage.setItem('examHistory', JSON.stringify(h2)); return true; } catch (e) { return false; }
+    }
+    var guard = 0;
+    while (tryWrite() && guard < 800) { pad += chunk; guard++; }
+    // step back: shrink pad until the write fits again; if the bulk
+    // alone already overflows (small-quota browser), drop filler keys
+    while (!tryWrite() && pad.length > 0) { pad = pad.slice(0, pad.length - 2048); }
+    var fillerKeys = Object.keys(hist).filter(function (k) { return k.indexOf('#topic:seeded') !== -1; });
+    while (!tryWrite() && fillerKeys.length) { delete hist[fillerKeys.pop()]; }
+    tryWrite();
+    var kb = Math.round((localStorage.getItem('examHistory') || '').length / 1024);
+    status.textContent = 'Seeded. examHistory ≈ ' + kb + ' KB on this origin. Medical control: 3 pre-cutoff attempts (7/7, 7/7, 2/7) + a Done mark. Storage is filled to the brim — one more attempt record cannot be written on top.';
+    var keyDiv = document.getElementById('seed-key');
+    var h = document.createElement('h2'); h.textContent = 'Answer key — medical control (miss ONLY question 1)'; keyDiv.appendChild(h);
+    med.forEach(function (q, i) {
+      var p = document.createElement('p');
+      var wrong = q.choices[(q.answer + 1) % q.choices.length];
+      p.textContent = (i + 1) + '. ' + q.question + ' — CORRECT: ' + q.choices[q.answer] + (i === 0 ? ' — FOR THE MISS, PICK THIS WRONG ONE: ' + wrong : '');
+      keyDiv.appendChild(p);
+    });
+    // clear any saved place for the topic run so the test starts fresh
+    try { var pr = JSON.parse(localStorage.getItem('examProgress') || '{}'); delete pr[key]; localStorage.setItem('examProgress', JSON.stringify(pr)); } catch (e) {}
+  }).catch(function (e) { status.textContent = 'Seed failed: ' + e; });
+})();
+</script>
+</body>
+</html>
