@@ -142,3 +142,20 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .cl-done { text-decoration: line-through; color: #64748b; }
 .cl-empty { color: #64748b; }
 .cl-add { display: flex; gap: 0.5em; margin-top: 0.6em; }
+
+/* Numbered topic rows (Damoni, Dec 2, 2026): Chapter 1 pages show
+   topics as numbered rows instead of the pie; the Topic Record Bar
+   uses the same row shape. */
+.tp-rows { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+.tp-row { display: flex; align-items: center; gap: 8px; width: 100%; text-align: left; padding: 9px 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; cursor: pointer; font-size: 15px; }
+.tp-row.tp-row-locked { border-color: #0f172a; border-width: 2px; }
+.tp-row-n { color: #475569; min-width: 2em; }
+.tp-row-name { flex: 1; font-weight: 600; }
+.tp-row-count { color: #334155; white-space: nowrap; }
+.tp-row-status { color: #475569; white-space: nowrap; }
+.rb-wrap { margin-top: 22px; }
+.rb-head { display: flex; align-items: center; gap: 10px; }
+.rb-head h2 { margin: 0; font-size: 19px; }
+.rb-nav { padding: 6px 12px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; }
+.rb-ch { font-weight: 700; }
+.rb-list { max-height: 46vh; overflow-y: auto; margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }

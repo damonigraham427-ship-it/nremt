@@ -47,35 +47,42 @@
     function hasCommented(t) { return !!loadMap('diagCh1Commented')[t]; }
     function completeCount() { return topics.filter(function (t) { return isDone(t.topic); }).length; }
 
-    function drawPie() {
-      var doneMap = loadMap('diagCh1Done');
-      var comMap = loadMap('diagCh1Commented');
+    var svgEl = document.getElementById('tp-pie');
+    if (svgEl) svgEl.style.display = 'none';
+    var hintEl = document.querySelector('.tp-center-hint');
+    if (hintEl) hintEl.textContent = 'Each row is one topic. Complete = solid check · commented · viewed counts show as you scan. Tap a row to open it.';
+    var rowsBox = document.getElementById('tp-rows');
+    if (!rowsBox) {
+      rowsBox = document.createElement('div');
+      rowsBox.id = 'tp-rows';
+      rowsBox.className = 'tp-rows';
+      detail.parentNode.insertBefore(rowsBox, detail);
+    }
+    function viewedCount(t) {
+      var v = loadMap('diagCh1Viewed')[t];
+      return v ? Object.keys(v).length : 0;
+    }
+    function drawRows() {
       var parts = [];
-      var ang = -Math.PI / 2;
       topics.forEach(function (t, i) {
-        var sweep = (Math.PI * 2) * (t.questions.length / totalQ);
-        var a0 = ang, a1 = ang + sweep; ang = a1;
-        var fill, op;
-        var dr = doneMap[t.topic];
-        if (dr && dr.done) { fill = PALETTE[i % PALETTE.length]; op = '1'; }
-        else if (comMap[t.topic]) { fill = PALETTE[i % PALETTE.length]; op = '0.45'; }
-        else { fill = '#e2e8f0'; op = '1'; }
-        var dim = (locked >= 0 && i !== locked) ? ';opacity:0.55' : '';
-        parts.push('<path d="' + wedge(CX, CY, R, a0, a1) + '" fill="' + fill + '" fill-opacity="' + op + '" stroke="#fff" stroke-width="2" data-i="' + i + '" style="cursor:pointer' + dim + '"><title>' + esc(t.topic) + '</title></path>');
+        var done = isDone(t.topic);
+        var state = done ? 'Complete \u2713' : (hasCommented(t.topic) ? 'commented' : 'not yet');
+        parts.push('<button type="button" class="tp-row' + (i === locked ? ' tp-row-locked' : '') + '" data-i="' + i + '">' +
+          '<span class="tp-row-n">' + (i + 1) + '.</span>' +
+          '<span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span>' +
+          '<span class="tp-row-name">' + esc(t.topic) + '</span>' +
+          '<span class="tp-row-count">' + viewedCount(t.topic) + ' of ' + t.questions.length + ' viewed</span>' +
+          '<span class="tp-row-status">' + state + '</span></button>');
       });
-      parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
-      parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="#0f172a">' + completeCount() + ' / ' + topics.length + '</text>');
-      parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="13" fill="#475569">slices complete</text>');
-      svg.innerHTML = parts.join('');
-      svg.querySelectorAll('path[data-i]').forEach(function (p) {
-        p.addEventListener('click', function () {
-          locked = +p.getAttribute('data-i');
-          drawPie();
+      rowsBox.innerHTML = parts.join('');
+      rowsBox.querySelectorAll('.tp-row').forEach(function (r) {
+        r.addEventListener('click', function () {
+          var i = +r.getAttribute('data-i');
+          locked = (locked === i) ? -1 : i;
+          drawRows();
           drawDetail();
         });
       });
-      var bg = document.getElementById('tp-center-bg');
-      if (bg) bg.addEventListener('click', function () { locked = -1; drawPie(); drawDetail(); });
     }
     function drawDetail() {
       if (locked < 0) {
@@ -100,11 +107,11 @@
         var cur = all[t.topic];
         all[t.topic] = { done: !(cur && cur.done), ts: Date.now() };
         try { localStorage.setItem('diagCh1Done', JSON.stringify(all)); } catch (e) {}
-        drawPie();
+        drawRows();
         drawDetail();
       });
     }
-    drawPie();
+    drawRows();
     drawDetail();
   }).catch(function () {
     document.getElementById('tp-detail').textContent = 'Could not load the diagnostic questions.';

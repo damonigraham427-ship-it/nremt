@@ -12,7 +12,7 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented', 'diag3Done', 'diag3Commented', 'diagCh1Done', 'diagCh1Commented'];
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagDone', 'diagCommented', 'diag3Done', 'diag3Commented', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
 
   // ---- sync bar UI ----
@@ -154,6 +154,20 @@
     add(R); add(L);
     return out;
   }
+  function mergeDiagViewed(L, R) { // diagCh1Viewed: {topic: {questionText: ts}} — union per topic, newest ts per question. Read by diag-sheet.js (Finish Slice) and the Diagnostic Chapter 1 rows.
+    var out = {};
+    [L, R].forEach(function (M) {
+      if (!M || typeof M !== 'object') return;
+      Object.keys(M).forEach(function (t) {
+        var src = M[t] || {};
+        var dst = out[t] || (out[t] = {});
+        Object.keys(src).forEach(function (q) {
+          if (!(q in dst) || (+src[q] || 0) > (+dst[q] || 0)) dst[q] = src[q];
+        });
+      });
+    });
+    return out;
+  }
   function mergeDiagDone(L, R) { // diagDone: diagnostic-slice records {done, ts} keyed by topic; newest ts wins, same rule as sliceDone. Read only by the diagnostic page.
     var out = {};
     function add(src) {
@@ -198,6 +212,7 @@
       else if (k === 'diagCommented') out[k] = mergeDiagCommented(L, R);
       else if (k === 'diagCh1Done') out[k] = mergeDiagDone(L, R);
       else if (k === 'diagCh1Commented') out[k] = mergeDiagCommented(L, R);
+      else if (k === 'diagCh1Viewed') out[k] = mergeDiagViewed(L, R);
       else if (k === 'diag3Done') out[k] = mergeDiagDone(L, R);
       else if (k === 'diag3Commented') out[k] = mergeDiagCommented(L, R);
       else out[k] = mergeGeneric(L, R);

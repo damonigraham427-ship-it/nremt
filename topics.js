@@ -154,7 +154,7 @@
     document.getElementById('tp-note').textContent = 'Status from your attempts on the REBUILT sets only \u2014 attempts on the old Chapter 1 sets do not count here. Mastered = 80%+ correct. The % is your mastered share.';
     document.getElementById('tp-main').hidden = false;
     var hint = document.querySelector('.tp-center-hint');
-    if (hint) hint.textContent = 'Each slice is one topic of the rebuilt Chapter 1 sets. Tap a slice to see its standing and start its exam.';
+    if (hint) hint.textContent = 'Each row is one topic of the rebuilt Chapter 1 sets. Tap a row to see its standing and start its exam.';
     var setEntries = chEntries.filter(function (e) { return /nremt-ch1-set\d+\.json/.test(e.file); });
     Promise.all(setEntries.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
@@ -188,8 +188,8 @@
         Object.keys(byTopic).forEach(function (k) {
           var t = byTopic[k];
           var s = per && per[t.topic];
-          if (!s) { t.status = 'Ready to Learn'; t.pct = 0; }
-          else { t.pct = Math.round(100 * s.correct / s.n); t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
+          if (!s) { t.status = 'Ready to Learn'; t.pct = 0; t.correctN = 0; }
+          else { t.pct = Math.round(100 * s.correct / s.n); t.correctN = s.correct; t.status = (s.correct / s.n) >= 0.8 ? 'Mastered' : 'Learning'; }
           t._auto = t.status;
           if (newDone(t.file, t.topic)) t.status = 'Mastered';
           topics.push(t);
@@ -205,38 +205,34 @@
       var detail = document.getElementById('tp-detail');
       var CX = 210, CY = 210, R = 198;
       var locked = -1;
-      function drawPie() {
+      var svgEl = document.getElementById('tp-pie');
+      if (svgEl) svgEl.style.display = 'none';
+      var rowsBox = document.getElementById('tp-rows');
+      if (!rowsBox) {
+        rowsBox = document.createElement('div');
+        rowsBox.id = 'tp-rows';
+        rowsBox.className = 'tp-rows';
+        detail.parentNode.insertBefore(rowsBox, detail);
+      }
+      function drawRows() {
         var parts = [];
-        var ang = -Math.PI / 2;
         topics.forEach(function (t, i) {
-          var sweep = (Math.PI * 2) * (t.questions.length / totalQ);
-          var a0 = ang, a1 = ang + sweep; ang = a1;
-          var fill, op;
-          if (t.status === 'Mastered') { fill = PALETTE[i % PALETTE.length]; op = '1'; }
-          else if (t.status === 'Learning') { fill = PALETTE[i % PALETTE.length]; op = '0.45'; }
-          else { fill = '#e2e8f0'; op = '1'; }
-          var dim = (locked >= 0 && i !== locked) ? ';opacity:0.55' : '';
-          parts.push('<path d="' + wedge(CX, CY, R, a0, a1) + '" fill="' + fill + '" fill-opacity="' + op + '" stroke="#fff" stroke-width="2" data-i="' + i + '" style="cursor:pointer' + dim + '"><title>' + esc(t.topic) + '</title></path>');
+          parts.push('<button type="button" class="tp-row' + (i === locked ? ' tp-row-locked' : '') + '" data-i="' + i + '">' +
+            '<span class="tp-row-n">' + (i + 1) + '.</span>' +
+            '<span class="tp-chip-color" style="background:' + PALETTE[i % PALETTE.length] + '"></span>' +
+            '<span class="tp-row-name">' + esc(t.topic) + '</span>' +
+            '<span class="tp-row-count">' + t.correctN + ' of ' + t.questions.length + ' complete</span>' +
+            '<span class="tp-row-status">' + esc(t.status) + '</span></button>');
         });
-        var cNum, cLab, cFill;
-        if (locked >= 0) {
-          var lt = topics[locked];
-          cNum = lt.pct + '%'; cLab = 'on this topic'; cFill = PALETTE[locked % PALETTE.length];
-          if (lt.status === 'Mastered' && newDone(lt.file, lt.topic)) { cNum = '100%'; }
-        } else { cNum = overallPct + '%'; cLab = 'mastered'; cFill = '#0f172a'; }
-        parts.push('<circle cx="' + CX + '" cy="' + CY + '" r="80" fill="#fff" stroke="#cbd5e1" stroke-width="2" id="tp-center-bg"></circle>');
-        parts.push('<text id="tp-center-num" x="' + CX + '" y="' + (CY - 2) + '" text-anchor="middle" font-size="30" font-weight="700" fill="' + cFill + '">' + cNum + '</text>');
-        parts.push('<text id="tp-center-lab" x="' + CX + '" y="' + (CY + 24) + '" text-anchor="middle" font-size="13" fill="#475569">' + cLab + '</text>');
-        svg.innerHTML = parts.join('');
-        svg.querySelectorAll('path[data-i]').forEach(function (p) {
-          p.addEventListener('click', function () {
-            locked = +p.getAttribute('data-i');
-            drawPie();
+        rowsBox.innerHTML = parts.join('');
+        rowsBox.querySelectorAll('.tp-row').forEach(function (r) {
+          r.addEventListener('click', function () {
+            var i = +r.getAttribute('data-i');
+            locked = (locked === i) ? -1 : i;
+            drawRows();
             drawDetail();
           });
         });
-        var bg = document.getElementById('tp-center-bg');
-        if (bg) bg.addEventListener('click', function () { locked = -1; drawPie(); drawDetail(); });
       }
       function drawDetail() {
         if (locked < 0) {
@@ -264,11 +260,11 @@
           t.status = newDone(t.file, t.topic) ? 'Mastered' : t._auto;
           mastered = topics.filter(function (x) { return x.status === 'Mastered'; }).length;
           overallPct = topics.length ? Math.round(100 * mastered / topics.length) : 0;
-          drawPie();
+          drawRows();
           drawDetail();
         });
       }
-      drawPie();
+      drawRows();
       drawDetail();
     }).catch(function () {
       document.getElementById('tp-detail').textContent = 'Could not load the Chapter 1 questions.';
@@ -276,6 +272,10 @@
   }
 
   function renderChapter(es, ch, macro) {
+    var _svg = document.getElementById('tp-pie');
+    if (_svg) _svg.style.display = '';
+    var _rows = document.getElementById('tp-rows');
+    if (_rows && _rows.parentNode) _rows.parentNode.removeChild(_rows);
     document.getElementById('tp-title').textContent = 'Chapter ' + ch + ' \u2014 Topics';
     document.getElementById('tp-note').textContent = 'Status from your latest attempt on each topic \u2014 a topic run or a full set run, whichever is newer. Mastered = 80%+ correct. The % is your mastered share. A set\u2019s panel has a \u201CDone with this slice\u201D button: it marks the whole set complete, and it stands until you tap it again.';
     document.getElementById('tp-main').hidden = false;

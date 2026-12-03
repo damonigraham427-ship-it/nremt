@@ -126,6 +126,44 @@
     var r = all[ctx.topic];
     completeBtn.textContent = (r && r.done) ? '\u2713 Complete \u2014 tap to undo' : 'Complete this slice';
   }
+  // Finish Slice (Damoni, Dec 2, 2026): once 3 questions in the open
+  // slice have been viewed, this button appears; tapping it marks the
+  // slice complete — the same diagCh1Done record the Complete button
+  // writes. The Complete button stays as is.
+  var finishBtn = document.createElement('button');
+  finishBtn.id = 'diag-finish-btn';
+  finishBtn.type = 'button';
+  finishBtn.textContent = 'Finish Slice';
+  finishBtn.hidden = true;
+  completeBtn.parentNode.insertBefore(finishBtn, completeBtn.nextSibling);
+  function viewedCountFor(topic) {
+    try {
+      var vw = JSON.parse(localStorage.getItem('diagCh1Viewed') || '{}') || {};
+      var vt = vw[topic];
+      return vt ? Object.keys(vt).length : 0;
+    } catch (e) { return 0; }
+  }
+  function refreshFinish() {
+    if (!ctx) { finishBtn.hidden = true; return; }
+    var done = false;
+    try {
+      var all = JSON.parse(localStorage.getItem('diagCh1Done') || '{}') || {};
+      var r = all[ctx.topic];
+      done = !!(r && r.done);
+    } catch (e) {}
+    finishBtn.hidden = done || viewedCountFor(ctx.topic) < 3;
+  }
+  finishBtn.addEventListener('click', function () {
+    if (!ctx) return;
+    var all = {};
+    try { all = JSON.parse(localStorage.getItem('diagCh1Done') || '{}') || {}; } catch (e) { all = {}; }
+    all[ctx.topic] = { done: true, ts: Date.now() };
+    try { localStorage.setItem('diagCh1Done', JSON.stringify(all)); } catch (e) {}
+    refreshComplete();
+    refreshFinish();
+    refreshFinish();
+  });
+
   completeBtn.addEventListener('click', function () {
     if (!ctx) return;
     var all = {};
@@ -166,7 +204,20 @@
     }
     if (text) lastQText = text;
     var hit = byQuestion[text];
-    if (hit) ctx = hit;
+    if (hit) {
+      ctx = hit;
+      // Viewed tracking (Damoni, Dec 2, 2026): a question counts as
+      // viewed when it is on screen in this diagnostic. First view
+      // only — the timestamp never churns on re-views.
+      try {
+        var vw = JSON.parse(localStorage.getItem('diagCh1Viewed') || '{}') || {};
+        var vt = vw[ctx.topic] || (vw[ctx.topic] = {});
+        if (!vt[ctx.question]) {
+          vt[ctx.question] = Date.now();
+          localStorage.setItem('diagCh1Viewed', JSON.stringify(vw));
+        }
+      } catch (e) {}
+    }
     if (ctx) contextEl.textContent = 'Chapter 1, ' + ctx.fromTest + ' \u00B7 Topic: ' + ctx.topic;
     var p = posInRun[text];
     refreshComplete();
