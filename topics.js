@@ -274,14 +274,48 @@
         h.addEventListener('click', function () {
           var body = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + h.getAttribute('data-ch') + '"]');
           if (body) body.style.display = body.style.display === 'none' ? '' : 'none';
+          var hi = parts.map(function (p) { return String(p.ch); }).indexOf(h.getAttribute('data-ch'));
+          if (hi >= 0) { navIdx = hi; paintNav(); }
         });
       });
+      // Chapter scroll buttons (Damoni, Dec 3, 2026): pinned Prev /
+      // Next chapter buttons — stepping moves the view straight to
+      // that chapter's heading and opens its part if it was closed.
+      // The pointer starts before Chapter 1, so the first Next lands
+      // on Chapter 1; stepping stops cleanly at both ends.
+      var navIdx = -1;
+      var navBox = document.getElementById('ch-nav');
+      var navLabel = document.getElementById('ch-nav-label');
+      var prevBtn = document.getElementById('ch-prev');
+      var nextBtn = document.getElementById('ch-next');
+      function paintNav() {
+        if (!navBox) return;
+        navBox.hidden = false;
+        if (navLabel) navLabel.textContent = navIdx >= 0 ? ('Chapter ' + parts[navIdx].ch + ' of ' + parts[parts.length - 1].ch) : '';
+        if (prevBtn) prevBtn.disabled = navIdx <= 0;
+        if (nextBtn) nextBtn.disabled = navIdx >= parts.length - 1;
+      }
+      function jumpTo(i) {
+        if (i < 0 || i >= parts.length) return;
+        navIdx = i;
+        var ch = String(parts[i].ch);
+        var body = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + ch + '"]');
+        if (body) body.style.display = '';
+        var head = shell.bookBox.querySelector('.tp-ch-head[data-ch="' + ch + '"]');
+        if (head) head.scrollIntoView({ block: 'start' });
+        paintNav();
+      }
+      if (prevBtn) prevBtn.addEventListener('click', function () { jumpTo(navIdx - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { jumpTo(navIdx + 1); });
+      paintNav();
       // Return landing (Damoni, Dec 2, 2026): a finished test sends
       // him back with ?open=<chapter>&topic=<name> — scroll that
       // chapter's part into view and flash the tested topic's row so
       // he lands on the updated %.
       var openCh = params.get('open');
       if (openCh) {
+        var oi = parts.map(function (p) { return String(p.ch); }).indexOf(String(openCh));
+        if (oi >= 0) { navIdx = oi; paintNav(); }
         var head = shell.bookBox.querySelector('.tp-ch-head[data-ch="' + openCh + '"]');
         var body2 = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + openCh + '"]');
         if (body2) body2.style.display = '';

@@ -167,3 +167,13 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .tp-sec h3 { margin: 0 0 4px; font-size: 16px; }
 .tp-sec p { margin: 4px 0; }
 .tp-ch-head { cursor: pointer; margin: 18px 0 6px; }
+
+/* Chapter scroll buttons on the Baseline book (Damoni, Dec 3, 2026):
+   a pinned bar so he can step chapter to chapter without scrolling
+   the whole page. */
+.ch-nav { position: fixed; left: 50%; transform: translateX(-50%); bottom: 10px; z-index: 40; display: flex; gap: 10px; align-items: center; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 999px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.18); padding: 6px 10px; }
+.ch-nav[hidden] { display: none; }
+.ch-nav button { white-space: nowrap; }
+.ch-nav button:disabled { opacity: 0.45; }
+#ch-nav-label { font-size: 0.9rem; color: #475569; min-width: 7.5em; text-align: center; }
+#tp-main { padding-bottom: 84px; }
