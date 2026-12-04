@@ -260,30 +260,22 @@
   }
   function renderBookAll(entries, chapters) {
     document.getElementById('tp-title').textContent = 'Baseline Book';
-    document.getElementById('tp-note').textContent = 'All the normal chapters in one book. Scroll between chapters; click a chapter heading to open or close its part. Click a topic to open its test. Mastered = 80%+ correct.';
+    document.getElementById('tp-note').textContent = 'One chapter at a time. Use the chapter buttons at the bottom to move between chapters. Click a topic to open its test. Mastered = 80%+ correct.';
     var shell = bookShell();
     shell.detail.innerHTML = '';
     Promise.all(chapters.map(function (ch) {
       return chapterTopics(entries, ch).then(function (topics) { return { ch: ch, topics: topics }; });
     })).then(function (parts) {
-      shell.bookBox.innerHTML = parts.map(function (p) {
-        return '<h2 class="tp-ch-head" data-ch="' + p.ch + '">Chapter ' + p.ch + (String(p.ch) === '1' ? ' — New Chapter 1' : '') + '</h2>' +
-          '<div class="tp-ch-body" data-ch="' + p.ch + '"><p class="tp-detail-counts">' + standingLine(p.topics) + '</p>' + sectionsHTML(p.topics, p.ch) + '</div>';
+      // One chapter at a time (Damoni, Dec 3, 2026): only the current
+      // chapter's part is on the page — every other chapter is fully
+      // hidden, so there is no long page to scroll through. The
+      // pinned chapter buttons step between chapters.
+      shell.bookBox.innerHTML = parts.map(function (p, i) {
+        return '<div class="tp-ch-part" data-ch="' + p.ch + '"' + (i === 0 ? '' : ' hidden') + '>' +
+          '<h2 class="tp-ch-head" data-ch="' + p.ch + '">Chapter ' + p.ch + (String(p.ch) === '1' ? ' \u2014 New Chapter 1' : '') + '</h2>' +
+          '<div class="tp-ch-body" data-ch="' + p.ch + '"><p class="tp-detail-counts">' + standingLine(p.topics) + '</p>' + sectionsHTML(p.topics, p.ch) + '</div></div>';
       }).join('');
-      shell.bookBox.querySelectorAll('.tp-ch-head').forEach(function (h) {
-        h.addEventListener('click', function () {
-          var body = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + h.getAttribute('data-ch') + '"]');
-          if (body) body.style.display = body.style.display === 'none' ? '' : 'none';
-          var hi = parts.map(function (p) { return String(p.ch); }).indexOf(h.getAttribute('data-ch'));
-          if (hi >= 0) { navIdx = hi; paintNav(); }
-        });
-      });
-      // Chapter scroll buttons (Damoni, Dec 3, 2026): pinned Prev /
-      // Next chapter buttons — stepping moves the view straight to
-      // that chapter's heading and opens its part if it was closed.
-      // The pointer starts before Chapter 1, so the first Next lands
-      // on Chapter 1; stepping stops cleanly at both ends.
-      var navIdx = -1;
+      var navIdx = 0;
       var navBox = document.getElementById('ch-nav');
       var navLabel = document.getElementById('ch-nav-label');
       var prevBtn = document.getElementById('ch-prev');
@@ -291,35 +283,33 @@
       function paintNav() {
         if (!navBox) return;
         navBox.hidden = false;
-        if (navLabel) navLabel.textContent = navIdx >= 0 ? ('Chapter ' + parts[navIdx].ch + ' of ' + parts[parts.length - 1].ch) : '';
+        if (navLabel) navLabel.textContent = 'Chapter ' + parts[navIdx].ch + ' of ' + parts[parts.length - 1].ch;
         if (prevBtn) prevBtn.disabled = navIdx <= 0;
         if (nextBtn) nextBtn.disabled = navIdx >= parts.length - 1;
+      }
+      function showPart(i) {
+        shell.bookBox.querySelectorAll('.tp-ch-part').forEach(function (el) { el.hidden = true; });
+        var part = shell.bookBox.querySelector('.tp-ch-part[data-ch="' + parts[i].ch + '"]');
+        if (part) { part.hidden = false; part.scrollIntoView({ block: 'start' }); }
       }
       function jumpTo(i) {
         if (i < 0 || i >= parts.length) return;
         navIdx = i;
-        var ch = String(parts[i].ch);
-        var body = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + ch + '"]');
-        if (body) body.style.display = '';
-        var head = shell.bookBox.querySelector('.tp-ch-head[data-ch="' + ch + '"]');
-        if (head) head.scrollIntoView({ block: 'start' });
+        showPart(i);
         paintNav();
       }
       if (prevBtn) prevBtn.addEventListener('click', function () { jumpTo(navIdx - 1); });
       if (nextBtn) nextBtn.addEventListener('click', function () { jumpTo(navIdx + 1); });
       paintNav();
       // Return landing (Damoni, Dec 2, 2026): a finished test sends
-      // him back with ?open=<chapter>&topic=<name> — scroll that
-      // chapter's part into view and flash the tested topic's row so
-      // he lands on the updated %.
+      // him back with ?open=<chapter>&topic=<name> — that chapter is
+      // shown alone and the tested topic's row flashes so he lands
+      // on the updated %.
       var openCh = params.get('open');
       if (openCh) {
         var oi = parts.map(function (p) { return String(p.ch); }).indexOf(String(openCh));
-        if (oi >= 0) { navIdx = oi; paintNav(); }
-        var head = shell.bookBox.querySelector('.tp-ch-head[data-ch="' + openCh + '"]');
+        if (oi >= 0) { navIdx = oi; showPart(oi); paintNav(); }
         var body2 = shell.bookBox.querySelector('.tp-ch-body[data-ch="' + openCh + '"]');
-        if (body2) body2.style.display = '';
-        if (head) setTimeout(function () { head.scrollIntoView({ block: 'start' }); }, 60);
         var topicWanted = params.get('topic');
         if (topicWanted && body2) {
           body2.querySelectorAll('a').forEach(function (a) {
