@@ -284,8 +284,12 @@
       });
     }
     fetch('index.json').then(function (r) { return r.json(); }).then(function (index) {
-      var chapter = (index.chapters || [])[ch - 1] || {};
-      var files = (chapter.files || []).filter(function (f) { return SET_RE.test(f); });
+      // index.json lists exams (each with category, file, chapter); the
+      // chapter's set files are the NREMT entries for that chapter whose
+      // file matches /-set\d+\.json$/ — there is no chapters array.
+      var files = (index.exams || []).filter(function (e) {
+        return e.category === 'NREMT' && String(e.chapter) === String(ch) && SET_RE.test(e.file);
+      }).map(function (e) { return e.file; });
       var groups = [];
       var chain = Promise.resolve();
       files.forEach(function (file) {
