@@ -12,8 +12,10 @@
     appId: "1:534075148283:web:8d7d1110bbd561dcc0ed5e"
   };
 
-  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed', 'lastAttempts'];
+
+  var EXACT_KEYS = ['examHistory', 'examProgress', 'notepadNotes', 'notepadCleared', 'qualityNotes', 'qualityCleared', 'researchNotes', 'backdoorLog', 'frontChecklist', 'nomenclatureList', 'sliceDone', 'diagCh1Done', 'diagCh1Commented', 'diagCh1Viewed', 'lastAttempts', 'nremt1-ch1', 'nremt1-ch2', 'nremt1-ch3', 'nremt1-ch4'];
   var PREFIXES = ['workoutNotes:', 'ladderDates:', 'ladderAdded:', 'ladderSets:'];
+
 
   // ---- sync bar UI ----
   var bar = document.createElement('div');
@@ -30,6 +32,7 @@
     return '{' + Object.keys(x).sort().map(function (k) { return JSON.stringify(k) + ':' + canon(x[k]); }).join(',') + '}';
   }
 
+
   var SDK = [
     'https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js',
     'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js',
@@ -44,8 +47,10 @@
     document.head.appendChild(s);
   }
 
+
   var auth = null, db = null, uid = null, applying = false, pushTimer = null, userEmail = '';
   var origSet = localStorage.setItem.bind(localStorage);
+
 
   function isSyncKey(k) {
     if (EXACT_KEYS.indexOf(k) !== -1) return true;
@@ -192,6 +197,24 @@
     add(R); add(L);
     return out;
   }
+  function mergeChapterState(L, R) { // nremt1-chN: per-question chapter state {v, presorted, resetTs, entries:{qid:{p, c, ts, qt}}, scroll} — per-qid union, larger ts wins (tie: correct wins); resetTs is the max; entries at or before resetTs are dropped; presorted if either side has it.
+    var a = (L && typeof L === 'object') ? L : {};
+    var b = (R && typeof R === 'object') ? R : {};
+    var out = { v: 1, presorted: !!(a.presorted || b.presorted), resetTs: Math.max(a.resetTs || 0, b.resetTs || 0), entries: {}, scroll: (a.scroll || b.scroll || 0) };
+    var all = {};
+    Object.keys(a.entries || {}).forEach(function (qid) { all[qid] = a.entries[qid]; });
+    Object.keys(b.entries || {}).forEach(function (qid) {
+      var cur = all[qid], e = b.entries[qid];
+      if (!cur) { all[qid] = e; return; }
+      var tsA = cur.ts || 0, tsB = e.ts || 0;
+      if (tsB > tsA || (tsB === tsA && e.c && !cur.c)) all[qid] = e;
+    });
+    Object.keys(all).forEach(function (qid) {
+      var e = all[qid];
+      if (e && (e.ts || 0) > out.resetTs) out.entries[qid] = e;
+    });
+    return out;
+  }
   function mergeState(local, remote) {
     var out = {};
     var keys = {};
@@ -222,6 +245,7 @@
       else if (k === 'diagCh1Done') out[k] = mergeDiagDone(L, R);
       else if (k === 'diagCh1Commented') out[k] = mergeDiagCommented(L, R);
       else if (k === 'diagCh1Viewed') out[k] = mergeDiagViewed(L, R);
+      else if (k === 'nremt1-ch1' || k === 'nremt1-ch2' || k === 'nremt1-ch3' || k === 'nremt1-ch4') out[k] = mergeChapterState(L, R);
       else out[k] = mergeGeneric(L, R);
     });
     return out;
