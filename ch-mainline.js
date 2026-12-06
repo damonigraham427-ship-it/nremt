@@ -1,10 +1,10 @@
 // ch-mainline.js — Mainline-style chapter pages for the Baseline book
-// (Chapters 1-4): ch-mainline.html (the chapter test), ch-missed.html
+// (Chapters 1-41): ch-mainline.html (the chapter test), ch-missed.html
 // (redo the missed questions) and ch-correct.html (locked record).
 // One shared script: the chapter comes from ?ch=N and the mode from the
 // page file name. Question state lives in localStorage under
 // 'nremt1-ch' + N as {v:1, presorted, resetTs, entries:{qid:{p, c, ts, qt}}, scroll}
-// with qid = set-file name + '|' + index in file.
+// with qid = file name + '|' + index in file.
 // Regular questions keep {question, choices, answer, explanation, source,
 // topic, topic_n}. Converted questions carry format 'options-table',
 // 'build-list', 'dd-sort' or 'dd-label' and no choices/answer; for them
@@ -15,7 +15,7 @@
   'use strict';
   var params = new URLSearchParams(location.search);
   var ch = parseInt(params.get('ch') || '1', 10);
-  if (!(ch >= 1 && ch <= 4)) ch = 1;
+  if (!(ch >= 1 && ch <= 41)) ch = 1;
   var path = location.pathname || '';
   var mode = 'main';
   if (path.indexOf('ch-missed') !== -1) mode = 'missed';
@@ -570,9 +570,9 @@
     }
     fetch('index.json').then(function (r) { return r.json(); }).then(function (index) {
       // index.json lists exams (each with category, file, chapter); the
-      // chapter's set files are the NREMT entries for that chapter whose
-      // file matches /-set\d+\.json$/ — there is no chapters array.
-      var files = (index.exams || []).filter(function (e) {
+      // chapters 1-4 use the -set files; chapters 5-41 use the chapter's
+      // single nremt-ch<N>-cases.json file is used — there is no chapters array.
+      var files = ch > 4 ? ['nremt-ch' + ch + '-cases.json'] : (index.exams || []).filter(function (e) {
         return e.category === 'NREMT' && String(e.chapter) === String(ch) && SET_RE.test(e.file);
       }).map(function (e) { return e.file; });
       var groups = [];
