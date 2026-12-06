@@ -14,10 +14,11 @@
   // refreshIfChanged re-renders the book when they actually changed.
   var lastStateKey = '';
   function stateKey() {
-    var h = '', d = '';
+    var h = '', d = '', m = '';
     try { h = localStorage.getItem('examHistory') || ''; } catch (e) {}
     try { d = localStorage.getItem('sliceDone') || ''; } catch (e) {}
-    return h.length + ':' + d.length + ':' + h.slice(0, 64) + ':' + d.slice(0, 64);
+    try { m = ['nremt1-ch1', 'nremt1-ch2', 'nremt1-ch3', 'nremt1-ch4'].map(function (k) { return localStorage.getItem(k) || ''; }).join('|'); } catch (e) {}
+    return h.length + ':' + d.length + ':' + m.length + ':' + h.slice(0, 64) + ':' + d.slice(0, 64) + ':' + m.slice(0, 64);
   }
   function reloadState() {
     try { hist = JSON.parse(localStorage.getItem('examHistory') || '{}'); } catch (e) { hist = {}; }
@@ -108,7 +109,7 @@
   }
   window.addEventListener('pageshow', refreshIfChanged);
   document.addEventListener('visibilitychange', function () { if (!document.hidden) refreshIfChanged(); });
-  window.addEventListener('storage', function (e) { if (e.key === 'examHistory' || e.key === 'sliceDone') refreshIfChanged(); });
+  window.addEventListener('storage', function (e) { if (e.key === 'examHistory' || e.key === 'sliceDone' || (e.key && e.key.indexOf('nremt1-ch') === 0)) refreshIfChanged(); });
   setTimeout(refreshIfChanged, 3000);
   setTimeout(refreshIfChanged, 8000);
 
@@ -223,14 +224,43 @@
     // set names, no standing labels, no second line.
     var parts = [];
     topics.forEach(function (t, i) {
-      parts.push('<div class="tp-row"><a class="tp-row-link" href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + (i + 1) + '. ' + esc(t.topic) + '</a><span class="tp-row-count">' + t.correctN + ' of ' + t.questions.length + ' · ' + t.pct + '%</span></div>');
+      parts.push('<div class="tp-row"><a class="tp-row-link" href="exam.html?exam=' + encodeURIComponent(t.file) + '&topic=' + encodeURIComponent(t.topic) + '">' + (i + 1) + '. ' + esc(t.topic) + '</a><span class="tp-row-count">' + t.correctN + ' of ' + t.questions.length + ' \u00B7 ' + t.pct + '%</span></div>');
     });
     return parts.join('');
   }
   function standingLine(topics) {
     var mastered = topics.filter(function (t) { return t.status === 'Mastered'; }).length;
     var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
-    return mastered + ' of ' + topics.length + ' topics mastered · ' + totalQ + ' questions';
+    return mastered + ' of ' + topics.length + ' topics mastered \u00B7 ' + totalQ + ' questions';
+  }
+  // Mainline chapter view (Chapters 1-4, Dec 6, 2026): the topic rows
+  // are replaced by the chapter's Mainline test. Answered X of N is
+  // the judged count in the chapter state key ('nremt1-ch' + chapter)
+  // over the chapter's set-file total. Chapters 5-10 keep the rows.
+  function mlAnsweredLine(ch, topics) {
+    var total = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
+    var n = 0;
+    try {
+      var st = JSON.parse(localStorage.getItem('nremt1-ch' + ch) || 'null');
+      if (st && st.entries) {
+        var resetTs = st.resetTs || 0;
+        Object.keys(st.entries).forEach(function (qid) {
+          var e = st.entries[qid];
+          if (e && (e.ts || 0) > resetTs) n++;
+        });
+      }
+    } catch (e) {}
+    return 'Answered: ' + n + ' of ' + total;
+  }
+  function mlChapterLinks(ch) {
+    var links = [
+      ['Chapter ' + ch + ' test', 'ch-mainline.html?ch=' + ch],
+      ['Missed questions', 'ch-missed.html?ch=' + ch],
+      ['Correct answers', 'ch-correct.html?ch=' + ch]
+    ];
+    return links.map(function (l) {
+      return '<p><a class="tp-practice" href="' + l[1] + '">' + esc(l[0]) + '</a></p>';
+    }).join('');
   }
   function bookShell() {
     document.getElementById('tp-main').hidden = false;
@@ -252,6 +282,11 @@
       : 'Status from your attempts. Mastered = 80%+ correct.';
     var shell = bookShell();
     chapterTopics(entries, ch).then(function (topics) {
+      if (Number(ch) >= 1 && Number(ch) <= 4) {
+        shell.detail.innerHTML = '<p class="tp-detail-counts">' + mlAnsweredLine(ch, topics) + '</p>';
+        shell.bookBox.innerHTML = mlChapterLinks(ch);
+        return;
+      }
       shell.detail.innerHTML = '<p class="tp-detail-counts">' + standingLine(topics) + '</p>';
       shell.bookBox.innerHTML = sectionsHTML(topics, ch);
     }).catch(function () {
@@ -271,9 +306,16 @@
       // hidden, so there is no long page to scroll through. The
       // pinned chapter buttons step between chapters.
       shell.bookBox.innerHTML = parts.map(function (p, i) {
+        var body;
+        if (Number(p.ch) >= 1 && Number(p.ch) <= 4) {
+          body = '<p class="tp-detail-counts">' + mlAnsweredLine(p.ch, p.topics) + '</p>' + mlChapterLinks(p.ch);
+          if (String(p.ch) === '1') body = '<p class="check-note">Status from your attempts on the REBUILT sets only — attempts on the old Chapter 1 sets do not count here.</p>' + body;
+        } else {
+          body = '<p class="tp-detail-counts">' + standingLine(p.topics) + '</p>' + sectionsHTML(p.topics, p.ch);
+        }
         return '<div class="tp-ch-part" data-ch="' + p.ch + '"' + (i === 0 ? '' : ' hidden') + '>' +
           '<h2 class="tp-ch-head" data-ch="' + p.ch + '">Chapter ' + p.ch + (String(p.ch) === '1' ? ' \u2014 New Chapter 1' : '') + '</h2>' +
-          '<div class="tp-ch-body" data-ch="' + p.ch + '"><p class="tp-detail-counts">' + standingLine(p.topics) + '</p>' + sectionsHTML(p.topics, p.ch) + '</div></div>';
+          '<div class="tp-ch-body" data-ch="' + p.ch + '">' + body + '</div></div>';
       }).join('');
       var navIdx = 0;
       var navBox = document.getElementById('ch-nav');
