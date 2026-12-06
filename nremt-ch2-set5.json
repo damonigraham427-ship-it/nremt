@@ -99,15 +99,39 @@
    "topic_n": 27
   },
   {
-   "answer": 0,
-   "choices": [
-    "infection",
-    "colonization",
-    "exposure",
-    "immunity"
+   "explanation": "The definition covers invasion with or without signs or symptoms of disease. Organisms simply living on the body without invading or causing disease is colonization.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Hepatitis C virus active in a patient's liver, though he feels fine"
+    },
+    {
+     "label": 1,
+     "text": "Bacteria living on a patient's skin, causing her no illness at all"
+    },
+    {
+     "label": 0,
+     "text": "Bacteria invading the tissue around a wound, with pain, redness, and fever"
+    },
+    {
+     "label": 1,
+     "text": "MRSA living in a patient's nose, causing no illness"
+    },
+    {
+     "label": 0,
+     "text": "A virus multiplying inside the body before any symptoms appear"
+    },
+    {
+     "label": 1,
+     "text": "The normal bacteria living in a healthy person's intestines"
+    }
    ],
-   "explanation": "The definition covers invasion with or without signs or symptoms of disease.",
-   "question": "A patient feels completely healthy, but lab tests show the hepatitis C virus is active in his liver. Even with no signs or symptoms, this invasion of a host by an organism is called what?",
+   "labels": [
+    "Infection",
+    "Colonization"
+   ],
+   "question": "A patient feels completely healthy, but lab tests show the hepatitis C virus is active in his liver. Label each case below as either an infection — organisms have invaded the host or its tissues — or colonization, where organisms are simply living on or in the body without invading.",
    "source": "Quiz-Style Slides — Set 5",
    "topic": "infection",
    "topic_n": 27
@@ -239,15 +263,35 @@
    "topic_n": 30
   },
   {
-   "answer": 2,
-   "choices": [
-    "cumulative stress reaction",
-    "exhaustion stage",
-    "resistance stage",
-    "alarm stage"
+   "columns": [
+    "Resistance stage",
+    "Exhaustion stage"
    ],
-   "explanation": "In the resistance stage the body sustains its stress output — the HPA axis keeps cortisol and related hormones elevated — and outwardly adapts, so the person still performs well. The cost is paid internally, in things like rising blood pressure and poor sleep. The alarm stage was the first surge months earlier; exhaustion comes later, when the body's reserves fail and illness and breakdown appear, which has not happened here because she is still functioning.",
-   "question": "A paramedic has worked short-staffed for eight months. On calls she is steady and effective, and coworkers say she has gotten used to the pace. But her resting blood pressure has crept up, she sleeps lightly, and her stress hormones stay switched on so her body can keep performing at that level. In Hans Selye's staged model, she is most likely in the stage of:",
+   "explanation": "In the resistance stage the body sustains its stress output — the HPA axis keeps cortisol and related hormones elevated — and outwardly adapts, so the person still performs well. The cost is paid internally, in things like rising blood pressure and poor sleep. Exhaustion comes later, when the body's reserves fail and illness and breakdown appear.",
+   "format": "options-table",
+   "question": "A paramedic has worked short-staffed for eight months. She is steady and effective on calls, but her resting blood pressure has crept up and her stress hormones stay switched on. For each finding below, mark whether it fits the resistance stage of the general adaptation syndrome or the exhaustion stage. Three findings fit resistance, and two fit exhaustion.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Stress hormones stay elevated so the body can keep performing at a heavy pace"
+    },
+    {
+     "answer": 1,
+     "text": "The body's reserves fail, and illness and breakdown appear"
+    },
+    {
+     "answer": 0,
+     "text": "Resting blood pressure creeps up and sleep stays light, while the provider still functions well"
+    },
+    {
+     "answer": 1,
+     "text": "The provider can no longer recover between shifts and gets sick again and again"
+    },
+    {
+     "answer": 0,
+     "text": "Outwardly adapted to the pace after months of short staffing"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 5",
    "topic": "general adaptation syndrome",
    "topic_n": 30
@@ -379,15 +423,21 @@
    "topic_n": 27
   },
   {
-   "answer": 1,
-   "choices": [
-    "All three patients equally",
-    "The third: organisms have invaded his tissues and are causing illness",
-    "The second: he had contact with blood",
-    "The first: organisms are living on her skin"
+   "explanation": "An infection is the abnormal invasion of a host or host tissues by organisms. Organisms simply living on the body without disease is colonization, and the blood splash was an exposure, not yet an infection. Invasion can be present without symptoms — the liver case is already an infection — and it becomes full illness when the invasion produces signs like pain, redness, and fever.",
+   "format": "build-list",
+   "options": [
+    "Bacteria have invaded the tissue around his wound, and he has pain, redness, and fever",
+    "A patient's blood splashed onto a crew member, who remains completely well",
+    "Bacteria are living on her skin and cause her no illness at all",
+    "A virus is active in his liver, but he feels completely healthy"
    ],
-   "explanation": "An infection is the abnormal invasion of a host or host tissues by organisms. Organisms simply living on the body without disease is colonization, and the blood splash was an exposure, not yet an infection.",
-   "question": "Three patients are described at a training review. The first has bacteria living on her skin that cause her no illness at all. The second was splashed with a patient's blood but remains well. The third has bacteria invading the tissue around his wound, with pain, redness, and fever. Which patient is the one whose tissues have been invaded by organisms, making him ill?",
+   "order": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "question": "Four cases are described at a training review. Put the cases in order by how far the infectious process has gone, from simple contact to full illness.",
    "source": "Flashcard Slides — Set 5",
    "topic": "infection",
    "topic_n": 27
@@ -519,16 +569,40 @@
    "topic_n": 29
   },
   {
-   "answer": 1,
-   "choices": [
-    "Ambulance surfaces only need cleaning when a patient was known to carry MRSA.",
-    "Disinfect the whole patient compartment, including crew work areas, between calls, not just the stretcher.",
-    "Crew work areas stay clean because patients never touch them during transport.",
-    "Only the stretcher needs disinfection, since organisms do not survive on other ambulance surfaces."
-   ],
    "explanation": "Disinfect the whole patient compartment, including crew work areas, between calls, not just the stretcher.",
-   "question": "In 2006, researchers cultured 21 ambulances in a western U.S. fleet and found 47.6% tested positive for MRSA, with contamination more often in crew work areas than in patient contact areas. What should crews do between calls?",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "The steering wheel"
+    },
+    {
+     "target": 0,
+     "text": "The radio microphone"
+    },
+    {
+     "target": 1,
+     "text": "The stretcher mattress"
+    },
+    {
+     "target": 0,
+     "text": "The cab computer keyboard"
+    },
+    {
+     "target": 1,
+     "text": "The patient bench seat"
+    },
+    {
+     "target": 1,
+     "text": "The blood pressure cuff"
+    }
+   ],
+   "question": "In 2006, researchers cultured 21 ambulances in a western U.S. fleet and found 47.6% tested positive for MRSA, with contamination more often in crew work areas than in patient contact areas. Sort each surface below into the area where it belongs.",
    "source": "Flashcard Case Studies — Set 5",
+   "targets": [
+    "Crew work area",
+    "Patient contact area"
+   ],
    "topic": "indirect contact",
    "topic_n": 29
   },

@@ -1,15 +1,23 @@
 {
  "questions": [
   {
-   "answer": 2,
-   "choices": [
-    "communication",
-    "health information exchange",
-    "scanner",
-    "patient care report"
+   "explanation": "A scanner is a radio receiver that searches or scans across several frequencies, stops when it finds a transmission, stays on that frequency until the message is completed, and then repeats the process.",
+   "format": "build-list",
+   "options": [
+    "It stops on a frequency where a transmission is in progress",
+    "The receiver tunes to the first stored frequency and listens for activity",
+    "It resumes scanning across the stored frequencies, and the cycle repeats",
+    "Hearing no transmission, it moves on to the next stored frequency",
+    "It stays on that frequency until the message is completed"
    ],
-   "explanation": "scanner: A radio receiver that searches or scans across several frequencies until the message is completed; the process is then repeated.",
-   "question": "Which term is defined as: A radio receiver that searches or scans across several frequencies until the message is completed; the process is then repeated.",
+   "order": [
+    1,
+    3,
+    0,
+    4,
+    2
+   ],
+   "question": "A scanner keeps your station informed without anyone touching the dial. Put the steps of one full scanning cycle in the order they happen.",
    "source": "Flashcard Slides — Set 2",
    "topic": "scanner",
    "topic_n": 7
@@ -113,16 +121,40 @@
    "topic_n": 10
   },
   {
-   "answer": 1,
-   "choices": [
-    "channel",
-    "VHF",
-    "base station",
-    "mission-critical communications"
+   "explanation": "VHF covers radio frequencies between 30 and 300 MHz, so 42, 150, and 155 MHz are all VHF. Frequencies between 300 and 3,000 MHz are UHF, so 460, 855, and 950 MHz belong there.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "155 MHz"
+    },
+    {
+     "target": 1,
+     "text": "460 MHz"
+    },
+    {
+     "target": 0,
+     "text": "42 MHz"
+    },
+    {
+     "target": 1,
+     "text": "855 MHz"
+    },
+    {
+     "target": 0,
+     "text": "150 MHz"
+    },
+    {
+     "target": 1,
+     "text": "950 MHz"
+    }
    ],
-   "explanation": "VHF: Radio frequencies between 30 and 300 MHz; this spectrum is further divided into high and low bands.",
-   "question": "Which term is defined as: Radio frequencies between 30 and 300 MHz; this spectrum is further divided into high and low bands.",
+   "question": "Dispatch is programming radios for two different systems. Sort each frequency into the band it belongs to.",
    "source": "Flashcard Slides — Set 2",
+   "targets": [
+    "VHF",
+    "UHF"
+   ],
    "topic": "VHF",
    "topic_n": 11
   },

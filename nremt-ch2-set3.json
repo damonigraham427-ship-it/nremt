@@ -15,16 +15,40 @@
    "topic_n": 13
   },
   {
-   "answer": 0,
-   "choices": [
-    "communicable disease",
-    "bloodborne pathogens",
-    "airborne transmission",
-    "noncommunicable disease"
-   ],
    "explanation": "A communicable disease passes between people, so shared air, surfaces, and close contact in one wing can move it from resident to resident.",
-   "question": "A nursing home calls because six residents on one wing developed the same stomach virus over two days after sharing a dining room. The facility is asking how it moved between residents who never left the building. What kind of disease are they dealing with?",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "A stomach virus passing between residents who share a dining room"
+    },
+    {
+     "target": 1,
+     "text": "Diabetes"
+    },
+    {
+     "target": 0,
+     "text": "Influenza spreading through a station"
+    },
+    {
+     "target": 1,
+     "text": "Heart disease built up over years of smoking"
+    },
+    {
+     "target": 0,
+     "text": "Hepatitis B passed by a needle stick"
+    },
+    {
+     "target": 1,
+     "text": "Lung cancer"
+    }
+   ],
+   "question": "A nursing home reports that six residents on one wing developed the same stomach virus over two days after sharing a dining room. Sort each condition below into the group where it belongs.",
    "source": "Quiz-Style Slides — Set 3",
+   "targets": [
+    "Communicable disease",
+    "Noncommunicable disease"
+   ],
    "topic": "communicable disease",
    "topic_n": 13
   },
@@ -155,15 +179,39 @@
    "topic_n": 16
   },
   {
-   "answer": 1,
-   "choices": [
-    "body substance isolation",
-    "personal protective equipment (PPE)",
-    "work practice controls",
-    "infection control"
+   "columns": [
+    "Personal protective equipment",
+    "Not PPE"
    ],
-   "explanation": "The suit and gloves are protective equipment that blocks exposure to a hazardous material, which is PPE.",
-   "question": "At a scene with a spilled chemical, the hazmat officer stops you and says your turnout gear alone is not enough; you need the issued chemical suit and gloves before entry. What is he requiring you to wear?",
+   "explanation": "The suit and gloves are protective equipment that blocks exposure to a hazardous material, which is PPE. A standing rule is a practice, a self-sheathing needle is an engineering control built into the equipment, and hand washing is a work practice — none of those is gear you wear.",
+   "format": "options-table",
+   "question": "At a scene with a spilled chemical, the hazmat officer stops you and says your turnout gear alone is not enough. For each item below, mark whether it is personal protective equipment — gear worn to block exposure — or not. Three items are PPE, and three are not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "The issued chemical suit and gloves worn for entry"
+    },
+    {
+     "answer": 1,
+     "text": "The standing rule that every patient's blood is treated as infectious"
+    },
+    {
+     "answer": 1,
+     "text": "A self-sheathing safety needle"
+    },
+    {
+     "answer": 0,
+     "text": "An N95 respirator"
+    },
+    {
+     "answer": 1,
+     "text": "Washing your hands after removing your gloves"
+    },
+    {
+     "answer": 0,
+     "text": "Splash goggles"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 3",
    "topic": "personal protective equipment",
    "topic_n": 16
@@ -295,15 +343,23 @@
    "topic_n": 13
   },
   {
-   "answer": 0,
-   "choices": [
-    "Assume any contact with the infected patient's body fluids during care is an exposure until proven otherwise.",
-    "Body fluids only become infectious after the patient's symptoms have peaked, so early care is low risk.",
-    "Routine gloves alone eliminate the risk, because hospital transmission of fluid-borne disease is not possible.",
-    "Exposure only counts if a sharps injury occurred, since intact skin contact with fluids is harmless."
+   "explanation": "For a communicable disease carried in body fluids, any fluid contact during care is an exposure until proven otherwise. Protection goes on before contact, comes off without touching skin, and hand washing and reporting close the loop.",
+   "format": "build-list",
+   "options": [
+    "Remove your PPE carefully so nothing touches your skin",
+    "Put on full PPE before any contact with the patient",
+    "Wash your hands and skin after your PPE comes off",
+    "Treat any contact with the patient's body fluids during care as an exposure",
+    "Report any exposure so it can be followed up"
    ],
-   "explanation": "For a communicable disease carried in body fluids, any fluid contact during care is an exposure until proven otherwise.",
-   "question": "In fall 2014, Thomas Eric Duncan, who had traveled from Liberia, was treated for Ebola at a Dallas hospital. Two nurses who cared for him, Nina Pham and Amber Vinson, became infected, the first Ebola transmissions on US soil. What does this case teach about caring for a patient with a disease carried in body fluids?",
+   "order": [
+    1,
+    3,
+    0,
+    2,
+    4
+   ],
+   "question": "In fall 2014, two nurses in Dallas became infected with Ebola after caring for a patient whose disease was carried in body fluids. Put the steps of caring for a patient like this in the order they should happen, from first to last.",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "communicable disease",
    "topic_n": 13
@@ -435,15 +491,39 @@
    "topic_n": 16
   },
   {
-   "answer": 3,
-   "choices": [
-    "The self-sheathing needle in the sharps kit",
-    "The standing rule that every patient's blood is treated as infectious",
-    "The ambulance's ventilation system",
-    "The gloves and goggles you are wearing"
-   ],
    "explanation": "Personal protective equipment is the gear worn to block exposure, here the gloves and goggles. The treat-all-blood rule is standard precautions, and the self-sheathing needle is an engineering control built into the equipment.",
-   "question": "On one call, three different protections are in play: the gloves and goggles you are wearing, the standing rule that every patient's blood is treated as infectious, and the self-sheathing needle in the sharps kit. Which of these is the equipment worn to block exposure?",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Gloves"
+    },
+    {
+     "label": 1,
+     "text": "The standing rule that every patient's blood is treated as infectious"
+    },
+    {
+     "label": 1,
+     "text": "A self-sheathing needle in the sharps kit"
+    },
+    {
+     "label": 0,
+     "text": "Splash goggles"
+    },
+    {
+     "label": 0,
+     "text": "An N95 mask"
+    },
+    {
+     "label": 1,
+     "text": "A sharps container mounted in the rig"
+    }
+   ],
+   "labels": [
+    "Worn on the body (PPE)",
+    "Not worn (rule or built-in safeguard)"
+   ],
+   "question": "On one call, several different protections are in play. Label each one as either equipment worn on the body, or a safeguard that is not worn — a rule or something built into the equipment.",
    "source": "Flashcard Slides — Set 3",
    "topic": "personal protective equipment",
    "topic_n": 16

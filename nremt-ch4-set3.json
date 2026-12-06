@@ -57,15 +57,35 @@
    "topic_n": 14
   },
   {
-   "answer": 1,
-   "choices": [
-    "rapport",
-    "emotional intelligence",
-    "cellular telephone",
-    "trunking"
+   "columns": [
+    "Shows emotional intelligence",
+    "Does not show emotional intelligence"
    ],
-   "explanation": "emotional intelligence: The ability to understand and manage one’s own emotions and properly respond to the emotions of others.",
-   "question": "Which term is defined as: The ability to understand and manage one’s own emotions and properly respond to the emotions of others.",
+   "explanation": "Emotional intelligence is the ability to understand and manage your own emotions and to respond properly to the emotions of others. Noticing and managing your own reaction, and reading and responding to a patient's feelings, show it; dismissing or mocking someone's emotions does not.",
+   "format": "options-table",
+   "question": "A supervisor is gathering examples for a training session on emotional intelligence. For each crew behavior below, mark whether it shows emotional intelligence or does not show it. Three of the five show it; two do not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "An EMT feels his temper rising on a chaotic call, notices it, and deliberately slows down and lowers his voice before speaking"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT tells a crying family member to 'calm down or leave the room' so the crew can work"
+    },
+    {
+     "answer": 0,
+     "text": "After a hard call, an EMT realizes she is too shaken to drive safely and asks her partner to take the wheel"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT jokes with the crew about a patient's fear of needles while the patient can hear him"
+    },
+    {
+     "answer": 0,
+     "text": "An EMT notices a patient's hands trembling and softens her approach, asking what is worrying the patient most"
+    }
+   ],
    "source": "Flashcard Slides — Set 3",
    "topic": "emotional intelligence",
    "topic_n": 15

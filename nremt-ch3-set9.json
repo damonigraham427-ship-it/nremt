@@ -85,15 +85,23 @@
    "topic_n": 47
   },
   {
-   "answer": 0,
-   "choices": [
-    "informed consent",
-    "implied consent",
-    "presumptive consent",
-    "expressed consent"
+   "explanation": "Informed consent is permission given by a competent patient after the potential risks, benefits, and alternatives to treatment have been explained. A bare 'yes' without that explanation, in this order, is not informed consent.",
+   "format": "build-list",
+   "options": [
+    "Obtain the patient's agreement before starting the treatment",
+    "Explain what the treatment is and what it is for",
+    "Explain the alternatives, including the option of refusing",
+    "Explain the treatment's benefits and its common risks and side effects",
+    "Answer the patient's questions about the treatment"
    ],
-   "explanation": "Permission given by a competent patient after risks, benefits, and alternatives have been explained is informed consent.",
-   "question": "Before starting an IV and giving a medication, an EMT explains what the drug is for, its common side effects, the risk of an allergic reaction, and the option of refusing transport care, and the competent patient agrees. What type of consent has been obtained?",
+   "order": [
+    1,
+    3,
+    2,
+    4,
+    0
+   ],
+   "question": "Before starting an IV and giving a medication, an EMT sets out to obtain informed consent from a competent patient. Put the steps in order.",
    "source": "Quiz-Style Slides — Set 9",
    "topic": "informed consent",
    "topic_n": 48
@@ -169,16 +177,41 @@
    "topic_n": 49
   },
   {
-   "answer": 1,
-   "choices": [
-    "informed consent",
-    "expressed consent",
-    "implied consent",
-    "emergency consent"
+   "explanation": "Expressed consent is the patient's own verbal or nonverbal authorization for care. Implied consent is the law's assumption for a patient who cannot consent. Informed consent is permission given after the risks, benefits, and alternatives have been explained.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "A competent adult looks at the splint and says, 'Go ahead, put it on, and yes, take me to the hospital'"
+    },
+    {
+     "target": 1,
+     "text": "An unconscious trauma patient is treated and transported when no surrogate can be reached"
+    },
+    {
+     "target": 2,
+     "text": "A patient agrees to an IV after the EMT explains the drug's purpose, its side effects, and the option of refusing"
+    },
+    {
+     "target": 0,
+     "text": "A patient who cannot speak comfortably nods and leans forward when asked, 'May I put this oxygen mask on you?'"
+    },
+    {
+     "target": 1,
+     "text": "An unresponsive man found alone with a head injury is given life-saving care"
+    },
+    {
+     "target": 2,
+     "text": "A chest-pain patient accepts the monitor and aspirin after the crew explains the risk of sudden death from refusing them"
+    }
    ],
-   "explanation": "The patient gave verbal authorization for care and transport, which is expressed consent.",
-   "question": "A competent adult with a sprained ankle looks at the splint and says, 'Go ahead, put it on, and yes, take me to the hospital.' What type of consent has the patient given?",
+   "question": "Sort each call by the kind of consent involved. Every call is used once.",
    "source": "Quiz-Style Slides — Set 9",
+   "targets": [
+    "Expressed consent",
+    "Implied consent",
+    "Informed consent"
+   ],
    "topic": "expressed consent",
    "topic_n": 50
   },
@@ -309,15 +342,39 @@
    "topic_n": 47
   },
   {
-   "answer": 0,
-   "choices": [
-    "Ask families for any directive or surrogate paperwork on every incapacitated patient, because young, healthy patients are the least likely to have one and the most likely to generate a dispute.",
-    "When family members disagree about care, the crew should follow whichever side spoke to them first.",
-    "Young, healthy patients do not need directives, so crews need not ask their families for any paperwork.",
-    "A legal guardian's decisions for an incapacitated patient can never be challenged by other family members."
+   "columns": [
+    "Health care directive",
+    "Do not resuscitate order"
    ],
-   "explanation": "With no written directive, the patient's own wishes had to be guessed at through years of court and political fights.",
-   "question": "A 26-year-old woman collapsed, suffered cardiac arrest, and remained in a persistent vegetative state with a feeding tube for 15 years. She had no advance directive or surrogate designation, so her husband became her guardian, and he and her parents fought for years in court — reaching the governor, Congress, and the President — over removing the tube. What should EMS crews take from this case?",
+   "explanation": "A health care directive — also called an advance directive or living will — specifies medical treatment for a competent patient should she become unable to make decisions in the future. A DNR order is narrower: a physician's documentation giving permission not to attempt resuscitation in cardiac arrest.",
+   "format": "options-table",
+   "question": "Six documents are described. Three are a health care directive — a written document stating a competent patient's treatment wishes for a future time when she cannot decide — and three are a do not resuscitate order. Classify each document.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A signed document stating the patient does not want a ventilator or tube feeding if she becomes unable to make decisions"
+    },
+    {
+     "answer": 1,
+     "text": "A physician's written order not to attempt resuscitation in the event of cardiac arrest"
+    },
+    {
+     "answer": 0,
+     "text": "A living will spelling out the treatments the patient would and would not want"
+    },
+    {
+     "answer": 1,
+     "text": "A signed state out-of-hospital form directing crews to withhold CPR"
+    },
+    {
+     "answer": 0,
+     "text": "A document, completed with her lawyer, that records her wishes and names her brother to speak for her if she cannot decide"
+    },
+    {
+     "answer": 1,
+     "text": "A hospital chart order: do not attempt resuscitation if arrest occurs"
+    }
+   ],
    "source": "Flashcard Case Studies — Set 9",
    "topic": "health care directive",
    "topic_n": 47
@@ -421,15 +478,21 @@
    "topic_n": 49
   },
   {
-   "answer": 2,
-   "choices": [
-    "Time-of-death estimation belongs to investigators, so EMS notes about body stiffness have no value.",
-    "Crews should bend the body's limbs to test the stiffness before investigators document the scene.",
-    "Record on-scene observations of rigor precisely — the time, which muscle groups are stiff, and ambient conditions — because they can become court testimony years later.",
-    "Rigor mortis develops within minutes of death, so a stiff body confirms that a killing was very recent."
+   "explanation": "Rigor mortis is the postmortem stiffening of muscles, and its stage helps estimate time of death — which is why crews record the time, which muscle groups are stiff, and the ambient conditions. The progression runs from the small muscles of the jaw outward, to full stiffness, and then passes.",
+   "format": "build-list",
+   "options": [
+    "The stiffness gradually passes off as decomposition begins",
+    "Stiffness appears first in the small muscles of the jaw and face",
+    "The whole body is fully stiff",
+    "Stiffness spreads to the arms and the larger muscle groups"
    ],
-   "explanation": "The stage of rigor observed on scene is evidence that can fix the time of death and break a false timeline.",
-   "question": "A man was found stabbed to death. His girlfriend claimed an intruder had killed him only minutes before she contacted police, but the coroner, arriving eight to ten minutes after police confirmed the death, found rigor mortis had set in and the body was very stiff, suggesting death two to three hours earlier. Her account collapsed and she was convicted. What is the documentation lesson?",
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "A coroner reconstructs a timeline from the stiffness of a body found at a scene. Put the stages of rigor mortis in the order they develop.",
    "source": "Flashcard Case Studies — Set 9",
    "topic": "rigor mortis",
    "topic_n": 49

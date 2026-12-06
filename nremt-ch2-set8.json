@@ -127,15 +127,39 @@
    "topic_n": 41
   },
   {
-   "answer": 3,
-   "choices": [
-    "a surgical mask",
-    "prescription glasses",
-    "sterile gloves",
-    "eye protection"
+   "columns": [
+    "Protects the eyes",
+    "Does not protect the eyes"
    ],
-   "explanation": "Prescription glasses offer little or no side protection against splashes.",
-   "question": "You are suctioning a bleeding airway and blood sprays toward your face. You are wearing only your prescription glasses. What PPE are you missing?",
+   "explanation": "Prescription glasses offer little or no side protection against splashes. Goggles, sealed eyewear, and a face shield block the spray; a mask covers the mouth and nose, and gloves cover the hands — neither of those shields the eyes.",
+   "format": "options-table",
+   "question": "You are suctioning a bleeding airway and blood sprays toward your face. You are wearing only your prescription glasses. For each item below, mark whether it protects your eyes from splashes or does not. Three items protect the eyes, and three do not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Splash goggles"
+    },
+    {
+     "answer": 1,
+     "text": "Prescription glasses"
+    },
+    {
+     "answer": 0,
+     "text": "A face shield"
+    },
+    {
+     "answer": 1,
+     "text": "A surgical mask"
+    },
+    {
+     "answer": 0,
+     "text": "Sealed protective eyewear"
+    },
+    {
+     "answer": 1,
+     "text": "Sterile gloves"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 8",
    "topic": "eye protection",
    "topic_n": 42
@@ -267,15 +291,21 @@
    "topic_n": 39
   },
   {
-   "answer": 2,
-   "choices": [
-    "Return them to full duty without follow-up and watch to see whether they improve on their own.",
-    "Hold the identical formal session again every week until the symptoms stop.",
-    "Connect them with follow-up support — continued check-ins and referral to professional counseling — since the formal session is one step, not the end of care.",
-    "Nothing further; once the formal session has been held, the agency's responsibility is finished."
-   ],
    "explanation": "A debriefing is one part of the stress program; members who are still struggling weeks later need follow-up — check-ins and professional help. Repeating the same session or closing the file leaves them unsupported.",
-   "question": "Your crew went through the formal group session two days after a child's death, but a month later two members are still having nightmares, trouble concentrating, and dread about coming to work. What should the agency do next?",
+   "format": "build-list",
+   "options": [
+    "Refer the members who are still struggling to professional counseling",
+    "Hold the formal group debriefing a couple of days after the incident",
+    "Note which members are still having nightmares and dread a month later",
+    "Keep checking in with the crew in the weeks after the debriefing"
+   ],
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "Your crew went through the formal group debriefing two days after a child's death, but a month later two members are still having nightmares, trouble concentrating, and dread about coming to work. Put the agency's stress-support steps in the order they happen, from first to last.",
    "source": "Flashcard Slides — Set 8",
    "topic": "critical incident stress debriefing",
    "topic_n": 39
@@ -407,15 +437,39 @@
    "topic_n": 41
   },
   {
-   "answer": 2,
-   "choices": [
-    "Send EMTs in pairs for quick interior sweeps during the first two minutes, before conditions worsen.",
-    "Focus on burn treatment only, since smoke conditions inside assembly buildings are rarely lethal.",
-    "Expect rapid smoke-inhalation and burn casualties and set up treatment outside the hazard zone.",
-    "Set up the treatment area just inside the main entrance, where victims can reach it fastest."
-   ],
    "explanation": "Extreme heat, toxic gases, and oxygen deficiency make a fire's interior unsurvivable in minutes, so treatment is set up outside the hazard zone.",
-   "question": "At the 2003 Station nightclub fire in Rhode Island, pyrotechnics ignited flammable foam and 100 people died. Investigators found toxic, superheated smoke filled the building in about 90 seconds, with oxygen falling below 12 percent and carbon monoxide and hydrogen cyanide passing tenability limits in the same span. How should EMTs set up at a fire like this?",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "A treatment area just inside the main entrance"
+    },
+    {
+     "label": 1,
+     "text": "Ambulances staged on the street, away from the building"
+    },
+    {
+     "label": 0,
+     "text": "Quick interior sweeps by EMTs during the first two minutes"
+    },
+    {
+     "label": 1,
+     "text": "Treatment and rehab set up across the street"
+    },
+    {
+     "label": 0,
+     "text": "A crew entering to search before the fire is knocked down"
+    },
+    {
+     "label": 1,
+     "text": "The command post set up at a distance from the structure"
+    }
+   ],
+   "labels": [
+    "Inside the hazard zone",
+    "Outside the hazard zone"
+   ],
+   "question": "At the 2003 Station nightclub fire in Rhode Island, toxic, superheated smoke filled the building in about 90 seconds, and 100 people died. Label each setup choice below as either inside the hazard zone or outside the hazard zone.",
    "source": "Flashcard Case Studies — Set 8",
    "topic": "structural fire hazards",
    "topic_n": 41
@@ -547,15 +601,35 @@
    "topic_n": 44
   },
   {
-   "answer": 0,
-   "choices": [
-    "A three-part setup: a moisture-wicking base, an insulating middle, and a wind- and water-resistant outer shell.",
-    "One heavy insulated parka per person, worn over the regular uniform.",
-    "Chemical hand warmers and a knit cap, with the regular uniform underneath.",
-    "Extra cotton uniform shirts so members can change when one gets wet."
+   "columns": [
+    "Inner layers (wick and insulate)",
+    "Outer shell"
    ],
    "explanation": "Preserving body heat in cold, wet weather takes at least three layers working together — wick, insulate, and block wind and water. A single parka over a uniform, or cotton that stays wet, leaves the crew losing heat on a long scene.",
-   "question": "A blizzard shift is coming and the supply officer is issuing cold-weather gear to every crew member. What is the minimum clothing setup she should hand out for working in cold, wet weather?",
+   "format": "options-table",
+   "question": "A blizzard shift is coming, and the supply officer is issuing cold-weather gear. For each item below, mark whether it belongs to the inner layers — the moisture-wicking base and the insulating middle — or to the outer shell layer. Three items are inner layers, and two are the outer shell.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A moisture-wicking base layer"
+    },
+    {
+     "answer": 1,
+     "text": "A wind- and water-resistant shell jacket"
+    },
+    {
+     "answer": 0,
+     "text": "An insulating fleece middle layer"
+    },
+    {
+     "answer": 1,
+     "text": "Waterproof outer pants"
+    },
+    {
+     "answer": 0,
+     "text": "Insulated mid-layer pants"
+    }
+   ],
    "source": "Flashcard Slides — Set 8",
    "topic": "cold-weather clothing layers",
    "topic_n": 44

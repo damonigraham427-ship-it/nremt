@@ -57,15 +57,35 @@
    "topic_n": 26
   },
   {
-   "answer": 2,
-   "choices": [
-    "standing orders",
-    "interoperable communications system",
-    "dedicated line",
-    "multiplex"
+   "columns": [
+    "Dedicated line",
+    "Not a dedicated line"
    ],
-   "explanation": "dedicated line: A special telephone line that is used for specific point-to-point communications; also known as a hot line.",
-   "question": "Which term is defined as: A special telephone line that is used for specific point-to-point communications; also known as a hot line.",
+   "explanation": "A dedicated line is a special telephone line that is used for specific point-to-point communications; it is also known as a hot line. A personal cell phone, a shared radio channel, and a one-way page do not connect two set points over a line reserved for that purpose.",
+   "format": "options-table",
+   "question": "Your agency is reviewing the communication links it uses with the hospital. For each link below, mark whether it is a dedicated line or not a dedicated line. Two of the five are dedicated lines; three are not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A special telephone in the emergency department's EMS room connects point-to-point directly to the dispatch center and is used only for that link"
+    },
+    {
+     "answer": 1,
+     "text": "A crew member uses her personal cell phone to call in a report to the hospital"
+    },
+    {
+     "answer": 0,
+     "text": "A hot line reserved only for EMS-to-hospital communications, kept open for that single purpose"
+    },
+    {
+     "answer": 1,
+     "text": "A shared radio channel that any fire, police, or EMS unit can transmit on"
+    },
+    {
+     "answer": 1,
+     "text": "A one-way paging alert sent out to on-call crews"
+    }
+   ],
    "source": "Flashcard Slides — Set 5",
    "topic": "dedicated line",
    "topic_n": 27

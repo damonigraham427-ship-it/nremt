@@ -239,15 +239,39 @@
    "topic_n": 41
   },
   {
-   "answer": 3,
-   "choices": [
-    "A standard adult sedative dose is acceptable for any patient as long as the drug is given by the approved route.",
-    "Sedation decisions on a police scene belong to the officers, so the EMT should administer the dose they request without delay.",
-    "Once a patient is handcuffed, monitoring can wait until arrival at the hospital because the patient is secure.",
-    "Assess the patient yourself, verify weight before giving weight-based drugs, and monitor the patient after sedation; deferring to police is not a defense."
+   "explanation": "Gross negligence is conduct that constitutes a willful or reckless disregard for a duty or standard of care. A simple slip, caught and reported, is ordinary negligence; knowingly skipping assessment, dosing checks, or monitoring is disregard — a step beyond.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 1,
+     "text": "An EMT misreads a label and gives a slightly wrong dose, catching it minutes later"
+    },
+    {
+     "label": 0,
+     "text": "An EMT knowingly skips a required safety check because it takes too long, and the patient is harmed"
+    },
+    {
+     "label": 0,
+     "text": "A crew sedates a handcuffed patient on a police officer's diagnosis alone — no vital signs, no weight estimate, no monitoring afterward"
+    },
+    {
+     "label": 1,
+     "text": "An EMT double-checks a dose calculation and still misjudges it"
+    },
+    {
+     "label": 0,
+     "text": "Paramedics give 500 mg of ketamine to a roughly 143-pound patient without assessing him or verifying his weight"
+    },
+    {
+     "label": 0,
+     "text": "An EMT leaves a patient in clear respiratory distress unattended for nearly 20 minutes without checking airway, breathing, or vital signs"
+    }
    ],
-   "explanation": "Skipping assessment, weight verification, and monitoring after sedation is a reckless disregard of the standard of care.",
-   "question": "In Aurora, Colorado in 2019, paramedics were called for 23-year-old Elijah McClain, who had been restrained by police after a suspicious-person call and had committed no crime. Without performing a physical assessment, the paramedics gave him 500 mg of ketamine for 'excited delirium' even though he weighed about 143 pounds, a weight for which a weight-based dose would have been about 325 mg. He stopped breathing, went into cardiac arrest, and died days later. What does this case teach the EMT?",
+   "labels": [
+    "Gross negligence (willful or reckless disregard)",
+    "Ordinary negligence (a simple mistake)"
+   ],
+   "question": "Label each provider's conduct. The labels are reused: each act is either gross negligence — a willful or reckless disregard for the standard of care — or an ordinary mistake.",
    "source": "Flashcard Case Studies — Set 8",
    "topic": "gross negligence",
    "topic_n": 41
@@ -379,15 +403,39 @@
    "topic_n": 43
   },
   {
-   "answer": 0,
-   "choices": [
-    "punitive damages",
-    "rigor mortis",
-    "discovery",
-    "medicolegal"
+   "columns": [
+    "Could support punitive damages",
+    "Could not support punitive damages"
    ],
-   "explanation": "punitive damages: Damages that are sometimes awarded in a civil lawsuit when the conduct of the defendant was intentional or constituted a willful and wanton disregard for the safety of the public and the rights of others.",
-   "question": "Which term is defined as: Damages that are sometimes awarded in a civil lawsuit when the conduct of the defendant was intentional or constituted a willful and wanton disregard for the safety of the public and the rights of others.",
+   "explanation": "Punitive damages are sometimes awarded when the defendant's conduct was intentional or constituted a willful and wanton disregard for the safety of the public and the rights of others. Honest mistakes and bad outcomes under proper care do not meet that bar.",
+   "format": "options-table",
+   "question": "Six defendants' conduct is described. Three of them show the intentional or willful and wanton disregard that can support punitive damages, and three do not. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A company knowingly kept a faulty monitor in service for years because replacement was expensive"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT makes a one-time dosing slip, catches it, and reports it immediately"
+    },
+    {
+     "answer": 0,
+     "text": "A company knowingly sent out a unit with failed brakes after three written mechanic warnings"
+    },
+    {
+     "answer": 1,
+     "text": "A crew follows protocol exactly, but the patient has a bad outcome"
+    },
+    {
+     "answer": 0,
+     "text": "A manufacturer kept a known dangerous policy after receiving more than 700 prior complaints about it"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT misreads a label once and discloses the error to the receiving hospital"
+    }
+   ],
    "source": "Flashcard Slides — Set 8",
    "topic": "punitive damages",
    "topic_n": 44
@@ -477,15 +525,21 @@
    "topic_n": 45
   },
   {
-   "answer": 1,
-   "choices": [
-    "Avoid documenting scene details in the run report, because written records only create legal exposure.",
-    "Preserve evidence, limit traffic through the scene, and document who touched what, because EMS actions become medicolegal evidence.",
-    "Move or clean up items freely once patient care is done, since forensic teams only use what they collect themselves.",
-    "Collect any suspected evidence into one bag so investigators can sort it out at the laboratory."
+   "explanation": "The chain of evidence is the signed record of every person who collected, handled, and transferred an item. An unbroken, documented chain — collect, record, seal, and sign every transfer — is what keeps physical evidence usable in court; a gap in it is what defense attorneys attack.",
+   "format": "build-list",
+   "options": [
+    "Hand the item to the next custodian and have the transfer signed and logged",
+    "Collect the item with as little handling and contamination as possible",
+    "Record who collected the item, what it is, and when it was collected",
+    "Seal and label the item in its evidence packaging"
    ],
-   "explanation": "Chain of custody and scene preservation by EMS can decide whether forensic evidence survives legal challenge.",
-   "question": "In the 1995 O.J. Simpson murder trial, there were no eyewitnesses and no murder weapon, so the prosecution's case rested heavily on forensic evidence: DNA matches on blood near the victims, on a glove, and in a vehicle, plus autopsy testimony from the chief medical examiner. The defense attacked how samples were collected and whether they were contaminated, and the jury acquitted. What lesson does this hold for an EMT on a potential crime scene?",
+   "order": [
+    1,
+    2,
+    3,
+    0
+   ],
+   "question": "At a shooting scene, your crew treats the victim and an officer hands your EMT a shell casing to pass along. Put the chain-of-custody steps in order so the evidence stays usable in court.",
    "source": "Flashcard Case Studies — Set 8",
    "topic": "medicolegal",
    "topic_n": 45

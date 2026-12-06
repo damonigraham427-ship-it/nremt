@@ -71,15 +71,35 @@
    "topic_n": 2
   },
   {
-   "answer": 2,
-   "choices": [
-    "burnout",
-    "delayed stress reaction",
-    "compassion fatigue",
-    "posttraumatic stress disorder"
+   "columns": [
+    "Compassion fatigue",
+    "Posttraumatic stress reaction"
    ],
-   "explanation": "Compassion fatigue builds over time with years of caregiving, and studies show it rises with experience.",
-   "question": "A charge nurse reviewing survey results finds her long-serving EMS crews score lower on empathy measures every year they stay in the field. What phenomenon do the surveys describe?",
+   "explanation": "Compassion fatigue builds over time with years of caregiving, and studies show it rises with experience. A posttraumatic stress reaction is different: it ties back to one specific event, with re-experiencing of that event and avoidance of reminders of it.",
+   "format": "options-table",
+   "question": "A charge nurse is sorting out two different problems she sees in her crews. For each finding below, mark whether it points to compassion fatigue or to a posttraumatic stress reaction. Three of the findings point to compassion fatigue, and two point to a posttraumatic stress reaction.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Empathy for patients has faded gradually over years of caregiving calls"
+    },
+    {
+     "answer": 1,
+     "text": "Nightmares keep replaying one specific call where two children died"
+    },
+    {
+     "answer": 0,
+     "text": "Helping patients no longer feels rewarding the way it once did"
+    },
+    {
+     "answer": 1,
+     "text": "Startles at loud noises and avoids the street where a bad call happened"
+    },
+    {
+     "answer": 0,
+     "text": "Emotional weariness that built up slowly from caring for suffering patients day after day"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 1",
    "topic": "compassion fatigue",
    "topic_n": 2
@@ -127,15 +147,23 @@
    "topic_n": 3
   },
   {
-   "answer": 1,
-   "choices": [
-    "the department's medical director",
-    "designated officer (designated infection control officer)",
-    "her shift supervisor",
-    "the hospital's infection preventionist"
+   "explanation": "Managing exposures and infection control follow-up for the department is the designated officer's assigned role. Washing comes first; then the report and the call set the designated officer's verification, hospital contact, and follow-up in motion.",
+   "format": "build-list",
+   "options": [
+    "The designated officer verifies the exposure and contacts the hospital for the source patient's test results",
+    "Wash the blood from the cut right away",
+    "Complete the follow-up testing and checks the designated officer arranges",
+    "Fill out an exposure report",
+    "Call the department's designated officer"
    ],
-   "explanation": "Managing exposures and infection control follow-up for the department is the designated officer's assigned role.",
-   "question": "After a call, an EMT realizes the patient's blood got into a cut on her hand. She fills out an exposure report and calls the one person in her department responsible for verifying the exposure and contacting the hospital for the source patient's test results. Who is she calling?",
+   "order": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ],
+   "question": "An EMT realizes a patient's blood got into a cut on her hand during a call. Put the steps of the exposure follow-up in the order they should happen, from first to last.",
    "source": "Quiz-Style Slides — Set 1",
    "topic": "designated officer",
    "topic_n": 4
@@ -351,16 +379,36 @@
    "topic_n": 2
   },
   {
-   "answer": 0,
-   "choices": [
-    "Because compassion fatigue rises with years spent in the role, the agency should use routine mental health check-ins, manageable workloads, and job satisfaction measures as frontline defenses.",
-    "The agency should rotate providers permanently out of patient care after five years.",
-    "Because it mainly affects new hires, the agency should focus support only during the first year.",
-    "Because compassion fatigue cannot be monitored, the agency should wait until a provider resigns."
-   ],
    "explanation": "Compassion steadily lessens across a caregiving career, so ongoing monitoring and workload management are key defenses.",
-   "question": "A New Zealand journal review of international evidence on compassion fatigue in paramedics found that its prevalence increases the longer a provider spends in the role. Job satisfaction, education, and regular monitoring of mental health were identified as key protectors. Based on this case, what should an EMS agency do?",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "More years spent working in the role"
+    },
+    {
+     "target": 1,
+     "text": "High job satisfaction"
+    },
+    {
+     "target": 1,
+     "text": "Continuing education"
+    },
+    {
+     "target": 1,
+     "text": "Routine mental health check-ins"
+    },
+    {
+     "target": 0,
+     "text": "Workloads that stay unmanageable"
+    }
+   ],
+   "question": "A New Zealand journal review found that compassion fatigue in paramedics rises the longer a provider spends in the role, and it named job satisfaction, education, and regular monitoring of mental health as key protectors. Sort each factor below into the group where it belongs.",
    "source": "Flashcard Case Studies — Set 1",
+   "targets": [
+    "Increases the risk of compassion fatigue",
+    "Protects against compassion fatigue"
+   ],
    "topic": "compassion fatigue",
    "topic_n": 2
   },
@@ -491,15 +539,39 @@
    "topic_n": 5
   },
   {
-   "answer": 2,
-   "choices": [
-    "Check the family for insect bites, since a vector is the most likely source",
-    "Focus only on who touched whom, since spread requires skin-to-skin contact",
-    "Treat their drinking water and food as the likely source, and ask what they have eaten and drunk in the past day",
-    "Assume the illness spread through the air and ventilate the home before entering"
+   "columns": [
+    "Food or water",
+    "Through the air"
    ],
-   "explanation": "A boil-water order warns that the food and water route is the danger, so the history should target what the family took in. The other options chase airborne, vector, and contact routes that do not fit a contaminated water supply.",
-   "question": "After flooding, your county issues a boil-water order because the water supply may be contaminated. On a call for a family with vomiting and diarrhea, which change best reflects how this illness spreads?",
+   "explanation": "A boil-water order warns that the food and water route is the danger, so the history should target what the family took in. The remaining events spread through the air, not through anything eaten or drunk.",
+   "format": "options-table",
+   "question": "Your county has issued a boil-water order after flooding, and you are reviewing how illnesses spread. For each event below, mark whether the illness most likely spread through food or water, or through the air. Three events spread through food or water, and three spread through the air.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A family drinks well water after floodwaters overtop the well, and all of them develop vomiting and diarrhea"
+    },
+    {
+     "answer": 1,
+     "text": "A singer with a respiratory virus infects people across the room who never touched him"
+    },
+    {
+     "answer": 0,
+     "text": "Potato salad sits out all afternoon at a picnic, and everyone who ate it gets cramps and diarrhea"
+    },
+    {
+     "answer": 1,
+     "text": "A patient coughs in a closed room, and people who shared the air — but touched nothing of his — fall ill"
+    },
+    {
+     "answer": 0,
+     "text": "Dozens of campers get bloody diarrhea after eating undercooked burgers at a cookout"
+    },
+    {
+     "answer": 1,
+     "text": "A worker breathes in dust from dried rodent droppings while sweeping a closed cabin"
+    }
+   ],
    "source": "Flashcard Slides — Set 1",
    "topic": "foodborne transmission",
    "topic_n": 5

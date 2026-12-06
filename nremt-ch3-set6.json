@@ -99,15 +99,39 @@
    "topic_n": 33
   },
   {
-   "answer": 3,
-   "choices": [
-    "punitive damages",
-    "exemplary damages",
-    "liquidated damages",
-    "compensatory damages"
+   "columns": [
+    "Compensatory damages (repays a loss)",
+    "Punitive damages (punishes)"
    ],
-   "explanation": "Awards that compensate for actual economic and noneconomic loss, rather than punish, are compensatory damages.",
-   "question": "After a wrongful-death verdict, a jury awards a family money for lost future earnings and loss of companionship, with no amount meant to punish the agency. These awards are best classified as what?",
+   "explanation": "Compensatory damages are intended to restore the plaintiff for the losses caused by the incident — bills, wages, earnings, suffering. Money added beyond that, to punish the defendant, is punitive damages.",
+   "format": "options-table",
+   "question": "Six parts of jury awards are described. Four repay a plaintiff's actual losses, and two exist to punish the defendant. Classify each part.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Money for the patient's hospital bills"
+    },
+    {
+     "answer": 0,
+     "text": "Money for lost wages"
+    },
+    {
+     "answer": 1,
+     "text": "An extra amount meant to punish willful misconduct"
+    },
+    {
+     "answer": 0,
+     "text": "Money for pain and suffering"
+    },
+    {
+     "answer": 0,
+     "text": "Money for lost future earnings and loss of companionship"
+    },
+    {
+     "answer": 1,
+     "text": "An amount sized to the defendant's misconduct to make an example of the agency"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 6",
    "topic": "compensatory damages",
    "topic_n": 33
@@ -253,15 +277,21 @@
    "topic_n": 31
   },
   {
-   "answer": 1,
-   "choices": [
-    "Contributory negligence can only be raised when the patient caused a vehicle collision.",
-    "A patient's refusal of recommended care can become a legal defense, so document refusals, advice given, and the patient's capacity carefully.",
-    "A patient's refusal of care eliminates any need to document the encounter.",
-    "Refusals only matter legally if the patient signs a witnessed refusal form at the hospital."
+   "explanation": "A patient's own refusal of recommended care can become a legal defense, so document refusals, advice given, and the patient's capacity carefully — in that order: capacity first, then the risks explained, then medical control, then the signed, witnessed record.",
+   "format": "build-list",
+   "options": [
+    "Obtain the patient's refusal and document his capacity, the advice given, and any witnesses",
+    "Assess the patient's decision-making capacity",
+    "Involve medical control and make one more effort to persuade the patient to accept transport",
+    "Explain the risks of refusing, including the risk of death, and the benefits of transport"
    ],
-   "explanation": "A patient's own refusal of recommended care may support a contributory negligence defense, which makes careful refusal documentation essential.",
-   "question": "A psychiatrist's patient died of an AIDS-related illness after refusing medication, demanding that no notes be taken, abusing alcohol and drugs, and ignoring advice to seek HIV treatment for three years. A jury awarded the patient's estate $850,000, but the trial court never instructed the jury on contributory negligence. What lesson should an EMT take from this case?",
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "A competent patient is refusing care, and the crew wants a record that will stand up if the refusal is ever litigated. Put the crew's steps in order.",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "contributory negligence",
    "topic_n": 31
@@ -379,15 +409,39 @@
    "topic_n": 33
   },
   {
-   "answer": 3,
-   "choices": [
-    "negligence per se",
-    "abandonment",
-    "rigor mortis",
-    "false imprisonment"
+   "explanation": "False imprisonment is the confinement of a person without legal authority or the person's consent. Implied consent, a valid involuntary hold, and restraining a patient who is endangering others supply the legal authority the other cases lack.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "A competent patient demands to be let out at a safe intersection; the crew locks the doors and drives on to the hospital"
+    },
+    {
+     "label": 1,
+     "text": "An unconscious trauma patient is transported under implied consent"
+    },
+    {
+     "label": 1,
+     "text": "A patient is transported on a valid involuntary psychiatric hold"
+    },
+    {
+     "label": 0,
+     "text": "A competent adult with a minor ankle injury is strapped to the stretcher and taken in because 'policy says everyone goes'"
+    },
+    {
+     "label": 1,
+     "text": "A violent patient who is actively endangering the crew is restrained"
+    },
+    {
+     "label": 0,
+     "text": "A competent asthma patient who refused intubation and tried to leave is held in four-point restraints and treated anyway"
+    }
    ],
-   "explanation": "false imprisonment: The confinement of a person without legal authority or the person's consent.",
-   "question": "Which term is defined as: The confinement of a person without legal authority or the person's consent.",
+   "labels": [
+    "False imprisonment",
+    "Lawful confinement or transport"
+   ],
+   "question": "Label each transport or confinement. The labels are reused: each one either is false imprisonment — confinement without legal authority or consent — or is lawful.",
    "source": "Flashcard Slides — Set 6",
    "topic": "false imprisonment",
    "topic_n": 34

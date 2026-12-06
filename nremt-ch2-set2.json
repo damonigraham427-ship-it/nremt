@@ -43,15 +43,21 @@
    "topic_n": 7
   },
   {
-   "answer": 0,
-   "choices": [
-    "the bacterium the tick carried",
-    "the mouse",
-    "the tick",
-    "the hiker"
-   ],
    "explanation": "The bacterium is the microorganism that causes the illness, which makes it the pathogen. The tick only carried it from one host to another, and the mouse and the hiker are the hosts it lived in and attacked.",
-   "question": "A tick feeds on a mouse carrying the Lyme disease bacterium, then bites a hiker, who becomes ill a week later. In this chain of infection, the disease-causing microorganism itself is:",
+   "format": "build-list",
+   "options": [
+    "The tick bites the hiker, and the bacterium enters the hiker's body",
+    "The bacterium lives and multiplies in the mouse",
+    "The hiker becomes ill a week later",
+    "The tick feeds on the mouse and picks up the bacterium"
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "A tick feeds on a mouse carrying the Lyme disease bacterium, then bites a hiker, who becomes ill a week later. Put the links of this chain of infection in order, from first to last.",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "pathogen",
    "topic_n": 8
@@ -183,15 +189,39 @@
    "topic_n": 11
   },
   {
-   "answer": 2,
-   "choices": [
-    "universal precautions",
-    "exposure control (procedures)",
-    "infection control (procedures)",
-    "medical asepsis"
+   "explanation": "Standardized steps that reduce infection transmission are infection control procedures. Washing off a splash and reporting a stick happen after an exposure; the standing prevention steps are the infection control procedures.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Putting on gloves before patient contact"
+    },
+    {
+     "label": 1,
+     "text": "Washing the skin right after a blood splash"
+    },
+    {
+     "label": 0,
+     "text": "Dropping a used needle straight into a sharps container"
+    },
+    {
+     "label": 1,
+     "text": "Reporting a needle stick to the designated officer the same shift"
+    },
+    {
+     "label": 0,
+     "text": "Washing your hands between patients"
+    },
+    {
+     "label": 0,
+     "text": "Disinfecting the patient compartment after a call"
+    }
    ],
-   "explanation": "Standardized steps that reduce infection transmission are infection control procedures.",
-   "question": "A new EMT asks why the service has written rules for glove use, sharps containers, and cleaning the rig. The officer explains the rules exist to cut the spread of disease between patients and crews. What are these rules called?",
+   "labels": [
+    "Infection control procedure",
+    "Post-exposure response"
+   ],
+   "question": "Your service's written rules for glove use, sharps containers, and cleaning the rig exist to cut the spread of disease between patients and crews. Label each action below as either an infection control procedure — a standing step that prevents spread — or a post-exposure response, something done after an exposure has already happened.",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "infection control",
    "topic_n": 11
@@ -323,15 +353,35 @@
    "topic_n": 8
   },
   {
-   "answer": 1,
-   "choices": [
-    "the protein on the bacterium",
-    "the bacterium",
-    "the potato salad",
-    "the fly"
+   "columns": [
+    "The pathogen",
+    "Not the pathogen"
    ],
    "explanation": "The bacterium is the pathogen, the microorganism that caused the disease. The protein is an antigen because it triggers the immune response, the fly acted as a mechanical vector, and the salad was the vehicle.",
-   "question": "During a food-poisoning investigation, a health officer sorts out the pieces: a bacterium in the potato salad made people sick, a protein on that bacterium triggered their immune response, and a fly that landed on the salad helped carry the bacterium from a trash bin. The disease-causing organism in this event is:",
+   "format": "options-table",
+   "question": "During a food-poisoning investigation, a health officer sorts out the pieces of the event. For each item below, mark whether it is the pathogen — the disease-causing organism — or something else that played a part. One item is the pathogen, and four are not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "The bacterium growing in the potato salad"
+    },
+    {
+     "answer": 1,
+     "text": "The protein on the bacterium that triggered the diners' immune response"
+    },
+    {
+     "answer": 1,
+     "text": "The fly that carried the bacterium from a trash bin to the salad"
+    },
+    {
+     "answer": 1,
+     "text": "The potato salad the bacterium grew in"
+    },
+    {
+     "answer": 1,
+     "text": "The diners who became ill"
+    }
+   ],
    "source": "Flashcard Slides — Set 2",
    "topic": "pathogen",
    "topic_n": 8
@@ -421,15 +471,21 @@
    "topic_n": 9
   },
   {
-   "answer": 3,
-   "choices": [
-    "Nothing has happened yet, because she has no symptoms",
-    "She has an infection, because blood reached her eyes",
-    "It only counts if the patient is later confirmed to be ill",
-    "She has had an exposure: contact with blood that could lead to disease, and it must be reported and followed up even though she feels fine"
-   ],
    "explanation": "Contact with blood or body fluids that gives her the potential to develop disease is an exposure, whether or not symptoms ever appear. An infection would mean an organism has actually invaded and multiplied, and waiting to feel sick forfeits the follow-up window.",
-   "question": "During suctioning, blood splashes into an EMT's eyes. She feels completely fine and wants to finish the shift without paperwork. What is the correct understanding of her situation?",
+   "format": "build-list",
+   "options": [
+    "Get a medical evaluation and complete the follow-up",
+    "Flush her eyes with clean water right away",
+    "Fill out the exposure report",
+    "Report the exposure to the designated officer"
+   ],
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "During suctioning, blood splashes into an EMT's eyes. She feels completely fine and wants to finish the shift without paperwork. Put the steps she should take in order, from first to last.",
    "source": "Flashcard Slides — Set 2",
    "topic": "exposure",
    "topic_n": 10

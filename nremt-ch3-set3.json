@@ -29,16 +29,40 @@
    "topic_n": 13
   },
   {
-   "answer": 1,
-   "choices": [
-    "Yes — a refusal only counts if it is written and signed",
-    "No — implied consent does not override a clear refusal",
-    "Yes — an emergency always overrides a patient's stated refusal",
-    "Yes — implied consent applies whenever the crew believes treatment is needed"
+   "explanation": "Implied consent applies only when the patient is unable to give consent; the law assumes she would want life-saving treatment. A patient who actually authorizes care — by words, a signature, or a cooperative gesture — has given expressed consent, and a competent patient's expressed refusal controls over both.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "An alert patient looks at the splint and says, 'Go ahead, put it on'"
+    },
+    {
+     "target": 1,
+     "text": "An unconscious, pulseless man is found alone in a park and the crew begins CPR"
+    },
+    {
+     "target": 0,
+     "text": "An alert woman holds out her arm when she sees the blood pressure cuff"
+    },
+    {
+     "target": 1,
+     "text": "An unconscious trauma patient with a crushed, bleeding leg gets a tourniquet when no family can be reached"
+    },
+    {
+     "target": 0,
+     "text": "A patient signs the consent form before a procedure"
+    },
+    {
+     "target": 1,
+     "text": "An unresponsive choking patient is treated by a crew that cannot ask her anything"
+    }
    ],
-   "explanation": "Implied consent applies only when the patient is unable to give consent; a competent patient's expressed refusal controls.",
-   "question": "A conscious, alert patient with chest pain clearly tells you, 'Do not touch me, I refuse.' Your partner says implied consent lets you treat anyway. Is he correct?",
+   "question": "Sort each call by the kind of consent the crew is relying on. Every call is used once.",
    "source": "Quiz-Style Slides — Set 3",
+   "targets": [
+    "Expressed consent",
+    "Implied consent"
+   ],
    "topic": "implied consent",
    "topic_n": 13
   },
@@ -169,15 +193,39 @@
    "topic_n": 16
   },
   {
-   "answer": 3,
-   "choices": [
-    "implied consent",
-    "emancipated minor status",
-    "duty to act",
-    "in loco parentis"
+   "columns": [
+    "Acting in loco parentis",
+    "Not in loco parentis"
    ],
-   "explanation": "The school has taken on some functions and responsibilities of a parent while the child is in its care.",
-   "question": "At an elementary school, a 9-year-old falls and may have a broken arm. His parents are unreachable, and the school nurse directs care and rides in the ambulance. Under what doctrine is the school acting?",
+   "explanation": "In loco parentis means a person or organization has taken on some of a parent's functions and responsibilities while the child is in its care — a school, a camp, a supervising teacher. That borrowed authority ends when the parent resumes deciding.",
+   "format": "options-table",
+   "question": "Six adults are involved with injured children on different calls. Three of them are acting in loco parentis — standing in the parents' place while the child is in their care — and three are not. Classify each adult.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "The school nurse directing care for a student injured at school"
+    },
+    {
+     "answer": 1,
+     "text": "A bystander at the park who happens to know the child's family"
+    },
+    {
+     "answer": 0,
+     "text": "A summer camp counselor supervising campers while their parents are unreachable"
+    },
+    {
+     "answer": 1,
+     "text": "The oldest student on a school field trip"
+    },
+    {
+     "answer": 0,
+     "text": "A teacher supervising students on a field trip two hours from home"
+    },
+    {
+     "answer": 1,
+     "text": "A neighbor who drove to the scene after hearing the call on a scanner"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 3",
    "topic": "in loco parentis",
    "topic_n": 17
@@ -309,15 +357,21 @@
    "topic_n": 13
   },
   {
-   "answer": 3,
-   "choices": [
-    "HIPAA",
-    "battery",
-    "negligence",
-    "decision-making capacity"
+   "explanation": "Decision-making capacity is the ability to understand and process information and make a choice about care. The check runs in this order: the patient hears the condition and the offer, hears the risks of refusing, shows he took it in by explaining it back, and states a consistent, reasoned choice.",
+   "format": "build-list",
+   "options": [
+    "Confirm the patient can state a consistent choice and give his reasons",
+    "Explain the patient's condition and the treatment you are offering",
+    "Have the patient explain it back in his own words",
+    "Explain the risks of refusing, including the risk of death"
    ],
-   "explanation": "decision-making capacity: Ability to understand and process information and make a choice regarding appropriate medical care.",
-   "question": "Which term is defined as: Ability to understand and process information and make a choice regarding appropriate medical care.",
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "A patient is refusing transport, and the crew must judge whether he has decision-making capacity before honoring the refusal. Put the parts of the capacity check in order.",
    "source": "Flashcard Slides — Set 3",
    "topic": "decision-making capacity",
    "topic_n": 14
@@ -449,15 +503,39 @@
    "topic_n": 16
   },
   {
-   "answer": 0,
-   "choices": [
-    "His consent was valid, because marriage, employment, and supporting a family made him an emancipated minor legally treated as an adult for his medical decisions.",
-    "His consent was invalid, because elective procedures always require parental consent for minors.",
-    "His consent was valid only if a parent also signed the consent form.",
-    "His consent was invalid, because no one under the age of majority can ever consent to surgery."
+   "explanation": "An emancipated minor is under the legal age but, because of circumstances such as marriage, military service, or independent living and self-support, is legally considered an adult. Living at home on parental support — or simply feeling mature — does not qualify.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "A 17-year-old who is married, lives with her spouse, and works full time"
+    },
+    {
+     "label": 1,
+     "text": "A 16-year-old who lives at home, attends high school, and is fully supported by his parents"
+    },
+    {
+     "label": 0,
+     "text": "A 17-year-old active-duty service member living independently"
+    },
+    {
+     "label": 1,
+     "text": "A 17-year-old who works part time after school and lives at home"
+    },
+    {
+     "label": 0,
+     "text": "An 18-year-old in a state where the age of majority is 21, married and supporting his family"
+    },
+    {
+     "label": 1,
+     "text": "A 15-year-old who says she feels mature enough to decide on her own"
+    }
    ],
-   "explanation": "An emancipated minor consents for themselves, not through a parent; marriage and independent adult life are the qualifying circumstances.",
-   "question": "An 18-year-old in a state where the age of majority is 21 is married, supports his family, and holds a job. After learning he has a muscular disease, he consents to a vasectomy, then later sues, claiming he could not legally consent as a minor. How should his consent be treated?",
+   "labels": [
+    "Emancipated minor (legally an adult for medical decisions)",
+    "Still a minor for consent purposes"
+   ],
+   "question": "Label each young patient. The labels are reused: each patient is either legally an adult for medical decisions or still a minor for consent purposes.",
    "source": "Flashcard Case Studies — Set 3",
    "topic": "emancipated minor",
    "topic_n": 16

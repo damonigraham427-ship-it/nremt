@@ -99,15 +99,21 @@
    "topic_n": 47
   },
   {
-   "answer": 1,
-   "choices": [
-    "hand washing",
-    "sharps safety",
-    "standard precautions",
-    "ambulance decontamination"
-   ],
    "explanation": "Sharps must go immediately into a proper container, and overfilled containers cause exactly the sticks that transmit bloodborne viruses.",
-   "question": "A used lancet is found loose in the glove compartment, and the sharps container in the ambulance is stuffed past the fill line with needles poking out. What practice has broken down?",
+   "format": "build-list",
+   "options": [
+    "Close and replace the sharps container when it reaches the fill line",
+    "Report a container you find already overfilled, so a fresh one is placed",
+    "Use the sharp for the procedure",
+    "Drop the used sharp straight into the sharps container, immediately"
+   ],
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "question": "A used lancet is found loose in the glove compartment, and the sharps container in the ambulance is stuffed past the fill line with needles poking out. Put the sharps-safety steps in the order they should happen, from first to last.",
    "source": "Quiz-Style Slides — Set 9",
    "topic": "sharps safety",
    "topic_n": 47
@@ -239,16 +245,40 @@
    "topic_n": 50
   },
   {
-   "answer": 2,
-   "choices": [
-    "extrication technique",
-    "scene lighting",
-    "vehicle stabilization",
-    "tool placement"
-   ],
    "explanation": "A vehicle that moves during tool work is not stabilized; the crew must secure it before patient access continues.",
-   "question": "During an extrication, every push of the spreaders makes the car shift a little on its crushed suspension. What should the crew stop and correct before continuing?",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "Placing cribbing under the rocker panels"
+    },
+    {
+     "target": 1,
+     "text": "Pushing the spreaders against the door"
+    },
+    {
+     "target": 0,
+     "text": "Putting chocks at the wheels"
+    },
+    {
+     "target": 1,
+     "text": "Cutting the roof posts"
+    },
+    {
+     "target": 0,
+     "text": "Letting air out of the tires so the car settles onto the cribbing"
+    },
+    {
+     "target": 1,
+     "text": "Lifting with the spreaders while the car is still shifting"
+    }
+   ],
+   "question": "During an extrication, every push of the spreaders makes the car shift a little on its crushed suspension. Sort each action below into the group where it belongs.",
    "source": "Quiz-Style Slides — Set 9",
+   "targets": [
+    "Stabilization — secure the vehicle first",
+    "Extrication — only after the vehicle is secured"
+   ],
    "topic": "vehicle stabilization",
    "topic_n": 50
   },
@@ -379,15 +409,39 @@
    "topic_n": 47
   },
   {
-   "answer": 0,
-   "choices": [
-    "Do not force the needle in. Set the sharp down safely, close and replace the overfilled container, and report it so a fresh one is placed.",
-    "Push the needle in firmly with the cap until it fits — the container is designed to take pressure.",
-    "Carry the needle to a container in another room, holding it by the hub as you walk.",
-    "Leave the used needle on the counter until the next crew comes in and deals with it."
+   "columns": [
+    "Safe practice",
+    "Unsafe practice"
    ],
    "explanation": "Forcing a sharp into an overfilled container is how providers get stuck. An overfilled container gets closed, replaced, and reported; loose or carried sharps put everyone who touches that space at risk.",
-   "question": "You go to dispose of a used needle and find the sharps container filled past its line, with needle tips poking out of the opening. What is the correct action?",
+   "format": "options-table",
+   "question": "You go to dispose of a used needle and find the sharps container filled past its line, with needle tips poking out of the opening. For each action below, mark whether it is a safe sharps practice or an unsafe one. Three actions are safe, and three are unsafe.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Closing and replacing the overfilled container"
+    },
+    {
+     "answer": 1,
+     "text": "Pushing the needle in firmly with the cap until it fits"
+    },
+    {
+     "answer": 0,
+     "text": "Setting the sharp down safely and getting a fresh container"
+    },
+    {
+     "answer": 1,
+     "text": "Carrying the used needle across the room, holding it by the hub"
+    },
+    {
+     "answer": 0,
+     "text": "Reporting the overfilled container so a fresh one is placed"
+    },
+    {
+     "answer": 1,
+     "text": "Leaving the used needle on the counter for the next crew"
+    }
+   ],
    "source": "Flashcard Slides — Set 9",
    "topic": "sharps safety",
    "topic_n": 47
@@ -519,15 +573,21 @@
    "topic_n": 49
   },
   {
-   "answer": 2,
-   "choices": [
-    "Assume most repeat episodes mean the first infection was never actually treated.",
-    "Expect reinfection only in patients whose HIV is untreated.",
-    "Expect repeat infections in at-risk patients and encourage follow-up testing after any treatment.",
-    "Advise treated patients that one infection protects them against catching syphilis again."
+   "explanation": "Catching syphilis again was more common than catching it the first time; the disease leaves no protective immunity. So care does not end with treatment: the patient is told the infection protects against nothing, follow-up testing confirms the treatment took hold, and any future exposure means testing again.",
+   "format": "build-list",
+   "options": [
+    "Advise the patient that one infection gives no protection against catching syphilis again",
+    "Treat the current infection",
+    "Retest after future exposures, since repeat infections outnumber first infections",
+    "Encourage follow-up testing after treatment"
    ],
-   "explanation": "Catching syphilis again was more common than catching it the first time; the disease leaves no protective immunity.",
-   "question": "A large STD center reviewed its syphilis cases over nine years and found that of 1,859 episodes in 663 patients, 55.5% were reinfections rather than first infections, and the authors state that syphilis infection does not confer definitive, protective immunity. What should providers expect and advise?",
+   "order": [
+    1,
+    0,
+    3,
+    2
+   ],
+   "question": "A large STD center reviewed its syphilis cases over nine years and found that of 1,859 episodes in 663 patients, 55.5% were reinfections rather than first infections, and the authors state that syphilis infection does not confer definitive, protective immunity. Put the steps of caring for a patient like this in order, from treatment through long-term follow-up.",
    "source": "Flashcard Case Studies — Set 9",
    "topic": "syphilis",
    "topic_n": 49

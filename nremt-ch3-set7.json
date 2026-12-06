@@ -29,15 +29,39 @@
    "topic_n": 36
   },
   {
-   "answer": 1,
-   "choices": [
-    "living will",
-    "do not resuscitate order",
-    "advance directive",
-    "durable power of attorney for health care"
+   "columns": [
+    "Valid DNR order (honor it)",
+    "Not a valid DNR (begin resuscitation)"
    ],
-   "explanation": "The DNR order is the physician's written documentation telling personnel not to attempt resuscitation if arrest occurs.",
-   "question": "A hospital patient with a valid DNR order arrests and a new nurse starts compressions before anyone checks the chart. Which document, had it been checked, gave permission not to attempt resuscitation?",
+   "explanation": "A do not resuscitate order is a physician's written documentation telling personnel not to attempt resuscitation in cardiac arrest. A living will alone is not an out-of-hospital DNR, and verbal family statements or unsigned papers do not authorize withholding resuscitation.",
+   "format": "options-table",
+   "question": "Crews are shown six kinds of paperwork for pulseless patients. Three are a valid do not resuscitate order the crew can honor, and three are not. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A signed state out-of-hospital DNR form that matches the patient"
+    },
+    {
+     "answer": 1,
+     "text": "The family's statement that 'she never wanted CPR,' with no signed order produced"
+    },
+    {
+     "answer": 0,
+     "text": "A physician's signed DNR order in the patient's chart"
+    },
+    {
+     "answer": 1,
+     "text": "A document with no physician signature and no date"
+    },
+    {
+     "answer": 0,
+     "text": "A valid DNR bracelet presented by nursing home staff for the patient wearing it"
+    },
+    {
+     "answer": 1,
+     "text": "A living will alone, with no DNR order ever placed"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 7",
    "topic": "do not resuscitate order",
    "topic_n": 36
@@ -169,15 +193,21 @@
    "topic_n": 39
   },
   {
-   "answer": 0,
-   "choices": [
-    "algor mortis",
-    "rigor mortis",
-    "putrefaction",
-    "livor mortis"
+   "explanation": "Algor mortis is the cooling of the body after death until it matches the ambient temperature; it begins at death. Blood settling (livor) and muscle stiffening (rigor) follow over the next hours, and decomposition (putrefaction) comes last, over days. Environment changes the rates, so none of them fixes an exact time of death.",
+   "format": "build-list",
+   "options": [
+    "Putrefaction: the tissues decompose",
+    "Rigor mortis: the muscles stiffen",
+    "Algor mortis: the body cools toward the temperature around it",
+    "Livor mortis: blood settles into the lowest parts of the body"
    ],
-   "explanation": "Algor mortis is the cooling of the body after death until it matches the ambient temperature.",
-   "question": "You are called to check a person found in an unheated cabin. The body is stiff, blood has pooled on the underside, and the skin feels the same temperature as the cold room air. Which sign describes the body cooling to match the room?",
+   "order": [
+    2,
+    3,
+    1,
+    0
+   ],
+   "question": "Put the four postmortem changes in the order in which they typically appear after death.",
    "source": "Quiz-Style Slides — Set 7",
    "topic": "algor mortis",
    "topic_n": 40
@@ -309,16 +339,40 @@
    "topic_n": 37
   },
   {
-   "answer": 3,
-   "choices": [
-    "Viewing a record is only a breach if the information is sold for money",
-    "Employees may view any record in their own facility as long as they do not print it",
-    "Celebrity records carry less protection because the patients are public figures",
-    "Curiosity is not authorization; only open records of patients you are actually treating."
+   "explanation": "A breach of confidentiality is disclosure of information without proper authorization. The care team that needs the report to continue treatment is authorized; spouses, social media, and curiosity are not.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 1,
+     "text": "Giving a full report to the receiving nurse who will continue the patient's care"
+    },
+    {
+     "target": 0,
+     "text": "Telling your spouse at home who the patient was and what was wrong with him"
+    },
+    {
+     "target": 0,
+     "text": "Posting details of a dramatic wreck on social media — no name, but enough for a reporter to identify the patient"
+    },
+    {
+     "target": 1,
+     "text": "Discussing a case with your instructor with all identifying information removed"
+    },
+    {
+     "target": 0,
+     "text": "Opening a celebrity patient's electronic record out of curiosity, with no role in the care"
+    },
+    {
+     "target": 1,
+     "text": "Passing the run report to the receiving facility's care team"
+    }
    ],
-   "explanation": "Accessing records without a job purpose is an unauthorized disclosure of confidential information, even when nothing is posted or sold.",
-   "question": "Between 2005 and 2008, employees at a large hospital repeatedly opened celebrity patients' electronic records with no treatment reason; one was indicted for selling information to a tabloid, 13 employees were fired, and the system paid $865,500 to settle the federal case. What does this case illustrate?",
+   "question": "Sort each act by whether it crosses the confidentiality line. Every act is used once.",
    "source": "Flashcard Case Studies — Set 7",
+   "targets": [
+    "Breach of confidentiality",
+    "Permitted sharing"
+   ],
    "topic": "breach of confidentiality",
    "topic_n": 37
   },
@@ -449,15 +503,39 @@
    "topic_n": 40
   },
   {
-   "answer": 0,
-   "choices": [
-    "The cool body has likely been dead longer — body temperature falls after death, so the accounts don't both fit",
-    "The cool body must have been moved in from a colder place",
-    "Nothing — body temperature doesn't change after death",
-    "The warm body has been dead longer, because warmth means decomposition has begun"
+   "columns": [
+    "Algor mortis (body cooling)",
+    "Another postmortem change"
    ],
-   "explanation": "Algor mortis is the cooling of the body after death. In the same room, the noticeably cooler body has almost certainly been dead longer — temperature is one of the findings used to estimate time of death.",
-   "question": "Two bodies are found in the same apartment on a cool evening. Witnesses say both men died at about the same time, roughly an hour before you arrived. One body still feels warm; the other is noticeably cool to the touch. What does the temperature difference tell you?",
+   "explanation": "Algor mortis is the cooling of the body after death until it matches the ambient temperature. In the same room, the cooler body has almost certainly been dead longer — but cooling gives a range, never an exact time.",
+   "format": "options-table",
+   "question": "Six findings are noted on bodies at different scenes. Three of them are algor mortis — the cooling of the body after death — and three are other postmortem changes. Classify each finding.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "The skin feels the same temperature as the cold room air"
+    },
+    {
+     "answer": 1,
+     "text": "Blood has pooled in purple discoloration on the body's underside"
+    },
+    {
+     "answer": 0,
+     "text": "A rectal temperature that has fallen toward room temperature"
+    },
+    {
+     "answer": 1,
+     "text": "A body so stiff the jaw and arms cannot be moved"
+    },
+    {
+     "answer": 0,
+     "text": "One body noticeably cooler than another in the same room, though witnesses say both died about an hour ago"
+    },
+    {
+     "answer": 1,
+     "text": "Tissues breaking down with a powerful odor of decay"
+    }
+   ],
    "source": "Flashcard Slides — Set 7",
    "topic": "algor mortis",
    "topic_n": 40

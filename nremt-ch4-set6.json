@@ -57,15 +57,21 @@
    "topic_n": 32
   },
   {
-   "answer": 3,
-   "choices": [
-    "emotional intelligence",
-    "cultural imposition",
-    "chief complaint",
-    "repeater"
+   "explanation": "A repeater is a special base station radio that receives messages and signals on one frequency and then automatically retransmits them on a second frequency, which is how a weak portable radio's message reaches dispatch.",
+   "format": "build-list",
+   "options": [
+    "The repeater automatically retransmits the message on a second frequency",
+    "Dispatch receives the retransmitted message clearly",
+    "The EMT transmits the message from a portable radio",
+    "The repeater receives the signal on the first frequency"
    ],
-   "explanation": "repeater: A special base station radio that receives messages and signals on one frequency and then automatically retransmits them on a second frequency.",
-   "question": "Which term is defined as: A special base station radio that receives messages and signals on one frequency and then automatically retransmits them on a second frequency.",
+   "order": [
+    2,
+    3,
+    0,
+    1
+   ],
+   "question": "A portable radio deep inside a concrete building cannot reach dispatch on its own, but the message gets through by way of a repeater. Put the steps of that relay in the order they happen.",
    "source": "Flashcard Slides — Set 6",
    "topic": "repeater",
    "topic_n": 33
@@ -113,16 +119,41 @@
    "topic_n": 34
   },
   {
-   "answer": 0,
-   "choices": [
-    "cultural imposition",
-    "mental model",
-    "base station",
-    "scanner"
+   "explanation": "Cultural imposition is imposing your own beliefs, values, and practices on another person because you believe your ideals are superior. Ethnocentrism is holding that judgment — treating your own cultural values as more important — without forcing them on the patient. Asking about the patient's practices and working them into care is neither.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "An EMT insists on a treatment step a patient refused for religious reasons, telling the family his way is the only right way"
+    },
+    {
+     "target": 1,
+     "text": "An EMT privately believes the family's traditional remedies are inferior to his own culture's medicine, but says nothing and gives standard care"
+    },
+    {
+     "target": 2,
+     "text": "An EMT asks the family how they would like a cultural practice worked into the patient's care"
+    },
+    {
+     "target": 0,
+     "text": "An EMT refuses to continue care until a patient stops a harmless cultural ritual"
+    },
+    {
+     "target": 1,
+     "text": "An EMT judges a patient's customs to be less valid than his own and treats them as backward"
+    },
+    {
+     "target": 2,
+     "text": "An EMT learns a few words of the patient's language to help put her at ease"
+    }
    ],
-   "explanation": "cultural imposition: When one person imposes his or her beliefs, values, and practices on another because he or she believes his or her ideals are superior.",
-   "question": "Which term is defined as: When one person imposes his or her beliefs, values, and practices on another because he or she believes his or her ideals are superior.",
+   "question": "A cultural competency instructor hands you six crew behaviors from recent calls. Sort each behavior into the category it fits.",
    "source": "Flashcard Slides — Set 6",
+   "targets": [
+    "Cultural imposition",
+    "Ethnocentrism",
+    "Respectful care"
+   ],
    "topic": "cultural imposition",
    "topic_n": 35
   },

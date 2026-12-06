@@ -71,15 +71,39 @@
    "topic_n": 2
   },
   {
-   "answer": 0,
-   "choices": [
-    "torts",
-    "administrative violations",
-    "criminal offenses",
-    "contract disputes"
+   "columns": [
+    "Tort (civil lawsuit)",
+    "Not a tort"
    ],
-   "explanation": "Civil lawsuits for damages arise from torts, as opposed to criminal prosecutions brought by the state.",
-   "question": "A family files a civil action, not criminal charges, after a medication error harms their father, asking the court to award compensatory damages. This lawsuit arises from what category of wrongful acts?",
+   "explanation": "Civil lawsuits for damages arise from torts, as opposed to criminal prosecutions brought by the state. A clerical error with no wrongful act behind it is not a tort either.",
+   "format": "options-table",
+   "question": "Six short matters land on an EMS agency's desk. Three of them are torts — wrongful acts that could support a civil lawsuit for money damages — and three are not. Classify each matter.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A family sues the agency for money damages after a medication error harms their father"
+    },
+    {
+     "answer": 1,
+     "text": "The state prosecutes a driver for driving under the influence after a crash"
+    },
+    {
+     "answer": 0,
+     "text": "A burned customer sues a restaurant for money damages over coffee served at a dangerous temperature"
+    },
+    {
+     "answer": 1,
+     "text": "A district attorney charges an EMT with assault after a fight at a scene"
+    },
+    {
+     "answer": 0,
+     "text": "An estate sues an ambulance service for negligence after a patient dies"
+    },
+    {
+     "answer": 1,
+     "text": "A billing office accidentally mails a patient a duplicate statement, with no wrongful act or harm behind it"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 1",
    "topic": "torts",
    "topic_n": 2
@@ -211,15 +235,23 @@
    "topic_n": 5
   },
   {
-   "answer": 2,
-   "choices": [
-    "breach of confidentiality",
-    "negligence",
-    "abandonment",
-    "false imprisonment"
+   "explanation": "Abandonment is unilateral termination of care without the patient's consent and without provisions for continuing care by an equal or higher provider. A transfer in this order — care continued, an equal or higher provider, a report, acceptance, and documentation — is what makes ending your care lawful.",
+   "format": "build-list",
+   "options": [
+    "Document the handover, including who accepted the patient and when",
+    "Confirm that the accepting provider takes responsibility for the patient",
+    "Continue care until the accepting provider is ready to take over",
+    "Give the accepting provider a report on the patient's condition and the care given so far",
+    "Hand the patient to a provider with training equal to or higher than yours"
    ],
-   "explanation": "It is unilateral termination of care without the patient's consent and without provisions for continuing care by an equal or higher provider.",
-   "question": "You begin treating a chest-pain patient, then leave the scene to answer another call before any other unit arrives, without telling the patient or arranging care. What is this called?",
+   "order": [
+    2,
+    4,
+    3,
+    1,
+    0
+   ],
+   "question": "You have begun treating a chest-pain patient and a paramedic unit is coming to take over. Put the steps of a lawful transfer of care in order, so that ending your care is a handover and not abandonment.",
    "source": "Quiz-Style Slides — Set 1",
    "topic": "abandonment",
    "topic_n": 6
@@ -351,16 +383,40 @@
    "topic_n": 2
   },
   {
-   "answer": 2,
-   "choices": [
-    "Punitive damages can never be awarded in a civil tort case.",
-    "Tort suits are criminal prosecutions that the state brings against a defendant.",
-    "Tort cases are civil: the remedy is money damages, and prior complaints and ignored warnings become key evidence.",
-    "Prior complaints about the same hazard are inadmissible in a tort case."
+   "explanation": "Tort cases are civil: the injured party sues and the remedy is money damages. Criminal cases are prosecutions the state brings for offenses against the public.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "A family files suit asking the court to award compensatory damages after a medication error"
+    },
+    {
+     "target": 1,
+     "text": "The state charges a driver with DUI after a crash"
+    },
+    {
+     "target": 0,
+     "text": "A woman sues a restaurant for money damages after being burned by its coffee"
+    },
+    {
+     "target": 1,
+     "text": "A grand jury indicts a paramedic for stealing narcotics from the rig"
+    },
+    {
+     "target": 0,
+     "text": "A patient sues an EMT for negligence, seeking money for his injuries"
+    },
+    {
+     "target": 1,
+     "text": "Prosecutors charge a man with assault after he attacks a bystander"
+    }
    ],
-   "explanation": "The suit was a civil negligence/product tort over an allegedly wrongful act, not a criminal case.",
-   "question": "A 79-year-old woman spills coffee served at 180-190 degrees F in her lap, suffering third-degree burns that require eight days of hospitalization and skin grafting. The restaurant had refused her request of about $20,000, offering $800, and evidence showed it had received prior complaints about the coffee's temperature. A jury awards compensatory and punitive damages. What does this case show about tort suits?",
+   "question": "Sort each matter into the kind of case it becomes. Every matter is used once.",
    "source": "Flashcard Case Studies — Set 1",
+   "targets": [
+    "Civil tort case",
+    "Criminal case"
+   ],
    "topic": "torts",
    "topic_n": 2
   },
@@ -491,15 +547,35 @@
    "topic_n": 5
   },
   {
-   "answer": 3,
-   "choices": [
-    "Neither — when documents conflict, treat as if no documents exist",
-    "The daughter's — once named, her decisions replace the patient's entirely",
-    "The crew's — on scene, providers decide which document to follow",
-    "The patient's own written instructions — the agent's job is to carry out his wishes, not override them"
+   "columns": [
+    "States the patient's own wishes",
+    "Appoints a decision-maker"
    ],
-   "explanation": "A health care agent named in a durable power of attorney speaks for the patient — carrying out the patient's known wishes. The agent can't use that authority to override instructions the patient left for himself.",
-   "question": "An unresponsive patient's daughter shows you a legal document the patient signed naming her to make his medical decisions when he can't. She insists he receive a treatment that his own written instructions specifically refuse. Whose instruction should control?",
+   "explanation": "A health care agent named in a durable power of attorney speaks for the patient — carrying out the patient's known wishes. Documents that state wishes and documents that appoint the speaker are different instruments, and the patient's own written instructions control.",
+   "format": "options-table",
+   "question": "Five documents are handed to crews on different calls. Three of them state the patient's own treatment wishes, and two of them appoint another person to make decisions. Classify each document.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A signed living will refusing a breathing tube if the patient cannot recover"
+    },
+    {
+     "answer": 1,
+     "text": "A document naming the patient's daughter as her health care agent"
+    },
+    {
+     "answer": 0,
+     "text": "An advance directive listing the treatments the patient does and does not want"
+    },
+    {
+     "answer": 1,
+     "text": "A health care proxy naming the patient's son to decide if he cannot"
+    },
+    {
+     "answer": 0,
+     "text": "The patient's own written refusal of CPR, signed while she was competent"
+    }
+   ],
    "source": "Flashcard Slides — Set 1",
    "topic": "durable power of attorney for health care",
    "topic_n": 5

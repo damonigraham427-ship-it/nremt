@@ -169,29 +169,59 @@
    "topic_n": 10
   },
   {
-   "answer": 0,
-   "choices": [
-    "negligence",
-    "battery",
-    "breach of confidentiality",
-    "abandonment"
+   "explanation": "A negligence claim needs four elements: duty, breach of duty, damages, and causation — the breach must actually have caused the harm. If any one element is missing, the claim fails.",
+   "format": "build-list",
+   "options": [
+    "Damages: the patient actually suffered harm",
+    "Duty: the EMT had a duty to act for this patient",
+    "Proximate cause: the breach actually caused the harm",
+    "Breach of duty: the care fell below what a similarly trained provider would have given"
    ],
-   "explanation": "Negligence is failure to provide the same care a person with similar training would provide, and a similarly trained EMT would have fully assessed the patient.",
-   "question": "Your crew arrives at a man who was struck by a car. Your partner glances at him, takes no vital signs, and clears the scene in under two minutes. The man later dies of internal bleeding a full assessment would have flagged. What is the partner's failure called?",
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "A patient sues an EMT for negligence. Put the four elements the patient must prove in the order a court examines them.",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "negligence",
    "topic_n": 11
   },
   {
-   "answer": 3,
-   "choices": [
-    "false imprisonment",
-    "assault",
-    "abandonment",
-    "negligence"
+   "explanation": "Negligence is failure to provide the same care a person with similar training would provide in the same situation. A bad outcome alone is not negligence — the care itself has to fall short.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 1,
+     "text": "A paramedic gives an IV medication at ten times the protocol dose because she never checked the drug reference every other medic in her system uses"
+    },
+    {
+     "label": 0,
+     "text": "An EMT works the full chest-pain protocol — assessment, aspirin, ECG, rapid transport — but the patient dies anyway"
+    },
+    {
+     "label": 1,
+     "text": "A partner glances at a man struck by a car, takes no vital signs, and clears the scene in under two minutes"
+    },
+    {
+     "label": 0,
+     "text": "A crew reassesses the patient after each intervention, the way their training and protocol call for"
+    },
+    {
+     "label": 1,
+     "text": "An EMT skips the primary assessment entirely on a patient who 'looks fine' and misses internal bleeding"
+    },
+    {
+     "label": 0,
+     "text": "An EMT obtains a refusal from an alert patient who repeats back the risks, and documents it carefully"
+    }
    ],
-   "explanation": "Her care fell below what a person with similar training would provide in the same situation, which is the definition of negligence.",
-   "question": "A paramedic places an IV medication at ten times the protocol dose because she never checked the drug reference every other medic in her system uses, and the patient is harmed. Which term describes her care?",
+   "labels": [
+    "Meets the standard of care",
+    "Falls below the standard of care (negligence)"
+   ],
+   "question": "Label each act of care. The labels are reused: an act either met the standard of care or fell below it, which is negligence.",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "negligence",
    "topic_n": 11
@@ -323,15 +353,39 @@
    "topic_n": 8
   },
   {
-   "answer": 0,
-   "choices": [
-    "The false statement written in the run report",
-    "Neither, because statements made on duty can't be defamatory",
-    "The insult spoken at the scene",
-    "Both equally, because spoken and written statements are treated the same"
+   "columns": [
+    "Libel (written)",
+    "Slander (spoken)"
    ],
-   "explanation": "Libel is false, damaging information communicated in writing — like a false statement in a run report. The spoken insult, if false and damaging, would be slander instead.",
-   "question": "After a call, two things happen. An EMT loudly calls a patient \"a junkie faking it\" in front of bystanders — which isn't true. Another EMT writes in the run report that the patient \"was found stealing from the house,\" which also isn't true. Which act exposes its author to a defamation claim based on writing?",
+   "explanation": "Libel is false, damaging information communicated in writing — a run report, a letter, or an online post. The same kind of false statement, when only spoken, is slander instead.",
+   "format": "options-table",
+   "question": "Six false, damaging statements are made about people after calls. Three were communicated in writing and three were spoken. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A false statement about a patient written in the run report"
+    },
+    {
+     "answer": 1,
+     "text": "A false insult about a patient shouted at the scene in front of bystanders"
+    },
+    {
+     "answer": 0,
+     "text": "A false accusation about a coworker posted on a public social media page"
+    },
+    {
+     "answer": 1,
+     "text": "A false remark about a patient spoken during handoff, with nothing written down"
+    },
+    {
+     "answer": 0,
+     "text": "A false claim of fraud in a letter sent to a certifying group"
+    },
+    {
+     "answer": 1,
+     "text": "A false claim about a coworker said out loud in the station bay"
+    }
+   ],
    "source": "Flashcard Slides — Set 2",
    "topic": "libel",
    "topic_n": 8
@@ -463,15 +517,23 @@
    "topic_n": 10
   },
   {
-   "answer": 0,
-   "choices": [
-    "Discovery in a high-profile case can run for years and cover every video and page, so there is no such thing as an off-the-record run report.",
-    "Video recordings are exempt from discovery because they are police property.",
-    "Only police officers, not EMTs, can be deposed in a civil lawsuit.",
-    "Discovery normally wraps up within a few weeks of the lawsuit being filed."
+   "explanation": "Discovery is the phase before trial where both sides exchange information — records, recordings, sworn answers — so each can build its case. It sits between the filing of the complaint and the trial itself.",
+   "format": "build-list",
+   "options": [
+    "Trial: witnesses testify and evidence is presented to the jury",
+    "Complaint: the plaintiff files the lawsuit",
+    "Appeal: the losing side asks a higher court to review the outcome",
+    "Discovery: both sides exchange records and recordings and take depositions",
+    "Verdict: the jury decides the case"
    ],
-   "explanation": "Discovery can run for years and cover every video and page in a major case.",
-   "question": "In a federal civil lawsuit over a man's death three days after a police beating, the parties spent years filing motions about depositions, with the plaintiff seeking to expand depositions from 30 to 44. The city reported the plaintiff had requested over 8,000 body-worn camera videos and over a million pages of documents and had taken 31 depositions, including of fire department personnel. What does the scale of this case show?",
+   "order": [
+    1,
+    3,
+    0,
+    4,
+    2
+   ],
+   "question": "A civil lawsuit against your agency moves from filing to finish. Put the stages in the order they happen.",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "discovery",
    "topic_n": 10

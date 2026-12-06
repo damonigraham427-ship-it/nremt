@@ -43,15 +43,21 @@
    "topic_n": 7
   },
   {
-   "answer": 1,
-   "choices": [
-    "Running calls in an area for years gives a service permanent ownership of that area",
-    "The governing authority designates which agency is responsible for an area, and that designation — not habit or preference — is what assigns the duty to respond",
-    "The hospital in the district picks which service responds to its area",
-    "The service with the most ambulances automatically owns the district"
-   ],
    "explanation": "A primary service area exists because a governing authority designated it. The county's award is what makes the eastern district the winner's primary service area; the loser's history of running calls there creates no duty and no right to the 911 calls.",
-   "question": "A county government awards one ambulance service the exclusive duty to answer 911 medical calls in the county's eastern district. The losing bidder protests that it has run calls there for years and should be able to keep responding. Why does the county's decision settle the matter?",
+   "format": "build-list",
+   "options": [
+    "The county awards the eastern district to one service",
+    "The district sits without a designated responder for its 911 medical calls",
+    "That service holds the exclusive duty to answer 911 medical calls in the district, and the losing bidder's years of running calls there give it no claim",
+    "Ambulance services submit their bids for the district"
+   ],
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "A county's eastern district needs a designated ambulance service for its 911 medical calls, and two services want the work. Put the events in the order they happen, from the district's need to one service holding the duty to respond.",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "primary service area",
    "topic_n": 8
@@ -127,197 +133,241 @@
    "topic_n": 9
   },
   {
-   "question": "A county health department opens free flu vaccination clinics for everyone in the city, including people who feel perfectly healthy. A paramedic student asks why the department spends money vaccinating people who are not sick. What is the best explanation?",
+   "answer": 1,
    "choices": [
     "Vaccinating healthy people is mainly a way to gather surveillance data on the flu virus",
     "Each vaccinated person is one less host the virus can spread through, so when enough of the population is immune, the virus struggles to reach people who cannot be vaccinated, like newborns and chemotherapy patients",
     "The vaccine treats the mild flu infections those healthy people already have",
     "Healthy people are vaccinated so hospitals can save money on their individual care later"
    ],
-   "answer": 1,
    "explanation": "This is the herd effect. The vaccine does not just protect the person who gets it: every immune person breaks a link in the chain of transmission, so the virus dies out before it reaches people who cannot be vaccinated or whose immune systems cannot respond to a vaccine. Protecting people who never walked into the clinic, by treating the population as the patient, is what makes a vaccination campaign public health rather than individual care.",
+   "question": "A county health department opens free flu vaccination clinics for everyone in the city, including people who feel perfectly healthy. A paramedic student asks why the department spends money vaccinating people who are not sick. What is the best explanation?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "Your county health department posts two numbers on its overdose dashboard: 1,900 residents are currently living with opioid use disorder, and there were 210 new overdose cases in the last three months. A reporter writes, \"The incidence of the overdose problem is 1,900 people.\" What is wrong with the reporter's statement?",
+   "answer": 1,
    "choices": [
     "Nothing — incidence and prevalence are two words for the same count",
     "The 1,900 figure is prevalence — everyone living with the condition right now. Incidence counts only new cases in a set time period, which is the 210 recent overdoses",
     "The 210 figure is prevalence, because it covers three months instead of one day",
     "Incidence can only be counted by hospitals, not by a health department"
    ],
-   "answer": 1,
    "explanation": "Prevalence is the total number of people living with a condition at a given time — the whole burden. Incidence is the new cases appearing in a defined period. Health departments watch incidence to see whether a problem is growing or shrinking right now, and prevalence to size the total need for treatment and services. Mixing the two up can make a stable problem look like an explosion, or hide a real one.",
+   "question": "Your county health department posts two numbers on its overdose dashboard: 1,900 residents are currently living with opioid use disorder, and there were 210 new overdose cases in the last three months. A reporter writes, \"The incidence of the overdose problem is 1,900 people.\" What is wrong with the reporter's statement?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "Crash data for a whole region shows most people killed were not wearing seat belts. The city responds with a seat-belt campaign aimed at every driver, before any of them crashes. Why does this count as public health doing primary prevention, rather than medicine treating a problem?",
+   "answer": 1,
    "choices": [
     "Because the campaign is run by the city instead of a hospital",
     "Because it acts on the whole driving population before injuries happen, trying to keep the injury from occurring at all instead of treating people after a crash",
     "Because seat belts are medical devices, so promoting them is a clinical service",
     "Because the campaign uses crash data, and any use of data is prevention"
    ],
-   "answer": 1,
    "explanation": "Primary prevention stops the harmful event before it happens — seat belts, helmets, and vaccination all work this way. It links directly to the prevention topics: secondary prevention catches a problem early, while primary prevention keeps it from occurring in the first place. It is public health because the 'patient' is every driver in the region, not one injured person — and notice the chain: population crash data (surveillance) is what pointed to the fix. New York passed the first state seat-belt law in 1984, and belt use has climbed from a small minority of drivers then to the large majority today.",
+   "question": "Crash data for a whole region shows most people killed were not wearing seat belts. The city responds with a seat-belt campaign aimed at every driver, before any of them crashes. Why does this count as public health doing primary prevention, rather than medicine treating a problem?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "An MIH paramedic makes a scheduled home visit to an enrolled heart-failure patient. His weight is up 4 pounds in two days and his ankles are a little swollen, but he says he feels fine and is breathing comfortably. The paramedic calls the patient's cardiologist that same day instead of waiting for the next scheduled visit. Why?",
+   "answer": 0,
    "choices": [
     "Because rapid weight gain means the body is holding extra fluid — an early sign the heart failure is worsening that shows up days before breathing problems start, so adjusting treatment now can head off an emergency",
     "Because any weight change in a heart-failure patient is by itself an emergency that requires immediate transport",
     "Because MIH paramedics are required to report the results of every home visit to a physician the same day",
     "Because new ankle swelling proves the patient has stopped taking his medications"
    ],
-   "answer": 0,
    "explanation": "This is the mechanism MIH is built on. When the heart weakens, the body holds on to sodium and water, and the extra fluid shows up on a scale and in swollen ankles before it backs up into the lungs and makes breathing hard. Daily weights are the early-warning measurement: catch the fluid gain early, the cardiologist can adjust medicines at home; miss it, and the same patient becomes a 911 call and an ED admission days later. The visit only pays off because the finding goes straight to the patient's own doctor, who can act on it.",
+   "question": "An MIH paramedic makes a scheduled home visit to an enrolled heart-failure patient. His weight is up 4 pounds in two days and his ankles are a little swollen, but he says he feels fine and is breathing comfortably. The paramedic calls the patient's cardiologist that same day instead of waiting for the next scheduled visit. Why?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "Two programs put paramedics to work outside of 911 response. In the first, each paramedic carries a panel of enrolled patients, visits them at home on a schedule, and sends every finding to the patient's own physician, who adjusts treatment between office visits. In the second, paramedics staff a weekly blood-pressure and diabetes screening table at a community center, open to anyone who walks up. What makes the first program mobile integrated health care rather than general community outreach?",
-   "choices": [
-    "It uses paramedics, while community outreach programs use EMTs",
-    "The care is integrated into each patient's existing treatment — the patient's own physician stays in the loop and acts on what the paramedic finds, instead of the paramedic running a stand-alone service",
-    "It takes place inside patients' homes, and any care delivered in a home counts as MIH",
-    "It is run by a hospital, and MIH programs are hospital programs"
-   ],
-   "answer": 1,
    "explanation": "The tell is in the name: integrated. MIH weaves EMS-delivered care into the patient's existing care team — the paramedic's findings reach the patient's own physician, who changes treatment based on them, so one connected plan replaces separate, unconnected visits. Community paramedicine is the close cousin — paramedics working in expanded roles out in the community — and a walk-up screening table is population outreach; neither one, by itself, ties the care into a named patient's ongoing treatment the way the first program does. Location is not the test either: Houston's ETHAN program does MIH by video, with no home visit at all.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "A paramedic visits an enrolled patient at home on a set schedule and sends every finding to the patient's own physician"
+    },
+    {
+     "label": 1,
+     "text": "Paramedics staff a weekly blood-pressure and diabetes screening table at a community center, open to anyone who walks up"
+    },
+    {
+     "label": 0,
+     "text": "A paramedic checks an enrolled heart-failure patient between office visits, and the patient's own physician adjusts treatment based on what the paramedic reports"
+    },
+    {
+     "label": 1,
+     "text": "A crew hands out stroke-warning cards at a health fair booth"
+    },
+    {
+     "label": 0,
+     "text": "Findings from an enrolled patient's home visits are folded into the treatment plan his own doctor is running"
+    },
+    {
+     "label": 1,
+     "text": "A diabetes screening is offered to all walk-ins at a shopping mall"
+    }
+   ],
+   "labels": [
+    "Mobile integrated health care",
+    "General community outreach"
+   ],
+   "question": "Two kinds of programs put paramedics to work outside of 911 response. Label each activity below as mobile integrated health care or general community outreach. Each label is used more than once.",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "An EMS agency is building an MIH program for the small group of patients who call 911 over and over. Which chain shows how the program actually brings those calls down, in the order it works?",
+   "answer": 2,
    "choices": [
     "Buy more ambulances → answer the repeat calls faster → callers are satisfied with the quick service and stop calling",
     "Fine patients who call 911 too often → make repeat calls expensive → patients decide to stop calling",
     "Identify the patients calling again and again → enroll them and visit them at home → find and fix the unmet needs driving the calls, like confused medications or no regular doctor → the emergencies behind the repeat calls stop happening",
     "Visit the patients at home → transport every enrolled patient to the ED for a full workup on each visit → discharge them with printed instructions → the calls stop"
    ],
-   "answer": 2,
    "explanation": "The chain only works in that order. First the agency finds the repeat callers in its own call data. Then the home visits do the real work: sitting in the patient's kitchen, the paramedic can see what a 911 crew never sees — a pill organizer in disarray, no follow-up appointment, no ride to the pharmacy. Fixing those root needs is what stops the calls, because most of the repeat calls were never new emergencies; they were unmanaged everyday problems reaching a breaking point. Faster responses, fines, and routine ED trips all treat the call itself and leave the cause untouched.",
+   "question": "An EMS agency is building an MIH program for the small group of patients who call 911 over and over. Which chain shows how the program actually brings those calls down, in the order it works?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "An EMT shows up for her first shift with a current national certification and a current state license, both verified as genuine. The agency still won't put her on a truck until it has reviewed her file itself and watched her demonstrate her skills. Why does the agency run its own check when two other bodies have already cleared her?",
+   "answer": 2,
    "choices": [
     "The state requires the agency to repeat the national certification exam locally before any new hire can work",
     "Her certification and license stopped being valid the moment she changed employers, so the agency has to issue its own",
     "Certification says she once met a national standard and licensure gives her the state's legal permission, but neither one tells this medical director she can function in his system — credentialing is the agency's own determination that she can work under its protocols, with its equipment, on its patients",
     "It is a filing formality, so the agency has copies of her paperwork on hand if the state audits it"
    ],
-   "answer": 2,
    "explanation": "Work through the three legs. Certification (Topic 7) means she met a national standard at exam time. Licensure (Topic 9) is the state's legal permission to practice at her level. Neither says anything about this system: its protocols, its equipment, its medical director. Credentialing is the local leg — the agency, under its medical director, determines for itself that she is qualified to function there. That is why a fully certified, fully licensed medic can still be kept off the truck until the local process is done.",
+   "question": "An EMT shows up for her first shift with a current national certification and a current state license, both verified as genuine. The agency still won't put her on a truck until it has reviewed her file itself and watched her demonstrate her skills. Why does the agency run its own check when two other bodies have already cleared her?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "A paramedic's state license covers every skill in the paramedic scope of practice. Her new medical director credentials her for IV therapy, cardiac monitoring, and intubation, but holds back one advanced airway procedure until she finishes the system's training and proctored cases. A coworker objects: \"If it's in your scope, he can't hold it back.\" Why is the coworker wrong?",
+   "answer": 1,
    "choices": [
     "The medical director is passing along a decision from the state office of EMS, which credentials medics system by system",
     "The state license sets the ceiling of what she may legally do, but credentialing is the medical director's own authorization to practice in his system, and he grants it skill by skill — being licensed for a skill is not the same as being credentialed to perform it here",
     "Once she finishes the training, the medical director can also authorize her to perform skills beyond the state scope of practice",
     "A medical director can only hold back a skill as discipline after a bad call, never as a training requirement"
    ],
-   "answer": 1,
    "explanation": "The license and the credential do different jobs. Licensure, from the state, marks the outer legal boundary — nothing outside the scope of practice is allowed, and the medical director cannot expand it. Inside that boundary, the medic practices under the medical director's authority (medical control, Topic 1), and credentialing is how he decides, skill by skill, what she is actually authorized to do in his system. A held-back skill is not discipline and not a state decision; it is the credentialing process working exactly as designed — authorization follows demonstrated competence in that system.",
+   "question": "A paramedic's state license covers every skill in the paramedic scope of practice. Her new medical director credentials her for IV therapy, cardiac monitoring, and intubation, but holds back one advanced airway procedure until she finishes the system's training and proctored cases. A coworker objects: \"If it's in your scope, he can't hold it back.\" Why is the coworker wrong?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "An EMT's state permission to practice is fully current, and she passed her national exam years ago. But she let her CPR card expire and never finished her agency's annual skills check, so her supervisor pulls her off the schedule until her file is complete again. Which process is the supervisor enforcing?",
+   "answer": 0,
    "choices": [
     "Credentialing",
     "Reciprocity",
     "Certification",
     "Accreditation"
    ],
-   "answer": 0,
    "explanation": "Work through what is NOT missing: her state permission is current, so licensure is satisfied, and she passed her exam long ago, so certification is done. What remains is the employer's own ongoing determination that she is qualified to work in that system — her CPR card and skills verification are part of her credentialing file. Accreditation reviews programs and institutions, and reciprocity is one state recognizing another's license; neither is an employer pulling a medic over an incomplete file.",
+   "question": "An EMT's state permission to practice is fully current, and she passed her national exam years ago. But she let her CPR card expire and never finished her agency's annual skills check, so her supervisor pulls her off the schedule until her file is complete again. Which process is the supervisor enforcing?",
    "source": "Quiz-Style Slides — Set 2",
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "A Florida fire department hired an EMT who claimed he had passed the paramedic exam. His file held a photocopy of a license that looked genuine, and it sat there unquestioned until a deputy chief checked the license number against the state's own records — and found the number belonged to someone else. Why did the state-records check catch what the file copy never could?",
+   "answer": 0,
    "choices": [
     "A photocopy can only show that a document exists; checking the number against the issuing state's records is what shows whether the credential is real and actually belongs to that person",
     "Photocopies fade over time, so fine print like license numbers becomes unreadable and errors slip through",
     "State databases are updated every day, while a paper file is only reviewed when someone comes up for promotion",
     "The deputy chief simply had more years of experience than the staff who first filed the paperwork"
    ],
-   "answer": 0,
    "explanation": "Credentialing rests on primary-source verification: confirming a credential with the body that issued it. A photocopy is evidence the applicant supplied himself — it proves a document exists, not that it is genuine, current, or his. The moment the number was checked against the state's own records, the forgery collapsed, because the number belonged to someone else. Fading, update schedules, and seniority are not the mechanism; the source of the check is.",
+   "question": "A Florida fire department hired an EMT who claimed he had passed the paramedic exam. His file held a photocopy of a license that looked genuine, and it sat there unquestioned until a deputy chief checked the license number against the state's own records — and found the number belonged to someone else. Why did the state-records check catch what the file copy never could?",
    "source": "Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "The Minnesota Department of Health uses ambulance run data to flag local overdose spikes, confirms each spike with other data, and then alerts local and tribal health agencies. This is an example of EMS documentation serving as:",
+   "answer": 0,
    "choices": [
     "Public health surveillance",
     "Licensure evidence",
     "Credentialing paperwork",
     "A primary service area report"
    ],
-   "answer": 0,
    "explanation": "Accurate EMS documentation becomes public health surveillance when run data is used to detect and warn communities about overdose spikes.",
+   "question": "The Minnesota Department of Health uses ambulance run data to flag local overdose spikes, confirms each spike with other data, and then alerts local and tribal health agencies. This is an example of EMS documentation serving as:",
    "source": "Case Studies — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "In Fort Worth, Texas, MedStar's program for frequent 911 callers sent a mobile healthcare paramedic to each patient's home for a medication and needs review, and ambulance trips to the ED dropped 47.6% among enrolled patients. Why did sending a paramedic into these patients' homes cut their ambulance trips so sharply?",
+   "answer": 3,
    "choices": [
     "The paramedics could transport patients from home faster than an ambulance responding from the station",
     "Enrolled patients were simply healthier than other frequent callers to begin with",
     "The home visits discouraged patients from calling 911 even when they truly needed help",
     "Most of the repeat calls were not new emergencies — they grew out of unmanaged everyday needs, like confusing medication schedules and having no regular doctor, so fixing those needs at home removed the reason for the calls"
    ],
-   "answer": 3,
    "explanation": "MedStar was one of the first agencies to act on what its call data showed: a small number of patients generate a large share of 911 calls, and most of those calls come from everyday needs going unmanaged — medicines taken wrong, no primary care doctor, no way to get to a clinic — until the patient has no one else to call. The home visit works because it treats the cause instead of the call: review the medications, sort out the needs, connect the patient to regular care, and the 'emergencies' largely stop occurring. That root-cause logic is the founding idea of mobile integrated health care.",
+   "question": "In Fort Worth, Texas, MedStar's program for frequent 911 callers sent a mobile healthcare paramedic to each patient's home for a medication and needs review, and ambulance trips to the ED dropped 47.6% among enrolled patients. Why did sending a paramedic into these patients' homes cut their ambulance trips so sharply?",
    "source": "Case Studies — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?",
+   "answer": 1,
    "choices": [
     "911 calls are profitable enough on their own to fund round-the-clock coverage",
     "Standby readiness costs money whether or not the phone rings, and steadier transfer work can help carry that cost — one reason the county defended exclusivity",
     "Counties are required to fund ambulance readiness entirely from tax revenue",
     "Restricting transfers was mainly about keeping response times short"
    ],
-   "answer": 1,
    "explanation": "Keeping a unit staffed and ready around the clock costs money even on quiet nights. The county argued that the steadier income from transfers helps carry that standby cost, and the court accepted the argument — the economics of paying for readiness are part of why exclusive primary service areas were defended in court.",
+   "question": "In 1985 San Bernardino County split its territory into 15 exclusive operating areas. A court later upheld restricting transfers to each area's assigned provider, accepting the county's argument that transfer income helps pay for 911 coverage. What does the county's argument reveal about how an exclusive service area pays for readiness?",
    "source": "Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8
   },
   {
-   "answer": 1,
-   "choices": [
-    "Licensure",
+   "columns": [
     "Certification",
-    "Credentialing",
-    "Public health"
+    "Licensure"
    ],
-   "explanation": "The deck defines certification as evaluation and recognition against predetermined standards for safe and ethical care.",
-   "question": "Which term is defined as: \"A process in which a person, an institution, or a program is evaluated and recognized as meeting certain predetermined standards to provide safe and ethical care\"?",
+   "explanation": "Certification and licensure both gate practice, but they are different acts. Certification is evaluation and recognition against predetermined standards — a candidate, a provider, or a program is measured and recognized as meeting them. Licensure is the state's legal permission to practice, and it is the state board that grants it, suspends it, and revokes it. A registry recognizing that you met its standards is certification; the state letting you work, or stopping you from working, is licensure.",
+   "format": "options-table",
+   "question": "Certification is a process in which a person, an institution, or a program is evaluated and recognized as meeting certain predetermined standards to provide safe and ethical care. Sort each event below: three of them are certification, and two are licensure.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A national body evaluates an EMT candidate against predetermined standards and recognizes that she meets them"
+    },
+    {
+     "answer": 1,
+     "text": "A state grants a person the legal permission to practice as an EMT"
+    },
+    {
+     "answer": 0,
+     "text": "A training program is evaluated and formally recognized as meeting predetermined standards"
+    },
+    {
+     "answer": 1,
+     "text": "A state board suspends a provider's permission to practice after a hearing"
+    },
+    {
+     "answer": 0,
+     "text": "A registry confirms that a provider passed its standardized exam and met its standards"
+    }
+   ],
    "source": "Flashcard Slides — Set 2",
    "topic": "certification",
    "topic_n": 7
@@ -337,29 +387,29 @@
    "topic_n": 7
   },
   {
-   "question": "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?",
+   "answer": 0,
    "choices": [
     "Certification protects the public only if the exam measures what each candidate actually knows",
     "Certification is granted by the local medical director, not a national body",
     "Recruits may share exam questions as long as they passed first",
     "Exam security rules apply only to paramedic candidates"
    ],
-   "answer": 0,
    "explanation": "The deck's lesson: certification protects the public only if the exam measures what each candidate actually knows, and receiving exam content can cost a certification.",
+   "question": "In 2023, Indiana found that a Muncie fire captain had texted NREMT exam answers to eight recruits, who were then censured, fined, and had their results voided. What does this case show about certification?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "certification",
    "topic_n": 7
   },
   {
-   "question": "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?",
+   "answer": 3,
    "choices": [
     "Skills testing only matters for paramedic programs",
     "Graduates are responsible for scheduling their own state audits",
     "A program's certificate protects graduates even without records",
     "If a program cannot prove testing happened, the state treats it as not done"
    ],
-   "answer": 3,
    "explanation": "The deck states that if a program can't prove testing happened, the state treats it as not done, so EMTs should keep their own records.",
+   "question": "Los Medanos College in California could not prove that required skills testing had occurred for its 2019-2023 EMT classes, and about 247 graduates learned they had never been eligible for their certificates. What principle does this illustrate?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "certification",
    "topic_n": 7
@@ -393,29 +443,29 @@
    "topic_n": 8
   },
   {
-   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
+   "answer": 1,
    "choices": [
     "Mutual aid is not permitted inside a primary service area",
     "A primary service area is only as strong as its backup plan when the assigned provider runs out of units",
     "Fire departments are forbidden to transport patients in such areas",
     "Primary service areas guarantee a unit is always available"
    ],
-   "answer": 1,
    "explanation": "The deck's connection: a primary service area is only as strong as its backup plan when the assigned provider runs out of units.",
+   "question": "In Winthrop, Massachusetts in 2024, both of the primary ambulance provider's units were busy when a 2-year-old stopped breathing, and mutual-aid calls found no available unit. What does this case show about a primary service area?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8
   },
   {
-   "question": "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?",
+   "answer": 2,
    "choices": [
     "Rural counties are exempt from designating a service area",
     "Helicopters can permanently replace ground ambulances in a service area",
     "A primary service area only works if someone can staff it and pay for it",
     "A service area ends automatically when a subsidy expires"
    ],
-   "answer": 2,
    "explanation": "The deck's connection: a primary service area only works if someone can staff it and pay for it.",
+   "question": "Pickens County, Alabama lost its ambulance subsidy in 2024 and fell to a single ambulance before service ended entirely. What lesson does this case teach about primary service areas?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "primary service area",
    "topic_n": 8
@@ -449,183 +499,210 @@
    "topic_n": 9
   },
   {
-   "question": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board suspended two responders' licenses at an emergency meeting within days of the incident. What does this show about licensure?",
-   "choices": [
-    "Licenses can only be suspended after a criminal conviction",
-    "A state board can suspend a license quickly, then hold a full hearing that can end in revocation",
-    "License discipline is handled by the provider's own agency, not the state",
-    "Suspension is the most severe action a board can take"
-   ],
-   "answer": 1,
    "explanation": "The deck's connection: a state board can suspend a license within days, then hold a full hearing that can end in revocation.",
+   "format": "build-list",
+   "options": [
+    "The board holds a full hearing on the responders' conduct",
+    "The board suspends the two responders' licenses at an emergency meeting, within days of the incident",
+    "The hearing ends in a final action, up to revocation of the licenses",
+    "The responders' conduct on the call comes before the board for emergency review"
+   ],
+   "order": [
+    3,
+    1,
+    0,
+    2
+   ],
+   "question": "After the Tyre Nichols response in Memphis in 2023, Tennessee's EMS Board moved against two responders' licenses. Put the board's actions in the order they happened and can happen.",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "licensure",
    "topic_n": 9
   },
   {
-   "question": "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?",
+   "answer": 2,
    "choices": [
     "It replaces state licenses with one national license",
     "It lets any EMT work in any state without restriction",
     "Licenses stay state-based; the Compact is how member states recognize each other's licenses",
     "It is run by the NREMT as a certification program"
    ],
-   "answer": 2,
    "explanation": "The deck states that licenses stay state-based and the Compact is how member states recognize each other's licenses.",
+   "question": "When the EMS Compact was activated for COVID-19 in March 2020, EMS personnel licensed in a member state received a \"privilege to practice\" in other member states. How does the Compact treat licensure?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "licensure",
    "topic_n": 9
   },
   {
-   "question": "Which term is defined as: \"The branch of medicine that is focused on examining the health needs of entire populations with the goal of preventing health problems\"?",
+   "answer": 3,
    "choices": [
     "Mobile integrated health care",
     "Certification",
     "Credentialing",
     "Public health"
    ],
-   "answer": 3,
    "explanation": "The deck defines public health as the branch of medicine focused on entire populations and preventing health problems.",
+   "question": "Which term is defined as: \"The branch of medicine that is focused on examining the health needs of entire populations with the goal of preventing health problems\"?",
    "source": "Flashcard Slides — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "Overdose deaths in your county have doubled in a year. Which response is a population-level public health approach rather than individual patient care?",
+   "answer": 2,
    "choices": [
     "Giving naloxone to the overdose patient in front of you",
     "Transporting each overdose patient to the closest hospital",
     "A community naloxone distribution and education program aimed at the whole county",
     "Adding a second paramedic to every ambulance"
    ],
-   "answer": 2,
    "explanation": "Public health works on the health of entire populations, so a county-wide prevention program fits it. Treating and transporting the patient in front of you is individual care, even when the same drug is involved.",
+   "question": "Overdose deaths in your county have doubled in a year. Which response is a population-level public health approach rather than individual patient care?",
    "source": "Flashcard Slides — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "In Brooklyn in 2016, EMS found 33 people intoxicated by a synthetic cannabinoid near one intersection, and the city's health department issued a public alert. How did EMS contribute to the public health response?",
+   "answer": 2,
    "choices": [
     "EMS crews arrested the people selling the drug",
     "EMS closed the intersection until the drug was identified",
     "EMS calls and syndromic surveillance drove a population-level public health response",
     "EMS treated the event as isolated calls with no wider significance"
    ],
-   "answer": 2,
    "explanation": "The deck's connection: EMS calls and syndromic surveillance drove a population-level public health response.",
+   "question": "In Brooklyn in 2016, EMS found 33 people intoxicated by a synthetic cannabinoid near one intersection, and the city's health department issued a public alert. How did EMS contribute to the public health response?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "A 2013 study of Massachusetts communities found opioid overdose death rates were 27% lower where bystander naloxone (OEND) programs had moderate enrollment and 46% lower where enrollment was high, compared with communities with no program. Why does that pattern — bigger enrollment, bigger drop — make researchers more confident the programs themselves caused the lower death rates?",
+   "answer": 1,
    "choices": [
     "It doesn't — death rates change for many reasons, so the pattern proves nothing",
     "If some unrelated statewide trend were lowering deaths, it should have lowered them about equally everywhere; instead the benefit grew in step with how much of the program each community got, which is the fingerprint of the program doing the work",
     "Because 46% is a large number, and any large percentage proves a program works",
     "Because the communities with high enrollment must have had the fewest overdoses to begin with"
    ],
-   "answer": 1,
    "explanation": "Epidemiologists call this a dose-response relationship: the more of an intervention a population gets, the more effect it shows. A background trend — a new law, a change in the drug supply — would wash over all communities alike. When the benefit tracks the dose community by community, the intervention itself is the explanation that fits. This is the same population-data thinking that EMS run reports feed into: data compared across places and time is how public health knows a program works.",
+   "question": "A 2013 study of Massachusetts communities found opioid overdose death rates were 27% lower where bystander naloxone (OEND) programs had moderate enrollment and 46% lower where enrollment was high, compared with communities with no program. Why does that pattern — bigger enrollment, bigger drop — make researchers more confident the programs themselves caused the lower death rates?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "public health",
    "topic_n": 10
   },
   {
-   "question": "Which of these is NOT something an MIH paramedic does?",
+   "answer": 0,
    "choices": [
     "Practices independently — diagnosing enrolled patients and starting new prescription treatments on her own authority, with no physician directing the care",
     "Visits an enrolled patient at home to check weight, breathing, and medications between the patient's regular doctor visits",
     "Reports findings to the patient's own physician and works under protocols set by the EMS system's medical director",
     "Connects a patient with community help, such as a clinic or a meal service, when a nonmedical need is what keeps triggering the 911 calls"
    ],
-   "answer": 0,
    "explanation": "MIH stretches where and how a paramedic works, not who is in charge of the medicine. The paramedic still practices under medical direction — the EMS medical director's protocols — and the patient's own physician directs that patient's treatment; the paramedic's findings feed the physician's decisions. Home checks, reporting back, and lining up community help for the nonmedical needs behind repeat calls are all core MIH work. Diagnosing and prescribing independently would be practicing medicine without a license, and no MIH program authorizes it.",
+   "question": "Which of these is NOT something an MIH paramedic does?",
    "source": "Flashcard Slides — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "An EMS program sends a paramedic to the homes of specific enrolled heart-failure patients. She checks their weights, reviews their medications, and reports back to each patient's own doctor so problems are caught before they become 911 calls. This program is best described as:",
+   "answer": 1,
    "choices": [
     "A primary service area program, because it assigns zones for 911 response",
     "Mobile integrated health care, delivering care to individual patients in the community instead of at a hospital",
     "Credentialing, because it reviews the qualifications of providers",
     "Public health, because it is aimed at the health of the entire population"
    ],
-   "answer": 1,
    "explanation": "MIH delivers health care to individual patients out in the community rather than at a physician's office or hospital. Public health aims at whole populations, not named enrolled patients with their own doctors.",
+   "question": "An EMS program sends a paramedic to the homes of specific enrolled heart-failure patients. She checks their weights, reviews their medications, and reports back to each patient's own doctor so problems are caught before they become 911 calls. This program is best described as:",
    "source": "Flashcard Slides — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "Houston's ETHAN program connects low-acuity 911 patients by video to an emergency physician who decides whether they need the ED, a clinic, or a primary care referral; in its first year only 18% went by ambulance to the ED versus 74% of matched controls. What does ETHAN demonstrate about MIH?",
+   "answer": 2,
    "choices": [
     "Telehealth removes the need for a field assessment",
     "Low-acuity patients must always be transported to an ED",
     "Telehealth brings physician decisions to the patient and keeps ambulances free for emergencies",
     "MIH programs are run by hospitals, not EMS agencies"
    ],
-   "answer": 2,
    "explanation": "The deck's connection: telehealth brings physician decisions to the patient and keeps ambulances free for emergencies.",
+   "question": "Houston's ETHAN program connects low-acuity 911 patients by video to an emergency physician who decides whether they need the ED, a clinic, or a primary care referral; in its first year only 18% went by ambulance to the ED versus 74% of matched controls. What does ETHAN demonstrate about MIH?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "mobile integrated health care",
    "topic_n": 11
   },
   {
-   "question": "Which term is defined as: \"An established process to determine the qualifications necessary to be allowed to practice a particular profession, or to function as an organization\"?",
+   "answer": 2,
    "choices": [
     "Licensure",
     "Certification",
     "Credentialing",
     "Primary service area"
    ],
-   "answer": 2,
    "explanation": "The deck defines credentialing as the established process to determine the qualifications necessary to practice or function as an organization.",
+   "question": "Which term is defined as: \"An established process to determine the qualifications necessary to be allowed to practice a particular profession, or to function as an organization\"?",
    "source": "Flashcard Slides — Set 2",
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "A newly hired EMT must be credentialed before her first shift. The agency's steps are: (1) the medical director reviews her complete file and approves her to practice in the system; (2) the agency verifies her license and certifications against state and issuing records; (3) she is placed on the schedule to treat patients; (4) she passes the agency's skills and protocol testing. What is the correct order?",
-   "choices": [
-    "2, then 4, then 1, then 3",
-    "3, then 2, then 4, then 1",
-    "1, then 2, then 4, then 3",
-    "2, then 1, then 4, then 3"
-   ],
-   "answer": 0,
    "explanation": "Each step depends on the one before it. Verification comes first because approval built on unchecked paper is worthless — forged licenses have survived hiring exactly when agencies trusted photocopies instead of the issuing records. Skills and protocol testing comes next, so the medical director's review covers both a verified file and demonstrated ability; his approval is the credential itself, so it cannot come before the evidence it rests on. Only after that approval is she scheduled to treat patients. Approving first (choice 3 in the list) or scheduling first puts patients in front of a process that has not actually determined anything.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "The agency verifies her license against state records"
+    },
+    {
+     "target": 0,
+     "text": "The agency confirms her certifications with the bodies that issued them"
+    },
+    {
+     "target": 0,
+     "text": "She passes the agency's skills and protocol testing"
+    },
+    {
+     "target": 1,
+     "text": "The medical director reviews her complete file and approves her to practice in the system"
+    },
+    {
+     "target": 2,
+     "text": "She is placed on the schedule to treat patients"
+    }
+   ],
+   "question": "A newly hired EMT is being credentialed before her first shift. Sort each step of the process into the phase where it belongs.",
    "source": "Flashcard Slides — Set 2",
+   "targets": [
+    "Verified before approval",
+    "The approval itself",
+    "After approval"
+   ],
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "In Austin, Texas, the Office of the Medical Director credentials every medic who practices in that system, on top of state certification. A newly hired paramedic arrives with a current Texas license and years of experience elsewhere, but she cannot run calls in Austin until that credentialing process is finished. Why not?",
+   "answer": 0,
    "choices": [
     "Certification and licensure say she met a general standard; credentialing is the local medical director's own authorization — he verifies she can practice under his protocols and grants her specific privileges before she treats patients in his system",
     "Her Texas license is valid only in the county where she first worked, so she has to be licensed again for Austin",
     "Credentialing is a billing requirement — she cannot run calls until the system is able to charge for her care",
     "Every new medic sits out a fixed probationary period as a staffing rule, no matter what her qualifications are"
    ],
-   "answer": 0,
    "explanation": "Two different gates stand between training and treating patients. Licensure is the state's permission to practice at a level, and hers is in order. Credentialing is the system's gate: the medical director — the physician legally responsible for the care given under his direction — checks the individual provider's knowledge, skills, and judgment against his own protocols and authorizes specific privileges. The license says she is a paramedic. The credential says she may work as one here, under this director. That local authorization is also why the same office can later withdraw it — the gate that lets a provider in is the gate that can be closed.",
+   "question": "In Austin, Texas, the Office of the Medical Director credentials every medic who practices in that system, on top of state certification. A newly hired paramedic arrives with a current Texas license and years of experience elsewhere, but she cannot run calls in Austin until that credentialing process is finished. Why not?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12
   },
   {
-   "question": "In Colorado, two medical services companies hired a man whose paramedic certificate had expired in 2012 after accepting his forged documents; he treated over 100 patients. Where did credentialing fail?",
+   "answer": 1,
    "choices": [
     "The state registry refused to share his records",
     "The employers trusted applicant documents instead of checking the state registry",
     "The man held a valid credential from another state",
     "Credentialing was completed, but supervision was lacking"
    ],
-   "answer": 1,
    "explanation": "The deck's connection: employer credentialing failed by trusting applicant documents instead of checking the state registry.",
+   "question": "In Colorado, two medical services companies hired a man whose paramedic certificate had expired in 2012 after accepting his forged documents; he treated over 100 patients. Where did credentialing fail?",
    "source": "Flashcard Case Studies — Set 2",
    "topic": "credentialing",
    "topic_n": 12

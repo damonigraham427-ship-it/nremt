@@ -29,15 +29,23 @@
    "topic_n": 19
   },
   {
-   "answer": 2,
-   "choices": [
-    "VHF",
-    "documentation",
-    "handover",
-    "chief complaint"
+   "explanation": "A handover is the transfer of pertinent patient information and the responsibility for the patient's care to the receiving provider. Giving it in a set order — who the patient is, why they called, what happened, what you found, and what you did — keeps anything important from being left out.",
+   "format": "build-list",
+   "options": [
+    "Report your assessment findings and the patient's vital signs",
+    "Describe the treatment you provided and how the patient responded",
+    "Identify yourself and your unit, and give the patient's age and sex",
+    "State the patient's chief complaint",
+    "Give the history of the present illness and any major past medical history"
    ],
-   "explanation": "handover: The transfer of pertinent patient information and the responsibility for the patient’s care; often involving the face-to-face exchange of information when a patient is moved from one health care provider to another.",
-   "question": "Which term is defined as: The transfer of pertinent patient information and the responsibility for the patient’s care; often involving the face-to-face exchange of information when a patient is moved from one health care provider to another.",
+   "order": [
+    2,
+    3,
+    4,
+    0,
+    1
+   ],
+   "question": "You arrive at the emergency department and give the receiving nurse a face-to-face handover. Put the parts of the handover in the order they should be given.",
    "source": "Flashcard Slides — Set 4",
    "topic": "handover",
    "topic_n": 20
@@ -113,15 +121,39 @@
    "topic_n": 22
   },
   {
-   "answer": 2,
-   "choices": [
-    "simplex",
-    "MED channels",
-    "closed-ended questions",
-    "mental model"
+   "explanation": "Closed-ended questions can be answered in short or single-word responses, such as yes or no. Open-ended questions require the patient to provide detail to give an answer.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Does the pain get worse when you breathe in?"
+    },
+    {
+     "label": 1,
+     "text": "Tell me what happened this morning."
+    },
+    {
+     "label": 0,
+     "text": "Are you allergic to any medications?"
+    },
+    {
+     "label": 1,
+     "text": "How would you describe the pain?"
+    },
+    {
+     "label": 0,
+     "text": "Did you take your insulin today?"
+    },
+    {
+     "label": 1,
+     "text": "What were you doing when the dizziness started?"
+    }
    ],
-   "explanation": "closed-ended questions: Questions that can be answered in short or single-word responses.",
-   "question": "Which term is defined as: Questions that can be answered in short or single-word responses.",
+   "labels": [
+    "Closed-ended question",
+    "Open-ended question"
+   ],
+   "question": "Your partner is interviewing a patient while you listen in. Label each question below with the kind of answer it allows; each label will be used more than once.",
    "source": "Flashcard Slides — Set 4",
    "topic": "closed-ended questions",
    "topic_n": 23

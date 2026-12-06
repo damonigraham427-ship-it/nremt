@@ -57,15 +57,35 @@
    "topic_n": 2
   },
   {
-   "answer": 0,
-   "choices": [
-    "multiplex",
-    "repeater",
-    "mental model",
-    "cultural imposition"
+   "columns": [
+    "Multiplex",
+    "Not multiplex"
    ],
-   "explanation": "multiplex: The ability to transmit audio and data signals through the use of more than one communications channel.",
-   "question": "Which term is defined as: The ability to transmit audio and data signals through the use of more than one communications channel.",
+   "explanation": "Multiplex is the ability to transmit audio and data signals at the same time through the use of more than one communications channel. Taking turns talking on a single frequency is simplex, and a one-way page carries a single signal out, so neither one is multiplex.",
+   "format": "options-table",
+   "question": "Your service is checking how well new EMTs understand multiplexing. For each transmission below, mark whether it is multiplex or not multiplex. Three of the five are multiplex; two are not.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Your radio sends your voice report and the patient's ECG data at the same time, each signal on its own channel"
+    },
+    {
+     "answer": 1,
+     "text": "You key the microphone and talk while your partner waits; when you finish, he keys up and answers on the same frequency"
+    },
+    {
+     "answer": 0,
+     "text": "The monitor sends heart rhythm, oxygen saturation, and blood pressure data while the crew's voice report goes out at the same moment"
+    },
+    {
+     "answer": 1,
+     "text": "A dispatcher sends a one-way tone followed by a voice message out to the crews' pagers"
+    },
+    {
+     "answer": 0,
+     "text": "Dispatch sends a data message to the ambulance terminal at the same moment a voice call is in progress on another channel"
+    }
+   ],
    "source": "Flashcard Slides — Set 1",
    "topic": "multiplex",
    "topic_n": 3

@@ -113,15 +113,39 @@
    "topic_n": 27
   },
   {
-   "answer": 1,
-   "choices": [
-    "that the crew owed the patient a duty of care",
-    "that it occurred in clear violation of a statute",
-    "that the patient's injuries were severe and permanent",
-    "that the crew acted with malicious intent toward the patient"
+   "explanation": "Negligence per se applies when the conduct of the person being sued occurred in clear violation of a statute. Breaking an internal guideline, or simply falling short of good care, may support an ordinary negligence claim, but it is not the per se theory.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "An EMT drives 25 mph over the posted limit with no emergency and strikes another car"
+    },
+    {
+     "label": 0,
+     "text": "A paramedic performs a skill state law reserves to a higher certification level, and the patient is harmed by exactly the complication the law was written to prevent"
+    },
+    {
+     "label": 1,
+     "text": "An EMT skips a step in the agency's own guideline binder and a patient is harmed"
+    },
+    {
+     "label": 0,
+     "text": "A crew skips the equipment check state law requires each shift, and an unchecked oxygen regulator fails during a call"
+    },
+    {
+     "label": 1,
+     "text": "An EMT's care falls below what a similarly trained provider would have given, but no law was broken"
+    },
+    {
+     "label": 0,
+     "text": "A buggy is driven after dark without the lights the state highway law requires"
+    }
    ],
-   "explanation": "Negligence per se applies when the conduct of the person being sued is alleged to have occurred in clear violation of a statute.",
-   "question": "In court, a plaintiff claims an ambulance crew was negligent per se. To use that theory, what must the plaintiff show about the crew's conduct?",
+   "labels": [
+    "Negligence per se (clear violation of a statute)",
+    "Not negligence per se"
+   ],
+   "question": "Label each lawsuit theory. The labels are reused: in some cases the conduct clearly violated a statute, so the violation itself establishes negligence; in the others it does not.",
    "source": "Quiz-Style Slides — Set 5",
    "topic": "negligence per se",
    "topic_n": 27
@@ -253,15 +277,39 @@
    "topic_n": 30
   },
   {
-   "answer": 1,
-   "choices": [
-    "duty to act",
-    "applied ethics",
-    "interrogatories",
-    "contributory negligence"
+   "columns": [
+    "Applied ethics",
+    "Not applied ethics"
    ],
-   "explanation": "applied ethics: The manner in which principles of ethics are incorporated into professional conduct.",
-   "question": "Which term is defined as: The manner in which principles of ethics are incorporated into professional conduct.",
+   "explanation": "Applied ethics is the manner in which principles of ethics are incorporated into professional conduct. Knowing a principle, agreeing with it, or reciting it is not enough — the principle has to govern what the provider actually does.",
+   "format": "options-table",
+   "question": "Six things happen involving EMTs and ethical principles. Three of them are applied ethics — a principle actually incorporated into professional conduct — and three are not. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "An EMT deliberately gives a frequent, difficult caller the same full assessment she gives anyone, because fairness is something she is obligated to practice on the job"
+    },
+    {
+     "answer": 1,
+     "text": "A student recites the definition of beneficence correctly on a classroom quiz"
+    },
+    {
+     "answer": 0,
+     "text": "A paramedic reports her partner's falsified charting to a supervisor because honesty standards require it, even though it may cost him his job"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT agrees during a classroom discussion that patients deserve honesty"
+    },
+    {
+     "answer": 0,
+     "text": "An EMT uses the principle of doing good for the patient to work through a hard refusal decision on a real call"
+    },
+    {
+     "answer": 1,
+     "text": "An EMT memorizes the profession's code of ethics the night before an exam"
+    }
+   ],
    "source": "Flashcard Slides — Set 5",
    "topic": "applied ethics",
    "topic_n": 25
@@ -337,15 +385,21 @@
    "topic_n": 26
   },
   {
-   "answer": 0,
-   "choices": [
-    "Immediate hemorrhage control comes before almost everything else in the primary assessment.",
-    "A complete secondary assessment should be finished before any bleeding is treated.",
-    "Every patient should be formally triaged and tagged before any tourniquets are applied.",
-    "Crews should wait for additional units to arrive before beginning treatment of the wounded."
+   "explanation": "In blast and mass-shooting emergencies, immediate hemorrhage control comes before almost everything else in the primary assessment — ahead of the airway, breathing, and circulation checks that follow it.",
+   "format": "build-list",
+   "options": [
+    "Support breathing and ventilation",
+    "Control massive external hemorrhage",
+    "Check circulation and treat for shock",
+    "Open and secure the airway"
    ],
-   "explanation": "In blast and mass-shooting emergencies, immediate hemorrhage control comes before almost everything else in the primary assessment.",
-   "question": "Two bombs explode near the finish line of the Boston Marathon in 2013, killing 3 spectators and wounding more than 260 people, many with traumatic amputations. Medical tent volunteers and EMS crews provide rapid tourniquet use and fast transport, and no one who reached a hospital alive died. In a blast or mass-shooting emergency like this one, what comes first?",
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "Two bombs have exploded at a crowded finish line and dozens of people are wounded. Put the primary assessment priorities in order for the blast and mass-shooting casualties.",
    "source": "Flashcard Case Studies — Set 5",
    "topic": "emergency",
    "topic_n": 26
@@ -533,16 +587,40 @@
    "topic_n": 29
   },
   {
-   "answer": 0,
-   "choices": [
-    "defamation",
-    "contributory negligence",
-    "false imprisonment",
-    "competent"
+   "explanation": "Defamation is the communication of false information about a person that damages that person's reputation or standing in the community. True statements, honest reports to the care team, and factual charting do not qualify.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "An EMT falsely tells coworkers that the patient was arrested for dealing drugs"
+    },
+    {
+     "target": 1,
+     "text": "An EMT truthfully documents that the patient smelled of alcohol"
+    },
+    {
+     "target": 0,
+     "text": "An EMT posts, with no evidence, that a local nurse steals narcotics from the rig"
+    },
+    {
+     "target": 1,
+     "text": "An EMT tells the receiving nurse the patient's actual medical history"
+    },
+    {
+     "target": 0,
+     "text": "An EMT tells a supervisor, without any basis, that a coworker was drunk on duty"
+    },
+    {
+     "target": 1,
+     "text": "An EMT charts good-faith observations of the patient's behavior in neutral terms"
+    }
    ],
-   "explanation": "defamation: The communication of false information about a person that is damaging to that person's reputation or standing in the community.",
-   "question": "Which term is defined as: The communication of false information about a person that is damaging to that person's reputation or standing in the community.",
+   "question": "Sort each statement by the legal risk it carries. Every statement is used once.",
    "source": "Flashcard Slides — Set 5",
+   "targets": [
+    "Could be defamation",
+    "Not defamation"
+   ],
    "topic": "defamation",
    "topic_n": 30
   },

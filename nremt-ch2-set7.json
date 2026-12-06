@@ -1,15 +1,39 @@
 {
  "questions": [
   {
-   "answer": 3,
-   "choices": [
-    "foodborne transmission",
-    "airborne transmission",
-    "direct contact",
-    "vector-borne transmission"
+   "columns": [
+    "Vector-borne",
+    "Food or water"
    ],
    "explanation": "The tick is an animal that carried the organism to the patient, which is exactly how vector-borne spread works.",
-   "question": "A hiker in Connecticut finds a deer tick attached to his leg. A week later he develops a bull's-eye rash and swollen knees, and testing shows a bacterial infection carried by the tick. By what method was this organism spread?",
+   "format": "options-table",
+   "question": "A hiker in Connecticut finds a deer tick attached to his leg, and a week later testing shows a bacterial infection the tick carried. For each event below, mark whether the illness most likely spread by a vector — an animal or insect that carried it — or through food or water. Three events are vector-borne, and three spread through food or water.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A deer tick bite is followed by a bull's-eye rash and swollen knees"
+    },
+    {
+     "answer": 1,
+     "text": "Potato salad left out all afternoon makes everyone who ate it sick"
+    },
+    {
+     "answer": 0,
+     "text": "Mosquito bites during peak mosquito season are followed by encephalitis cases across the county"
+    },
+    {
+     "answer": 1,
+     "text": "Campers drink untreated stream water and develop diarrhea"
+    },
+    {
+     "answer": 0,
+     "text": "A flea bite spreads plague to a camper"
+    },
+    {
+     "answer": 1,
+     "text": "Undercooked chicken at a cookout sickens the guests"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 7",
    "topic": "vector-borne transmission",
    "topic_n": 36
@@ -141,15 +165,21 @@
    "topic_n": 36
   },
   {
-   "answer": 1,
-   "choices": [
-    "Wear a surgical mask on every outdoor call, since the disease spreads through the air.",
-    "Use insect repellent, cover exposed skin where practical, and check themselves for ticks and bites after outdoor calls.",
-    "Boil all drinking water at the station, since the disease spreads through the water supply.",
-    "Avoid all skin contact with patients outdoors, since the disease passes by touch."
-   ],
    "explanation": "Encephalitis in mosquito season arrives by biting insects, so protection targets the bite: repellent, covered skin, and a check afterward. Masks, boiled water, and avoiding touch aim at airborne, waterborne, and contact routes — none of which delivered this disease.",
-   "question": "Your county reports a cluster of encephalitis cases during peak mosquito season, and your crews run frequent calls at parks, camps, and outdoor events. What should crews change about how they work outdoors?",
+   "format": "build-list",
+   "options": [
+    "Check yourself for ticks and bites after outdoor calls",
+    "Apply insect repellent and cover exposed skin before heading out",
+    "Stay alert for biting insects while working outdoors",
+    "Watch for fever or headache in the days after a bite"
+   ],
+   "order": [
+    1,
+    2,
+    0,
+    3
+   ],
+   "question": "Your county reports a cluster of encephalitis cases during peak mosquito season, and your crews run frequent calls at parks, camps, and outdoor events. Put the crew's bite-protection routine in the order it should happen, from first to last.",
    "source": "Flashcard Slides — Set 7",
    "topic": "vector-borne transmission",
    "topic_n": 36
@@ -281,16 +311,40 @@
    "topic_n": 38
   },
   {
-   "answer": 2,
-   "choices": [
-    "A busy service should cut peer counselor positions first, since high call volume leaves no time to use them.",
-    "Counseling resources are meant for patients' families, not for EMS providers themselves.",
-    "Use peer support and counseling resources early; this case shows what happens to a whole service when burnout goes unaddressed.",
-    "Peer support should be used only after a provider has already decided to leave the profession."
-   ],
    "explanation": "FDNY's experience shows burnout can overwhelm an entire service, so peer support and counseling should be used early, before it goes unaddressed.",
-   "question": "During the spring 2020 COVID-19 peak, FDNY EMS handled a record of more than 6,500 calls in a single day. Three FDNY EMS workers died by suicide within a three-month period, calls to the department's counseling hotline rose 36%, and the department more than doubled its EMS peer counselors from 20 to 45 as crews described exhaustion and dread. What does this case show EMTs about getting help?",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "Crews describing exhaustion and dread"
+    },
+    {
+     "target": 1,
+     "text": "Peer support used early, before a crisis"
+    },
+    {
+     "target": 0,
+     "text": "Record call volume with no recovery time"
+    },
+    {
+     "target": 1,
+     "text": "A department more than doubling its peer counselors, from 20 to 45"
+    },
+    {
+     "target": 0,
+     "text": "EMS workers dying by suicide during the peak"
+    },
+    {
+     "target": 1,
+     "text": "Counseling resources offered to providers themselves"
+    }
+   ],
+   "question": "During the spring 2020 COVID-19 peak, FDNY EMS handled a record of more than 6,500 calls in a single day, and three FDNY EMS workers died by suicide within a three-month period as crews described exhaustion and dread. Sort each item below into the group where it belongs.",
    "source": "Flashcard Case Studies — Set 7",
+   "targets": [
+    "What burnout looks like",
+    "What fights burnout"
+   ],
    "topic": "burnout",
    "topic_n": 38
   }

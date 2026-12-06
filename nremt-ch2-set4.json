@@ -1,15 +1,39 @@
 {
  "questions": [
   {
-   "answer": 0,
-   "choices": [
-    "transmission (airborne)",
-    "contamination",
-    "direct contact only",
-    "an exposure incident"
+   "columns": [
+    "Through the air",
+    "By contact"
    ],
-   "explanation": "The pathogen moved from host to others through the air; that route of spread is transmission.",
-   "question": "A choir member with COVID-19 sings indoors for 2.5 hours and most of the room later tests positive, even people who never touched him. Which term describes how this disease spread?",
+   "explanation": "The choir case spread through the air — the pathogen moved from host to others without any touch. The contact events all involve hands, skin, or a contaminated object reaching the body.",
+   "format": "options-table",
+   "question": "A choir member with COVID-19 sings indoors for 2.5 hours, and most of the room later tests positive, even people who never touched him. For each event below, mark whether the illness most likely spread through the air or by contact. Three events spread through the air, and three spread by contact.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A singer infects people across the room who never touched him"
+    },
+    {
+     "answer": 1,
+     "text": "A crew member touches a contaminated rail, then rubs her eyes"
+    },
+    {
+     "answer": 0,
+     "text": "Measles virus lingers in a room's air after the patient has left"
+    },
+    {
+     "answer": 1,
+     "text": "A wrestler gives a teammate a skin infection through skin-to-skin contact"
+    },
+    {
+     "answer": 0,
+     "text": "Singing projects tiny particles that others in the room breathe in"
+    },
+    {
+     "answer": 1,
+     "text": "A toddler mouths a toy another sick child drooled on"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 4",
    "topic": "transmission",
    "topic_n": 19
@@ -169,15 +193,21 @@
    "topic_n": 22
   },
   {
-   "answer": 2,
-   "choices": [
-    "a droplet precaution procedure",
-    "a standard precautions violation",
-    "aerosol-generating procedure",
-    "an exposure incident"
+   "explanation": "Intubation manipulates the airway and produces infectious aerosols: an aerosol-generating procedure. Because the procedure fills the air with infectious aerosols, protection goes on before it starts, and the space is aired out and cleaned after it is over.",
+   "format": "build-list",
+   "options": [
+    "Take off your PPE carefully and wash your hands",
+    "Put on a fit-checked respirator and eye protection before you start",
+    "Ventilate the space and clean the surfaces afterward",
+    "Intubate the patient, with only the people needed in the room"
    ],
-   "explanation": "Intubation manipulates the airway and produces infectious aerosols: an aerosol-generating procedure.",
-   "question": "You are about to intubate a coughing patient with suspected COVID-19, and your officer orders respirators and eye protection for everyone in the room. Why is intubation treated this way?",
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "You are about to intubate a coughing patient with suspected COVID-19. Intubation is an aerosol-generating procedure, so your officer orders respirators and eye protection for everyone in the room. Put the steps in the order they should happen, from first to last.",
    "source": "Quiz-Style Slides — Set 4",
    "topic": "aerosol-generating procedure",
    "topic_n": 23
@@ -281,16 +311,40 @@
    "topic_n": 19
   },
   {
-   "answer": 2,
-   "choices": [
-    "Avoid entering any building where a group has gathered until the air has settled for a full day.",
-    "Assume respiratory viruses only spread by touch, so gloves alone are enough protection indoors.",
-    "Treat shared indoor air as a transmission route: mask up and ventilate on respiratory calls.",
-    "Focus only on disinfecting surfaces, since airborne spread cannot infect people across a room."
-   ],
    "explanation": "Airborne transmission can move one infection through a whole room, so respiratory calls call for masking and ventilation.",
-   "question": "At a 2.5-hour choir practice in Mount Vernon, Washington in 2020, one symptomatic singer infected 53 of 61 attendees with COVID-19, and investigators concluded that aerosols from singing spread the virus through the shared indoor air. What should the EMT take from this case?",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "Wearing a fit-tested respirator on a respiratory call"
+    },
+    {
+     "target": 0,
+     "text": "Ventilating the room and opening doors to move the air"
+    },
+    {
+     "target": 1,
+     "text": "Wiping down the stretcher rails between patients"
+    },
+    {
+     "target": 1,
+     "text": "Wearing gloves to handle contaminated linens"
+    },
+    {
+     "target": 0,
+     "text": "Keeping your distance from a coughing patient when you can"
+    },
+    {
+     "target": 1,
+     "text": "Washing your hands after touching shared surfaces"
+    }
+   ],
+   "question": "At a 2.5-hour choir practice in Mount Vernon, Washington in 2020, one symptomatic singer infected 53 of 61 attendees, and investigators concluded that aerosols from singing spread the virus through the shared indoor air. Sort each protective action below by the route it mainly blocks.",
    "source": "Flashcard Case Studies — Set 4",
+   "targets": [
+    "Blocks spread through the air",
+    "Blocks spread by contact"
+   ],
    "topic": "transmission",
    "topic_n": 19
   },
@@ -421,15 +475,39 @@
    "topic_n": 21
   },
   {
-   "answer": 2,
-   "choices": [
-    "They block the shooter's view, so the shooter cannot aim at whoever is behind them",
-    "Their hard surfaces deflect every incoming round harmlessly off to the side",
-    "Their mass absorbs and dissipates the bullet's energy, so the round stops instead of passing through",
-    "They sit farther from the shooter, and distance by itself stops a round in flight"
+   "columns": [
+    "Cover (stops rounds)",
+    "Concealment only"
    ],
-   "explanation": "That stopping power is exactly what makes a barrier cover: dense mass soaks up the bullet's kinetic energy and the round never reaches the person behind it. The fence and the door only hide you from view — that is concealment, and the demonstration shows rounds sail straight through it. Distance can hurt a shooter's accuracy, but it does not stop a round that arrives, and no barrier reliably deflects every round away.",
-   "question": "At a range demonstration, an instructor fires the same rifle round at four barriers: a wooden fence, a car door, a filled concrete-block wall, and an engine block. The round passes through the fence and the door but stops in the wall and the engine block. What makes the wall and the engine block protective when the fence and the door are not?",
+   "explanation": "That stopping power is exactly what makes a barrier cover: dense mass soaks up the bullet's kinetic energy and the round never reaches the person behind it. The fence and the door only hide you from view — that is concealment, and the demonstration shows rounds sail straight through it.",
+   "format": "options-table",
+   "question": "At a range demonstration, an instructor fires the same rifle round at four barriers. For each barrier below, mark whether it is cover — it stops the round — or concealment only, meaning it hides you but a round passes through. Three barriers are cover, and three are concealment only.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "A filled concrete-block wall"
+    },
+    {
+     "answer": 1,
+     "text": "A wooden fence"
+    },
+    {
+     "answer": 0,
+     "text": "An engine block"
+    },
+    {
+     "answer": 1,
+     "text": "A car door panel"
+    },
+    {
+     "answer": 0,
+     "text": "A thick concrete planter"
+    },
+    {
+     "answer": 1,
+     "text": "Dense shrubbery"
+    }
+   ],
    "source": "Flashcard Slides — Set 4",
    "topic": "cover",
    "topic_n": 22
@@ -561,15 +639,23 @@
    "topic_n": 24
   },
   {
-   "answer": 2,
-   "choices": [
-    "Apply full precautions only to patients with a confirmed infectious diagnosis.",
-    "Gloves can replace hand hygiene when you are rushed between back-to-back calls.",
-    "Learn the baseline cold: gloves, hand hygiene, sharps safety, and cleaning apply on every single call.",
-    "Precautions are a hospital policy and do not apply to field care in the ambulance."
+   "explanation": "Standard precautions are one protective baseline for every patient, every time, in the field as well as the hospital. The baseline the guideline names — gloves, hand hygiene, sharps safety, and cleaning — applies on every single call, in that working order.",
+   "format": "build-list",
+   "options": [
+    "Clean and disinfect the equipment you used",
+    "Wash or sanitize your hands before patient contact",
+    "Take off your gloves and wash your hands again",
+    "Put on gloves before contact with blood or body fluids",
+    "Handle sharps safely while you work — used needles go straight into the sharps container"
    ],
-   "explanation": "Standard precautions are one protective baseline for every patient, every time, in the field as well as the hospital.",
-   "question": "In 1996, the CDC issued the Guideline for Isolation Precautions in Hospitals, merging universal precautions and body substance isolation into one protective baseline applied to every patient, every time. What does that baseline require of an EMT on every call?",
+   "order": [
+    1,
+    3,
+    4,
+    2,
+    0
+   ],
+   "question": "In 1996, the CDC merged universal precautions and body substance isolation into standard precautions: one protective baseline applied to every patient, every time. Put the parts of that baseline in the order you would use them on a call, from first to last.",
    "source": "Flashcard Case Studies — Set 4",
    "topic": "standard precautions",
    "topic_n": 24

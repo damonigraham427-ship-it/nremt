@@ -113,15 +113,39 @@
    "topic_n": 53
   },
   {
-   "answer": 1,
-   "choices": [
-    "putrefaction",
-    "dependent lividity",
-    "rigor mortis",
-    "algor mortis"
+   "explanation": "Dependent lividity is a definitive sign of death: blood settles to the lowest point of the body after circulation stops. When the fixed pattern does not match the position the body was found in, the body was moved after death — preserve the scene and notify law enforcement and the medical examiner.",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Purple-red discoloration fixed across the front of the chest and face, though the body lies on its back"
+    },
+    {
+     "label": 1,
+     "text": "The body cooling until it matches the temperature of the room"
+    },
+    {
+     "label": 0,
+     "text": "Fixed lividity only on the left side of a body found lying on its back"
+    },
+    {
+     "label": 1,
+     "text": "Muscles stiff throughout the body, so the jaw and arms cannot be moved"
+    },
+    {
+     "label": 0,
+     "text": "Discoloration in the body's lowest areas that matches the position the body lay in for hours after death"
+    },
+    {
+     "label": 1,
+     "text": "Body tissues breaking down and liquefying"
+    }
    ],
-   "explanation": "Dependent lividity is listed as a definitive sign of death because blood has settled to the lowest point of the body after circulation stopped.",
-   "question": "Which finding is a definitive sign of death that lets an EMT, with protocol and medical direction, decide not to start CPR?",
+   "labels": [
+    "Dependent lividity",
+    "A different postmortem change"
+   ],
+   "question": "Label each finding. The labels are reused: each finding either is dependent lividity — blood settled into the lowest parts of the body after death — or is a different postmortem change.",
    "source": "Quiz-Style Slides — Set 10",
    "topic": "dependent lividity",
    "topic_n": 53
@@ -197,15 +221,39 @@
    "topic_n": 55
   },
   {
-   "answer": 0,
-   "choices": [
-    "Good Samaritan laws (a provider giving care for payment / in a hospital as part of regular duties)",
-    "Good Samaritan laws (a volunteer first responder helping at a community event)",
-    "Good Samaritan laws (a bystander who holds pressure on a bleeding wound)",
-    "Good Samaritan laws (an off-duty EMT who stops at a roadside crash)"
+   "columns": [
+    "Protected by Good Samaritan laws",
+    "Outside Good Samaritan protection"
    ],
-   "explanation": "Good Samaritan statutes protect unpaid, good faith emergency help, not care given for compensation or as part of regular in-hospital duties.",
-   "question": "Which responder is acting outside the usual scope of Good Samaritan protection?",
+   "explanation": "Good Samaritan laws protect citizens from liability for errors and omissions in giving good faith emergency medical care, unless there is wanton, gross, or willful negligence. They do not cover care given for compensation or as part of regular duties.",
+   "format": "options-table",
+   "question": "Six responders give emergency help. Three are inside the usual scope of Good Samaritan protection, and three are outside it. Classify each responder.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "An off-duty EMT who stops at a roadside crash and helps in good faith"
+    },
+    {
+     "answer": 1,
+     "text": "A provider giving care for payment in a hospital as part of regular duties"
+    },
+    {
+     "answer": 0,
+     "text": "A bystander who holds pressure on a bleeding wound until the ambulance arrives"
+    },
+    {
+     "answer": 1,
+     "text": "An on-duty crew providing care as its regular, paid job"
+    },
+    {
+     "answer": 0,
+     "text": "A volunteer first responder helping at a community event"
+    },
+    {
+     "answer": 1,
+     "text": "A rescuer whose good-faith help crosses into gross or willful negligence"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 10",
    "topic": "Good Samaritan laws",
    "topic_n": 55
@@ -393,15 +441,21 @@
    "topic_n": 54
   },
   {
-   "answer": 3,
-   "choices": [
-    "The wife — spouses automatically outrank any document",
-    "Whoever arrived at the hospital first",
-    "The crew chief, until a court sorts it out",
-    "The man named in the signed document — he is the patient's appointed decision-maker"
+   "explanation": "A health care proxy is the person the patient appointed — in a signed document — to make decisions when she cannot. That appointment settles disagreements at the bedside; disputes the document cannot settle belong to the facility and the courts, not the crew.",
+   "format": "build-list",
+   "options": [
+    "Take direction from the person the signed document appoints",
+    "Ask whether a signed proxy or directive document exists",
+    "Send an unresolved dispute to medical control, the receiving facility, and if needed the courts — not the crew",
+    "Verify the document names the agent and was signed by this patient"
    ],
-   "explanation": "A health care proxy is the person the patient appointed — in a signed document — to make decisions when she can't. That appointment is exactly what settles a disagreement like this one.",
-   "question": "An unconscious patient's wife insists on one course of care, while a man holding the patient's signed document naming him as her chosen decision-maker insists on another. The crew must take direction from someone. Who holds the authority?",
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "An unconscious patient's wife insists on one course of care, while a man holding a signed document naming him as the patient's chosen decision-maker insists on another. Put the crew's steps in order.",
    "source": "Flashcard Slides — Set 10",
    "topic": "health care proxy",
    "topic_n": 54

@@ -43,16 +43,40 @@
    "topic_n": 56
   },
   {
-   "answer": 1,
-   "choices": [
-    "implied consent",
-    "mandatory reporting",
-    "duty to act",
-    "Good Samaritan protection"
+   "explanation": "Mandatory reporting is the legal duty to notify the appropriate authorities in specific situations — suspected child or elder abuse or neglect, injuries caused by weapons or crimes, and attempted suicide. Suspicion, not proof, triggers the duty, and each new sign is reported even if a report was already made.",
+   "format": "dd-sort",
+   "items": [
+    {
+     "target": 0,
+     "text": "A 6-year-old with bruises in different stages of healing, whose caregiver's explanation keeps changing"
+    },
+    {
+     "target": 0,
+     "text": "An elderly patient from a nursing home with untreated pressure injuries, severe dehydration, and signs of long neglect"
+    },
+    {
+     "target": 0,
+     "text": "A patient with a gunshot wound who asks you not to tell anyone how he was injured"
+    },
+    {
+     "target": 1,
+     "text": "A competent adult patient who privately admits he sometimes feels depressed"
+    },
+    {
+     "target": 0,
+     "text": "A child with fresh, suspicious injuries, when you learn a report about the family was already filed last month"
+    },
+    {
+     "target": 1,
+     "text": "A patient who complains that his neighbor's dog barks all night"
+    }
    ],
-   "explanation": "EMTs must report suspected child abuse to the appropriate authority; suspicion, not proof, triggers the duty.",
-   "question": "You treat a 6-year-old with bruises in different stages of healing on her back and arms. Her caregiver's explanation changes twice and does not match the injuries. What legal duty do you have, even without proof of who caused the injuries?",
+   "question": "Sort each situation by the EMT's legal duty. Every situation is used once.",
    "source": "Quiz-Style Slides — Set 11",
+   "targets": [
+    "Mandatory report — notify the authorities",
+    "No mandatory report"
+   ],
    "topic": "mandatory reporting",
    "topic_n": 57
   },
@@ -183,15 +207,39 @@
    "topic_n": 56
   },
   {
-   "answer": 2,
-   "choices": [
-    "Neither — patient information may never leave the ambulance",
-    "The reporter's — records become public once a call ends",
-    "The hospital's — sharing for continuing care is a permitted use of patient information",
-    "Both — the law treats all requesters the same"
+   "columns": [
+    "Permitted under HIPAA",
+    "HIPAA violation"
    ],
-   "explanation": "HIPAA — the federal law enacted in 1996 — protects the privacy and security of a patient's health information and limits how EMS personnel may use or share it. Sharing with the hospital for continuing care is permitted; handing it to a reporter is not.",
-   "question": "After a call, two requests come in for the patient's information. The hospital's records office requests your run report so the care team can continue treatment. A newspaper reporter requests the same report \"for a story.\" Under the federal law protecting patient health information, which request may you honor?",
+   "explanation": "HIPAA, enacted in 1996, protects the privacy and security of a patient's health information and limits how EMS personnel may use or share it. Sharing for continuing care is permitted; curiosity access and disclosure to outsiders are violations even if nothing is ever printed.",
+   "format": "options-table",
+   "question": "Six things are done with patient information. Three are permitted under HIPAA, the federal law protecting patient health information, and three are violations. Classify each one.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Sending the run report to the hospital team that will continue the patient's care"
+    },
+    {
+     "answer": 1,
+     "text": "Handing the same report to a newspaper reporter for a story"
+    },
+    {
+     "answer": 1,
+     "text": "Opening a celebrity patient's record out of curiosity, with no role in the care"
+    },
+    {
+     "answer": 0,
+     "text": "Discussing a case for teaching with all identifying information removed"
+    },
+    {
+     "answer": 1,
+     "text": "Pulling up a well-known athlete's report at a coworker's request so he can see what happened"
+    },
+    {
+     "answer": 0,
+     "text": "Giving the receiving nurse a full report at handoff"
+    }
+   ],
    "source": "Flashcard Slides — Set 11",
    "topic": "HIPAA",
    "topic_n": 56
@@ -309,15 +357,21 @@
    "topic_n": 58
   },
   {
-   "answer": 0,
-   "choices": [
-    "Limit entry, avoid moving anything not needed for patient care, and tell investigators exactly what they touched or moved.",
-    "Move the body to a cleaner area so investigators have room to work.",
-    "Let family members remain with the body so the scene stays emotionally calm.",
-    "Search the rest of the house themselves to locate evidence before police arrive."
+   "explanation": "An unsecured scene and a moved body break the evidence record before collection even begins, and no later documentation can restore it. Limit entry, disturb nothing care does not require, and give investigators an exact account of every disturbance.",
+   "format": "build-list",
+   "options": [
+    "Tell investigators exactly what you touched or moved",
+    "Limit entry — keep everyone out who is not needed",
+    "Note precisely what was touched or moved, and by whom",
+    "Touch or move only what patient care requires"
    ],
-   "explanation": "An unsecured scene and a moved body break the evidence record before collection even begins, and no later documentation can restore it.",
-   "question": "A 6-year-old girl was reported missing from her home, and police treated the call as a kidnapping: only her bedroom was cordoned off while family and friends walked freely through the rest of the house. That afternoon her father found her body in the basement, removed tape from her mouth, and carried her upstairs. The case remains unsolved, and the early contamination of the scene is still cited as a major investigative failure. What should EMS providers do at a scene like this?",
+   "order": [
+    1,
+    3,
+    2,
+    0
+   ],
+   "question": "Your crew is called to a house where a child has died under suspicious circumstances and police are treating it as a crime scene. Put the crew's scene-preservation steps in order.",
    "source": "Flashcard Case Studies — Set 11",
    "topic": "chain of evidence",
    "topic_n": 58

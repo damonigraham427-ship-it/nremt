@@ -71,15 +71,39 @@
    "topic_n": 32
   },
   {
-   "answer": 3,
-   "choices": [
-    "critical incident stress management",
-    "burnout",
-    "cumulative stress reactions",
-    "resilience"
+   "columns": [
+    "Builds resilience",
+    "Burnout pattern"
    ],
    "explanation": "Those habits are aimed at the capacity to cope with and recover from distress — resilience.",
-   "question": "A department builds sleep, exercise, and peer-support habits into the schedule specifically so medics can recover from distress and keep doing the job for years. What are they trying to build?",
+   "format": "options-table",
+   "question": "A department builds sleep, exercise, and peer-support habits into the schedule so medics can recover from distress and keep doing the job for years. For each item below, mark whether it builds resilience or shows the burnout pattern that wears a provider down. Three items build resilience, and three show burnout.",
+   "rows": [
+    {
+     "answer": 0,
+     "text": "Sleep protected in the schedule"
+    },
+    {
+     "answer": 1,
+     "text": "Emotional exhaustion that never seems to lift"
+    },
+    {
+     "answer": 0,
+     "text": "Exercise built into the week"
+    },
+    {
+     "answer": 1,
+     "text": "Growing cynicism toward patients"
+    },
+    {
+     "answer": 0,
+     "text": "Peer support after tough calls"
+    },
+    {
+     "answer": 1,
+     "text": "Running on empty for months with no recovery"
+    }
+   ],
    "source": "Quiz-Style Slides — Set 6",
    "topic": "resilience",
    "topic_n": 32
@@ -211,15 +235,21 @@
    "topic_n": 35
   },
   {
-   "answer": 1,
-   "choices": [
-    "Myoglobin, a protein released from damaged muscle",
-    "Bilirubin, a breakdown product of worn-out red blood cells that a healthy liver removes",
-    "Melanin, the pigment that darkens skin after sun exposure",
-    "Glucose, spilled into the urine when blood sugar runs high"
+   "explanation": "The liver normally clears bilirubin, the yellow pigment left over when old red blood cells are broken down. When hepatitis inflames the liver, bilirubin backs up into the blood, settles into the skin and the whites of the eyes as jaundice, and the excess leaving through the kidneys darkens the urine — one backup explaining both findings.",
+   "format": "build-list",
+   "options": [
+    "The inflamed liver cannot clear the bilirubin, so it backs up in the blood",
+    "Worn-out red blood cells break down, releasing bilirubin",
+    "The backup yellows his skin and the whites of his eyes, and the excess leaving through the kidneys darkens his urine",
+    "Bilirubin travels in the blood to the liver"
    ],
-   "explanation": "The liver normally clears bilirubin, the yellow pigment left over when old red blood cells are broken down. When hepatitis inflames the liver, bilirubin backs up into the blood, settles into the skin and the whites of the eyes as jaundice, and the excess leaving through the kidneys darkens the urine — one backup explaining both findings. Myoglobin can also darken urine, but it comes from crushed or damaged muscle, and this patient's picture is an inflamed liver, not a muscle injury.",
-   "question": "Your shelter patient's eyes and skin have yellowed and his urine has turned unusually dark, and the hospital confirms a viral infection has inflamed his liver. The yellow color and the dark urine come from the same backup. What substance is building up in his blood because his inflamed liver cannot clear it the normal way?",
+   "order": [
+    1,
+    3,
+    0,
+    2
+   ],
+   "question": "Your shelter patient's eyes and skin have yellowed and his urine has turned unusually dark, and the hospital confirms a viral infection has inflamed his liver. Put the steps of what is happening inside his body in order, from first to last.",
    "source": "Flashcard Slides — Set 6",
    "topic": "hepatitis",
    "topic_n": 31
@@ -351,15 +381,39 @@
    "topic_n": 33
   },
   {
-   "answer": 0,
-   "choices": [
-    "Screen and prepare everyone exposed to the dead, including volunteers, and bring the stress team in early.",
-    "Send volunteers home without follow-up, since stress services only cover employees.",
-    "Reserve stress support for uniformed responders and keep volunteers out of the debriefings.",
-    "Wait until volunteers start missing shifts before offering them any stress support."
-   ],
    "explanation": "Everyone exposed to the dead, including volunteers, should be screened, prepared, and supported by the stress team early.",
-   "question": "After the United Airlines Flight 232 crash in Sioux City killed 111 people, debriefings were offered to responders and victim-identification workers, but unprepared teenage morgue volunteers developed acute critical incident stress and needed months of therapy; the formal recommendation afterward was that critical incident stress teams be called in during and after disasters. What is the lesson for your service?",
+   "format": "dd-label",
+   "items": [
+    {
+     "label": 0,
+     "text": "Screening and preparing everyone exposed to the dead, including volunteers"
+    },
+    {
+     "label": 1,
+     "text": "Sending volunteers home without any follow-up"
+    },
+    {
+     "label": 0,
+     "text": "Bringing the stress team in early, during the disaster"
+    },
+    {
+     "label": 1,
+     "text": "Reserving stress support for uniformed responders only"
+    },
+    {
+     "label": 0,
+     "text": "Offering debriefings to victim-identification workers"
+    },
+    {
+     "label": 1,
+     "text": "Waiting until volunteers start missing shifts before offering support"
+    }
+   ],
+   "labels": [
+    "Matches the Flight 232 lesson",
+    "Goes against the lesson"
+   ],
+   "question": "After the United Airlines Flight 232 crash in Sioux City killed 111 people, unprepared teenage morgue volunteers developed acute critical incident stress and needed months of therapy, and the formal recommendation afterward was that critical incident stress teams be called in during and after disasters. Label each practice below as either matching that lesson or going against it.",
    "source": "Flashcard Case Studies — Set 6",
    "topic": "critical incident stress management",
    "topic_n": 33
