@@ -536,7 +536,7 @@
     var missed = document.getElementById('ml-missed-link');
     if (missed) missed.href = 'ch-missed.html?ch=' + ch;
     var cl = document.getElementById('ml-correct-link');
-    if (cl) cl.href = 'ch-correct.html?ch=' + ch;
+    if (cl) cl.href = 'ch-correct.html?ch=' + ch;var back = document.getElementById('ml-back');if (back && mode !== 'main') { back.href = 'ch-mainline.html?ch=' + ch; back.textContent = '\u2190 Chapter ' + ch; }
     var resetBtn = document.getElementById('ml-reset');
     var dialog = document.getElementById('ml-dialog');
     if (resetBtn && dialog) {
