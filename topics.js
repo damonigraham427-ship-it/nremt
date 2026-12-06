@@ -17,7 +17,7 @@
     var h = '', d = '', m = '';
     try { h = localStorage.getItem('examHistory') || ''; } catch (e) {}
     try { d = localStorage.getItem('sliceDone') || ''; } catch (e) {}
-    try { m = ['nremt1-ch1', 'nremt1-ch2', 'nremt1-ch3', 'nremt1-ch4'].map(function (k) { return localStorage.getItem(k) || ''; }).join('|'); } catch (e) {}
+    try { m = (function () { var a = []; for (var i = 1; i <= 41; i++) a.push('nremt1-ch' + i); return a; })().map(function (k) { return localStorage.getItem(k) || ''; }).join('|'); } catch (e) {}
     return h.length + ':' + d.length + ':' + m.length + ':' + h.slice(0, 64) + ':' + d.slice(0, 64) + ':' + m.slice(0, 64);
   }
   function reloadState() {
@@ -81,7 +81,7 @@
     var entries = allNremt.filter(function (e) { return !/macro/.test(e.file); });
     var chapters = [];
     entries.forEach(function (e) { if (chapters.indexOf(e.chapter) === -1) chapters.push(e.chapter); });
-    chapters.sort(function (a, b) { return a - b; });
+    chapters.sort(function (a, b) { return a - b; }); for (var i = 11; i <= 41; i++) if (chapters.indexOf(i) === -1) chapters.push(i); chapters.sort(function (a, b) { return a - b; });
     // Every route lands on the book now (Dec 3, 2026): the old
     // chapter-card hub and per-chapter circle pages are removed.
     if (params.get('form') === 'exam' && chParam) { renderBook(entries, chapters, chParam); return; }
@@ -175,7 +175,7 @@
   // Dec 1, 2026, 08:15 CST do not count — the rebuilt sets replaced
   // the questions under the same keys).
   function chapterTopics(entries, ch) {
-    var setEntries = entries.filter(function (e) { return String(e.chapter) === String(ch) && /-set\d+\.json$/.test(e.file); });
+    var setEntries = Number(ch) >= 5 ? [{ file: 'nremt-ch' + ch + '-cases.json' }] : entries.filter(function (e) { return String(e.chapter) === String(ch) && /-set\d+\.json$/.test(e.file); });
     return Promise.all(setEntries.map(function (e) {
       return fetch(e.file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
         return { entry: e, questions: d.questions || [] };
@@ -233,10 +233,10 @@
     var totalQ = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
     return mastered + ' of ' + topics.length + ' topics mastered \u00B7 ' + totalQ + ' questions';
   }
-  // Mainline chapter view (Chapters 1-4, Dec 6, 2026): the topic rows
+  // Mainline chapter view (Chapters 1-41, Dec 6, 2026): the topic rows
   // are replaced by the chapter's Mainline test. Answered X of N is
   // the judged count in the chapter state key ('nremt1-ch' + chapter)
-  // over the chapter's set-file total. Chapters 5-10 keep the rows.
+  // over the chapter's total (set files for 1-4, cases file for 5-41).
   function mlAnsweredLine(ch, topics) {
     var total = topics.reduce(function (n, t) { return n + t.questions.length; }, 0);
     var n = 0;
@@ -282,7 +282,7 @@
       : 'Status from your attempts. Mastered = 80%+ correct.';
     var shell = bookShell();
     chapterTopics(entries, ch).then(function (topics) {
-      if (Number(ch) >= 1 && Number(ch) <= 4) {
+      if (Number(ch) >= 1 && Number(ch) <= 41) {
         shell.detail.innerHTML = '<p class="tp-detail-counts">' + mlAnsweredLine(ch, topics) + '</p>';
         shell.bookBox.innerHTML = mlChapterLinks(ch);
         return;
@@ -307,7 +307,7 @@
       // pinned chapter buttons step between chapters.
       shell.bookBox.innerHTML = parts.map(function (p, i) {
         var body;
-        if (Number(p.ch) >= 1 && Number(p.ch) <= 4) {
+        if (Number(p.ch) >= 1 && Number(p.ch) <= 41) {
           body = '<p class="tp-detail-counts">' + mlAnsweredLine(p.ch, p.topics) + '</p>' + mlChapterLinks(p.ch);
           if (String(p.ch) === '1') body = '<p class="check-note">Status from your attempts on the REBUILT sets only — attempts on the old Chapter 1 sets do not count here.</p>' + body;
         } else {
