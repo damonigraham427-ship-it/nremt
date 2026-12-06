@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "question": "You are assessing a 27-year-old woman with abdominal pain and vaginal bleeding. She is alert, her airway is open, and she is dizzy. What should your primary assessment focus on first?",
+      "choices": [
+        "Completing an extensive medical examination",
+        "Completing an extensive trauma examination",
+        "Completing a full head-to-toe examination before anything else",
+        "Quickly identifying any life-threatening problems"
+      ],
+      "answer": 3,
+      "explanation": "The primary assessment always comes first and is aimed at finding and treating life threats, before any detailed secondary examination.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Assessment of abdominal pain and gynecologic complaints",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient reports abdominal pain. Which set of questions best fills out the history of her pain?",
+      "choices": [
+        "Onset, duration, quality, and radiation, plus provoking or relieving factors and associated symptoms such as syncope, light-headedness, nausea, vomiting, and fever",
+        "Only her medication list and allergy history",
+        "Only the location of the pain and when she last ate",
+        "Only whether the pain is sharp or dull"
+      ],
+      "answer": 0,
+      "explanation": "A complete pain history covers onset, duration, quality, radiation, provoking or relieving factors, and associated symptoms.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Assessment of abdominal pain and gynecologic complaints",
+      "topic_n": 1
+    },
+    {
+      "question": "A 19-year-old woman has had aching lower abdominal pain for over an hour that an antacid did not relieve. You work through the OPQRST questions. What does the 'P' in that mnemonic help you learn?",
+      "choices": [
+        "What provokes or relieves (palliates) the pain",
+        "The patient's past medical history",
+        "Whether the patient has a pulse deficit",
+        "The exact path the pain takes through the body"
+      ],
+      "answer": 0,
+      "explanation": "OPQRST stands for onset, provocation/palliation, quality, region/radiation, severity, and timing; the P asks what makes the pain better or worse.",
+      "source": "Case Study — Chapter 24",
+      "topic": "Assessment of abdominal pain and gynecologic complaints",
+      "topic_n": 1
+    },
+    {
+      "question": "The same 19-year-old has lower abdominal tenderness, a temperature of 101.6°F, and a pulse of 110. Which additional symptoms, if present, would most help you narrow down whether an infection is behind her pain?",
+      "choices": [
+        "A rash on her forearms and a recent sunburn",
+        "Nausea, vomiting, or diarrhea, and any pain, burning, or itching when she urinates",
+        "Blurred vision and a headache that comes and goes",
+        "Ear pain and a sore throat"
+      ],
+      "answer": 1,
+      "explanation": "Gastrointestinal upset points toward an infectious GI cause, and urinary symptoms point toward a genitourinary cause, so asking about both helps narrow the field.",
+      "source": "Case Study — Chapter 24",
+      "topic": "Assessment of abdominal pain and gynecologic complaints",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Your patient has low abdominal pain, burning when she urinates, and a smelly white vaginal discharge. Three of the questions below would help narrow down the cause, and two would not. Classify each question.",
+      "columns": [
+        "Helps narrow the cause",
+        "Does not help narrow the cause"
+      ],
+      "rows": [
+        {
+          "text": "Asked privately: her sexual history, and any possibility of sexual assault or trauma",
+          "answer": 0
+        },
+        {
+          "text": "What she ate for breakfast three days ago",
+          "answer": 1
+        },
+        {
+          "text": "Her birth control use and when her last period was",
+          "answer": 0
+        },
+        {
+          "text": "Whether she has ever broken a bone",
+          "answer": 1
+        },
+        {
+          "text": "When the discharge started and how it has changed",
+          "answer": 0
+        }
+      ],
+      "explanation": "With lower abdominal pain plus discharge and urinary burning, the questions that narrow the cause are the ones about her sexual history (asked in private), contraception and last period, and the discharge itself — including any possibility of sexual assault or trauma. Questions with no connection to the complaint, like old fractures or meals days ago, do not narrow anything down.",
+      "source": "Case Study — Chapter 24",
+      "topic": "Assessment of abdominal pain and gynecologic complaints",
+      "topic_n": 1
+    },
+    {
+      "question": "A 27-year-old woman had her regular period 2 weeks ago, denies trauma, and has soaked three sanitary pads in 2 hours. She is dizzy, with a blood pressure of 104/62 mm Hg and a pulse of 104. Without a way to confirm a specific cause in the field, what is your primary impression?",
+      "choices": [
+        "Ectopic pregnancy",
+        "A sexually transmitted disease",
+        "Bleeding of unknown origin",
+        "Pelvic inflammatory disease"
+      ],
+      "answer": 2,
+      "explanation": "Several conditions could explain the bleeding, and none can be confirmed in the field, so the working impression is vaginal bleeding of unknown origin while you treat and transport.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Vaginal bleeding: causes and management",
+      "topic_n": 2
+    },
+    {
+      "question": "With the patient's permission, you look and see moderate bleeding from the vagina. What is the correct way to manage this bleeding?",
+      "choices": [
+        "Apply direct pressure with trauma dressings pressed into the vagina",
+        "Pack the vagina with trauma dressings",
+        "Ask the patient to insert a tampon",
+        "Place a sanitary pad over the vaginal opening"
+      ],
+      "answer": 3,
+      "explanation": "External vaginal bleeding is managed with a sanitary pad placed over the opening; nothing is inserted into or packed inside the vagina.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Vaginal bleeding: causes and management",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient has vaginal bleeding and no history of trauma. Which list contains only causes that could explain bleeding like this?",
+      "choices": [
+        "Abnormal menstruation, ectopic pregnancy, spontaneous abortion, cervical polyps, and cancer",
+        "Appendicitis, cholecystitis, pancreatitis, and kidney stones",
+        "A fractured pelvis, a ruptured spleen, and a lacerated liver",
+        "Migraine, vertigo, and a middle ear infection"
+      ],
+      "answer": 0,
+      "explanation": "Nontraumatic vaginal bleeding can come from abnormal menstruation, ectopic pregnancy, spontaneous abortion, cervical polyps, or cancer.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Vaginal bleeding: causes and management",
+      "topic_n": 2
+    },
+    {
+      "question": "A young woman presents with significant abdominal pain. Which of the following belongs on the list of possible causes you should consider?",
+      "choices": [
+        "Only problems caused by physical trauma",
+        "Only problems of the stomach and intestines",
+        "Gynecologic problems such as an ectopic pregnancy or pelvic inflammatory disease, alongside GI and urinary causes",
+        "Only problems related to the heart and lungs"
+      ],
+      "answer": 2,
+      "explanation": "Abdominal pain can arise from trauma, GI illness, urinary problems, and — in women — gynecologic causes such as ectopic pregnancy and pelvic inflammatory disease.",
+      "source": "Case Study — Chapter 24",
+      "topic": "Causes of abdominal pain and pelvic inflammatory disease",
+      "topic_n": 3
+    },
+    {
+      "question": "A 19-year-old has constant lower abdominal pain rated 6 out of 10, fever of 101.6°F, burning on urination, and a smelly white discharge. She recently had a new intrauterine device placed and has had intercourse with two partners in the past few weeks. Taken together, these findings most strongly point to:",
+      "choices": [
+        "A sexually transmitted disease or another cause of pelvic inflammatory disease",
+        "A kidney stone passing on the right side",
+        "Appendicitis in its earliest stage only",
+        "A stomach virus she caught from food"
+      ],
+      "answer": 0,
+      "explanation": "Lower abdominal pain with fever, discharge, and burning on urination, combined with her sexual history and new IUD, points to an STD or another cause of pelvic inflammatory disease.",
+      "source": "Case Study — Chapter 24",
+      "topic": "Causes of abdominal pain and pelvic inflammatory disease",
+      "topic_n": 3
+    },
+    {
+      "question": "You suspect pelvic inflammatory disease in a stable patient during a routine transport. Beyond reassessment, a position of comfort, transport, and emotional support, what BLS treatment is available to you in the field?",
+      "choices": [
+        "Direct pressure applied to the lower abdomen",
+        "A dose of oral antibiotics carried on the ambulance",
+        "There is no specific BLS prehospital treatment for this problem",
+        "High-flow oxygen for every suspected case regardless of findings"
+      ],
+      "answer": 2,
+      "explanation": "There are no BLS prehospital treatments for pelvic inflammatory disease; care is reassessment, comfort positioning, transport, and support, with ALS reserved for pain control on long transports or an unstable patient.",
+      "source": "Case Study — Chapter 24",
+      "topic": "Causes of abdominal pain and pelvic inflammatory disease",
+      "topic_n": 3
+    },
+    {
+      "question": "You and your partner are both male, and your patient is a 27-year-old woman with a gynecologic emergency. What is an initial consideration specific to this kind of call?",
+      "choices": [
+        "Confirm that police have been called",
+        "Have the patient's husband stay in the room for all questions",
+        "Call for a female EMT to be present",
+        "Skip the physical assessment entirely"
+      ],
+      "answer": 2,
+      "explanation": "Having a female EMT present is a specific consideration on gynecologic calls, for the patient's comfort and protection and for yours.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Patient-centered care, transport, and documentation",
+      "topic_n": 4
+    },
+    {
+      "question": "The patient's husband arrives home and is very upset that you are considering transport, partly because the couple has no medical insurance. What is the best thing you can do?",
+      "choices": [
+        "Leave the decision entirely to him",
+        "Inform him that his wife has a potentially life-threatening condition",
+        "Ignore him because the patient already gave consent",
+        "Call for police backup immediately"
+      ],
+      "answer": 1,
+      "explanation": "Explaining that his wife's condition could be life-threatening addresses his concern directly and supports the transport decision the patient has already agreed to.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Patient-centered care, transport, and documentation",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient with vaginal bleeding of unknown origin is dizzy, tachycardic, and has soaked three pads in 2 hours. Of the following, what is your most important treatment?",
+      "choices": [
+        "Transport to the hospital",
+        "Low-flow oxygen",
+        "Supine positioning",
+        "Psychological support"
+      ],
+      "answer": 0,
+      "explanation": "Definitive care for significant vaginal bleeding is at the hospital, so prompt transport is the most important treatment; the other options are secondary measures.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Patient-centered care, transport, and documentation",
+      "topic_n": 4
+    },
+    {
+      "question": "You are completing the patient care report for a woman treated for vaginal bleeding. Which item should NOT appear in your report?",
+      "choices": [
+        "The patient's condition",
+        "The interventions you performed",
+        "A description of the scene",
+        "Your diagnosis of what caused the bleeding"
+      ],
+      "answer": 3,
+      "explanation": "The report documents condition, scene, and interventions; stating a diagnosis is outside the EMT's role and does not belong in the report.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Patient-centered care, transport, and documentation",
+      "topic_n": 4
+    },
+    {
+      "question": "En route to the hospital with a patient who has vaginal bleeding, what is the most important ongoing action?",
+      "choices": [
+        "Start an IV line as a routine step",
+        "Reassess the vital signs and the primary assessment",
+        "Distract her from the pain with conversation only",
+        "Give high-flow oxygen regardless of her presentation"
+      ],
+      "answer": 1,
+      "explanation": "Ongoing reassessment of vital signs and the primary assessment catches deterioration during transport and guides further care.",
+      "source": "Assessment in Action — Chapter 24",
+      "topic": "Patient-centered care, transport, and documentation",
+      "topic_n": 4
+    },
+    {
+      "question": "While assessing a sexual assault patient, you document an injury to the inner fleshy folds of tissue — the pair with no pubic hair — that guard the vaginal opening. Those folds are the:",
+      "choices": [
+        "Perineum",
+        "Cervix",
+        "Labia majora",
+        "Labia minora"
+      ],
+      "answer": 3,
+      "explanation": "The labia minora are the inner fleshy 'lips,' without pubic hair, that protect the vagina. The hair-covered outer folds are the labia majora.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "On the same exam, the outer fleshy folds — the pair covered with pubic hair — are uninjured. Those outer folds are the:",
+      "choices": [
+        "Labia majora",
+        "Labia minora",
+        "Ovaries",
+        "Fallopian tubes"
+      ],
+      "answer": 0,
+      "explanation": "The labia majora are the outer fleshy 'lips,' covered with pubic hair, that protect the vagina; the inner, hairless folds are the labia minora.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Pelvic inflammatory disease is an infection of the upper female reproductive tract. Sort each structure into the upper or the lower reproductive tract.",
+      "targets": [
+        "Upper reproductive tract",
+        "Lower reproductive tract"
+      ],
+      "items": [
+        {
+          "text": "Uterus",
+          "target": 0
+        },
+        {
+          "text": "Fallopian tube",
+          "target": 0
+        },
+        {
+          "text": "Ovary",
+          "target": 0
+        },
+        {
+          "text": "Cervix",
+          "target": 1
+        },
+        {
+          "text": "Vagina",
+          "target": 1
+        },
+        {
+          "text": "Labia (part of the vulva)",
+          "target": 1
+        }
+      ],
+      "explanation": "The upper tract is the uterus — the muscular organ where the fetus grows and whose contractions drive labor — together with the fallopian tubes and the ovaries. The cervix, vagina, and vulva (including the labia) make up the lower tract. Infections such as pelvic inflammatory disease ascend from the lower tract into the upper tract, which is what makes them so serious.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A woman has severe one-sided pelvic pain and light bleeding. The hospital finds that a fertilized ovum implanted in the narrow tube that runs from the ovary to the uterus — the same tube where fertilization normally takes place — instead of traveling down into the uterus. That tube is a:",
+      "choices": [
+        "Fallopian tubes",
+        "Labia minora",
+        "Perineum",
+        "Cervix"
+      ],
+      "answer": 0,
+      "explanation": "The fallopian tubes connect each ovary with the uterus and are the primary location for fertilization of the ovum; an ovum that implants there instead of the uterus is a life-threatening ectopic pregnancy.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "Put these events of labor in the order they happen, from first to last.",
+      "options": [
+        "The placenta separates and is delivered",
+        "The cervix finishes thinning (effacing) and dilating",
+        "The baby is delivered",
+        "The baby's head crowns at the vaginal opening"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanation": "Labor unfolds in a fixed order. First the cervix — the lower, neck-like part of the uterus — thins out (effacement) and dilates so the fetus can pass. Then the baby's head crowns at the vaginal opening, the baby is delivered, and only after the baby is out does the placenta separate and deliver.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "Each month, one of a woman's two primary reproductive organs releases an egg, and those same organs produce the hormones that drive her cycle. The organs that produce the ovum are the:",
+      "choices": [
+        "Ovaries",
+        "Fallopian tubes",
+        "Uterus",
+        "Labia majora"
+      ],
+      "answer": 0,
+      "explanation": "The ovaries are the primary female reproductive organs; they produce the ovum — the egg that can develop into a fetus if fertilized — and key reproductive hormones.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "During a delivery, after the baby's head and body pass through the cervix, they travel out through the final, outermost passage of the reproductive tract — the lower part of the birth canal. That passage is the:",
+      "choices": [
+        "Fallopian tube",
+        "Uterus",
+        "Cervix",
+        "Vagina"
+      ],
+      "answer": 3,
+      "explanation": "The vagina is the outermost cavity of the reproductive tract and forms the lower part of the birth canal.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "After a difficult delivery, a patient has a tear in the strip of skin and tissue between the vaginal opening and the anus, and the crew applies a pad and direct pressure there. That area is the:",
+      "choices": [
+        "Ovary",
+        "Cervix",
+        "Labia majora",
+        "Perineum"
+      ],
+      "answer": 3,
+      "explanation": "The perineum is the area of skin between the vagina and the anus; it is the tissue that can tear during childbirth.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A woman tracking her cycle notes that she is at about day 14, when one of her follicles releases a mature egg — the brief window in which fertilization can occur. That release of an ovum from a follicle is called:",
+      "choices": [
+        "Fertilization",
+        "Ovulation",
+        "Menstruation",
+        "Implantation"
+      ],
+      "answer": 1,
+      "explanation": "Ovulation is the process in which an ovum is released from a follicle, typically midway through the menstrual cycle.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Female reproductive anatomy",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Two conditions can both cause vaginal discharge, but only one of them is an infection of the upper reproductive tract. Two of the findings below fit bacterial vaginosis and three fit pelvic inflammatory disease. Classify each finding.",
+      "columns": [
+        "Bacterial vaginosis",
+        "Pelvic inflammatory disease"
+      ],
+      "rows": [
+        {
+          "text": "Thin discharge with a fishy smell, itching and burning, and no fever",
+          "answer": 0
+        },
+        {
+          "text": "Fever with constant lower abdominal pain",
+          "answer": 1
+        },
+        {
+          "text": "Pain when the cervix is moved during a pelvic exam",
+          "answer": 1
+        },
+        {
+          "text": "An overgrowth of the vagina's own bacteria, with no abdominal tenderness",
+          "answer": 0
+        },
+        {
+          "text": "Deep pelvic pain that worsens with intercourse, along with fever",
+          "answer": 1
+        }
+      ],
+      "explanation": "Bacterial vaginosis is an overgrowth of the bacteria normally in the vagina; it causes itching, burning, and a fishy-smelling discharge, but it stays in the vagina — there is no fever and no abdominal tenderness. Pelvic inflammatory disease has ascended into the upper tract, so it adds fever, constant lower abdominal pain, pain when the cervix is moved, and deep pelvic pain.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Gynecologic infections and sexual assault",
+      "topic_n": 6
+    },
+    {
+      "question": "A young woman is treated for the most common bacterial sexually transmitted infection. She had mild burning with urination and a light discharge — and her provider notes that many women with this infection have no symptoms at all, yet untreated it can scar the tubes and cause infertility. The infection is:",
+      "choices": [
+        "Chlamydia",
+        "Bacterial vaginosis",
+        "Gonorrhea",
+        "A cervical polyp"
+      ],
+      "answer": 0,
+      "explanation": "Chlamydia, caused by the bacterium Chlamydia trachomatis, is frequently silent, especially in women, and untreated infection can lead to pelvic inflammatory disease and infertility.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Gynecologic infections and sexual assault",
+      "topic_n": 6
+    },
+    {
+      "question": "Another patient, a young man, has burning urination with a thick, yellow-green discharge. Testing identifies a bacterial sexually transmitted infection — a different one from the often-silent infection his partner was treated for last month. His infection is:",
+      "choices": [
+        "Ovulation",
+        "Bacterial vaginosis",
+        "Gonorrhea",
+        "Chlamydia"
+      ],
+      "answer": 2,
+      "explanation": "Gonorrhea, caused by the bacterium Neisseria gonorrhoeae, commonly produces painful urination and a thick discharge — a louder presentation than chlamydia, which is often silent.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Gynecologic infections and sexual assault",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient tells you a stranger grabbed her sexually in a parking lot and fled. You know the term she needs for her report covers any attack against a person that is sexual in nature — not just the most serious form of it. That broader term is:",
+      "choices": [
+        "Bacterial vaginosis",
+        "Sexual assault",
+        "Pelvic inflammatory disease",
+        "Sexual harassment"
+      ],
+      "answer": 1,
+      "explanation": "Sexual assault is an attack against a person that is sexual in nature; rape — intercourse forcibly inflicted against a person's will — is its most common form, but the term covers the full range of sexual attacks.",
+      "source": "Flashcards — Chapter 24",
+      "topic": "Gynecologic infections and sexual assault",
+      "topic_n": 6
+    }
+  ]
+}

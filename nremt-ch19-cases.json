@@ -1,0 +1,500 @@
+{
+  "questions": [
+    {
+      "question": "You are called to a homeless shelter for a 63-year-old man who is leaning over a toilet, vomiting bright red blood and clutching his abdomen. He tells you his history includes a “big liver,” high blood pressure, and alcoholism. His skin is pale, cool, and diaphoretic, his pulse is 104, and his blood pressure is 86/58. Which condition best explains this whole picture?",
+      "choices": [
+        "Esophageal varices",
+        "Pancreatitis",
+        "Cholecystitis",
+        "Gastroenteritis"
+      ],
+      "answer": 0,
+      "explanation": "A long history of alcohol abuse and liver disease causes portal hypertension, which produces swollen esophageal veins (varices). When they rupture, the patient vomits bright red blood and shows signs of blood loss.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Upper GI bleeding and esophageal varices",
+      "topic_n": 1
+    },
+    {
+      "question": "Thinking back over this shelter call, which set of findings most supports ruptured esophageal varices as the cause of the bleeding?",
+      "choices": [
+        "Right upper abdominal pain that started after a fatty meal",
+        "Burning stomach pain that eases when he takes antacids",
+        "Years of alcohol abuse with an enlarged liver, now vomiting bright red blood",
+        "Fever with bloody diarrhea that began yesterday"
+      ],
+      "answer": 2,
+      "explanation": "Varices come from portal hypertension, which is tied to an enlarged liver from hepatitis or alcohol abuse. That history, combined with vomiting bright red blood, is what points to varices.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Upper GI bleeding and esophageal varices",
+      "topic_n": 1
+    },
+    {
+      "question": "Early in the call, the patient describes sharp pain in his stomach area that began about 6 hours before the vomiting started, and he rates it a 10 out of 10. Which condition could account for stomach-area pain like this?",
+      "choices": [
+        "Diverticulitis",
+        "Cholecystitis",
+        "Nephritis",
+        "Peptic ulcers"
+      ],
+      "answer": 3,
+      "explanation": "Peptic ulcers sit in the stomach and upper GI tract and produce pain in the stomach area. Cholecystitis is a gallbladder problem, diverticulitis is in the lower bowel, and nephritis is a kidney problem.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Upper GI bleeding and esophageal varices",
+      "topic_n": 1
+    },
+    {
+      "question": "You are sorting out possible sources of this man's bleeding. All of the following are causes of upper gastrointestinal bleeding EXCEPT:",
+      "choices": [
+        "Hemorrhoids",
+        "Esophagitis",
+        "Esophageal varices",
+        "Mallory-Weiss tear"
+      ],
+      "answer": 0,
+      "explanation": "Varices, esophagitis, and a Mallory-Weiss tear all bleed from the upper GI tract. Hemorrhoids bleed from the rectum, which is lower GI.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Upper GI bleeding and esophageal varices",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Your reports need the right bleeding term for each patient. Two of these patients are vomiting blood, and two are passing digested blood in the stool.",
+      "columns": [
+        "Hematemesis — vomiting blood",
+        "Melena — digested blood in the stool"
+      ],
+      "rows": [
+        {
+          "text": "Vomits bright red blood into a basin",
+          "answer": 0
+        },
+        {
+          "text": "Passes a black, tarry, foul-smelling stool",
+          "answer": 1
+        },
+        {
+          "text": "Vomits dark material that looks like coffee grounds",
+          "answer": 0
+        },
+        {
+          "text": "Weak and pale, passing black tarry stool from an ulcer bleed",
+          "answer": 1
+        }
+      ],
+      "explanation": "Hematemesis means vomiting blood — bright red, or dark like coffee grounds after stomach acid has acted on it. Melena is blood that has been digested as it moved through the bowel, passed as a black, tarry stool; it points to bleeding higher in the GI tract.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Bleeding terms and abdominal exam findings",
+      "topic_n": 2
+    },
+    {
+      "question": "As you palpate the shelter patient's abdomen, he tenses his abdominal muscles, almost as if he is trying to keep your hands from pressing any deeper. This protective tensing is called:",
+      "choices": [
+        "Tetany",
+        "Guarding",
+        "Rebound tenderness",
+        "Splinting"
+      ],
+      "answer": 1,
+      "explanation": "Guarding is the voluntary or involuntary tensing of the abdominal muscles to protect a painful abdomen during palpation. Rebound tenderness is pain when pressure is released, not tensing during palpation.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Bleeding terms and abdominal exam findings",
+      "topic_n": 2
+    },
+    {
+      "question": "You respond for a 58-year-old man with a history of stomach ulcers who has felt weak and lightheaded since this morning. He has not vomited, but he shows you a stool in the toilet that is black, tarry, and unusually foul-smelling, and his skin is pale. What does this stool finding most likely tell you about his bleeding?",
+      "choices": [
+        "Hematemesis",
+        "Hematochezia",
+        "Steatorrhea",
+        "Melena"
+      ],
+      "answer": 3,
+      "explanation": "Black, tarry stool means blood has been digested as it moved through the bowel — that is melena, and it points to bleeding higher in the GI tract. Bright red blood in the stool would be hematochezia, and hematemesis is vomiting blood.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "Bleeding terms and abdominal exam findings",
+      "topic_n": 2
+    },
+    {
+      "question": "Your shelter patient is pale, cool, and diaphoretic, with a pulse of 104 and a blood pressure of 86/58. Which management step fits his condition?",
+      "choices": [
+        "Give high-flow oxygen by mask and let him sit up",
+        "Place the patient supine",
+        "Give oral glucose",
+        "Give activated charcoal"
+      ],
+      "answer": 1,
+      "explanation": "He is hypotensive from blood loss, so laying him supine supports perfusion while you transport. Nothing should go in his mouth, and charcoal has no role in GI bleeding.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Managing the GI bleeding patient",
+      "topic_n": 3
+    },
+    {
+      "question": "En route to the emergency department, the shelter patient seems to worsen — his skin gets cooler, his pulse climbs, and his pressure keeps falling. What is most likely happening?",
+      "choices": [
+        "He has developed a sudden infection in his abdomen",
+        "He is having an allergic reaction to something at the shelter",
+        "He is losing blood faster than his body can compensate, so his tissues are being underperfused",
+        "His pain is simply making his vital signs look worse than they are"
+      ],
+      "answer": 2,
+      "explanation": "Ongoing blood loss from the bleed drains circulating volume. As compensation fails, perfusion to the tissues drops and the signs of shock progress.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Managing the GI bleeding patient",
+      "topic_n": 3
+    },
+    {
+      "question": "Abdominal illnesses share so many signs and symptoms that pinning down the exact problem in the field is hard. While taking a SAMPLE history on a patient like this, which line of questioning gives the receiving hospital the most useful insight?",
+      "choices": [
+        "Skip the history, because the vital signs already tell the whole story",
+        "Ask him to tell you which diagnosis he thinks he has",
+        "Ask only what he ate and drank last, since that is what upsets the stomach",
+        "Ask about his general state of health, childhood and adult diseases, recent surgeries or hospitalizations, psychiatric or mental illness, and any exposure to trauma"
+      ],
+      "answer": 3,
+      "explanation": "Because abdominal conditions overlap, a broad history — general health, past diseases, recent surgeries or hospitalizations, psychiatric history, and trauma exposure — gives insight into his current status and what problems may lie ahead.",
+      "source": "Assessment in Action — Chapter 19",
+      "topic": "Managing the GI bleeding patient",
+      "topic_n": 3
+    },
+    {
+      "question": "At a high school football standby, a boy about 10 years old is sitting on the bench with his knees pulled into his chest, complaining of abdominal pain. No one saw any injury. Which list best covers the kinds of problems that can cause abdominal pain like his?",
+      "choices": [
+        "Only problems inside the abdomen, since pain there cannot come from the chest or urinary system",
+        "Appendicitis, ulcers, gallbladder or pancreas inflammation, hernias, infections such as gastroenteritis or peritonitis, cystitis, kidney infections or stones, pneumonia, diverticulitis, or internal bleeding",
+        "Almost always overeating or anxiety about the game",
+        "Only appendicitis — abdominal pain in a child is never anything else"
+      ],
+      "answer": 1,
+      "explanation": "Abdominal pain has a wide differential: GI inflammation and infection, hernias, urinary infections and stones, pneumonia, and internal bleeding can all present as abdominal pain.",
+      "source": "Case Study — Chapter 19",
+      "topic": "The pediatric acute abdomen case",
+      "topic_n": 4
+    },
+    {
+      "question": "The boy tells you the pain started about 20 minutes ago and has steadily worsened. He is nauseated, remembers no trauma or straining, and has no chronic health problems. Given his age and the lack of an injury, which causes are most likely — and what else should you expect to develop?",
+      "choices": [
+        "Appendicitis, pancreatitis, or gastroenteritis; watch for distention, tenderness or rebound tenderness, rigidity, and possibly falling blood pressure with shock signs",
+        "Pneumonia; expect his abdomen to stay soft and pain-free",
+        "Kidney stones; expect him to be completely comfortable lying still",
+        "A hernia from lifting his equipment; expect the pain to fade on its own within minutes"
+      ],
+      "answer": 0,
+      "explanation": "With no traumatic mechanism in a 10-year-old, appendicitis, pancreatitis, and gastroenteritis lead the list. As the process worsens he may vomit, develop distention, tenderness, rebound tenderness or rigidity, and show signs of shock if bleeding or peritonitis develops.",
+      "source": "Case Study — Chapter 19",
+      "topic": "The pediatric acute abdomen case",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "The 10-year-old's abdominal problem unfolds over the course of the call. Put the stages in the order they occur.",
+      "options": [
+        "Tenderness, rebound tenderness, and distention confirm a seriously irritated abdomen",
+        "General abdominal pain that steadily worsens, with nausea",
+        "His heart rate climbs to 124 and he feels dizzy — compensated shock",
+        "The pain localizes to the right lower quadrant and the belly starts to feel rigid"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "The case builds in order: pain that starts general and steadily worsens, then localization to the right lower quadrant as the abdomen becomes rigid, then the exam findings of an inflamed interior — tenderness, rebound tenderness, and distention — and finally compensated shock, with a racing heart rate and dizziness. That progression, with the exam findings and vital signs, is what alerts the hospital to possible peritonitis.",
+      "source": "Case Study — Chapter 19",
+      "topic": "The pediatric acute abdomen case",
+      "topic_n": 4
+    },
+    {
+      "question": "The boy now has a blood pressure of 96/64, a heart rate of 124, respirations of 36, and he feels dizzy. You are choosing where to take him. Which destination is most appropriate?",
+      "choices": [
+        "A hospital with a burn unit",
+        "Any facility, as long as it is the shortest drive",
+        "A hospital with pediatric and surgical capabilities",
+        "The closest urgent care clinic"
+      ],
+      "answer": 2,
+      "explanation": "A sick child with a likely surgical abdomen needs a facility that can handle both pediatric patients and emergency surgery.",
+      "source": "Case Study — Chapter 19",
+      "topic": "The pediatric acute abdomen case",
+      "topic_n": 4
+    },
+    {
+      "question": "Your partner asks what really matters in the radio report on this boy. Which elements are critical to transmit to the receiving hospital?",
+      "choices": [
+        "His school name, his position on the team, and the coach's phone number",
+        "Your single best guess at the exact diagnosis, stated as certain",
+        "Only his age and the words ‘abdominal pain’",
+        "How his signs and symptoms have progressed, his abdominal exam findings, and his vital signs — they point to possible peritonitis and compensated shock"
+      ],
+      "answer": 3,
+      "explanation": "The progression of symptoms, the exam findings, and the vital sign trend are the clues that alert the hospital to peritonitis and compensated shock, so they can be ready.",
+      "source": "Case Study — Chapter 19",
+      "topic": "The pediatric acute abdomen case",
+      "topic_n": 4
+    },
+    {
+      "question": "A 44-year-old woman says she gets a burning discomfort behind her breastbone almost every evening after a large meal, and it is worse when she lies flat in bed. Antacids settle it, she has no pain with exertion, and she sometimes notices a sour taste in her mouth. Which mechanism best explains her pattern?",
+      "choices": [
+        "Cholecystitis",
+        "Gastroesophageal reflux disease",
+        "Pancreatitis",
+        "Diverticulitis"
+      ],
+      "answer": 1,
+      "explanation": "Burning chest discomfort after meals that worsens lying flat and eases with antacids fits gastroesophageal reflux disease: the sphincter between the esophagus and stomach lets acid move upward and irritate the esophagus. That position and meal pattern help separate it from exertional cardiac pain and from gallbladder or pancreatic pain.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "You assess a 52-year-old man with a long history of heavy drinking. He has steady, boring pain in the upper middle of his abdomen that goes straight through to his back, repeated vomiting, and he says leaning forward gives him slight relief. His pulse is rapid and his upper abdomen is tender. Which condition should lead your list?",
+      "choices": [
+        "Cholecystitis",
+        "Cystitis",
+        "Pancreatitis",
+        "Appendicitis"
+      ],
+      "answer": 2,
+      "explanation": "Upper abdominal pain radiating to the back with vomiting in a patient with heavy alcohol use is a classic pattern for pancreatitis — inflammation of the pancreas. Gallbladder pain is usually right-sided and after fatty meals, and appendicitis typically migrates to the right lower quadrant.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A 71-year-old woman has had aching pain in her left lower abdomen for two days, with a low fever, nausea, and a change toward constipation. She is tender in the left lower quadrant and has no urinary complaints. Which condition best fits this age group and location?",
+      "choices": [
+        "Cholecystitis",
+        "Diverticulitis",
+        "Appendicitis",
+        "Peritonitis"
+      ],
+      "answer": 1,
+      "explanation": "In an older adult, left lower quadrant pain with fever and altered bowel habits points to diverticulitis — inflammation of the small pouches (diverticula) that form at weak spots in the colon wall. Appendicitis is usually right lower quadrant, and gallbladder pain is right upper quadrant.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A 38-year-old warehouse worker felt a pop in his groin while lifting, and now has a tender bulge there that gets bigger when he coughs and smaller when he lies down. He has no vomiting and the bulge is soft. What are you most likely feeling?",
+      "choices": [
+        "Ileus",
+        "Uremia",
+        "Strangulation",
+        "Hernia"
+      ],
+      "answer": 3,
+      "explanation": "A soft bulge through a weak spot in the abdominal or groin wall that enlarges with coughing or straining and reduces lying down is a hernia — tissue pushing through an abnormal opening. Because it is soft, reducible, and he is not vomiting, there is no sign yet that its blood supply is cut off.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each description of vomit by the correct term for your radio report.",
+      "targets": [
+        "Emesis — vomiting, no blood",
+        "Hematemesis — vomiting blood"
+      ],
+      "items": [
+        {
+          "text": "Clear, food-streaked fluid with no blood and no coffee-ground material at all",
+          "target": 0
+        },
+        {
+          "text": "A large amount of bright red blood",
+          "target": 1
+        },
+        {
+          "text": "Dark, coffee-ground material",
+          "target": 1
+        },
+        {
+          "text": "Bile-stained fluid after a stomach bug",
+          "target": 0
+        },
+        {
+          "text": "Fluid streaked with fresh blood brought up from the stomach",
+          "target": 1
+        }
+      ],
+      "explanation": "Emesis is the plain term for vomiting. Hematemesis specifically means vomiting blood — bright red, freshly streaked, or dark and coffee-ground in appearance. If you did not see blood, hematemesis is the wrong word, and the report needs correcting.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A 46-year-old woman developed steady pain in her right upper abdomen a few hours after a fried-food dinner. The pain spreads toward her right shoulder blade, she has a fever, and pressing under her right ribs makes her catch her breath. Which condition best fits this pattern?",
+      "choices": [
+        "Pancreatitis",
+        "Appendicitis",
+        "Cystitis",
+        "Cholecystitis"
+      ],
+      "answer": 3,
+      "explanation": "Right upper quadrant pain after a fatty meal, with fever and pain radiating to the right shoulder blade, points to cholecystitis — inflammation of the gallbladder, often around gallstones. Pancreatic pain is more central and bores through to the back.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "Two hours after a man was treated for a perforated ulcer, he calls back in severe distress. His abdomen is board-like and rigid, he lies perfectly still because any movement or coughing sharply worsens the pain, and he has a fever and a rapid pulse. What has most likely developed inside his abdomen?",
+      "choices": [
+        "Ileus",
+        "Peritonitis",
+        "Cystitis",
+        "A simple hernia"
+      ],
+      "answer": 1,
+      "explanation": "A perforation spills GI contents onto the lining of the abdomen. Inflammation of that lining — peritonitis — produces a rigid, board-like abdomen, severe pain with any movement, fever, and tachycardia, and it is a surgical emergency.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "At a stabbing scene, a small loop of bowel has pushed out through the wound. You can see a smooth, shiny sheet of tissue covering the bowel loops themselves, distinct from the lining on the inside of the abdominal wall. Covering the exposed bowel with a moist, sterile dressing protects which structure?",
+      "choices": [
+        "Ileus",
+        "Peritonitis",
+        "Peritoneum",
+        "Strangulation"
+      ],
+      "answer": 2,
+      "explanation": "The peritoneum is the membrane that lines the abdominal cavity (parietal layer) and covers the abdominal organs (visceral layer) — the shiny sheet you see on the bowel. Peritonitis is inflammation of that membrane, not the membrane itself, which is why keeping it moist and protected matters.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A 29-year-old man went from mild stomach discomfort this morning to severe, diffuse abdominal pain by noon. His abdomen is rigid, he has not passed gas, he looks ill, and his vital signs are trending toward shock. He needs immediate hospital evaluation for a possible surgical emergency. How is this presentation best classified?",
+      "choices": [
+        "Referred pain",
+        "A reducible hernia",
+        "An ileus that can safely be watched at home",
+        "Acute abdomen"
+      ],
+      "answer": 3,
+      "explanation": "Sudden, severe abdominal pain that signals a serious internal problem — often inflammation of the abdominal lining — and needs immediate medical or surgical treatment is an acute abdomen. The rigidity, rapid onset, and shock trend are why this patient is a high-priority transport, not a watch-and-wait case.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "Three days after abdominal surgery, a patient has a swollen belly, crampy discomfort, repeated vomiting, and no bowel sounds on auscultation. Imaging shows gas scattered through the bowel but no point where anything is physically stuck or twisted shut. Why has material stopped moving through his intestines?",
+      "choices": [
+        "Strangulation",
+        "Hernia",
+        "Ileus",
+        "Diverticulitis"
+      ],
+      "answer": 2,
+      "explanation": "An ileus is a paralysis of the bowel after surgery or illness: the contractions that normally move material along stop, even though nothing physically blocks the intestine. That separates it from a mechanical blockage or a strangulated hernia, where tissue is trapped and losing blood flow.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A woman with a known gallbladder problem keeps rubbing the tip of her right shoulder and insists that is where it hurts most, even though your abdominal exam finds tenderness under her right ribs and her shoulder itself moves freely with no injury. How should you interpret the shoulder complaint?",
+      "choices": [
+        "Peritonitis in the shoulder joint",
+        "An acute abdomen limited to the shoulder",
+        "Guarding of the shoulder muscles",
+        "Referred pain from the abdominal problem"
+      ],
+      "answer": 3,
+      "explanation": "Referred pain is felt at a site away from the organ causing it, because of shared nerve pathways. An irritated gallbladder or diaphragm commonly refers pain to the right shoulder, so a normal shoulder exam with right upper abdominal tenderness should not pull your attention away from the abdomen.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A man with a groin bulge he has had for months now has severe groin pain, a tense, discolored bulge that will not push back in, nausea, and vomiting. He needs emergency surgical care because the trapped tissue is in immediate danger of dying. What has happened to the trapped tissue?",
+      "choices": [
+        "Uremia",
+        "Ileus",
+        "Peritonitis",
+        "Strangulation"
+      ],
+      "answer": 3,
+      "explanation": "Strangulation is the complete cut-off of blood circulation to trapped tissue by compression or entrapment. A painful, tense, discolored, non-reducible hernia with vomiting is the warning picture — without rapid surgery the trapped bowel can die.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "GI conditions and terms",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Sort each urinary presentation by where the problem most likely sits. Two point to the bladder and lower tract, and three point to the kidney or a kidney stone.",
+      "columns": [
+        "Bladder / lower urinary tract",
+        "Kidney or kidney stone"
+      ],
+      "rows": [
+        {
+          "text": "Burning when she urinates, needing to go far more often, passing only small amounts, no fever",
+          "answer": 0
+        },
+        {
+          "text": "Aching pressure directly over the pubic bone, no flank pain and no fever",
+          "answer": 0
+        },
+        {
+          "text": "Waves of severe pain starting in the flank and shooting down toward the groin; the patient cannot lie still",
+          "answer": 1
+        },
+        {
+          "text": "Flank pain together with a fever",
+          "answer": 1
+        },
+        {
+          "text": "Pink-tinged urine with severe flank pain",
+          "answer": 1
+        }
+      ],
+      "explanation": "Burning urination, frequency, urgency, and small-volume voids — or pressure confined to over the pubic bone — localize to the bladder: a urinary tract infection, or cystitis when it is the bladder alone. Wave-like flank pain radiating to the groin in a patient who cannot find any comfortable position is the classic picture of a kidney stone, and flank pain with fever points up to the kidney itself.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "Urinary and kidney conditions",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient has burning urination, urgency, and aching pressure directly over the pubic bone. She is afebrile, denies any back or flank pain, and her urine findings point to a problem confined to one lower urinary organ rather than the kidneys or the whole tract. Which term names inflammation limited to that organ?",
+      "choices": [
+        "Urinary tract infection",
+        "Kidney stones",
+        "Uremia",
+        "Cystitis"
+      ],
+      "answer": 3,
+      "explanation": "Cystitis is inflammation of the bladder specifically. Suprapubic pressure with burning and urgency, and no flank pain or fever to suggest the kidneys, localizes the problem to the bladder rather than the broader urinary tract.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "Urinary and kidney conditions",
+      "topic_n": 6
+    },
+    {
+      "question": "A 41-year-old man cannot lie still — he paces and writhes with waves of severe pain that start in his right flank and shoot down toward his groin. He is nauseated and his urine is pink-tinged. Which cause best fits a patient who cannot find any comfortable position?",
+      "choices": [
+        "Cystitis",
+        "Uremia",
+        "Kidney stones",
+        "A reducible hernia"
+      ],
+      "answer": 2,
+      "explanation": "Kidney stones — solid crystalline masses formed in the kidney when salts or uric acid crystallize in the urine — cause severe, wave-like flank pain radiating to the groin, restlessness, nausea, and blood-tinged urine as a stone moves down the urinary tract.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "Urinary and kidney conditions",
+      "topic_n": 6
+    },
+    {
+      "question": "A man who missed his last two dialysis appointments is now confused, drowsy, and nauseated, with swollen ankles and lab results showing his kidneys are clearing almost nothing from his blood. His family asks why his thinking is clouding over. Which condition ties the kidney failure to his confusion?",
+      "choices": [
+        "Cystitis",
+        "Kidney stones",
+        "Urinary tract infection",
+        "Uremia"
+      ],
+      "answer": 3,
+      "explanation": "Uremia is severe kidney failure in which waste products that the kidneys should clear build up in the blood. As those wastes accumulate they impair brain function, which is why missed dialysis, confusion, drowsiness, and fluid swelling travel together in this patient.",
+      "source": "Flashcards — Chapter 19",
+      "topic": "Urinary and kidney conditions",
+      "topic_n": 6
+    }
+  ]
+}

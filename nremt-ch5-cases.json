@@ -43,15 +43,35 @@
    "topic_n": 1
   },
   {
-   "question": "A lab report shows a low erythrocyte count. Erythr/o means red and -cyte means cell. What is low in this patient?",
-   "choices": [
-    "His platelets",
-    "His red blood cells",
-    "His white blood cells",
-    "His blood plasma"
+   "format": "options-table",
+   "question": "A lab report lists several blood terms the crew needs to chart. Using erythr/o (red), leuk/o (white), and -cyte (cell), classify each term by the cell it refers to. Two of the terms refer to red blood cells and three refer to white blood cells. For each term, select the cell it names.",
+   "columns": [
+    "Red blood cell",
+    "White blood cell"
    ],
-   "answer": 1,
-   "explanation": "Erythr/o (red) + -cyte (cell) = red blood cells, so a low count means too few of them.",
+   "rows": [
+    {
+     "text": "Erythrocyte",
+     "answer": 0
+    },
+    {
+     "text": "Leukocyte",
+     "answer": 1
+    },
+    {
+     "text": "Erythropenia",
+     "answer": 0
+    },
+    {
+     "text": "Leukocytosis",
+     "answer": 1
+    },
+    {
+     "text": "Leukopenia",
+     "answer": 1
+    }
+   ],
+   "explanation": "The root names the cell line: erythr/o (red) + -cyte (cell) = red blood cell, and leuk/o (white) + -cyte = white blood cell. The suffix only tells you the count — -penia is a low count and -cytosis a raised count — so erythropenia is a low red-cell count, while leukocytosis and leukopenia are white-cell counts, one high and one low.",
    "source": "Case Study — Chapter 5",
    "topic": "word roots",
    "topic_n": 1
@@ -113,15 +133,23 @@
    "topic_n": 2
   },
   {
-   "question": "A crash patient's blood pressure is 90/56, lower than normal. His history shows the opposite problem, hypertension. The prefixes hypo- and hyper- tell you his current pressure is ___ and his long-standing pressure problem is ___.",
-   "choices": [
-    "low; high",
-    "low; low",
-    "high; high",
-    "high; low"
+   "format": "build-list",
+   "question": "On a multi-patient crash call, your crew records five blood pressures. Put the readings in order from lowest to highest. The lowest reading is the hypotensive patient — hypo- means low — and the highest is the hypertensive one, since hyper- means high.",
+   "options": [
+    "152/94",
+    "90/56",
+    "188/110",
+    "104/64",
+    "118/76"
    ],
-   "answer": 0,
-   "explanation": "Hypo- means low and hyper- means high, so a low reading now is hypo- and the chronic problem, hypertension, is hyper-.",
+   "order": [
+    1,
+    3,
+    4,
+    0,
+    2
+   ],
+   "explanation": "Read the systolic numbers from smallest to largest: 90/56, 104/64, 118/76, 152/94, 188/110. The crash patient at 90/56 sits at the low end — hypo- (low) gives you hypotension — and 188/110 is the high end, the hyper- (high) side his chart calls hypertension.",
    "source": "Assessment in Action — Chapter 5",
    "topic": "prefixes",
    "topic_n": 2
@@ -183,15 +211,39 @@
    "topic_n": 3
   },
   {
-   "question": "Both of a patient's hands show the same blue discoloration, cyanosis (cyan = blue, -osis = condition). Because it appears on both sides, you document it as:",
-   "choices": [
-    "Unilateral pallor",
-    "Bilateral cyanosis",
-    "Unilateral cyanosis",
-    "Bilateral erythema"
+   "format": "dd-sort",
+   "question": "You are finishing a PCR and need the right directional term for each finding: uni- means one, so unilateral covers one side only, and bilateral covers both sides. Drop each finding under the term you would document for it.",
+   "targets": [
+    "One side only — unilateral",
+    "Both sides — bilateral"
    ],
-   "answer": 1,
-   "explanation": "Both hands means both sides, and bi- means two — bilateral. Cyan is blue, so the condition is cyanosis.",
+   "items": [
+    {
+     "text": "Weakness in the left arm, with the right side testing normal",
+     "target": 0
+    },
+    {
+     "text": "Blue discoloration of both hands",
+     "target": 1
+    },
+    {
+     "text": "Swelling in both ankles",
+     "target": 1
+    },
+    {
+     "text": "Numbness in the right leg only",
+     "target": 0
+    },
+    {
+     "text": "A burn across both forearms",
+     "target": 1
+    },
+    {
+     "text": "Hearing loss in the left ear only",
+     "target": 0
+    }
+   ],
+   "explanation": "Count the sides before you pick the term. One side only — left arm weakness, right-leg numbness, left-ear hearing loss — is unilateral (uni- = one). Both sides — both hands, both ankles, both forearms — is bilateral (bi- = two), so the blue hands from the original call are documented as bilateral cyanosis.",
    "source": "Case Study — Chapter 5",
    "topic": "positions and directional terms",
    "topic_n": 4
@@ -253,15 +305,35 @@
    "topic_n": 5
   },
   {
-   "question": "Before listing today's problems, a PCR has a PMH section where the crew writes the patient's 2019 heart attack and his diabetes. PMH covers the patient's:",
-   "choices": [
-    "Past medical history",
-    "Prehospital management history",
-    "Primary medical hospital",
-    "Present medication history"
+   "format": "options-table",
+   "question": "Before listing today's problems, you fill in the PMH section of the PCR — the patient's past medical history. Three of these entries belong in the PMH and two do not. For each entry, select where it belongs.",
+   "columns": [
+    "Belongs in the PMH",
+    "Does not belong in the PMH"
    ],
-   "answer": 0,
-   "explanation": "PMH = past medical history — conditions and events from before this call.",
+   "rows": [
+    {
+     "text": "Heart attack in 2019",
+     "answer": 0
+    },
+    {
+     "text": "Blood pressure of 90/56 measured on this call",
+     "answer": 1
+    },
+    {
+     "text": "Diabetes he has had for years",
+     "answer": 0
+    },
+    {
+     "text": "Appendectomy as a teenager",
+     "answer": 0
+    },
+    {
+     "text": "Oxygen started by your crew today",
+     "answer": 1
+    }
+   ],
+   "explanation": "PMH = past medical history — conditions and events from before this call, like the 2019 heart attack, the long-standing diabetes, and a teenage appendectomy. A blood pressure you just measured and oxygen your crew just started happened on this call, so they are documented with today's findings and treatment, not in the PMH.",
    "source": "Case Study — Chapter 5",
    "topic": "abbreviations",
    "topic_n": 5

@@ -1,0 +1,730 @@
+{
+  "questions": [
+    {
+      "question": "At the extreme sports post, you gently palpate along the injured bike rider's thigh and he reports pain at one specific spot on the bone. What is this finding called?",
+      "choices": [
+        "Bruising",
+        "Guarding",
+        "Point tenderness",
+        "Swelling"
+      ],
+      "answer": 2,
+      "explanation": "Pain that is sharply localized at the site of injury when you palpate along the bone is point tenderness.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Assessing the orthopaedic patient",
+      "topic_n": 1
+    },
+    {
+      "question": "Before and after splinting the bike rider's legs, you check circulation in his feet. Which pulse should you palpate on the top of the foot?",
+      "choices": [
+        "Popliteal pulse",
+        "Femoral pulse",
+        "Iliac pulse",
+        "Dorsalis pedis pulse"
+      ],
+      "answer": 3,
+      "explanation": "The dorsalis pedis pulse, on the top of the foot, is the distal pulse used to assess circulation in the lower extremity.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Assessing the orthopaedic patient",
+      "topic_n": 1
+    },
+    {
+      "question": "After you splint and move the patient with bilateral femur fractures, how often should you reassess neurovascular function in the injured legs?",
+      "choices": [
+        "Every 5 to 10 minutes",
+        "Every 15 to 20 minutes",
+        "Every 10 to 15 minutes",
+        "Every 20 to 30 minutes"
+      ],
+      "answer": 0,
+      "explanation": "Neurovascular function in an injured extremity should be reassessed every 5 to 10 minutes.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Assessing the orthopaedic patient",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at the skate park and find an 18-year-old holding his left arm close to his chest, in a lot of pain but conscious, alert, and oriented, with no major external bleeding. What should you do next?",
+      "choices": [
+        "Obtain a complete SAMPLE history before touching the patient",
+        "Consider whether spinal trauma is possible and needs motion restriction, while your partner manually immobilizes the arm as you complete the primary assessment",
+        "Ask the patient to move the arm through its full range of motion to test it",
+        "Splint the arm immediately, before any other assessment"
+      ],
+      "answer": 1,
+      "explanation": "First rule out possible spinal trauma needing motion restriction; if none, your partner manually immobilizes the arm while you complete the primary assessment and look for other injuries.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Assessing the orthopaedic patient",
+      "topic_n": 1
+    },
+    {
+      "question": "To understand this fall injury, which details about the event are most important to determine, beyond the usual SAMPLE and OPQRST questions?",
+      "choices": [
+        "His exercise routine and how often he skateboards",
+        "How the fall occurred, how high it was, what surface he landed on, which body part struck, and whether he lost consciousness",
+        "Whether he has insurance and who will pay for transport",
+        "What he ate last and whether he has allergies"
+      ],
+      "answer": 1,
+      "explanation": "The mechanism of injury matters: how the fall happened, its height, the surface, the body part that struck, and any loss of consciousness all guide your assessment.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Assessing the orthopaedic patient",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You are deciding which patients need spinal immobilization. Two of these findings point toward immobilizing the spine and three do not. Mark each finding.",
+      "columns": [
+        "Points toward spinal immobilization",
+        "Does not point toward spinal immobilization"
+      ],
+      "rows": [
+        {
+          "text": "Tenderness or deformity found along the spine",
+          "answer": 0
+        },
+        {
+          "text": "A high-energy mechanism, such as an ejection from a moving vehicle",
+          "answer": 0
+        },
+        {
+          "text": "A fall from standing height onto an outstretched arm, with no head strike",
+          "answer": 1
+        },
+        {
+          "text": "The patient is alert and denies losing consciousness",
+          "answer": 1
+        },
+        {
+          "text": "Pain and findings only in the forearm, with normal feeling and movement in the legs",
+          "answer": 1
+        }
+      ],
+      "explanation": "Spinal immobilization follows the mechanism and the findings, not the mere fact of a fall. Tenderness or deformity along the spine, or a high-energy mechanism, point toward it. A standing-height fall onto an outstretched arm — with no head strike, no loss of consciousness, and no spinal signs — does not, unless other signs or symptoms appear during assessment.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Assessing the orthopaedic patient",
+      "topic_n": 1
+    },
+    {
+      "question": "The bike rider flew over his handlebars and landed directly on the bottom of the concrete ramp, snapping both femurs and injuring his pelvis. His injuries were the result of a(n):",
+      "choices": [
+        "High-energy impact",
+        "Direct blow",
+        "Twisting force",
+        "Indirect force"
+      ],
+      "answer": 1,
+      "explanation": "He struck the ramp directly where the injuries occurred, so the mechanism is a direct blow.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Injury types and mechanisms",
+      "topic_n": 2
+    },
+    {
+      "question": "The patient has pelvic instability and fractures of both femurs, but no other injuries or life threats, and his vitals are pulse 104, blood pressure 118/72 mm Hg, and respirations 20. Using the musculoskeletal grading system, you would classify his injuries as:",
+      "choices": [
+        "Moderate",
+        "Severe",
+        "Critical",
+        "Minor"
+      ],
+      "answer": 1,
+      "explanation": "Pelvic instability with bilateral femur fractures grades as severe in the musculoskeletal grading system, even with stable vital signs.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Injury types and mechanisms",
+      "topic_n": 2
+    },
+    {
+      "question": "One patient has a broken bone along its shaft; another has the ends of the bones at a joint displaced from their normal location. How does prehospital care differ between the two?",
+      "choices": [
+        "The displaced joint should always be forced back into place before splinting",
+        "Both injuries are splinted by immobilizing only the injured site itself",
+        "For the broken bone, immobilize the bones adjoining it; for the displaced joint, immobilize the joints above and below",
+        "For the broken bone, immobilize the joints above and below it; for the displaced joint, immobilize the bones adjoining the affected joint"
+      ],
+      "answer": 3,
+      "explanation": "A fracture is a broken bone and needs the joints above and below immobilized; a dislocation is displaced bone ends at a joint and needs the adjoining bones immobilized.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Injury types and mechanisms",
+      "topic_n": 2
+    },
+    {
+      "question": "A fracture has broken through the skin, leaving an external wound over the break. Why is this injury more complicated to care for than a fracture where the skin is intact?",
+      "choices": [
+        "The bone must be pushed back under the skin before any dressing is applied",
+        "It requires no splinting, only a bandage over the wound",
+        "The external wound must be dressed before the fracture can be splinted, and there is an increased risk of hemorrhage and infection",
+        "It is less serious because the break is visible and easier to assess"
+      ],
+      "answer": 2,
+      "explanation": "An open fracture involves an external wound that must be dressed before splinting, with increased risk of hemorrhage and infection.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Injury types and mechanisms",
+      "topic_n": 2
+    },
+    {
+      "question": "The bike patient's vital signs are stable for now. Why does he still need ALS intervention?",
+      "choices": [
+        "A femur fracture can result in 500 to 1,000 mL of blood loss, and the pelvic fracture will increase the amount of blood loss further",
+        "ALS is required for every alert and oriented patient",
+        "Only paramedics are permitted to apply a splint to a femur",
+        "His pulse of 104 means he is already in irreversible shock"
+      ],
+      "answer": 0,
+      "explanation": "Even with stable vitals, bilateral femur fractures plus a pelvic fracture can hide major blood loss — each femur fracture alone can lose 500 to 1,000 mL.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Shock risk and major fractures",
+      "topic_n": 3
+    },
+    {
+      "question": "Why is this patient at risk for shock even though he currently looks stable?",
+      "choices": [
+        "Many blood vessels are attached to the pelvis and can cause considerable blood loss if lacerated, on top of 500 to 1,000 mL from each femur fracture",
+        "His respirations of 20 breaths/min show his breathing is failing",
+        "His blood pressure of 118/72 mm Hg is already dangerously low",
+        "A patient in extreme pain cannot go into shock"
+      ],
+      "answer": 0,
+      "explanation": "Pelvic and bilateral femur fractures can bleed heavily internally, so you must reassess for signs of shock, treat immediately, and notify the receiving hospital.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Shock risk and major fractures",
+      "topic_n": 3
+    },
+    {
+      "question": "A man whose lower leg was fractured in a motorcycle crash three hours ago now reports pain far worse than the injury seems to explain. His calf feels rock-hard, and he cries out when you gently stretch his toes upward. This pattern should make you suspect:",
+      "choices": [
+        "A sprain",
+        "False motion",
+        "Compartment syndrome",
+        "Ecchymosis"
+      ],
+      "answer": 2,
+      "explanation": "Pain out of proportion, pain on passive stretch, and a tense, rock-hard compartment hours after a fracture are the classic early picture of compartment syndrome, where swelling inside the unyielding fascia strangles blood flow. It is time-critical: loosen constrictive dressings, keep the limb at heart level, and transport promptly.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Shock risk and major fractures",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "The bike patient has fractures of both femurs, and you are applying a traction splint to his leg. Put the steps in order.",
+      "options": [
+        "Apply mechanical traction to hold the pull",
+        "Secure the leg straps and pad the splint",
+        "Assess pulse, motor function, and sensation in the injured leg",
+        "Reassess pulse, motor function, and sensation",
+        "Apply manual stabilization and gentle in-line traction",
+        "Position the traction splint and fasten the ankle hitch"
+      ],
+      "order": [
+        2,
+        4,
+        5,
+        0,
+        1,
+        3
+      ],
+      "explanation": "Check pulse, motor function, and sensation before the splint goes on — that is your baseline. Hold the leg with manual traction while the splint is positioned and the ankle hitch fastened, then let the device take over the pull and secure the straps. Reassess pulse, motor function, and sensation at the end, because traction and straps can compromise all three.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "You found instability in the patient's pelvis during your assessment. How will you move this patient to your stretcher?",
+      "choices": [
+        "Ask the patient to slide onto the stretcher",
+        "Perform a direct ground lift",
+        "Log roll the patient onto a backboard",
+        "Use a scoop stretcher"
+      ],
+      "answer": 3,
+      "explanation": "With pelvic instability, a scoop stretcher moves the patient without the rolling or lifting that could worsen the pelvic injury.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "The skateboarder's forearm is fractured and he is in significant pain. Besides pain medication that ALS could give, what can you do to ease his pain?",
+      "choices": [
+        "Splint and elevate the fracture and apply cold",
+        "Straighten the angulated arm before splinting it",
+        "Have him keep moving his fingers and wrist to loosen the arm up",
+        "Apply heat to the fracture site"
+      ],
+      "answer": 0,
+      "explanation": "Splinting and elevating the fracture and applying cold can help decrease pain; ALS pain medication is an additional option if available.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "The skateboarder's right mid-forearm is tender, swollen, and shows crepitus, and his distal pulse, capillary refill, and sensation are all normal. Put these splinting steps in order.",
+      "options": [
+        "Add a sling and swathe to support the arm",
+        "Recheck circulation, finger motion, and sensation after splinting",
+        "Hold the forearm still with manual stabilization",
+        "Apply cold and elevate the arm to ease pain and swelling",
+        "Apply the splint, securing it above and below the fracture"
+      ],
+      "order": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "explanation": "Stabilize the fracture by hand first so it cannot shift, then apply the splint across the joints above and below the break, and support the arm with a sling and swathe. Always recheck circulation, motion, and sensation after splinting — a splint can compromise all three. Cold and elevation come last, easing the pain and swelling once the limb is secured and rechecked.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient has a fractured forearm with good circulation below the injury. Before you move her, you need to protect the fracture and hold it still during transport. The device you apply for this purpose is a:",
+      "choices": [
+        "Pelvic binder",
+        "Tourniquet",
+        "Splint",
+        "Swathe"
+      ],
+      "answer": 2,
+      "explanation": "A splint is the device applied to protect an injured extremity and maintain its position during transport. Check circulation, sensation, and movement before and after applying it.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "The forearm is splinted, but the weight of the arm is still hanging from the shoulder, tiring and painful for the patient. You loop a triangular bandage under the forearm and around his neck to carry the arm's weight. You have just applied a:",
+      "choices": [
+        "Swathe",
+        "Traction device",
+        "Sling",
+        "Fascia"
+      ],
+      "answer": 2,
+      "explanation": "A sling supports the weight of an injured upper extremity. It carries the arm; it does not by itself stop the arm from swinging — that takes a swathe.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "The splinted, supported arm still swings away from the patient's body every time the stretcher moves. To pin the arm against his chest so it travels with his torso, you wrap a broad bandage around both the arm and the chest. That bandage is a:",
+      "choices": [
+        "Swathe",
+        "Ligament",
+        "Sling",
+        "Splint"
+      ],
+      "answer": 0,
+      "explanation": "A swathe is the bandage passed around the chest to secure an injured arm against the body, usually over a sling. The sling carries the weight; the swathe stops the swing.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient who fell from a roof has an unstable pelvis and a falling blood pressure, and you suspect bleeding inside the pelvis. Which device can squeeze the pelvis back toward its normal shape and help slow that bleeding?",
+      "choices": [
+        "Pelvic binder",
+        "Scoop stretcher",
+        "Tourniquet",
+        "Backboard"
+      ],
+      "answer": 0,
+      "explanation": "A pelvic binder splints the bony pelvis, closing down its volume to reduce hemorrhage from bone ends and torn veins and to reduce pain. It is centered at the level of the greater trochanters, not the waist.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "You are splinting a crushed hand. Instead of taping the fingers flat and straight, you pad the palm around a roll of gauze so the wrist sits cocked slightly back and the fingers stay curled, the way the hand rests when it is ready to grip. Splinting the hand this way is called placing it in the:",
+      "choices": [
+        "False motion",
+        "Zone of injury",
+        "Position of function",
+        "Position of comfort"
+      ],
+      "answer": 2,
+      "explanation": "The position of function — wrist slightly dorsiflexed, finger joints moderately flexed — is how an injured hand is splinted, so it heals in the posture it works in instead of stiffening flat.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "question": "In the emergency department you watch the physician gently work a dislocated shoulder back into its socket until it seats with a clunk. In your report you describe the joint as having been returned to its normal position. The technical term for setting a joint this way is:",
+      "choices": [
+        "Traction",
+        "Reduction",
+        "Immobilization",
+        "Palpation"
+      ],
+      "answer": 1,
+      "explanation": "Reduction means returning a dislocated joint or fractured bone to its normal position — setting it. Field care splints the joint as found; reduction is done in the hospital.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Splinting and immobilization",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Most musculoskeletal injuries are not life threatening, but they can lead to long-term disability. Sort each action by whether it helps minimize that risk or risks making the injury worse. Every action is used.",
+      "targets": [
+        "Helps minimize long-term disability",
+        "Risks making the injury worse"
+      ],
+      "items": [
+        {
+          "text": "Prevent further injury to the limb",
+          "target": 0
+        },
+        {
+          "text": "Clean and dress open wounds",
+          "target": 0
+        },
+        {
+          "text": "Decrease pain by applying ice and/or arranging pain medication",
+          "target": 0
+        },
+        {
+          "text": "Transport to a facility capable of treating the injuries",
+          "target": 0
+        },
+        {
+          "text": "Straighten every deformed limb before transport so it heals correctly",
+          "target": 1
+        },
+        {
+          "text": "Withhold pain relief so the hospital can assess the injury accurately",
+          "target": 1
+        }
+      ],
+      "explanation": "You reduce the risk and length of long-term disability by preventing further injury, cleaning and dressing open wounds, decreasing pain, and transporting to a facility capable of treating the injuries. Forcing deformed limbs straight can tear vessels and nerves, and pain is treated, not withheld — assessment does not require a suffering patient.",
+      "source": "Assessment in Action — Chapter 32",
+      "topic": "Transport and documentation",
+      "topic_n": 5
+    },
+    {
+      "question": "The skateboarder's arm is splinted, pulse, motor, and sensory function are present, his vital signs are stable, and he says he feels a little better. In what position should you transport him?",
+      "choices": [
+        "Sitting upright at a full 90 degrees with the arm hanging down",
+        "A position of comfort, most likely Fowler or semi-Fowler position",
+        "Flat on his back with his legs elevated",
+        "Face down so the arm rests on the stretcher"
+      ],
+      "answer": 1,
+      "explanation": "A stable patient with an isolated arm injury should be transported in a position of comfort, most likely Fowler or semi-Fowler position.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Transport and documentation",
+      "topic_n": 5
+    },
+    {
+      "question": "Which set of items should be thoroughly documented for this skate park call?",
+      "choices": [
+        "The mechanism of injury and the patient's insurance information only",
+        "The mechanism of injury, signs and symptoms, assessment findings, vital signs, treatment performed and its results, plus demographic information and pertinent past history",
+        "Only the vital signs and the type of splint used",
+        "Only the patient's name, age, and the hospital he was taken to"
+      ],
+      "answer": 1,
+      "explanation": "Document the mechanism of injury, signs and symptoms, assessment findings, vital signs, treatment and its results, along with demographic information and pertinent past history.",
+      "source": "Case Study — Chapter 32",
+      "topic": "Transport and documentation",
+      "topic_n": 5
+    },
+    {
+      "question": "Two leg fractures come in from the same crash. The first patient's leg is angulated and shortened, and the X-ray shows the bone ends shifted well apart. The second patient's X-ray shows only a hairline crack, with the bone ends still lined up. The first patient's fracture is classified as a:",
+      "choices": [
+        "Nondisplaced fracture",
+        "Closed fracture",
+        "Displaced fracture",
+        "Strain"
+      ],
+      "answer": 2,
+      "explanation": "In a displaced fracture the bone fragments have separated from one another, producing deformity such as angulation or shortening. The second patient's fracture is nondisplaced — cracked, but not moved out of its normal position.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "Two athletes limp into the training room. The sprinter grabbed the back of her thigh mid-stride and felt her hamstring tear. The soccer player rolled his ankle and damaged the fibrous bands that hold the ankle joint together. The sprinter's injury — damage to the muscle itself — is a:",
+      "choices": [
+        "Dislocation",
+        "Fracture",
+        "Strain",
+        "Sprain"
+      ],
+      "answer": 2,
+      "explanation": "A strain is a stretching or tearing of a muscle — a muscle pull, like the sprinter's hamstring. The soccer player's injury is a sprain: damage to the ligaments supporting a joint.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "Assessing two crash patients, you note different findings. In the first, palpation over the fracture produces a gritty, grating feeling under your fingers. In the second, the thigh bends at a point where it should be solid. The first patient's finding is called:",
+      "choices": [
+        "False motion",
+        "Point tenderness",
+        "Ecchymosis",
+        "Crepitus"
+      ],
+      "answer": 3,
+      "explanation": "Crepitus is the grating or grinding sensation or sound of fractured bone ends rubbing together — the first patient's finding. The second patient's finding is false motion. Do not deliberately test for either; note it if it occurs during normal assessment.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient with a broken femur is being lifted when the crew sees the thigh flex slightly in the middle of the shaft, far from the hip or the knee. Bending at a spot that has no joint is strong evidence of the fracture, and the finding itself is documented as:",
+      "choices": [
+        "Crepitus",
+        "Guarding",
+        "Reduction",
+        "False motion"
+      ],
+      "answer": 3,
+      "explanation": "False motion is movement in a bone at a point where there is no joint, and it indicates a fracture. Splint the limb and avoid any further movement at the fracture site.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient was struck in the upper arm with a bat yesterday. Today the skin over the injury shows a flat blue-black discoloration, with no lump raised above the surface. This discoloration, from blood that has spread beneath the skin, is called:",
+      "choices": [
+        "Crepitus",
+        "Ecchymosis",
+        "Hematuria",
+        "Compartment syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Ecchymosis is the blue or black discoloration produced by blood building up beneath the skin after an injury. A raised, lump-like collection of blood would be a hematoma instead.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "Two machine-shop injuries arrive together. One worker's fingers were caught and crushed, but they are still attached. The other worker's hand was cut cleanly off at the wrist and is brought in wrapped in a bag. The second worker's injury is classified as an:",
+      "choices": [
+        "Open fracture",
+        "Dislocation",
+        "Compartment syndrome",
+        "Amputation"
+      ],
+      "answer": 3,
+      "explanation": "An amputation is an injury in which part of the body is completely severed, like the second worker's hand. Wrap the severed part, keep it cool but not frozen, and transport it with the patient.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "You are deciding how to control bleeding on five different calls. In three of them a tourniquet is the right next step, and in two it is not indicated. Mark each call.",
+      "columns": [
+        "Tourniquet — the right next step",
+        "No tourniquet indicated"
+      ],
+      "rows": [
+        {
+          "text": "Severe bleeding from a partial forearm amputation that continues despite direct pressure",
+          "answer": 0
+        },
+        {
+          "text": "Life-threatening bleeding from a limb wound that direct pressure cannot control",
+          "answer": 0
+        },
+        {
+          "text": "Bleeding from a mangled leg that keeps soaking through dressings held under pressure",
+          "answer": 0
+        },
+        {
+          "text": "A scalp laceration oozing steadily and controlled with a pressure dressing",
+          "answer": 1
+        },
+        {
+          "text": "A nosebleed in an otherwise stable patient",
+          "answer": 1
+        }
+      ],
+      "explanation": "A tourniquet is the bleeding-control method for severe limb bleeding that continues despite direct pressure — classically with a partial or complete amputation. Bleeding that pressure controls, and bleeding where a tourniquet cannot even be applied, like a nosebleed, call for other methods.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "An X-ray shows a clean fracture of the radius, and the skin and tissue around it look completely normal. Even so, you handle and splint a generous length of the arm above and below the break, because soft tissue, nerves, and vessels that look fine may still be damaged in the area surrounding the fracture. That surrounding area is the:",
+      "choices": [
+        "Articular cartilage",
+        "Zone of injury",
+        "Position of function",
+        "Glenoid fossa"
+      ],
+      "answer": 1,
+      "explanation": "The zone of injury is the area of potentially damaged soft tissue, nerves, and blood vessels around a fracture or joint injury — which is why splinting and reassessment cover more than the break itself.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient took a hard blow to the flank in a fight. At the hospital he passes urine that is visibly tinged with blood, a finding that raises concern for injury to the kidney or urinary tract. The finding itself is documented as:",
+      "choices": [
+        "Ecchymosis",
+        "Hematuria",
+        "False motion",
+        "Crepitus"
+      ],
+      "answer": 1,
+      "explanation": "Hematuria is blood in the urine. After a blow to the flank or abdomen, it points toward injury of the kidney or the urinary tract.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Fractures and soft-tissue terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A motorcyclist struck his shin against the bike's frame. He has point tenderness and swelling along the front of the lower leg, and the X-ray confirms a fracture of the stout medial bone there, while the thin lateral bone is unbroken. The fractured bone is the:",
+      "choices": [
+        "Tibia",
+        "Fibula",
+        "Calcaneus",
+        "Femur"
+      ],
+      "answer": 0,
+      "explanation": "The tibia is the shinbone — the larger, weight-bearing bone of the lower leg, on the medial side. The fibula is the thin lateral bone, and here it is intact.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A skier catches an edge and twists her lower leg. Imaging shows a fracture of the thin bone running down the lateral side of the lower leg; the main weight-bearing bone is intact, which is one reason she can still hobble on it. The fractured bone is the:",
+      "choices": [
+        "Fibula",
+        "Scapula",
+        "Tibia",
+        "Calcaneus"
+      ],
+      "answer": 0,
+      "explanation": "The fibula is the smaller of the two bones of the lower leg, on the lateral side. Because it carries little weight, a patient with an isolated fibular fracture may still be able to bear some weight.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A roofer falls about ten feet and lands squarely on his feet. He complains of severe heel pain, and you know this landing pattern can also drive force up into the spine. The heel bone crushed by the impact is the:",
+      "choices": [
+        "Tibia",
+        "Calcaneus",
+        "Acromioclavicular joint",
+        "Glenoid fossa"
+      ],
+      "answer": 1,
+      "explanation": "The calcaneus is the heel bone. Falls landing on the feet drive axial force through it — and onward to the spine — so this mechanism should also prompt a check for spinal injury.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A quarterback is driven into the ground and lands on the point of his shoulder. He has pain and a visible step-off at the very top of the shoulder, where the collarbone meets the shoulder blade — the classic separated shoulder. The injured joint is the:",
+      "choices": [
+        "Acromioclavicular joint",
+        "Sciatic nerve",
+        "Articular cartilage",
+        "Glenoid fossa"
+      ],
+      "answer": 0,
+      "explanation": "The acromioclavicular joint is where the bony projections of the scapula and the clavicle meet at the top of the shoulder. Landing on the point of the shoulder is its classic injury mechanism.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient's shoulder dislocation is treated in the emergency department. The physician explains that the head of the humerus had popped out of the shallow socket in the scapula that normally cradles it. That socket is the:",
+      "choices": [
+        "Acromioclavicular joint",
+        "Articular cartilage",
+        "Fascia",
+        "Glenoid fossa"
+      ],
+      "answer": 3,
+      "explanation": "The glenoid fossa is the part of the scapula that joins with the head of the humerus to form the glenohumeral (shoulder) joint — the socket the humeral head leaves in a dislocation.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient whose hip was driven backward out of its socket in a dashboard injury now cannot lift his foot properly, and he has numbness running down the back of the leg. The large nerve passing behind the hip — the one carrying most of the leg's motor and sensory traffic — has likely been stretched or compressed. That nerve is the:",
+      "choices": [
+        "Fascia",
+        "Articular cartilage",
+        "Sciatic nerve",
+        "Ligament"
+      ],
+      "answer": 2,
+      "explanation": "The sciatic nerve is the major nerve to the lower extremity; it controls much of the leg's muscle function and sensation. A posterior hip dislocation puts it directly at risk, which is why foot movement and sensation are checked and documented.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "An elderly patient describes knees that grind and ache because, over the years, the smooth, slick coating on the ends of the bones inside the joint has worn thin, leaving bone nearly rubbing on bone. That worn coating is the:",
+      "choices": [
+        "Fascia",
+        "Ligament",
+        "Ecchymosis",
+        "Articular cartilage"
+      ],
+      "answer": 3,
+      "explanation": "Articular cartilage is the pearly white layer of specialized cartilage covering the contact surfaces of a synovial joint, giving it a smooth, low-friction surface. When it wears away, the joint grinds.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "Compartment syndrome turns dangerous because each muscle group is wrapped in a tough, unyielding sheet of connective tissue that will not stretch to make room for swelling. That wrapping — the same fiber-like tissue that sheathes tendons, vessels, and ligaments throughout the body — is called:",
+      "choices": [
+        "Articular cartilage",
+        "A ligament",
+        "Fascia",
+        "A joint"
+      ],
+      "answer": 2,
+      "explanation": "Fascia is the fiber-like connective tissue that covers arteries, veins, tendons, and ligaments — and encloses each muscle compartment, which is why swelling inside a compartment raises pressure so dangerously.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A gymnast rolls her ankle inward and tears the tough fibrous bands that tie the bones of the ankle to one another across the joint — the bands that normally keep the joint stable. Those bands are:",
+      "choices": [
+        "Ligaments",
+        "Articular cartilage",
+        "Joints",
+        "Tendons"
+      ],
+      "answer": 0,
+      "explanation": "Ligaments are bands of fibrous tissue that connect bone to bone and support and strengthen a joint — the tissue torn in a sprain. Tendons are different: they connect muscle to bone.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "False motion frightens new EMTs because a limb should only bend where two bones meet and move against each other. A spot where two bones come together and movement is supposed to happen is a:",
+      "choices": [
+        "Joint",
+        "Fossa",
+        "Ligament",
+        "Fracture"
+      ],
+      "answer": 0,
+      "explanation": "A joint is the place where two bones come into contact. Movement anywhere else along a bone — false motion — means the bone itself is broken.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A stab wound to the flank produces almost no external bleeding, yet the patient is pale and tachycardic and is passing bloody urine. The crew suspects blood is collecting in the deep space behind the abdominal cavity, where the kidneys and great vessels sit. That space is the:",
+      "choices": [
+        "Position of function",
+        "Retroperitoneal space",
+        "Zone of injury",
+        "Glenoid fossa"
+      ],
+      "answer": 1,
+      "explanation": "The retroperitoneal space lies between the abdominal cavity and the posterior abdominal wall and contains the kidneys, certain large vessels, and parts of the gastrointestinal tract. Bleeding there is hidden, which is why the patient can be in shock with almost no blood visible.",
+      "source": "Flashcards — Chapter 32",
+      "topic": "Bones, joints, and anatomy terms",
+      "topic_n": 7
+    }
+  ]
+}

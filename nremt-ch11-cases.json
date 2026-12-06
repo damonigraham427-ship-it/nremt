@@ -1,0 +1,1076 @@
+{
+  "questions": [
+    {
+      "question": "You respond to a 59-year-old man with a history of congestive heart failure who woke in the middle of the night feeling like he was smothering. You find him in bed with his head propped up on three pillows. He is alert but in obvious respiratory distress, and his skin is pale and diaphoretic. What should you do FIRST?",
+      "choices": [
+        "Auscultate his lung sounds",
+        "Assess his oxygen saturation",
+        "Apply oxygen by nonrebreathing mask",
+        "Sit him upright"
+      ],
+      "answer": 3,
+      "explanation": "Sitting the patient upright eases his breathing and is the most immediate step before assessments and oxygen devices.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "The same heart failure patient now has a blood pressure of 170/90 mm Hg, a pulse of 110, respirations of 22 and labored, and an oxygen saturation of 75%. You hear coarse crackles in both lungs. What should you do?",
+      "choices": [
+        "Administer oxygen by nasal cannula",
+        "Position him supine and transport",
+        "Ventilate him with a bag-mask device",
+        "Begin treatment with continuous positive airway pressure (CPAP)"
+      ],
+      "answer": 3,
+      "explanation": "He is still breathing on his own but is severely hypoxic with fluid in his lungs; CPAP forces fluid out of the alveoli and improves oxygenation.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following findings is a sign of inadequate ventilation?",
+      "choices": [
+        "Shallow chest rise during inhalation",
+        "Respiratory rate of 20 breaths/min",
+        "Oxygen saturation of 98%",
+        "Frequent coughing with phlegm production"
+      ],
+      "answer": 0,
+      "explanation": "Ventilation is air moving in and out; shallow chest rise means very little air is actually moving, no matter what the rate or saturation shows.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "In which of the following situations is CPAP therapy contraindicated?",
+      "choices": [
+        "Agonal respirations",
+        "Oxygen saturation less than 85%",
+        "Congestive heart failure",
+        "Acute bronchospasm"
+      ],
+      "answer": 0,
+      "explanation": "CPAP only assists a patient who is breathing on his own. Agonal respirations are ineffective, so that patient needs bag-mask ventilation instead.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "Prior to applying a CPAP device to a patient, you must ensure that:",
+      "choices": [
+        "the patient has shallow respirations",
+        "the patient's breath sounds are clear to auscultation",
+        "the patient's heart rate is no greater than 110 beats/min",
+        "the patient can follow verbal commands"
+      ],
+      "answer": 3,
+      "explanation": "The patient has to be able to cooperate with the mask and follow commands; a patient who cannot do that is not a CPAP candidate.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "Breathing can fail in two different places: the air may not move, or the oxygen may not load. Three of these are ventilation problems — air is not moving — and two are oxygenation problems — air moves, but oxygen cannot get into the blood. Sort each one.",
+      "columns": [
+        "Ventilation problem — air is not moving",
+        "Oxygenation problem — oxygen is not loading"
+      ],
+      "rows": [
+        {
+          "text": "Bronchospasm narrows the airways so air cannot move in and out",
+          "answer": 0
+        },
+        {
+          "text": "Respirations so shallow that almost no air is exchanged",
+          "answer": 0
+        },
+        {
+          "text": "A blocked upper airway stops air from reaching the lungs",
+          "answer": 0
+        },
+        {
+          "text": "Fluid collects around the alveoli and oxygen cannot diffuse across into the blood",
+          "answer": 1
+        },
+        {
+          "text": "Air moves in and out normally, but the blood leaving the lungs is still low in oxygen",
+          "answer": 1
+        }
+      ],
+      "explanation": "Ventilation is the movement of air in and out — it fails when airways narrow, block, or breathing turns shallow. Oxygenation is loading oxygen into the blood; with fluid around the alveoli, air can move fine while oxygen still cannot diffuse across. Your heart failure patient had the second problem: a ventilation/perfusion mismatch, not a blocked airway.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following is a potential cause of an inaccurate pulse oximetry reading?",
+      "choices": [
+        "Severe anemia",
+        "Chronic kidney disease",
+        "Warm temperature",
+        "Hypertension"
+      ],
+      "answer": 0,
+      "explanation": "The oximeter reads oxygen carried on hemoglobin. With severe anemia there is too little hemoglobin for the reading to be reliable.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "Your capnography monitor shows an end-tidal carbon dioxide reading of 70 mm Hg, well above the normal range of about 35 to 45 mm Hg. This reading indicates that the patient is:",
+      "choices": [
+        "breathing too slowly",
+        "not making any carbon dioxide in the cells",
+        "breathing too rapidly",
+        "breathing too deeply"
+      ],
+      "answer": 0,
+      "explanation": "Carbon dioxide is piling up because it is not being blown off. Breathing too slowly lets CO2 accumulate, which drives the end-tidal reading up.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "During CPAP treatment, your heart failure patient is becoming cyanotic. He looks exhausted, is no longer answering your questions, and his oxygen saturation has fallen to 72%. What should you do?",
+      "choices": [
+        "Increase the CPAP pressure by 10 cm H2O",
+        "Insert an oropharyngeal airway",
+        "Begin ventilation with a bag-mask device",
+        "Call for a paramedic to perform intubation"
+      ],
+      "answer": 2,
+      "explanation": "He is tiring out and no longer responsive enough for CPAP. He now needs you to ventilate for him with a bag-mask device.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "Thinking back on the heart failure call — a patient in respiratory distress with hypoxemia — the primary origin of his problem was a failure of:",
+      "choices": [
+        "perfusion",
+        "the airway",
+        "ventilation",
+        "oxygenation"
+      ],
+      "answer": 2,
+      "explanation": "Fluid-filled alveoli kept air from moving in and out adequately, so the breakdown was in ventilation — the movement of air itself.",
+      "source": "Assessment in Action — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "Your partner asks why every call seems to start with the airway before anything else. What is the real reason airway and breathing come first?",
+      "choices": [
+        "Airway problems cause pain, and uncontrolled pain is the main threat to the patient",
+        "A blocked airway always raises the blood pressure first, and that is what injures the patient",
+        "Anything that blocks the airway or breathing starves the cells of the oxygen they need for metabolism, and oxygen-starved cells begin to die, leading to organ damage and death",
+        "The heart always stops within seconds of any airway problem, no matter the cause"
+      ],
+      "answer": 2,
+      "explanation": "Cells need a constant oxygen supply to function. Lose the airway and breathing, and cell death, organ damage, and death follow in short order.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "Once you have assessed a patient's airway and breathing, how should that status be followed for the rest of the call?",
+      "choices": [
+        "Take vital signs every 30 minutes regardless of the patient's condition",
+        "Reassess only if the patient complains of trouble breathing",
+        "Monitor it continuously, documenting respiratory rate and regularity, with vital signs every 15 minutes if the patient is stable and every 5 minutes if unstable",
+        "Check it once more at the hospital and document it then"
+      ],
+      "answer": 2,
+      "explanation": "Airway and breathing status can change fast, so it is watched continuously, and unstable patients get vital signs every 5 minutes instead of every 15.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "A crew gets busy and delays reassessing a patient whose breathing has been getting worse. What does delayed assessment and management of an airway or breathing problem lead to?",
+      "choices": [
+        "Nothing serious, as long as the first assessment was thorough",
+        "Marked hypoxia in the tissues, with cells dying and organ damage or death following",
+        "A temporary drop in blood pressure that corrects itself",
+        "The patient simply needing a higher flow of oxygen later"
+      ],
+      "answer": 1,
+      "explanation": "Delays let hypoxia deepen. Oxygen-starved cells start to die quickly, and that progresses to organ damage and death.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "En route to a respiratory distress call, you run through possible causes. Which of the following comes from inside the patient's own body, rather than from trauma or the environment?",
+      "choices": [
+        "Toxic fumes the patient breathed at a fire",
+        "An asthma attack",
+        "A foreign body the patient aspirated",
+        "Chest trauma from a vehicle crash"
+      ],
+      "answer": 1,
+      "explanation": "Asthma is an internal cause, arising within the body. Trauma, aspirated foreign bodies, and environmental toxins are external causes.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "You are sent to a patient with severe difficulty breathing whose ventilation may be compromised. Based on what these patients can need, which equipment should you be ready to use?",
+      "choices": [
+        "Oxygen delivery devices ranging from a nasal cannula to a nonrebreathing mask or bag-mask device, plus an oral or nasal airway adjunct if the airway is compromised",
+        "A nasal cannula only, since anything more is an ALS skill",
+        "A nonrebreathing mask only, because it delivers the most oxygen",
+        "A splint and backboard, in case the distress is caused by trauma"
+      ],
+      "answer": 0,
+      "explanation": "Device choice follows the patient: cannula or mask for oxygen, a bag-mask device when ventilation is compromised, and an adjunct when the airway itself is compromised. CPAP may also be used.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "Hotel security meets you and reports that a conference attendee suddenly developed difficulty breathing and confusion, then passed out in his chair. How does that report shape your preparation?",
+      "choices": [
+        "It tells you the cause is certainly a heart attack, so you only need cardiac equipment",
+        "It tells you to prepare only for a traumatic injury, since he passed out",
+        "It changes nothing, because bystander reports are rarely useful",
+        "Sudden breathing trouble with confusion can point to a heart attack, stroke, anaphylactic reaction, or a flare of a chronic respiratory condition — and an unresponsive patient will likely need oxygen and possibly assisted ventilation"
+      ],
+      "answer": 3,
+      "explanation": "The history narrows the likely causes and tells you the patient is unresponsive, so you should expect to give oxygen and possibly ventilate him.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "At the hotel you find only one patient down, and your partner says an environmental cause is ruled out because nobody else is sick. Why is that conclusion unsafe?",
+      "choices": [
+        "If a toxin were present, the patient would have a rash",
+        "He may simply be the first person affected — carbon monoxide, another toxic gas, or a foodborne toxin like botulism could still be the cause",
+        "A single patient always means carbon monoxide is the cause",
+        "Environmental toxins never affect just one person at a time"
+      ],
+      "answer": 1,
+      "explanation": "One patient makes an environmental toxin less likely, not impossible. He may be the first to feel the effects of carbon monoxide, another gas, or a foodborne toxin.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "You kneel beside the unresponsive conference patient, who has no sign of traumatic injury and is snoring. Put your first airway actions in order, from first to last.",
+      "options": [
+        "Insert an oropharyngeal airway adjunct",
+        "Open the airway with a head tilt–chin lift",
+        "Ventilate with a bag-mask device and reassess",
+        "Suction the mouth and clear any visible debris"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "The order matters: open the airway first — head tilt–chin lift when there is no suspected spinal injury — then clear what you can see and suction, then place an adjunct to hold the airway open, then ventilate and reassess. Each step makes the next one work; ventilating against a closed or clogged airway moves no air.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "Several minutes after you place an oropharyngeal airway, the patient begins to gag and vomits, so you remove the airway and clear his mouth. What does this sequence show about airway interventions?",
+      "choices": [
+        "An airway adjunct, once placed, should never be removed for any reason",
+        "Interventions must be reevaluated — their effect can change as the patient changes, and an adjunct he tolerated can become a problem when his gag reflex returns",
+        "Vomiting proves the adjunct was the wrong size and nothing else",
+        "Reevaluation is only needed for medications, not for airway devices"
+      ],
+      "answer": 1,
+      "explanation": "Treatments can wear off or turn harmful as the patient changes. Here, the returning gag reflex made the oral airway cause vomiting, so it had to come out.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "You are suctioning a patient's mouth, but your rigid catheter cannot move a large piece of debris. How should you remove it?",
+      "choices": [
+        "Leave the debris in place and transport as fast as possible",
+        "Roll the patient onto his side and clear the visible debris with a gloved finger, taking care not to push it deeper into the airway",
+        "Pour a small amount of water into the mouth to flush the debris out",
+        "Push the catheter in harder until the debris breaks free"
+      ],
+      "answer": 1,
+      "explanation": "If suction fails on large debris, the recovery position and a gloved finger sweep of visible material is the fallback — without pushing anything deeper.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "Your patient has chronic obstructive pulmonary disease and a pulse oximetry reading of 88%. A new EMT says oxygen can be dangerous for COPD patients and suggests withholding it. What should you do?",
+      "choices": [
+        "Give oxygen for one minute, then stop it to check his drive to breathe",
+        "Give oxygen only if the reading falls below 80%",
+        "Withhold the oxygen until a paramedic arrives to decide",
+        "Give the oxygen — use caution in COPD patients, but never withhold oxygen from a significantly hypoxic patient who needs it"
+      ],
+      "answer": 3,
+      "explanation": "Caution is not the same as withholding. A significantly hypoxic patient gets oxygen, including patients with COPD.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "Your patient has significant respiratory compromise. Dispatch reports the ALS unit you requested is stuck in traffic. How should that change your plan?",
+      "choices": [
+        "Transport rapidly toward the hospital instead of waiting; an ALS rendezvous en route is fine, but do not delay transport to wait for ALS",
+        "Cancel the transport and treat the patient at the hotel",
+        "Stay on scene until ALS arrives, no matter how long it takes",
+        "Drive back toward the ALS unit's last known location"
+      ],
+      "answer": 0,
+      "explanation": "When ALS is not available on scene, a patient with significant respiratory compromise is transported without delay; meeting ALS on the way is a bonus, not a reason to wait.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "You are preparing to assist a patient's ventilations with a bag-mask device. Why add an airway adjunct?",
+      "choices": [
+        "The adjunct delivers the oxygen, so the mask seal no longer matters",
+        "It helps maintain a patent airway and improves the passage of air to the lungs",
+        "An adjunct is required before any suctioning can be done",
+        "It lets you ventilate at a much faster rate without risk"
+      ],
+      "answer": 1,
+      "explanation": "The adjunct holds the airway open so the air you squeeze in actually reaches the lungs instead of being blocked by the tongue.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "You are ventilating an adult patient at one breath every 5 to 6 seconds with a bag-mask device. How do you know your ventilations are effective?",
+      "choices": [
+        "The patient's skin stays the same color it was when you started",
+        "The bag feels easy to squeeze on every breath",
+        "You cannot tell until the paramedics arrive with a monitor",
+        "Equal, bilateral chest rise and breath sounds, which can be backed up by pulse oximetry or capnography"
+      ],
+      "answer": 3,
+      "explanation": "A rate of one breath every 5 to 6 seconds (10 to 12 per minute) is right for an adult, and visible bilateral chest rise with breath sounds — plus oximetry or capnography — proves the air is getting in.",
+      "source": "Case Study — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each structure into the upper airway or the lower airway.",
+      "targets": [
+        "Upper airway",
+        "Lower airway"
+      ],
+      "items": [
+        {
+          "text": "Nasopharynx",
+          "target": 0
+        },
+        {
+          "text": "Oropharynx",
+          "target": 0
+        },
+        {
+          "text": "Trachea",
+          "target": 1
+        },
+        {
+          "text": "Carina",
+          "target": 1
+        },
+        {
+          "text": "Bronchioles",
+          "target": 1
+        },
+        {
+          "text": "Alveoli",
+          "target": 1
+        }
+      ],
+      "explanation": "The upper airway — nasopharynx and oropharynx — ends at the larynx. Below it, the lower airway runs trachea to carina, where the trachea divides, out through the bronchioles to the alveoli. Knowing which side of the larynx a problem sits on tells you whether it threatens the whole airway at once.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient with a severe allergic reaction is developing a hoarse voice and noisy breathing as swelling builds at the boundary where the upper airway ends and the lower airway begins — the structure that houses the vocal cords and that an endotracheal tube must pass through. That structure, also called the voice box, is the:",
+      "choices": [
+        "nasopharynx",
+        "carina",
+        "oropharynx",
+        "larynx"
+      ],
+      "answer": 3,
+      "explanation": "The larynx — the voice box — is where the upper airway ends and the lower airway begins, and it contains the vocal cords an endotracheal tube must pass between.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "You are preparing to insert a nasal airway adjunct: the tube will pass through the nose and come to rest in the part of the pharynx that sits above the level of the soft palate. That part of the pharynx is the:",
+      "choices": [
+        "oropharynx",
+        "nasopharynx",
+        "larynx",
+        "glottis"
+      ],
+      "answer": 1,
+      "explanation": "The nasopharynx is the part of the pharynx above the palate — the region a nasal airway passes through on its way in; the oropharynx lies behind the mouth, lower down.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "Under direct laryngoscopy, the provider can see the vocal cords but the opening between them looks too swollen and narrow to pass the tube. In an adult, that opening is normally the narrowest portion of the whole airway. It is called the:",
+      "choices": [
+        "glottis",
+        "mediastinum",
+        "carina",
+        "nasopharynx"
+      ],
+      "answer": 0,
+      "explanation": "The glottis — the space between the vocal cords — is the narrowest part of the adult airway, which is why swelling there can block tube passage completely.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "A trauma patient has air leaking into the pleural space from a tear in the membrane that wraps directly around the surface of the lung itself — not the membrane lining the chest wall. The torn membrane is the:",
+      "choices": [
+        "parietal pleura",
+        "mediastinum",
+        "visceral pleura",
+        "surfactant"
+      ],
+      "answer": 2,
+      "explanation": "The visceral pleura covers the lungs themselves; the parietal pleura lines the chest cavity instead. A tear in the visceral pleura lets air escape from the lung into the pleural space.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "On the chest x-ray of a patient with a worsening tension pneumothorax, the heart and great vessels have been shoved to one side. The central compartment between the two lungs — the one being pushed, which contains the heart, major vessels, trachea, major bronchi, and esophagus — is the:",
+      "choices": [
+        "carina",
+        "pleura",
+        "glottis",
+        "mediastinum"
+      ],
+      "answer": 3,
+      "explanation": "The mediastinum is the space between the lungs holding the heart, great vessels, trachea, bronchi, and esophagus. Rising pressure on one side of the chest shifts it toward the other side.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "Midway through an asthma treatment, the albuterol starts working: it relaxes the smooth muscle wrapped around the smallest subdivisions of the bronchi, deep in the lungs, and those little airways dilate so air can move again. The airways being relaxed are the:",
+      "choices": [
+        "carina",
+        "alveoli",
+        "bronchioles",
+        "main stem bronchi"
+      ],
+      "answer": 2,
+      "explanation": "The bronchioles are the smooth-muscle subdivisions of the smaller bronchi. Because they can dilate and constrict in response to stimuli, they are the airways that clamp down in an asthma attack — and the ones bronchodilators target.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Airway anatomy",
+      "topic_n": 1
+    },
+    {
+      "question": "A motorcyclist with a spinal cord injury high in the neck arrives unable to breathe on his own, even though his lungs are undamaged: the injury interrupted the two nerves that drive the diaphragm, the main muscle of breathing. Those nerves are the:",
+      "choices": [
+        "phrenic nerves",
+        "chemoreceptors",
+        "intercostal nerves",
+        "vagus nerves"
+      ],
+      "answer": 0,
+      "explanation": "The phrenic nerves innervate the diaphragm; without them, adequate breathing cannot happen — which is why high cervical cord injuries can paralyze breathing while the lungs themselves are fine.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "During a long transport, your patient's carbon dioxide level creeps up. Without any conscious effort on his part, his breathing gets faster and deeper in response: sensors monitoring oxygen, carbon dioxide, and pH in his cerebrospinal fluid fed the change back to his respiratory centers. Those sensors are the:",
+      "choices": [
+        "phrenic nerves",
+        "vocal cords",
+        "chemoreceptors",
+        "alveoli"
+      ],
+      "answer": 2,
+      "explanation": "Chemoreceptors track oxygen, carbon dioxide, and pH and drive the respiratory centers to speed breathing up or slow it down to match the body's needs.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "Breathing has two phases. One is the active, muscular phase that draws air in. The other happens when the diaphragm and intercostal muscles relax and air is forced out. Which phase is the passive one?",
+      "choices": [
+        "exhalation",
+        "diffusion",
+        "inhalation",
+        "ventilation"
+      ],
+      "answer": 0,
+      "explanation": "Inhalation is the active, muscular phase. Exhalation is passive — the muscles relax and air leaves the lungs.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "Compliance describes how readily the alveoli stretch open as air goes in. Three of these findings point to poor compliance — stiff lungs — and two describe normal, healthy compliance. Sort each finding.",
+      "columns": [
+        "Poor compliance — stiff lungs",
+        "Normal compliance"
+      ],
+      "rows": [
+        {
+          "text": "The bag is hard to squeeze and the chest barely rises",
+          "answer": 0
+        },
+        {
+          "text": "Diseased lungs need far more pressure than normal to inflate",
+          "answer": 0
+        },
+        {
+          "text": "A premature infant's alveoli collapse with every breath out because surfactant is missing",
+          "answer": 0
+        },
+        {
+          "text": "The alveoli stretch open easily as air is drawn in",
+          "answer": 1
+        },
+        {
+          "text": "A healthy adult ventilates with normal pressures and good chest rise",
+          "answer": 1
+        }
+      ],
+      "explanation": "Poor compliance means stiff alveoli that resist being stretched open: hard squeezing, poor chest rise, and high pressures — and a premature infant missing surfactant, the coating that holds alveoli open, is the classic cause. Normal compliance is the opposite: alveoli that expand readily at ordinary pressures.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "A premature newborn is grunting and retracting: with every breath out, her alveoli collapse, so each new breath has to pry them open again. The missing piece is the liquid protein that normally coats the alveoli, lowers their surface tension, and holds them open. That substance is:",
+      "choices": [
+        "visceral pleura",
+        "hemoglobin",
+        "surfactant",
+        "compliance"
+      ],
+      "answer": 2,
+      "explanation": "Surfactant coats the alveoli, decreases their surface tension, and keeps them expanded. Low levels in a premature infant let the alveoli collapse and contribute to respiratory distress syndrome.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient's lungs are moving air well, but his blood oxygen stays low: fluid has thickened the barrier between his alveoli and his capillaries, so oxygen — which crosses by moving from where its concentration is high to where it is low — can't get across fast enough. That movement of gas down its concentration gradient is called:",
+      "choices": [
+        "respiration",
+        "diffusion",
+        "ventilation",
+        "inhalation"
+      ],
+      "answer": 1,
+      "explanation": "Diffusion is the movement of a gas from an area of higher concentration to an area of lower concentration — the mechanism that loads oxygen into the blood, and the one that fails when the alveolar-capillary barrier thickens.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "The monitor shows good oxygen levels in the lungs and the blood, yet the patient's tissues are starving: the failing step is the exchange happening out at the body tissues, where gases pass between the blood and the cells. That tissue-level exchange is called:",
+      "choices": [
+        "internal respiration",
+        "pulmonary respiration",
+        "external respiration",
+        "ventilation"
+      ],
+      "answer": 0,
+      "explanation": "Internal respiration is gas exchange at the tissues — between the blood cells and the tissues of the body. External, or pulmonary, respiration is the exchange between the lungs and the blood.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient in prolonged shock has a climbing lactic acid level. His cells, unable to get the oxygen they need, have fallen back on a backup form of metabolism that runs without oxygen — and lactic acid is its main by-product. This fallback is:",
+      "choices": [
+        "diffusion",
+        "anaerobic metabolism",
+        "aerobic metabolism",
+        "external respiration"
+      ],
+      "answer": 1,
+      "explanation": "Anaerobic metabolism runs without oxygen and produces lactic acid; aerobic metabolism is the kind that requires oxygen. A rising lactate in shock is the signature of cells forced onto the anaerobic pathway.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Physiology of breathing",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient moves 500 mL of air with each breath and breathes 12 times a minute. His minute volume — the air moved in and out of the lungs in one minute — is:",
+      "choices": [
+        "500 mL",
+        "60,000 mL",
+        "6,000 mL",
+        "512 mL"
+      ],
+      "answer": 2,
+      "explanation": "Minute volume is tidal volume multiplied by respiratory rate: 500 mL times 12 breaths equals 6,000 mL per minute.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "You deepen a patient's breaths, but his gas exchange improves less than you expect: the first part of every breath just fills the trachea and bronchi, where the air sits without ever reaching the alveoli or exchanging gases. That non-exchanging portion of the airway is called:",
+      "choices": [
+        "compliance",
+        "residual volume",
+        "tidal volume",
+        "dead space"
+      ],
+      "answer": 3,
+      "explanation": "Dead space is the part of the airway that holds air but cannot exchange gas — the trachea and bronchi. Alveolar ventilation is the tidal volume minus that dead space.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient in a pulmonary function test blows out as long and as hard as he absolutely can — yet the technician tells him his lungs still are not empty, and never can be. The air that remains in the lungs after a maximal expiration is the:",
+      "choices": [
+        "minute volume",
+        "dead space",
+        "tidal volume",
+        "residual volume"
+      ],
+      "answer": 3,
+      "explanation": "Residual volume is the air that stays in the lungs even after the hardest possible exhalation. It never leaves, which is part of why the alveoli stay partly open.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygenation, ventilation, and monitoring",
+      "topic_n": 3
+    },
+    {
+      "question": "A child with asthma is making a high-pitched, whistling breath sound that is most prominent as he breathes out, suggesting narrowing of the lower airways. That sound is:",
+      "choices": [
+        "retractions",
+        "wheezing",
+        "agonal gasps",
+        "stridor"
+      ],
+      "answer": 1,
+      "explanation": "Wheezing is the expiratory whistle of narrowed lower airways. Stridor, by contrast, is a harsh inspiratory sound from a narrowed upper airway.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "Your partner, listening from the doorway, asks whether the noise is the problem. You point out there is no abnormal sound — the concerning finding is visual: each time this toddler breathes in, the skin sucks inward around and between his ribs as he fights for air. That inward pulling of the skin is called:",
+      "choices": [
+        "retractions",
+        "stridor",
+        "wheezing",
+        "Cheyne-Stokes respirations"
+      ],
+      "answer": 0,
+      "explanation": "Retractions — the skin pulling in around the ribs during inspiration — show the patient is working hard to move air, a sign of labored breathing.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "A patient's breathing follows the Cheyne-Stokes cycle. Put the phases of one full cycle in order, from the start of the cycle to its end.",
+      "options": [
+        "Breathing gradually fades in rate and depth",
+        "Breathing stops entirely for a period — apnea",
+        "Breathing resumes and is shallow at first",
+        "Breathing builds to its deepest and fastest"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "Cheyne-Stokes respirations run in a repeating cycle: breathing resumes and builds in rate and depth, peaks, then gradually fades, and finally stops for a period of apnea before the cycle starts again. The predictable cycle is what separates it from ataxic respirations, which follow no pattern at all.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "Over several minutes of watching, a head-injured patient's breathing never settles into any rhythm at all: a deep breath, then two shallow ones, then a pause at a random point, then another gasp — irregular, ineffective, and following no repeating cycle. Respirations like these are best described as:",
+      "choices": [
+        "ataxic respirations",
+        "Cheyne-Stokes respirations",
+        "normal respirations",
+        "agonal gasps"
+      ],
+      "answer": 0,
+      "explanation": "Ataxic respirations are irregular and ineffective with no identifiable pattern — unlike Cheyne-Stokes respirations, which follow a predictable cycle of building, fading, and apnea.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient with chronic lung disease has lived for years with low levels of oxygen in his blood. In this patient, what has become the main stimulus driving him to breathe?",
+      "choices": [
+        "Chronically low blood oxygen levels — the hypoxic drive",
+        "Changes in blood pressure sensed in the chest",
+        "Rising carbon dioxide levels, the same as in a healthy person",
+        "Pain signals from the diseased lungs"
+      ],
+      "answer": 0,
+      "explanation": "In chronic lung disease, chronically low oxygen takes over as the breathing stimulus — the hypoxic drive — instead of the usual carbon dioxide trigger.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "Air keeps accumulating in a patient's pleural cavity. The pressure in the chest rises with every breath and begins to interfere with the function of the heart — a potentially fatal problem. This is a:",
+      "choices": [
+        "hemothorax",
+        "simple pneumothorax",
+        "gastric distention",
+        "tension pneumothorax"
+      ],
+      "answer": 3,
+      "explanation": "A pneumothorax is air in the pleural cavity; when it keeps building pressure and squeezes the heart, it becomes a tension pneumothorax.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "After a stab wound to the chest, a patient is short of breath and sliding into shock. His pleural cavity is filling — but not with air, as in his partner's pneumothorax call last week; this time it is blood, and he is losing circulating volume into his own chest. A collection of blood in the pleural cavity is a:",
+      "choices": [
+        "pneumothorax",
+        "mediastinum",
+        "hemothorax",
+        "tension pneumothorax"
+      ],
+      "answer": 2,
+      "explanation": "A hemothorax is blood collected in the pleural cavity; a pneumothorax is air in that same space. The blood collection explains both the breathing problem and the blood loss.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Assessing airway and breathing",
+      "topic_n": 4
+    },
+    {
+      "question": "A choking patient is still conscious and coughing forcefully, although some wheezing can be heard. She is moving air well past a partial blockage. Her condition is described as a mild obstruction with:",
+      "choices": [
+        "severe airway obstruction",
+        "good air exchange",
+        "poor air exchange",
+        "complete airway obstruction"
+      ],
+      "answer": 1,
+      "explanation": "Good air exchange means the patient is conscious and coughing forcefully despite a mild obstruction — she is still moving adequate air.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "A different choking patient has a weak, ineffective cough, increasing difficulty breathing, possible cyanosis, and produces a high-pitched noise when she breathes in. Her mild obstruction now shows:",
+      "choices": [
+        "no obstruction at all",
+        "poor air exchange",
+        "severe airway obstruction",
+        "good air exchange"
+      ],
+      "answer": 1,
+      "explanation": "Poor air exchange — weak cough, worsening distress, cyanosis, and stridor — means the partial obstruction is no longer letting her move adequate air.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "A man at a restaurant clutches his throat. He cannot breathe, cannot talk, and cannot cough at all. A foreign body has produced a:",
+      "choices": [
+        "mild obstruction with poor air exchange",
+        "severe airway obstruction",
+        "mild obstruction with good air exchange",
+        "partial obstruction that will clear on its own"
+      ],
+      "answer": 1,
+      "explanation": "Complete blockage — no breathing, talking, or coughing — is a severe airway obstruction, unlike a mild one where some air still moves.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "An unresponsive patient vomits while supine, and before the team can roll and suction him, some of the vomitus slips past his vocal cords and down into his lungs. An hour later he is febrile and hypoxic, with crackles in the right lung. The event that set this off — foreign material entering the lungs — is called:",
+      "choices": [
+        "intubation",
+        "aspiration",
+        "gastric distention",
+        "ventilation"
+      ],
+      "answer": 1,
+      "explanation": "Aspiration is foreign material — vomitus, food, liquid — entering the lungs, which is why vomiting patients are rolled and suctioned promptly, before material can pass the cords.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-label",
+      "question": "Two suction tools divide the work on this unit. Label each job with the tool that fits it: the large-bore, semi-rigid tonsil tip, or the thin, flexible suction catheter.",
+      "labels": [
+        "Tonsil tip",
+        "Flexible suction catheter"
+      ],
+      "items": [
+        {
+          "text": "Clearing thick vomitus from an adult's pharynx, fast",
+          "label": 0
+        },
+        {
+          "text": "Removing a large volume of fluid from the mouth quickly",
+          "label": 0
+        },
+        {
+          "text": "Suctioning the pharynx of an unresponsive patient full of debris",
+          "label": 0
+        },
+        {
+          "text": "Suctioning down through an endotracheal tube",
+          "label": 1
+        },
+        {
+          "text": "Clearing secretions from a narrow nasal passage",
+          "label": 1
+        },
+        {
+          "text": "Suctioning a small child's nostrils",
+          "label": 1
+        }
+      ],
+      "explanation": "Tonsil tips are the large-bore, semi-rigid tips made for the pharynx — they move thick material and large volumes without clogging. The thin, flexible suction catheter is for narrower passages the tip cannot enter: an endotracheal tube, the nasal passages, a child's nares. Matching the tool to the passage is what keeps suction fast when it matters.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Opening and clearing the airway",
+      "topic_n": 5
+    },
+    {
+      "question": "Your patient needs only a modest boost in oxygen for a long transport, and she needs to be able to talk with family and rest comfortably — a tight mask is out. You choose the device that delivers 24% to 44% oxygen through two small prongs resting in her nostrils, the:",
+      "choices": [
+        "bag-mask device",
+        "nonrebreathing mask",
+        "nasal cannula",
+        "CPAP device"
+      ],
+      "answer": 2,
+      "explanation": "The nasal cannula delivers 24% to 44% oxygen through two small prongs in the nostrils — low-flow oxygen suited to a patient who needs only a modest boost and needs to talk and rest comfortably.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "A critical patient has been kept on very high concentrations of oxygen for an extended time, and the team starts weighing a harm caused by the oxygen itself: too much of it, for too long, damages tissue at the cellular level. That condition is:",
+      "choices": [
+        "gastric distention",
+        "hypercarbia",
+        "oxygen toxicity",
+        "hypoxia"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen toxicity is cellular and tissue damage from excessive oxygen consumed for too long — one more reason oxygen is treated as a drug with a dose, not a harmless default.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "In the oxygen room, you try to mount a regulator on a large cylinder and it physically will not attach — by design, because that cylinder holds a different gas. The safety system used on large cylinders that prevents a regulator from being attached to a cylinder containing the wrong type of gas is the:",
+      "choices": [
+        "demand-valve system",
+        "pin-indexing system",
+        "American Standard Safety System",
+        "cylinder color-coding system"
+      ],
+      "answer": 2,
+      "explanation": "Large cylinders use the American Standard Safety System, whose fittings prevent attaching a regulator to a cylinder of the wrong gas. The pin-indexing system does the same job for small portable cylinders.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "Before you start mouth-to-mask ventilation, you make sure the pocket mask's one-way valve is in place — its whole job is to stand between you and the patient's body fluids while you ventilate. A protective item used that way is classed as a:",
+      "choices": [
+        "barrier device",
+        "stoma",
+        "suction catheter",
+        "gum elastic bougie"
+      ],
+      "answer": 0,
+      "explanation": "A barrier device, such as a pocket mask with a one-way valve, limits your exposure to the patient's body fluids while you ventilate.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "Your service's protocol requires airborne precautions and a fit-tested mask for CPR and other airway manipulations, because they can throw pathogen-carrying aerosols into the air around the patient. Airway manipulations of that kind are classed as:",
+      "choices": [
+        "denitrogenation",
+        "direct laryngoscopy",
+        "passive ventilation",
+        "aerosol-generating procedure"
+      ],
+      "answer": 3,
+      "explanation": "Airway manipulations that generate aerosols — CPR is one example — are aerosol-generating procedures, and they call for airborne precautions because of the transmission risk.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "During CPR, before any ventilations are started, you notice the patient's chest still exchanges a little air: each compression squeezes air out and each release draws some back in, with nobody bagging at all. That compression-driven air movement is called:",
+      "choices": [
+        "minute ventilation",
+        "alveolar ventilation",
+        "preoxygenation",
+        "passive ventilation"
+      ],
+      "answer": 3,
+      "explanation": "Passive ventilation is the air that moves in and out of the lungs purely from chest compressions — each compression forces air out and each release lets air back in, even with no one ventilating.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Oxygen therapy and CPAP",
+      "topic_n": 6
+    },
+    {
+      "question": "On a long transport you need both hands free for other care, so you switch the patient to the device that mounts to a control box: you dial in the ventilation settings once, and it delivers breaths to those settings on its own. That device is an:",
+      "choices": [
+        "automatic transport ventilator",
+        "suction unit",
+        "bag-mask device",
+        "nonrebreathing mask"
+      ],
+      "answer": 0,
+      "explanation": "An automatic transport ventilator ventilates the patient to the variables you set on its control box and then runs on its own, freeing the EMT for other tasks during transport.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "While ventilating a patient, you squeeze too hard and use too much volume and pressure. Air is forced into his stomach, which begins to fill and swell. This problem is:",
+      "choices": [
+        "esophageal intubation",
+        "pneumothorax",
+        "aspiration",
+        "gastric distention"
+      ],
+      "answer": 3,
+      "explanation": "Gastric distention is air filling the stomach, typically from excessive volume and pressure during artificial ventilation.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "Before an advanced airway attempt on an apneic patient, the team spends several minutes giving oxygen with ventilations — deliberately loading the body's tissues with oxygen so the patient can tolerate a longer tube attempt before his saturation falls. This preparation is called:",
+      "choices": [
+        "capnometry",
+        "apneic oxygenation",
+        "preoxygenation",
+        "passive ventilation"
+      ],
+      "answer": 2,
+      "explanation": "Preoxygenation raises the oxygen levels of the body's tissues before intubation, extending the time available to place the tube before the apneic patient desaturates. Apneic oxygenation is different: it is high-flow nasal oxygen left running during the attempt itself.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Two of these are aids that help place an advanced airway, and three are basic airway tools. Sort each one.",
+      "columns": [
+        "Helps place an advanced airway",
+        "Basic airway tool"
+      ],
+      "rows": [
+        {
+          "text": "Gum elastic bougie — a flexible introducer passed through the cords first",
+          "answer": 0
+        },
+        {
+          "text": "Video laryngoscopy — a camera blade that shows the cords on a monitor",
+          "answer": 0
+        },
+        {
+          "text": "Oropharyngeal airway",
+          "answer": 1
+        },
+        {
+          "text": "Tonsil tip suction",
+          "answer": 1
+        },
+        {
+          "text": "Bag-mask device",
+          "answer": 1
+        }
+      ],
+      "explanation": "The bougie and video laryngoscopy exist to get a tube placed: the bougie is threaded between the cords first so the tube can ride down over it, and the camera blade shows the cords when a direct view fails. The oropharyngeal airway, suction, and the bag-mask device are the basic tools that hold an airway open, clear it, and move air.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "The provider gives up on a direct line of sight down this patient's airway and switches to a blade with a camera: she watches the vocal cords on a monitor while she guides the tube in. This technique is:",
+      "choices": [
+        "esophageal intubation",
+        "denitrogenation",
+        "direct laryngoscopy",
+        "video laryngoscopy"
+      ],
+      "answer": 3,
+      "explanation": "Video laryngoscopy uses a small camera and a monitor to visualize the vocal cords while placing the tube, rather than the direct line of sight used in direct laryngoscopy.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "With the cords in view, the provider passes the tube directly through the larynx, between the vocal cords, and down into the trachea, then inflates the cuff to secure and protect the airway. That procedure is:",
+      "choices": [
+        "esophageal intubation",
+        "laryngoscopy alone",
+        "endotracheal intubation",
+        "tracheostomy"
+      ],
+      "answer": 2,
+      "explanation": "Endotracheal intubation is placing a tube through the larynx and between the vocal cords into the trachea to maintain and protect the airway. Laryngoscopy alone is only the visualization step that makes it possible.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "An advanced airway has been placed, but something is wrong: the chest does not rise, and air seems to be entering the stomach instead. The tube has been improperly placed into the esophagus rather than the trachea. This error is:",
+      "choices": [
+        "gastric distention alone",
+        "esophageal intubation",
+        "tracheostomy",
+        "endotracheal intubation"
+      ],
+      "answer": 1,
+      "explanation": "Esophageal intubation is misplacement of the tube into the esophagus — no chest rise and air into the stomach are the giveaway signs.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    },
+    {
+      "question": "Your new patient had surgery that created a direct opening from the front of his neck into his trachea, and he breathes entirely through it — so your mask has to seal over the neck opening, not his face. That surgical opening is called a:",
+      "choices": [
+        "carina",
+        "stoma",
+        "glottis",
+        "mediastinum"
+      ],
+      "answer": 1,
+      "explanation": "A stoma is the opening created when the trachea is connected directly to the skin of the neck, as in a tracheostomy — and it is where this patient breathes, so ventilation seals over the stoma.",
+      "source": "Flashcards — Chapter 11",
+      "topic": "Ventilation support and advanced airway",
+      "topic_n": 7
+    }
+  ]
+}

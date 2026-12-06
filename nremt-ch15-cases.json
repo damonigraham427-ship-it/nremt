@@ -1,0 +1,464 @@
+{
+  "questions": [
+    {
+      "question": "You arrive at a home where a 70-year-old man is struggling to breathe, sitting up and working hard with his neck and shoulder muscles just to pull in air. Before you walk through the door and start caring for him, what has to come first?",
+      "choices": [
+        "Making sure the scene is safe for you and your partner",
+        "Getting a full set of vital signs",
+        "Managing his airway",
+        "Performing a secondary assessment"
+      ],
+      "answer": 0,
+      "explanation": "Scene safety is the first step of the assessment process on every call, before any patient contact or care.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "question": "From the doorway you can see the man is on home oxygen, can't speak because of his breathing, and is using accessory muscles. Which general impression fits what you're seeing?",
+      "choices": [
+        "A patient who needs immediate intervention",
+        "A patient who appears well",
+        "A patient who appears stable",
+        "A patient with only mild shortness of breath"
+      ],
+      "answer": 0,
+      "explanation": "Accessory muscle use and an inability to speak because of dyspnea mark a patient in real distress who needs immediate intervention, not someone stable or well.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "question": "You've sized up the scene and formed your impression of this patient. Your transport decision for him should be based mainly on your:",
+      "choices": [
+        "Physical examination",
+        "Secondary assessment",
+        "Past medical history",
+        "Primary assessment"
+      ],
+      "answer": 3,
+      "explanation": "The chapter bases the transport decision on the primary assessment — the life-threat picture you get from the ABCs and your general impression.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "question": "His airway is open, he's breathing with his home oxygen, and your circulation check is done. What comes next in your assessment of this man?",
+      "choices": [
+        "Reassess the patient",
+        "Obtain a set of vital signs",
+        "Start transport with no further assessment",
+        "Begin the secondary assessment"
+      ],
+      "answer": 1,
+      "explanation": "After the ABCs are assessed, the next step in this patient's assessment is to obtain vital signs.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Your medical patient is a 35-year-old man with right-sided abdominal pain, yellow-tinged skin, and hot, dry skin. He is alert and talking easily. Two of the actions below belong in his focused secondary assessment, and three do not. Classify each action.",
+      "columns": [
+        "Part of the focused secondary assessment",
+        "Not part of it"
+      ],
+      "rows": [
+        {
+          "text": "A careful abdominal exam of the area tied to his chief complaint",
+          "answer": 0
+        },
+        {
+          "text": "Repeating the primary assessment over and over instead of moving on",
+          "answer": 1
+        },
+        {
+          "text": "A rapid head-to-toe exam of every body system, as you would do for a trauma patient",
+          "answer": 1
+        },
+        {
+          "text": "Asking about the history of his present illness — when the pain began and how it has changed",
+          "answer": 0
+        },
+        {
+          "text": "Examining his extremities only, because his pain is in his side",
+          "answer": 1
+        }
+      ],
+      "explanation": "The secondary assessment of a medical patient focuses on the area tied to the chief complaint — here, a careful abdominal exam — together with the history of the present illness. Repeating the primary assessment, doing a rapid head-to-toe exam as if he were a trauma patient, or examining an unrelated area wastes the assessment and misses the point of focusing it.",
+      "source": "Case Study — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "question": "En route with a medical patient who is stable, how often should you repeat his vital signs — and what changes if he becomes unstable?",
+      "choices": [
+        "Every 15 minutes while stable; every 5 minutes if he becomes unstable",
+        "Every 5 minutes while stable; every 15 minutes if he becomes unstable",
+        "Every 30 minutes, since stable patients do not change",
+        "Once at the scene and once at the hospital, regardless of condition"
+      ],
+      "answer": 0,
+      "explanation": "Vital signs are repeated at least every 15 minutes for a stable patient and every 5 minutes if the patient becomes unstable.",
+      "source": "Case Study — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "question": "Your patient with suspected hepatitis is tachycardic with a blood pressure of 94/60, but he is alert, his oxygen saturation is normal, and a paramedic's IV fluids are bringing his numbers up (heart rate down to 104, blood pressure 98/60). Does he need a rapid transport with lights and siren?",
+      "choices": [
+        "Yes — a suspected infectious disease always requires rapid transport",
+        "Yes — any blood pressure under 100 mm Hg requires lights and siren",
+        "No — but only because the hospital is about 15 miles away",
+        "No — he is relatively stable and responding to fluids, so he can be transported at normal speed"
+      ],
+      "answer": 3,
+      "explanation": "Although his blood pressure is somewhat low, he is relatively stable and his dehydration should respond to fluid therapy, so he can be transported at normal speed without lights and siren.",
+      "source": "Case Study — Chapter 15",
+      "topic": "Assessment sequence and transport decisions",
+      "topic_n": 1
+    },
+    {
+      "question": "Your partner starts asking the patient's wife about his allergies, his medications, his past medical problems, when he last ate, and what was going on when the breathing got worse. Which mnemonic covers this set of questions?",
+      "choices": [
+        "DUMBELS",
+        "AVPU",
+        "SAMPLE",
+        "OPQRST"
+      ],
+      "answer": 2,
+      "explanation": "Allergies, medications, past history, last oral intake, and events leading up to the illness are the SAMPLE history.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "History taking",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient's wife mentions he just got back from a trip overseas. Which line of questioning fits what you should ask a patient who recently traveled outside the country?",
+      "choices": [
+        "Whether he brought back any extra medications for his COPD",
+        "Where he traveled, whether he received vaccinations before the trip, whether he was exposed to any infectious diseases, whether anyone else in his travel party is sick, and what his source of drinking water was",
+        "Whether his passport is current and how long the flight was",
+        "Whether he enjoyed the trip and what he ate on the flight home"
+      ],
+      "answer": 1,
+      "explanation": "For a patient who recently traveled abroad, ask where he traveled, about pre-trip vaccinations, possible exposures to infectious diseases, whether others in the travel party are sick, and the source of his drinking water.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "History taking",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient with yellow skin and right-upper-quadrant pain has already given you a full SAMPLE history. Because inflammation of the liver can be caused by toxins or by infection, what else should you ask him about?",
+      "choices": [
+        "Whether his shoulder pain moves into his left arm",
+        "Possible exposures to toxins or infectious sources",
+        "Whether he has a family history of heart disease",
+        "Whether he has ever broken a rib on the right side"
+      ],
+      "answer": 1,
+      "explanation": "In addition to the usual SAMPLE history, ask about possible exposures to toxins or infectious sources, since either can cause hepatitis.",
+      "source": "Case Study — Chapter 15",
+      "topic": "History taking",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "After a call on which you wore gloves, eye protection, a gown, and a mask, you take your PPE off in the order that keeps contaminated surfaces away from your skin, your clothing, and your face. Put the removal steps in order.",
+      "options": [
+        "Remove your mask",
+        "Perform hand hygiene",
+        "Remove your gloves",
+        "Remove your gown",
+        "Remove your eye protection"
+      ],
+      "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "explanation": "PPE comes off most-contaminated first: gloves, then eye protection, then the gown, then the mask — and hand hygiene always finishes the sequence (and is repeated any time your hands may have been contaminated along the way). Choosing the right PPE for the task matters just as much: for routine contact like the call in this chapter, standard precautions are gloves only.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Infection control and communicable disease",
+      "topic_n": 3
+    },
+    {
+      "question": "A fellow EMT asks why the health department tracks certain illnesses so closely. You explain that the illnesses in question can be spread from one person, or even one species, to another. An illness with that ability is best described as a:",
+      "choices": [
+        "Disease that cannot be transmitted from one person to another",
+        "Communicable disease",
+        "Disease caused by the growth and spread of small harmful organisms within the body",
+        "Presence of infectious organisms on or in objects"
+      ],
+      "answer": 1,
+      "explanation": "A communicable disease is one that can be spread from one person or species to another; growth of organisms inside one body describes an infectious disease, not spread between hosts.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Infection control and communicable disease",
+      "topic_n": 3
+    },
+    {
+      "question": "Which list matches the eight infectious diseases the chapter names as being of concern for EMS personnel?",
+      "choices": [
+        "HIV, hepatitis A, meningitis, tuberculosis, herpes simplex, MERS-CoV, COVID-19, and the common cold",
+        "HIV, hepatitis B, meningitis, tuberculosis, H1N1, MERS-CoV, COVID-19, and Ebola",
+        "HIV, hepatitis B, meningitis, tuberculosis, H1N1, SARS, COVID-19, and herpes simplex",
+        "HIV, hepatitis B, meningitis, chickenpox, H1N1, MRSA, COVID-19, and influenza"
+      ],
+      "answer": 1,
+      "explanation": "The eight infectious diseases of concern for EMS personnel are HIV, hepatitis B, meningitis, tuberculosis, H1N1, MERS-CoV, COVID-19, and Ebola.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Infection control and communicable disease",
+      "topic_n": 3
+    },
+    {
+      "question": "Your 35-year-old patient, just back from 3 months in southeast Asia, has hot, dry skin, a yellow tinge to his skin, and right-sided abdominal pain — a picture that points to a possible liver infection. What should drive your protective equipment choices on this call?",
+      "choices": [
+        "Treat infection as likely: gloves are essential, and add other PPE if there is a chance of contact with body fluids",
+        "No PPE is needed, because the patient is not coughing",
+        "Gloves only matter once the hospital confirms a diagnosis",
+        "Full isolation gear must be worn before entering any patient's home"
+      ],
+      "answer": 0,
+      "explanation": "Hot, dry skin suggests possible infection, and the yellow tinge with right-sided pain suggests infectious hepatitis, so gloves are essential and other PPE may be added if contact with body fluids is possible.",
+      "source": "Case Study — Chapter 15",
+      "topic": "Infection control and communicable disease",
+      "topic_n": 3
+    },
+    {
+      "question": "Palpating your patient's abdomen, the other three quadrants are soft with little tenderness, but the right upper quadrant feels firmer than expected and he moans when you touch it. That firmness most likely comes from:",
+      "choices": [
+        "An enlarged liver",
+        "Gas trapped in the stomach",
+        "A torn abdominal muscle",
+        "A full bladder"
+      ],
+      "answer": 0,
+      "explanation": "The liver sits in the right upper quadrant, so firmness there is likely due to an enlarged liver.",
+      "source": "Case Study — Chapter 15",
+      "topic": "Hepatitis and liver findings",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient and his wife spent 3 months working in southeast Asia, where sanitary conditions around food preparation areas were very poor. He now has yellow skin, has been vomiting yellow bile, feels exhausted with muscle and joint pains, and has sharp right-upper-quadrant pain. Which type of hepatitis best fits how he most likely caught it?",
+      "choices": [
+        "Hepatitis B",
+        "Hepatitis D",
+        "Hepatitis C",
+        "Hepatitis A"
+      ],
+      "answer": 3,
+      "explanation": "Hepatitis A is spread through infected food, which fits the poor sanitation around food preparation; hepatitis B and C spread through blood or other infected body fluids, and hepatitis D occurs only in patients who already have hepatitis B.",
+      "source": "Case Study — Chapter 15",
+      "topic": "Hepatitis and liver findings",
+      "topic_n": 4
+    },
+    {
+      "question": "The chapter lists three routes by which hepatitis can infect a person. Which set matches those routes?",
+      "choices": [
+        "Blood transfusion, organ transplant, and dialysis",
+        "Fecal-oral, infected food or drink, and sexual contact",
+        "Skin contact, contaminated objects, and inhaled dust",
+        "Droplet spray, airborne particles, and insect bites"
+      ],
+      "answer": 1,
+      "explanation": "The three routes of infection for hepatitis given in the chapter are fecal-oral, infected food or drink, and sexual contact.",
+      "source": "Assessment in Action — Chapter 15",
+      "topic": "Hepatitis and liver findings",
+      "topic_n": 4
+    },
+    {
+      "question": "A construction worker steps on a rusty nail, and days later develops jaw stiffness and muscle spasms as bacteria grow in the wound and release a toxin inside his body. The illness is caused by harmful organisms growing and spreading within him — yet his partner, who shared his water bottle all week, is in no danger of catching it from him. An illness of this kind is classified as a(n):",
+      "choices": [
+        "Trauma emergency",
+        "Pandemic",
+        "Infectious disease",
+        "Communicable disease"
+      ],
+      "answer": 2,
+      "explanation": "An infectious disease is a medical condition caused by the growth and spread of small, harmful organisms within the body. Not every infectious disease is communicable — tetanus grows in a wound but does not pass from person to person.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Both of these infections spread through the air, but they behave very differently in the body. Sort each finding to the infection it fits.",
+      "targets": [
+        "Tuberculosis",
+        "Influenza"
+      ],
+      "items": [
+        {
+          "text": "A cough lasting for months, with night sweats and weight loss",
+          "target": 0
+        },
+        {
+          "text": "Sudden high fever, body aches, and exhaustion that come on over a day or two",
+          "target": 1
+        },
+        {
+          "text": "Bacteria wall themselves off in the lungs and reactivate years later",
+          "target": 0
+        },
+        {
+          "text": "A seasonal illness that usually runs its course in about a week",
+          "target": 1
+        },
+        {
+          "text": "Coughing up blood after months of worsening cough",
+          "target": 0
+        }
+      ],
+      "explanation": "Tuberculosis, caused by Mycobacterium tuberculosis, usually affects the lungs: it produces a cough that lasts for months, night sweats, weight loss, and sometimes coughing up blood, and the bacteria can wall themselves off in the lungs and reactivate decades later. Influenza hits suddenly — high fever, body aches, exhaustion — and usually runs its course in about a week.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Two patients are infected with two different strains of the same virus during an outbreak. One strain leaves most people with a mild cold; the other puts healthy young adults in the ICU. The virus and its spread are the same — what differs between the strains is the pathogen feature called its:",
+      "choices": [
+        "Epidemic",
+        "Nature of illness",
+        "Virulence",
+        "Index of suspicion"
+      ],
+      "answer": 2,
+      "explanation": "Virulence is the strength or ability of a pathogen to produce disease. Two strains of the same organism can differ greatly in virulence, which is why one outbreak is mild and another is deadly.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Every winter, thousands of people die from a respiratory virus that constantly reinvents itself — its strains move between birds, pigs, and people, crossing the animal/human barrier, so last year's immunity and last year's vaccine may no longer match it. That virus is:",
+      "choices": [
+        "Mycobacterium tuberculosis",
+        "Herpes simplex",
+        "Methicillin-resistant Staphylococcus aureus",
+        "Influenza"
+      ],
+      "answer": 3,
+      "explanation": "Influenza is the virus that crossed the animal/human barrier and kills thousands of people every year; its constant shifting between animal and human hosts is why a new vaccine is needed each season.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "A teenager has a high fever, a splitting headache, and a neck so stiff she cannot touch her chin to her chest. The infection is inflaming the protective coverings wrapped around her brain and spinal cord. This condition is:",
+      "choices": [
+        "Tuberculosis",
+        "Influenza",
+        "Meningitis",
+        "Herpes simplex"
+      ],
+      "answer": 2,
+      "explanation": "Meningitis is inflammation of the meningeal coverings of the brain and spinal cord, usually caused by a virus or a bacterium — the stiff neck and headache are the classic warning signs.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient mentions the cold sore on his lip comes back a few times a year, always in the same spot. His provider explains that the virus behind it never really leaves: roughly 80% of people carry it without ever having a symptom, and in the rest it periodically surfaces as small blisters on the lips or genitals. This virus is:",
+      "choices": [
+        "Tuberculosis",
+        "Meningitis",
+        "Influenza",
+        "Herpes simplex"
+      ],
+      "answer": 3,
+      "explanation": "Herpes simplex is a virus that is asymptomatic in about 80% of carriers and otherwise causes small blisters on the lips or genitals, recurring in the same spot.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient's surgical wound is red, hot, and draining pus a week after surgery. The first antibiotic does nothing, and neither does the second — culture shows the staph bacteria colonizing his skin and wound have become resistant to the antibiotics normally used against them. The organism is:",
+      "choices": [
+        "Methicillin-resistant Staphylococcus aureus",
+        "Influenza",
+        "Herpes simplex",
+        "Mycobacterium tuberculosis"
+      ],
+      "answer": 0,
+      "explanation": "Methicillin-resistant Staphylococcus aureus (MRSA) is a bacterium often resistant to commonly used antibiotics, found on the skin and in surgical wounds, the bloodstream, the lungs, and the urinary tract.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Infectious disease terms and pathogens",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Emergencies are classified by whether an outside force caused them. Three of the patients below are having medical emergencies, and two are having trauma emergencies. Classify each patient.",
+      "columns": [
+        "Medical emergency",
+        "Trauma emergency"
+      ],
+      "rows": [
+        {
+          "text": "A woman feels weak and faint from a condition she already has; nothing struck her, crushed her, or fell on her",
+          "answer": 0
+        },
+        {
+          "text": "A man whose leg was fractured when a shelf fell on him at work",
+          "answer": 1
+        },
+        {
+          "text": "A diabetic patient who is confused and sweaty from low blood sugar",
+          "answer": 0
+        },
+        {
+          "text": "A woman with chest pain from a blocked coronary artery",
+          "answer": 0
+        },
+        {
+          "text": "A patient with a head injury after being struck by a falling object",
+          "answer": 1
+        }
+      ],
+      "explanation": "Medical emergencies are illnesses or conditions that are not caused by an outside force — the problem develops inside the body, like low blood sugar, a blocked coronary artery, or feeling faint from an existing condition. Trauma emergencies result from physical forces applied to the body, such as a fall or a falling object.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Classifying emergencies and outbreaks",
+      "topic_n": 6
+    },
+    {
+      "question": "After your assessment of a patient with abdominal pain, your partner asks, 'So what are we dealing with, in general?' He does not want a specific diagnosis — just the overall type of illness you believe she is experiencing, in general terms. That general type of illness is known as the:",
+      "choices": [
+        "Index of suspicion",
+        "Mechanism of injury",
+        "Virulence",
+        "Nature of illness"
+      ],
+      "answer": 3,
+      "explanation": "The nature of illness is the general type of illness a patient is experiencing — the broad picture you form from your assessment, as opposed to a specific diagnosis.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Classifying emergencies and outbreaks",
+      "topic_n": 6
+    },
+    {
+      "question": "A new disease appears in one country, and within months cases are being reported on every continent — an outbreak on a global scale, far beyond one region or population. An outbreak of that scale is called a:",
+      "choices": [
+        "Infectious disease",
+        "Communicable disease",
+        "Epidemic",
+        "Pandemic"
+      ],
+      "answer": 3,
+      "explanation": "A pandemic is an outbreak that occurs on a global scale. An epidemic, by contrast, is when new cases in a single population substantially exceed the number expected — serious, but not worldwide.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Classifying emergencies and outbreaks",
+      "topic_n": 6
+    },
+    {
+      "question": "At a high-speed crash, your patient has no obvious injuries and says he feels fine, but the vehicle damage tells you unseen, life-threatening injuries may still exist. The awareness that keeps you alert for those hidden injuries while you weigh the mechanism of injury is called your:",
+      "choices": [
+        "Epidemic",
+        "Index of suspicion",
+        "Virulence",
+        "Nature of illness"
+      ],
+      "answer": 1,
+      "explanation": "The index of suspicion is the awareness that unseen life-threatening injuries may exist when determining the mechanism of injury.",
+      "source": "Flashcards — Chapter 15",
+      "topic": "Classifying emergencies and outbreaks",
+      "topic_n": 6
+    }
+  ]
+}

@@ -1,0 +1,737 @@
+{
+  "questions": [
+    {
+      "question": "You are assessing the 42-year-old man at the movie theater who is leaning forward, using the muscles in his neck to breathe, and speaking in short bursts, with a respiratory rate of 26 and diffuse wheezing. Which of the following findings would also fit a patient in respiratory distress?",
+      "choices": [
+        "A respiratory rate of 16 breaths/min",
+        "Pursed lip breathing",
+        "Warm, pink skin",
+        "Clear and equal breath sounds"
+      ],
+      "answer": 1,
+      "explanation": "Pursed lip breathing is a sign of respiratory distress; a normal rate, warm pink skin, and clear breath sounds are not.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "question": "You find the 33-year-old woman at 1015 James Rd standing with her arms outstretched on her desk, an inhaler in her hand. When you ask what is wrong, all she can get out is a two-word answer: “Can't breathe,” and you can hear wheezing without a stethoscope. What does her two-word response tell you?",
+      "choices": [
+        "She is in significant respiratory distress and needs immediate treatment",
+        "She is stable and can safely wait for ALS to arrive",
+        "Her airway is fully open because she is able to speak",
+        "Her trouble speaking is most likely just anxiety"
+      ],
+      "answer": 0,
+      "explanation": "Speaking only two words at a time shows she is in significant respiratory distress and needs immediate treatment.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "question": "For that same patient, you are a transporting agency, but ALS was dispatched at the same time and paramedics typically need about 20 minutes to reach you. What is the best course of action?",
+      "choices": [
+        "Transport only after her breathing returns to normal",
+        "Hold oxygen until the paramedics arrive so they can give it first",
+        "Stay on scene and wait for ALS before starting treatment",
+        "Start oxygen and BLS treatment, load her, and transport now, rendezvousing with ALS en route if possible"
+      ],
+      "answer": 3,
+      "explanation": "She should be started on oxygen and other BLS treatment and immediately loaded for transport; waiting on scene risks deterioration, though an en route ALS rendezvous may help.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "question": "As you help the woman onto the stretcher and reassess her en route, you notice she is still using the muscles of her neck, chest wall, and abdomen to help her breathe. What does this accessory muscle use indicate?",
+      "choices": [
+        "She is breathing the way healthy adults normally breathe at rest",
+        "She has significant dyspnea and is having trouble moving air, so extra muscles are being recruited to assist the work of breathing",
+        "Her breathing is improving and returning to normal",
+        "It is a reliable sign that her attack is ending"
+      ],
+      "answer": 1,
+      "explanation": "Normally the intercostal muscles and diaphragm do the work of breathing; when a patient has significant dyspnea or trouble moving air, muscles in the neck, abdomen, or chest wall are used to assist.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "question": "A few minutes into transport the same patient seems very tired and less alert, her wheezes are less audible, her respiratory rate is dropping, and her hands and mouth are becoming cyanotic. What does the cyanosis tell you about her oxygenation?",
+      "choices": [
+        "She is no longer able to adequately exchange oxygen and carbon dioxide, so there is insufficient oxygen in her blood",
+        "It shows the bag-mask device is delivering too much oxygen",
+        "The blue color is a normal side effect of the albuterol",
+        "Her oxygenation is improving as her breathing slows down"
+      ],
+      "answer": 0,
+      "explanation": "Cyanosis indicates the patient can no longer adequately exchange oxygen and carbon dioxide; unoxygenated blood has a dark red or purple color compared with bright red oxygenated blood.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "After the call, you write up the 33-year-old woman who was intubated by ALS. Four of these items belong in the clinical report you give the hospital, and one does not. For each item, mark whether it belongs in that report or does not belong in it.",
+      "columns": [
+        "Belongs in the report",
+        "Does not belong in the report"
+      ],
+      "rows": [
+        {
+          "text": "Her appearance, vital signs, and lung sounds when you first arrived",
+          "answer": 0
+        },
+        {
+          "text": "How her findings changed during the call",
+          "answer": 0
+        },
+        {
+          "text": "Every treatment given, including the ones that did not seem to help, and her response to each",
+          "answer": 0
+        },
+        {
+          "text": "Her SAMPLE history",
+          "answer": 0
+        },
+        {
+          "text": "The crew's names and the unit's response mileage",
+          "answer": 1
+        }
+      ],
+      "explanation": "The hospital's care builds on your report: how she appeared and what her lungs sounded like on your arrival, how she changed during the call, her SAMPLE history, and every treatment administered along with its effect or lack of effect — including treatments that did not help. Crew names and response mileage are run data, not part of the clinical picture the hospital needs.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient with a history of breathing trouble tells you she has been short of breath all morning, even just walking to her mailbox. When you chart her chief complaint using the medical term for shortness of breath or difficulty breathing, you write:",
+      "choices": [
+        "Dyspnea",
+        "Orthopnea",
+        "Paroxysmal nocturnal dyspnea",
+        "Apnea"
+      ],
+      "answer": 0,
+      "explanation": "Dyspnea is the medical term for shortness of breath or difficulty breathing. Orthopnea is the positional form — breathlessness when lying flat that eases as soon as the patient sits up.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Recognizing respiratory distress and deterioration",
+      "topic_n": 1
+    },
+    {
+      "question": "The 42-year-old man at the movie theater has a remote history of asthma, was out in the cold for over 20 minutes, and now has diffuse wheezing, accessory muscle use, and an SpO2 of 91%. Which medication can be used to treat this acute asthma attack?",
+      "choices": [
+        "Fluticasone",
+        "Albuterol",
+        "Cromolyn",
+        "Salmeterol"
+      ],
+      "answer": 1,
+      "explanation": "Albuterol is the rescue medication for an acute asthma attack; the other choices are maintenance or preventive medications.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following statements about asthma is true?",
+      "choices": [
+        "It is an acute spasm of the smaller air passages, with excessive mucus production and swelling of the mucous lining of the respiratory passages",
+        "It involves a collection of fluid in the alveoli",
+        "It involves a collection of fluid in the pleural space",
+        "It involves an accumulation of air in the pleural space"
+      ],
+      "answer": 0,
+      "explanation": "Asthma is a spasm of the bronchioles associated with excessive mucus production and swelling of the airway lining; the pleural-space and alveolar fluid choices describe other conditions.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "You are assisting the theater patient with a small-volume nebulizer attached to oxygen. What is the appropriate oxygen flow rate for the nebulizer?",
+      "choices": [
+        "6 L/min",
+        "4 L/min",
+        "2 L/min",
+        "10 L/min"
+      ],
+      "answer": 0,
+      "explanation": "A small-volume nebulizer attached to oxygen is run at 6 L/min.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "While the nebulized albuterol is running, you watch for side effects of the medication. Which of the following is typically NOT a side effect of nebulized albuterol?",
+      "choices": [
+        "Increased pulse rate",
+        "Vomiting",
+        "Nervousness",
+        "Muscle tremors"
+      ],
+      "answer": 1,
+      "explanation": "Increased pulse rate, nervousness, and muscle tremors are typical effects of albuterol; vomiting is not.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "The 33-year-old woman is holding her own prescribed metered-dose inhaler, and you may assist her with it. Why is it important to note exactly what medication is in the canister before she takes another dose?",
+      "choices": [
+        "Some inhalers contain preventive or maintenance medications that are not useful in an acute attack, and some medications have a limited number of doses allowed within a set time period",
+        "Because a borrowed inhaler is always stronger than a prescribed one",
+        "Because the color of the canister tells you how many doses are left",
+        "Because every canister contains a different dose of albuterol"
+      ],
+      "answer": 0,
+      "explanation": "Some MDIs contain maintenance medications not useful in an acute exacerbation, the inhaler might be borrowed, and some medications limit doses per time period — all of which affect assessment and further treatment decisions.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "The woman has already used her inhaler once, but her breathing is still severely labored. Why may it be difficult for her to use the metered-dose inhaler correctly right now?",
+      "choices": [
+        "The canister is always empty after a single use",
+        "The inhaler stops working after the first dose is taken",
+        "Patients in respiratory distress are not permitted to use inhalers",
+        "Her severe difficulty breathing keeps her from coordinating shaking the canister, exhaling deeply, pressing the inhaler while inhaling deeply, and holding her breath afterward"
+      ],
+      "answer": 3,
+      "explanation": "Because of her significant respiratory difficulty, she may not be able to shake the canister effectively, exhale deeply, depress the inhaler while inhaling deeply, or hold her breath after the dose.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "You are assisting the woman with a second dose of her prescribed albuterol inhaler. Put the steps in the order that gives her the best chance of getting the full dose.",
+      "options": [
+        "Press the canister as she starts a slow, deep breath in",
+        "Have her hold her breath for several seconds so the medication can settle in her lungs",
+        "Shake the canister to mix the medication",
+        "Coach her to breathe out, then seal her lips around the spacer mouthpiece",
+        "Attach the spacer to the inhaler"
+      ],
+      "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "explanation": "Shake the canister first so the dose is properly mixed, and have the spacer attached before she inhales. Coach her through it: breathe out, seal her lips, then press the canister as her slow, deep breath begins so the mist rides the air in. A breath hold at the end lets the medication settle in the airways instead of being exhaled right back out.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Asthma care and inhaler treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "The theater patient is breathing on his own at 26 breaths/min and labored, with an SpO2 of 91% and obvious accessory muscle use. Your partner is setting up oxygen. What is the most appropriate delivery method for this patient?",
+      "choices": [
+        "Venturi mask at 8 L/min",
+        "Nonrebreathing mask at 15 L/min",
+        "Nasal cannula at 2 to 6 L/min",
+        "Bag-mask device at 15 L/min"
+      ],
+      "answer": 1,
+      "explanation": "He is in significant distress with a low saturation but still ventilating on his own, so high-flow oxygen by nonrebreathing mask at 15 L/min is appropriate.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Oxygen, ventilation, and airway support",
+      "topic_n": 3
+    },
+    {
+      "question": "After rapid sequence intubation medications leave the 33-year-old woman paralyzed and unable to breathe on her own, the paramedic's intubation attempt is unsuccessful. What should you do?",
+      "choices": [
+        "Continue ventilating her with the bag-mask device and place an oropharyngeal airway, since without a gag reflex her tongue can block the airway",
+        "Remove the airway adjunct because paralyzed patients always keep a gag reflex",
+        "Stop ventilations and wait for the next intubation attempt without bagging",
+        "Begin chest compressions until the tube is placed"
+      ],
+      "answer": 0,
+      "explanation": "She is sedated with paralyzed muscles and cannot breathe on her own, so ventilation must continue with an oropharyngeal airway to keep the tongue from blocking the airway and decreasing your ability to ventilate her.",
+      "source": "Case Study — Chapter 16",
+      "topic": "Oxygen, ventilation, and airway support",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with congestive heart failure is in severe respiratory distress — sitting bolt upright, gasping, oxygen saturation low — but he is awake and breathing on his own. To keep positive pressure in his airway through the whole breathing cycle and possibly keep him off a ventilator, the ALS partner fits him with a tight-sealing mask on a unit that blows a constant stream of pressurized air. This method of ventilation is called:",
+      "choices": [
+        "Small-volume nebulizer therapy",
+        "Nonrebreathing mask oxygen",
+        "Continuous positive airway pressure",
+        "Metered-dose inhaler therapy"
+      ],
+      "answer": 2,
+      "explanation": "Continuous positive airway pressure (CPAP) is a method of ventilation that keeps positive pressure in the airway throughout the breathing cycle. It is used for awake, spontaneously breathing patients in severe respiratory distress and can prevent the need for endotracheal intubation.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Oxygen, ventilation, and airway support",
+      "topic_n": 3
+    },
+    {
+      "question": "At a family dinner, a woman with no medical problems becomes convinced something terrible is about to happen. Within minutes she is breathing fast and deep, her fingers are tingling, and her hands are cramping into claws. Her partner says this happens whenever panic hits her. This breathing pattern — the one blowing her blood carbon dioxide level below normal — is called:",
+      "choices": [
+        "Orthopnea",
+        "Hyperventilation",
+        "Atelectasis",
+        "Hypoxic drive"
+      ],
+      "answer": 1,
+      "explanation": "Hyperventilation is rapid or deep breathing that lowers the blood carbon dioxide level below normal; the syndrome form is often associated with panic attacks, and the falling carbon dioxide is what produces the tingling and hand cramping. Coach her to slow her breathing down.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Oxygen, ventilation, and airway support",
+      "topic_n": 3
+    },
+    {
+      "question": "Your apneic patient's chest rises each time you squeeze the bag-mask and falls when you release it — air is moving into and out of the lungs because you are moving it. The name for this exchange of air between the lungs and the environment, whether it happens on its own or with your assistance, is:",
+      "choices": [
+        "Carbon dioxide retention",
+        "Respiration",
+        "Ventilation",
+        "Oxygenation"
+      ],
+      "answer": 2,
+      "explanation": "Ventilation is the exchange of air between the lungs and the environment, occurring spontaneously or with assistance from another person, such as an EMT with a bag-mask device. Oxygenation is the separate step of loading oxygen into the blood by diffusion, and respiration is the exchange of oxygen and carbon dioxide.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Oxygen, ventilation, and airway support",
+      "topic_n": 3
+    },
+    {
+      "question": "Besides asthma, which of the following conditions is also associated with wheezing?",
+      "choices": [
+        "Bronchitis",
+        "Pulmonary embolism",
+        "Epiglottitis",
+        "Croup"
+      ],
+      "answer": 0,
+      "explanation": "Bronchitis, an inflammation of the bronchi often with cough and sputum production, can produce wheezing; croup and epiglottitis are upper airway conditions and pulmonary embolism presents differently.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "COPD and chronic lung disease",
+      "topic_n": 4
+    },
+    {
+      "question": "A longtime smoker describes years of ongoing irritation of his trachea and bronchi. Excess mucus production blocks his smaller airways, and the protective mechanisms that normally clear foreign particles from his airways have weakened. Which condition does this describe?",
+      "choices": [
+        "Pneumonia",
+        "Chronic bronchitis",
+        "Asthma",
+        "Emphysema"
+      ],
+      "answer": 1,
+      "explanation": "Chronic bronchitis results in ongoing irritation of the trachea and bronchi, with excess mucus obstructing the smaller airways and loss of the protective cells and mechanisms that remove foreign particles; cigarette smoking is the most notorious cause.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "COPD and chronic lung disease",
+      "topic_n": 4
+    },
+    {
+      "question": "Another longtime smoker's alveoli have been chronically stretched while inflamed until the elastic material around the air spaces was lost. Air is no longer expelled rapidly, and the alveolar walls bloat, trap air, and collapse easily after exhalation. Which condition does this describe?",
+      "choices": [
+        "Atelectasis",
+        "Chronic bronchitis",
+        "Pulmonary edema",
+        "Emphysema"
+      ],
+      "answer": 3,
+      "explanation": "Emphysema involves the loss of elastic material around the air spaces from chronic stretching of inflamed alveoli, so air is trapped and the alveolar walls and surrounding small airways collapse easily after exhalation.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "COPD and chronic lung disease",
+      "topic_n": 4
+    },
+    {
+      "question": "A man with severe chronic lung disease has lived with high blood carbon dioxide for years. His wife worries that oxygen will 'turn off' his breathing, because his respiratory center barely responds to carbon dioxide anymore and has come to rely on a different signal to keep him breathing. That backup signal — the stimulus of low blood oxygen — is known as the:",
+      "choices": [
+        "Hyperventilation syndrome",
+        "Carbon dioxide retention",
+        "Respiratory acidosis response",
+        "Hypoxic drive"
+      ],
+      "answer": 3,
+      "explanation": "In the hypoxic drive, seen in patients with chronic lung disease, chronically low oxygen levels stimulate the respiratory drive because the center no longer responds to high carbon dioxide. The underlying state of chronically high carbon dioxide is carbon dioxide retention.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "COPD and chronic lung disease",
+      "topic_n": 4
+    },
+    {
+      "question": "You are assessing an older patient with congestive heart failure whose breathing has worsened overnight. Listening at the lung bases, you hear crackling, rattling sounds with each breath, signaling fluid in the air spaces of the lungs. You document these sounds as:",
+      "choices": [
+        "Crackles",
+        "Rhonchi",
+        "Vesicular breath sounds",
+        "Stridor"
+      ],
+      "answer": 0,
+      "explanation": "Crackles are crackling, rattling breath sounds that signal fluid in the air spaces of the lungs — exactly what worsening heart failure produces. Rhonchi are coarser and lower-pitched, from mucus in the larger airways.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "On three different calls you hear three different breath sounds. Match each description to the breath sound it describes. Every description is used, and each one matches exactly one sound.",
+      "targets": [
+        "Rhonchi",
+        "Crackles",
+        "Stridor"
+      ],
+      "items": [
+        {
+          "text": "Coarse, low-pitched, snoring-like sounds over the larger airways that partly clear after the patient coughs",
+          "target": 0
+        },
+        {
+          "text": "Fine, crackling sounds at the lung bases of a patient with heart failure, caused by fluid in the air spaces",
+          "target": 1
+        },
+        {
+          "text": "A harsh, high-pitched crowing sound on inhalation, audible from across the room without a stethoscope",
+          "target": 2
+        },
+        {
+          "text": "Snoring-like rattling over the big airways in a patient with years of heavy mucus, changing after a strong cough",
+          "target": 0
+        },
+        {
+          "text": "Popping, bubbling sounds as air moves through fluid-filled air sacs, unchanged by coughing",
+          "target": 1
+        }
+      ],
+      "explanation": "Rhonchi are coarse, low-pitched sounds from mucus in the larger airways — and they characteristically change or clear when the patient coughs. Crackles are finer sounds from fluid in the air spaces, as in heart failure, and coughing does not clear them. Stridor is a harsh, high-pitched crowing on inhalation that points to a narrowed upper airway, not the lungs at all.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "You finish listening to a healthy adult's chest and chart the sounds over the outer lung fields: soft, gentle rustling as air moves in and out of the small air sacs — the expected normal finding there. You chart these normal sounds as:",
+      "choices": [
+        "Vesicular breath sounds",
+        "Crackles",
+        "Rhonchi",
+        "Bronchial breath sounds"
+      ],
+      "answer": 0,
+      "explanation": "Vesicular breath sounds are the normal sounds of air moving in and out of the alveoli, heard over the outer lung fields. Bronchial sounds are the normal sounds heard over the bronchi and trachea instead, while crackles and rhonchi are abnormal.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "A toddler who has been ill for a day suddenly makes a harsh, high-pitched crowing sound every time he breathes in, and you can hear it from across the room without a stethoscope. The sound tells you the problem sits in the upper airway, where swollen tissue is narrowing the passage. This sound is called:",
+      "choices": [
+        "Stridor",
+        "Wheezing",
+        "Crackles",
+        "Rhonchi"
+      ],
+      "answer": 0,
+      "explanation": "Stridor is a harsh, high-pitched respiratory sound, generally heard during inspiration, caused by partial blockage or narrowing of the upper airway — a red-flag finding in a child. Wheezing comes from the lower airways and is most prominent on expiration.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "Two chest-pain patients are being compared. The first describes a crushing pressure under the sternum that does not change with breathing. The second points to one precise spot and describes a sharp, stabbing pain that stabs harder every time he takes a deep breath or twists his chest. The second patient's pain — the kind produced by inflamed, irritated pleura — is classified as:",
+      "choices": [
+        "Pleural effusion",
+        "Paroxysmal nocturnal dyspnea",
+        "Pleuritic chest pain",
+        "Orthopnea"
+      ],
+      "answer": 2,
+      "explanation": "Pleuritic chest pain is sharp, stabbing pain in the chest that worsens with a deep breath or other chest wall movement, often caused by inflammation or irritation of the pleura. Its behavior with breathing is what separates it from the steady pressure of a cardiac event.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "A heart failure patient's breathing has deteriorated through the night. He is sitting up gasping, his lips are dusky, and he coughs up pink, frothy sputum — signs that fluid has flooded into the air spaces of the lungs themselves, choking off gas exchange. This buildup of fluid within the lungs is called:",
+      "choices": [
+        "Pneumothorax",
+        "Pulmonary edema",
+        "Atelectasis",
+        "Pleural effusion"
+      ],
+      "answer": 1,
+      "explanation": "Pulmonary edema is a buildup of fluid in the lungs, often as a result of congestive heart failure, and pink frothy sputum is its signature. A pleural effusion collects outside the lung, between the lung and the chest wall.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient with advanced liver disease has grown more breathless over two weeks. Imaging shows a large collection of fluid that has gathered outside the lung, in the space between the lung and the chest wall, and the fluid is squeezing the lung smaller. This collection is called a(n):",
+      "choices": [
+        "Atelectasis",
+        "Pleural effusion",
+        "Pulmonary edema",
+        "Pneumothorax"
+      ],
+      "answer": 1,
+      "explanation": "A pleural effusion is a collection of fluid between the lung and the chest wall that may compress the lung. Pulmonary edema, by contrast, is fluid within the lung tissue itself.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "Minutes after a stab wound to the chest, a patient is working harder and harder to breathe, and breath sounds on the wounded side have gone quiet. Air escaping from the injured lung is collecting in the space around it. This accumulation of air in the pleural cavity is called a:",
+      "choices": [
+        "Atelectasis",
+        "Pulmonary edema",
+        "Pneumothorax",
+        "Pleural effusion"
+      ],
+      "answer": 2,
+      "explanation": "A pneumothorax is an accumulation of air or gas in the pleural cavity. After penetrating chest trauma, worsening distress with quiet breath sounds on the injured side is its classic presentation.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient has spent a week in bed after surgery, breathing shallowly because deep breaths hurt. Now whole groups of the tiny air sacs in his lungs have collapsed and are no longer taking part in gas exchange — a common problem in patients who do not breathe deeply. This collapse of the alveolar air spaces is called:",
+      "choices": [
+        "Pulmonary edema",
+        "Pneumothorax",
+        "Emphysema",
+        "Atelectasis"
+      ],
+      "answer": 3,
+      "explanation": "Atelectasis is the collapse of the alveolar air spaces of the lungs. Shallow breathing after surgery or during bed rest lets air sacs close down, which is why patients are coached to breathe deeply.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Breath sounds and lung and pleural findings",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient who was recently immobile after surgery suddenly becomes short of breath with acute, sharp chest pain. He is coughing up blood, breathing fast, and looks cyanotic with a low oxygen saturation. Which condition do these findings most strongly suggest?",
+      "choices": [
+        "Pulmonary embolism",
+        "Hyperventilation syndrome",
+        "Asthma attack",
+        "Pneumonia"
+      ],
+      "answer": 0,
+      "explanation": "The signs and symptoms of a pulmonary embolism are dyspnea, acute chest pain, hemoptysis (coughing up blood), cyanosis, tachypnea, and varying degrees of hypoxia — a blood clot that travels to the lung and blocks blood flow.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Pulmonary embolism and carbon monoxide",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "A family is found in their home feeling ill with vague, flu-like symptoms; the home has a gas water heater and a generator that was recently run indoors, and you suspect carbon monoxide. Three of these observations fit carbon monoxide poisoning and two do not. Mark each one.",
+      "columns": [
+        "Fits carbon monoxide poisoning",
+        "Does not fit carbon monoxide poisoning"
+      ],
+      "rows": [
+        {
+          "text": "Headache, nausea, and dizziness in several family members at the same time",
+          "answer": 0
+        },
+        {
+          "text": "The symptoms ease after the family goes outside into fresh air",
+          "answer": 0
+        },
+        {
+          "text": "A strong rotten-egg odor filling the house",
+          "answer": 1
+        },
+        {
+          "text": "A flu-like illness with no fever, in a home running a generator indoors",
+          "answer": 0
+        },
+        {
+          "text": "Instant collapse on the very first breath of the gas",
+          "answer": 1
+        }
+      ],
+      "explanation": "Carbon monoxide is odorless, colorless, and tasteless, and its symptoms are vague and mimic the flu — which is why it goes unrecognized while it starves the tissues of oxygen, and why everyone sharing the air tends to get sick together and improve in fresh air. A rotten-egg odor points to a different gas, and carbon monoxide poisons gradually, not on a single breath.",
+      "source": "Assessment in Action — Chapter 16",
+      "topic": "Pulmonary embolism and carbon monoxide",
+      "topic_n": 6
+    },
+    {
+      "question": "A child eats a cookie at a bake sale and within minutes has hives and a swollen lip. The ingredient in the cookie that triggered his immune system — the substance itself, whether it comes from a food, a medication, or the environment — is called a(n):",
+      "choices": [
+        "Nebulizer",
+        "Antibody test",
+        "Allergen",
+        "Embolus"
+      ],
+      "answer": 2,
+      "explanation": "An allergen is a substance that causes an allergic reaction — anything from a food ingredient to a medication to something in the environment.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A man stung by a bee is found ten minutes later covered in hives, wheezing, with swollen lips and a blood pressure that is falling fast. This is not a simple local reaction — it is a severe, body-wide, life-threatening allergic reaction with shock and failing respirations. It is called:",
+      "choices": [
+        "Hay fever",
+        "Anaphylaxis",
+        "Asthma",
+        "Hyperventilation syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Anaphylaxis is an extreme, life-threatening, systemic allergic reaction that may include shock and respiratory failure. The falling blood pressure and wheezing put it far beyond a local reaction, and epinephrine is the immediate treatment.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A feverish 4-year-old sits leaning forward, drooling because swallowing hurts too much, with a muffled voice and a sore throat. There is no barking cough. You are careful not to put anything in his mouth to look, because the swollen flap of tissue above his airway could close it off completely. This bacterial infection of that flap is:",
+      "choices": [
+        "Epiglottitis",
+        "Bronchiolitis",
+        "Diphtheria",
+        "Croup"
+      ],
+      "answer": 0,
+      "explanation": "Epiglottitis is a bacterial infection in which the epiglottis becomes inflamed and enlarged and may obstruct the upper airway. The drooling, tripod posture, and absence of a barking cough separate it from croup — and nothing goes in the mouth, because an exam can trigger complete obstruction.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A toddler wakes his parents at 2 a.m. with a cough that sounds like a barking seal, a hoarse voice, and noisy breathing, after a day of mild cold symptoms and a low fever. This viral inflammatory disease of the upper airway is:",
+      "choices": [
+        "Epiglottitis",
+        "Diphtheria",
+        "Pertussis",
+        "Croup"
+      ],
+      "answer": 3,
+      "explanation": "Croup is a viral inflammatory disease of the upper respiratory system that may cause a partial airway obstruction and is characterized by a barking cough, usually in children. Its nighttime barking cough and low fever separate it from epiglottitis, which drools and postures instead.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient returning from overseas has a severe sore throat, a strikingly swollen 'bull neck,' and a thick gray sheet of material plastered across the back of the throat that bleeds when it is scraped. You know this membrane can grow until it blocks air from reaching the larynx. This disease is:",
+      "choices": [
+        "Pertussis",
+        "Epiglottitis",
+        "Diphtheria",
+        "Tuberculosis"
+      ],
+      "answer": 2,
+      "explanation": "In diphtheria, a pseudomembrane forms lining the pharynx, and this lining can severely obstruct the passage of air into the larynx. The gray, adherent membrane and the bull neck are its classic marks.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A man staying in a homeless shelter has coughed for two months, soaks his sheets with night sweats, has lost twenty pounds, and has started coughing up blood. You also know his disease can sleep quietly in the lungs for decades and then reactivate later in life. This chronic bacterial disease, spread by coughing, is:",
+      "choices": [
+        "Pneumonia",
+        "Pertussis",
+        "Tuberculosis",
+        "Diphtheria"
+      ],
+      "answer": 2,
+      "explanation": "Tuberculosis is a chronic bacterial disease caused by Mycobacterium tuberculosis that usually affects the lungs, is spread by cough, and can lie dormant for decades and then reactivate. Night sweats, weight loss, and coughing blood are its classic warnings.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "An older patient has three days of fever, chills, and a worsening productive cough. You hear crackles over the right lower lung, and his breathing is fast and painful. This is not just irritated airways — an infectious process has invaded and is damaging the lung tissue itself. This condition is:",
+      "choices": [
+        "Emphysema",
+        "Atelectasis",
+        "Bronchitis",
+        "Pneumonia"
+      ],
+      "answer": 3,
+      "explanation": "Pneumonia is an infectious disease of the lung that damages lung tissue. Fever, a productive cough, and crackles focused over one area of lung point to it rather than to bronchitis, which stays in the airways.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "In midwinter, a 7-month-old who caught a cold at daycare is now wheezing and working hard to breathe. The highly contagious, droplet-spread virus behind most cases like hers infects the lungs and breathing passages and commonly inflames the bronchioles of children younger than 2 years. That virus is:",
+      "choices": [
+        "Mycobacterium tuberculosis",
+        "Respiratory syncytial virus",
+        "SARS-CoV-2",
+        "Influenza type A"
+      ],
+      "answer": 1,
+      "explanation": "Respiratory syncytial virus causes an infection of the lungs and breathing passages, is highly contagious through droplets, and can lead to bronchiolitis — the inflammation of the bronchioles that usually occurs in children younger than 2 years.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "format": "build-list",
+      "question": "The feverish 4-year-old with the violent coughing fits and the whooping sound has pertussis — whooping cough. Her illness will move through its phases in a predictable order. Put the four phases in the order they occur.",
+      "options": [
+        "Paroxysmal stage — violent coughing fits that end in a high-pitched whoop as air is dragged in, sometimes with vomiting",
+        "Incubation period — roughly the first week after exposure, with no symptoms yet",
+        "Convalescent stage — the fits slowly fade over weeks as the airway heals",
+        "Catarrhal stage — one to two weeks of cold-like symptoms with a mild cough, when she is most contagious"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Pertussis unfolds in order: after a symptom-free incubation period comes the catarrhal stage, which looks like an ordinary cold — and is when the patient is most contagious. Then the paroxysmal stage brings the violent coughing fits and the whoop on inspiration that give whooping cough its name. The convalescent stage is the slow fade of the fits over the weeks that follow.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Health officials report a virus that crossed the animal/human barrier and infected humans, now spreading on a global, pandemic scale, with the H1N1 strain as the current example. The virus responsible for these pandemic strains is:",
+      "choices": [
+        "Tuberculosis",
+        "Respiratory syncytial virus",
+        "COVID-19",
+        "Influenza type A"
+      ],
+      "answer": 3,
+      "explanation": "Influenza type A is the virus that has crossed the animal/human barrier and infected humans, reaching pandemic level — an outbreak on a global scale — with the H1N1 strain.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "During an outbreak, a patient with fever, cough, and a lost sense of taste swabs positive on a test that detects SARS-CoV-2, the coronavirus behind the pandemic. The respiratory disease this virus causes is:",
+      "choices": [
+        "COVID-19",
+        "Pertussis",
+        "Influenza type A",
+        "Respiratory syncytial virus"
+      ],
+      "answer": 0,
+      "explanation": "COVID-19 is the respiratory disease caused by the virus SARS-CoV-2, a coronavirus similar to the one that causes the common cold.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with heart failure tells you he now sleeps propped on three pillows. When he tries to lie flat, he becomes severely short of breath within minutes, and sitting up on the edge of the bed relieves it. This positional breathing difficulty — severe shortness of breath lying down, eased by sitting up — is called:",
+      "choices": [
+        "Hyperventilation",
+        "Paroxysmal nocturnal dyspnea",
+        "Dyspnea",
+        "Orthopnea"
+      ],
+      "answer": 3,
+      "explanation": "Orthopnea is severe dyspnea experienced when lying down and relieved by sitting up — which is why the pillow count is a useful severity clue. Paroxysmal nocturnal dyspnea is the related pattern that wakes the patient after several hours of reclining.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with uncontrolled diabetes is found breathing deep and fast, with fruity-smelling breath and a very high blood sugar. His breathing is his body's attempt to blow off carbon dioxide and fight the buildup of excess acid in his blood and body tissues caused by his illness. That buildup of excess acid is called:",
+      "choices": [
+        "Hyperventilation",
+        "Hypoxia",
+        "Alkalosis",
+        "Acidosis"
+      ],
+      "answer": 3,
+      "explanation": "Acidosis is the buildup of excess acid in the blood or body tissues. The deep, fast breathing is compensation — the lungs blowing off carbon dioxide to pull the acid level back down. Alkalosis is the opposite buildup, of excess base.",
+      "source": "Flashcards — Chapter 16",
+      "topic": "Infectious, allergic, and other airway conditions",
+      "topic_n": 7
+    }
+  ]
+}

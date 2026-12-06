@@ -1,0 +1,436 @@
+{
+  "questions": [
+    {
+      "question": "You are called for a 12-year-old who was playing in his backyard when he felt a sudden pain on the back of his leg. He is leaning forward in a chair, struggling to catch his breath, and his skin is pale with patches of raised red spots on his hands, arms, face, and chest. The raised red spots are most likely:",
+      "choices": [
+        "A fungal infection",
+        "Angioedema",
+        "Urticaria",
+        "Acne"
+      ],
+      "answer": 2,
+      "explanation": "Patches of raised red spots appearing during an allergic reaction are urticaria. Angioedema is deeper swelling beneath the skin, not raised surface spots.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Recognizing anaphylaxis and judging severity",
+      "topic_n": 1
+    },
+    {
+      "question": "The same 12-year-old has hives, wheezing, and rapid breathing after a sting. Besides an allergic reaction, which other condition should stay on your differential because it can also produce a widespread rash with rapid breathing?",
+      "choices": [
+        "A fractured arm",
+        "Hypoglycemia",
+        "Sepsis",
+        "A stroke"
+      ],
+      "answer": 2,
+      "explanation": "Sepsis, a widespread infection, can present with a rash and rapid breathing, so it belongs on the differential alongside an allergic reaction. The other choices do not explain a widespread rash.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Recognizing anaphylaxis and judging severity",
+      "topic_n": 1
+    },
+    {
+      "question": "Two patients are stung at a picnic. The first has itchy, watery eyes, a runny nose, sneezing, and a few hives, with normal breathing and blood pressure. The second has hives plus trouble breathing, a swelling airway, and signs of shock. Which finding is the one that tells you the second patient's reaction has become anaphylaxis rather than a mild or moderate allergic reaction?",
+      "choices": [
+        "Hives on the skin",
+        "Itchy, watery eyes",
+        "Sneezing and a runny nose",
+        "Difficulty breathing with airway swelling and shock findings"
+      ],
+      "answer": 3,
+      "explanation": "Mild and moderate reactions share findings like hives, itchy eyes, and sneezing, and stay localized. Anaphylaxis adds life-threatening findings: dyspnea, airway swelling, and shock.",
+      "source": "Case Study — Chapter 21",
+      "topic": "Recognizing anaphylaxis and judging severity",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Sorting an allergic reaction by severity drives how fast you treat it. Three of the findings below mark a severe, systemic reaction — anaphylaxis — and two mark a mild, localized one. Classify each finding.",
+      "columns": [
+        "Severe reaction — anaphylaxis",
+        "Mild allergic reaction"
+      ],
+      "rows": [
+        {
+          "text": "Hives spreading over the chest and arms, with wheezing and dizziness",
+          "answer": 0
+        },
+        {
+          "text": "Itching and redness only at the sting site",
+          "answer": 1
+        },
+        {
+          "text": "A fast pulse with a falling blood pressure",
+          "answer": 0
+        },
+        {
+          "text": "One raised wheal exactly where the stinger went in",
+          "answer": 1
+        },
+        {
+          "text": "Swollen lips and tongue with a hoarse voice",
+          "answer": 0
+        }
+      ],
+      "explanation": "In anaphylaxis the reaction is systemic: blood vessels widen, so blood pressure falls and the heart compensates with a fast pulse, while airway swelling and bronchoconstriction drive fast breathing and falling oxygen saturation. Hives spreading over the body, wheezing with dizziness, and swollen lips and tongue are systemic danger signs. A reaction that stays at the sting site — itching, redness, or a single wheal where the stinger went in — is mild and localized.",
+      "source": "Case Study — Chapter 21",
+      "topic": "Recognizing anaphylaxis and judging severity",
+      "topic_n": 1
+    },
+    {
+      "question": "Given that same patient's presentation — hives, labored breathing with wheezes, and dizziness after a sting — which resource decision is most appropriate early in the call?",
+      "choices": [
+        "Handle it with BLS measures only, since epinephrine is a BLS drug",
+        "Wait to see whether he improves before asking for help",
+        "Request ALS assistance early, because shock or respiratory compromise may not respond to BLS measures or may worsen again before transfer of care",
+        "Call for a second BLS crew instead of ALS"
+      ],
+      "answer": 2,
+      "explanation": "Anaphylaxis can be life threatening, so ALS support should be obtained early: shock or respiratory compromise may not respond sufficiently to BLS measures or may reexacerbate before the patient reaches the hospital.",
+      "source": "Case Study — Chapter 21",
+      "topic": "Recognizing anaphylaxis and judging severity",
+      "topic_n": 1
+    },
+    {
+      "question": "You are treating the 12-year-old from the backyard sting: severe dyspnea, rapid shallow respirations, a rapid thready pulse, pale skin, raised red spots, and wheezes in all lung fields. His mother says he had a very mild reaction to a bee sting several months ago. What should you do first?",
+      "choices": [
+        "Administer albuterol",
+        "Administer epinephrine",
+        "Load him and transport to the hospital",
+        "Coach him to slow his breathing"
+      ],
+      "answer": 1,
+      "explanation": "This is anaphylaxis — airway, breathing, and circulation are all involved — and epinephrine is the first treatment. Delay while trying other measures first lets the reaction progress.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "For that same patient, which medication should be administered before any of the others?",
+      "choices": [
+        "Diphenhydramine (Benadryl)",
+        "Acetaminophen (Tylenol)",
+        "Albuterol",
+        "Epinephrine"
+      ],
+      "answer": 3,
+      "explanation": "Epinephrine is the drug of choice and the first medication for anaphylaxis. Antihistamines and bronchodilators are adjuncts, not substitutes for epinephrine.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "As the 12-year-old's reaction progresses, your partner points out the medical alert bracelet on his wrist and notes that his tissues are swelling. What should be done about the bracelet, and why?",
+      "choices": [
+        "Move it to the ankle, where swelling will not matter",
+        "Cut it off only after arriving at the hospital",
+        "Leave it in place so the hospital can identify his condition",
+        "Remove it, because as swelling increases it can become constrictive, be difficult to remove later, and reduce perfusion to the extremity"
+      ],
+      "answer": 3,
+      "explanation": "Jewelry on a swelling extremity becomes constrictive and hard to remove, which can reduce perfusion. Removing the bracelet early prevents that problem.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "In addition to epinephrine, your partner suggests assisting the 12-year-old with his albuterol inhaler. He has a history of asthma and is wheezing in all lung fields. How should you respond?",
+      "choices": [
+        "Refuse — albuterol must never be given during an allergic reaction",
+        "Agree — his asthma history and wheezing show lower airway obstruction, and albuterol's bronchodilation can help",
+        "Agree, but give the albuterol instead of the epinephrine",
+        "Wait until the hospital, because inhalers cannot be used with a nonrebreathing mask in place"
+      ],
+      "answer": 1,
+      "explanation": "Wheezing indicates lower airway obstruction, and albuterol's primary effect is bronchodilation, so it can be beneficial alongside epinephrine for a patient with asthma. It supplements epinephrine rather than replacing it.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "A few minutes after you give epinephrine to a patient in anaphylaxis, he tells you his heart is beating very fast and he looks worried. How should you respond?",
+      "choices": [
+        "Tell him this means the dose was too strong and prepare to slow his heart",
+        "Reassure him that a racing heart is a normal side effect of epinephrine, which stimulates the body's stress response and increases heart rate",
+        "Tell him the fast heartbeat means the allergic reaction is getting worse",
+        "Give a second medication right away to bring the heart rate down"
+      ],
+      "answer": 1,
+      "explanation": "Tachycardia is an expected effect of epinephrine: the drug stimulates the body's stress response, increasing heart rate and the heart's workload and oxygen demand. Reassurance is the right response.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "You are assisting a patient with his own epinephrine auto-injector. Put the steps for using the auto-injector in order.",
+      "options": [
+        "Hold the injector firmly against the thigh for 10 seconds",
+        "Pull off the safety release cap",
+        "Note the time of the injection and reassess the patient",
+        "Press the orange tip firmly against the outer thigh until it clicks",
+        "Massage the injection site for 10 seconds after removing the injector"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        4,
+        2
+      ],
+      "explanation": "The auto-injector sequence is: safety release off, orange tip pressed firmly against the outer thigh until it clicks, hold for 10 seconds, then remove it and massage the site for 10 seconds, and note the time so you can reassess and time any second dose. Remember that an EpiPen is a single-dose injector — one device delivers one dose; a second dose requires a second device, though some patients carry a two-dose injector such as a TwinJect.",
+      "source": "Case Study — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "At Pioneer Park, you give the 25-year-old sting patient an EpiPen, high-flow oxygen, and scrape the stinger off. He starts breathing more easily, his blood pressure and pulse oximetry rise, and his pulse and respirations slow. The paramedics arrive. What treatment should you expect them to provide?",
+      "choices": [
+        "IV fluids, antihistamines or steroids, possibly more intramuscular epinephrine, and intubation if his airway or breathing deteriorates",
+        "Oral antihistamines only, since he is improving",
+        "Immediate discharge from the scene because the EpiPen worked",
+        "A second BLS assessment and nothing further"
+      ],
+      "answer": 0,
+      "explanation": "ALS care for anaphylaxis includes an intravenous infusion for fluid boluses, antihistamines, or steroids, additional intramuscular epinephrine if needed, and intubation if the airway or respiratory status deteriorates.",
+      "source": "Case Study — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "Why is it so important to give epinephrine rapidly to a patient in anaphylaxis instead of waiting to see how the reaction develops?",
+      "choices": [
+        "Because the patient's hives will otherwise become permanent",
+        "Because epinephrine stops working once antihistamines are given",
+        "Because epinephrine is the only medication EMTs are permitted to give",
+        "Because continued airway swelling can lead to respiratory arrest, and several minutes of poor perfusion can lead to severe shock and even cardiac arrest"
+      ],
+      "answer": 3,
+      "explanation": "In anaphylaxis, delay can cost the patient his life: a swelling airway can progress to respiratory arrest, and compromised perfusion can progress to severe shock and cardiac arrest.",
+      "source": "Case Study — Chapter 21",
+      "topic": "Epinephrine and anaphylaxis treatment",
+      "topic_n": 2
+    },
+    {
+      "question": "Your partner reports that he heard wheezes in all lung fields of the 12-year-old sting patient. What exactly did he hear?",
+      "choices": [
+        "A coarse, low-pitched breath sound from chronic mucus in the upper airways",
+        "Crackling, moist breath sounds",
+        "A high-pitched noise heard primarily on inspiration",
+        "A high-pitched whistling sound caused by bronchoconstriction"
+      ],
+      "answer": 3,
+      "explanation": "Wheezes are a high-pitched whistling sound caused by bronchoconstriction — narrowing of the lower airways. The high-pitched sound heard mainly on inspiration describes stridor, an upper airway sound.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Airway and breathing findings",
+      "topic_n": 3
+    },
+    {
+      "question": "A child who just ate shrimp has swelling lips and a swollen tongue. When he breathes in, you hear a harsh, high-pitched crowing sound from his throat — no stethoscope needed — while his breath sounds are fairly clear when he breathes out. That inspiratory sound, from his upper airway narrowing, is called:",
+      "choices": [
+        "Wheezing",
+        "Stridor",
+        "Urticaria",
+        "Angioedema"
+      ],
+      "answer": 1,
+      "explanation": "Stridor is the harsh, high-pitched inspiratory sound of a narrowed or partially blocked upper airway, often audible without a stethoscope. Wheezing comes from the lower airways and is most prominent on expiration — the two sounds point to very different problems.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Airway and breathing findings",
+      "topic_n": 3
+    },
+    {
+      "question": "During the 12-year-old's allergic reaction, which chemical is being released into his body and driving many of the reaction's symptoms, including vasodilation?",
+      "choices": [
+        "Antihistamine",
+        "Epinephrine",
+        "Histamine",
+        "Glucose"
+      ],
+      "answer": 2,
+      "explanation": "Histamines are chemical substances released by the immune system in allergic reactions and are responsible for many symptoms of anaphylaxis, such as vasodilation.",
+      "source": "Assessment in Action — Chapter 21",
+      "topic": "Immune system and chemical mediators",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Two chemical mediators drive an allergic reaction, and antihistamines block only one of them. Sort each effect to the mediator that produces it.",
+      "targets": [
+        "Histamine",
+        "Leukotrienes"
+      ],
+      "items": [
+        {
+          "text": "Itching, hives, and flushing — the effects antihistamines can block",
+          "target": 0
+        },
+        {
+          "text": "Powerful, long-lasting tightening of the airways",
+          "target": 1
+        },
+        {
+          "text": "Early widening of blood vessels and leaky capillaries that let fluid escape into tissues",
+          "target": 0
+        },
+        {
+          "text": "Airway swelling and constriction that keep getting worse after an antihistamine is given",
+          "target": 1
+        },
+        {
+          "text": "Effects that build more slowly but outlast the first mediator's effects",
+          "target": 1
+        }
+      ],
+      "explanation": "Histamine produces the early effects of a reaction — itching, hives, flushing, widened blood vessels, and leaky capillaries — and it is the mediator antihistamines can block. Leukotrienes are released alongside histamine but are not blocked by antihistamines; they cause powerful, long-lasting tightening and swelling of the airways. That is why a patient can keep getting worse after an antihistamine — and why epinephrine, not an antihistamine, is the drug that saves lives in anaphylaxis.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Immune system and chemical mediators",
+      "topic_n": 4
+    },
+    {
+      "question": "A child eats a peanut and his immune system overreacts in an exaggerated way, producing hives and itching, while his breathing and blood pressure stay normal. This exaggerated immune response to a substance is best described as:",
+      "choices": [
+        "An immune response of normal proportion",
+        "Anaphylaxis",
+        "An allergic reaction",
+        "Envenomation"
+      ],
+      "answer": 2,
+      "explanation": "An allergic reaction is the body's exaggerated immune response to an internal or surface agent. It is not anaphylaxis here because there is no shock or respiratory failure, and it goes beyond an ordinary immune response.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Immune system and chemical mediators",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient's body detects pollen proteins as foreign and mounts an ordinary, proportionate defense against them — nothing exaggerated, nothing life-threatening. That normal defense itself, the body's standard response to a substance it perceives as foreign, is called:",
+      "choices": [
+        "An allergic reaction",
+        "The immune response",
+        "Anaphylaxis",
+        "Immunology"
+      ],
+      "answer": 1,
+      "explanation": "The immune response is the body's response to a substance it perceives as foreign. When that response becomes exaggerated, it is an allergic reaction instead.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Immune system and chemical mediators",
+      "topic_n": 4
+    },
+    {
+      "question": "A transplant patient takes daily medication to deliberately suppress one of his body systems — the one made up of all the structures and processes that defend him against foreign substances and disease-causing agents — so it will not attack his new kidney. The system being suppressed is:",
+      "choices": [
+        "The respiratory system",
+        "The circulatory system",
+        "The nervous system",
+        "The immune system"
+      ],
+      "answer": 3,
+      "explanation": "The immune system is the body system made up of all the structures and processes that defend against foreign substances and disease-causing agents — which is exactly why it must be suppressed after an organ transplant.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Immune system and chemical mediators",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient with a puzzling immune disorder is referred to a specialist whose entire field is the study of the body's immune system — how it defends against foreign substances and why it sometimes turns on the body itself. That field of study is:",
+      "choices": [
+        "Immunology",
+        "Toxicology",
+        "Pharmacology",
+        "Cardiology"
+      ],
+      "answer": 0,
+      "explanation": "Immunology is the study of the body's immune system.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Immune system and chemical mediators",
+      "topic_n": 4
+    },
+    {
+      "question": "A man's chart lists bee venom as the trigger for his allergic reactions. His body releases histamine during a reaction, but the venom is not the histamine — it is the substance that sets the whole reaction off. A substance that causes an allergic reaction is called an:",
+      "choices": [
+        "Allergen",
+        "Toxin",
+        "Wheal",
+        "Histamine"
+      ],
+      "answer": 0,
+      "explanation": "An allergen is a substance that causes an allergic reaction. Histamine is released during the reaction; it is not the triggering substance.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Allergy terms in the field",
+      "topic_n": 5
+    },
+    {
+      "question": "At a hazmat scene, a leaking container holds a substance the officer describes simply as a poison — harmful to anyone who touches or breathes it, whether or not their immune system reacts to it. A poison or harmful substance of that kind is best called a:",
+      "choices": [
+        "Allergen",
+        "Leukotriene",
+        "Toxin",
+        "Wheal"
+      ],
+      "answer": 2,
+      "explanation": "A toxin is a poison or harmful substance. Unlike an allergen, it harms anyone exposed to enough of it — no allergic sensitivity is required.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Allergy terms in the field",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Three of the findings below describe a reaction that stays at the sting site, and two describe one that has gone systemic. Classify each finding.",
+      "columns": [
+        "Localized reaction",
+        "Systemic reaction"
+      ],
+      "rows": [
+        {
+          "text": "A single raised, sharply outlined wheal exactly where the stinger entered",
+          "answer": 0
+        },
+        {
+          "text": "Hives spreading across the chest and arms",
+          "answer": 1
+        },
+        {
+          "text": "Redness and swelling confined to the hand that was stung",
+          "answer": 0
+        },
+        {
+          "text": "Wheezing and dizziness minutes after the sting",
+          "answer": 1
+        },
+        {
+          "text": "Swelling limited to the skin right around the sting",
+          "answer": 0
+        }
+      ],
+      "explanation": "A wheal is a raised, swollen, well-defined bump on the skin — a single localized finding, exactly where the stinger entered, and nothing like the generalized patches of urticaria. Redness and swelling that stay confined to the sting site are localized too. Once hives spread across the body or the patient wheezes and feels dizzy, the reaction is systemic and must be treated as anaphylaxis.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Allergy terms in the field",
+      "topic_n": 5
+    },
+    {
+      "question": "During an allergic reaction, a patient's lips swell to twice their size and the tissue around her eyes puffs up — the swelling is deep, beneath the skin's surface, not a raised rash on top of it. This localized swelling beneath the skin, often around the eyes and lips, is called:",
+      "choices": [
+        "Urticaria",
+        "Angioedema",
+        "A wheal",
+        "Wheezing"
+      ],
+      "answer": 1,
+      "explanation": "Angioedema is localized swelling beneath the skin, often around the eyes and lips, though it can involve other areas — and when it reaches the tongue and airway it becomes life-threatening. Urticaria and wheals are raised surface findings instead.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Allergy terms in the field",
+      "topic_n": 5
+    },
+    {
+      "question": "A wasp lands on a patient's arm, drives its stinger through the skin, and pumps venom into the tissue — as opposed to a bite that only tears the skin without injecting anything. The act of injecting venom in this way is called:",
+      "choices": [
+        "Immunization",
+        "Urticaria",
+        "Angioedema",
+        "Envenomation"
+      ],
+      "answer": 3,
+      "explanation": "Envenomation is the act of injecting venom, as a wasp or bee does with its sting.",
+      "source": "Flashcards — Chapter 21",
+      "topic": "Allergy terms in the field",
+      "topic_n": 5
+    }
+  ]
+}

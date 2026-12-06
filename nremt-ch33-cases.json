@@ -1,0 +1,629 @@
+{
+  "questions": [
+    {
+      "question": "Your crew measures a patient's core temperature at 94°F (34.4°C) after he was found outdoors in near-freezing weather. Which statement about this reading is correct?",
+      "choices": [
+        "It is within the normal range for a core temperature",
+        "It meets the definition of hypothermia, which begins below 95°F (35°C)",
+        "It indicates only mild cooling and requires no treatment",
+        "Hypothermia is not diagnosed until the core temperature falls below 90°F (32.2°C)"
+      ],
+      "answer": 1,
+      "explanation": "Hypothermia is defined as a core body temperature below 95°F (35°C), so a reading of 94°F already meets the definition.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: recognition and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient pulled from a cold environment has a core body temperature of 80°F (26.7°C). How is his hypothermia classified?",
+      "choices": [
+        "Mild",
+        "Moderate",
+        "Severe",
+        "Extreme"
+      ],
+      "answer": 2,
+      "explanation": "At 80°F (26.7°C) the core temperature is far below the 95°F (35°C) threshold, placing the patient in the severe range of hypothermia.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: recognition and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "As a hypothermic patient's core temperature keeps falling, his shivering gradually slows and then stops altogether, and muscle activity ceases. At about what core temperature does this happen?",
+      "choices": [
+        "95°F (35°C)",
+        "85°F (29.4°C)",
+        "80°F (26.7°C)",
+        "90°F (32.2°C)"
+      ],
+      "answer": 3,
+      "explanation": "Shivering stops and muscle activity ceases once the core temperature reaches about 90°F (32.2°C) — a sign the body can no longer generate its own heat.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: recognition and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient found unresponsive outdoors in near-freezing weather wears a medical alert bracelet noting diabetes. Which of the following is NOT a risk factor that increases a person's risk of hypothermia?",
+      "choices": [
+        "Being acclimatized to cold",
+        "Burns",
+        "Head injury",
+        "Shock"
+      ],
+      "answer": 0,
+      "explanation": "Burns, head injury, and shock (along with conditions such as diabetes) all raise the risk of hypothermia. Being acclimatized to cold is not a risk factor — it helps the body tolerate cold.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: recognition and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "Why are infants and young children at greater risk of developing hypothermia than adults?",
+      "choices": [
+        "They have more body fat, which conducts heat away from the body faster",
+        "They shiver more effectively than adults, which quickly uses up their energy",
+        "They have a relatively large body surface area and less body fat, and infants cannot shiver for roughly the first 12 to 18 months",
+        "They are able to dress themselves appropriately for cold weather"
+      ],
+      "answer": 2,
+      "explanation": "Children have a large surface area relative to their size and less insulating body fat, infants cannot shiver until about 12 to 18 months, and young children cannot dress or protect themselves from their surroundings.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: recognition and severity",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You and your partner are caring for a severely hypothermic 25-year-old man found unresponsive outdoors in near-freezing weather. For each action, decide: three actions belong in his care, and three should NOT be done.",
+      "columns": [
+        "Do — part of his care",
+        "Do NOT do"
+      ],
+      "rows": [
+        {
+          "text": "Handle him gently and keep him horizontal while you move him",
+          "answer": 0
+        },
+        {
+          "text": "Massage his arms and legs briskly to get his circulation going",
+          "answer": 1
+        },
+        {
+          "text": "Assist his slow breathing with a bag-mask device",
+          "answer": 0
+        },
+        {
+          "text": "Give him hot coffee to drink so he warms from the inside",
+          "answer": 1
+        },
+        {
+          "text": "Remove his wet clothing and insulate him from the cold ground",
+          "answer": 0
+        },
+        {
+          "text": "Have him walk around to generate body heat",
+          "answer": 1
+        }
+      ],
+      "explanation": "A severely hypothermic patient is fragile: handle him gently, keep him horizontal, support his breathing, and remove wet clothing and insulate. Rough handling or massaging the limbs can drive cold blood back to the core and strain an irritable heart, an unresponsive patient cannot safely swallow hot drinks, and walking a severely hypothermic patient around invites collapse.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: field care",
+      "topic_n": 2
+    },
+    {
+      "question": "The same patient's respiratory rate is only 4 breaths per minute, so your partner assists ventilations with a bag-mask device while you check for a carotid pulse. Because he is severely cold, how long should you spend assessing for that pulse?",
+      "choices": [
+        "30 to 45 seconds",
+        "5 to 10 seconds",
+        "15 to 30 seconds",
+        "45 to 60 seconds"
+      ],
+      "answer": 0,
+      "explanation": "In severe hypothermia the heart rate can be extremely slow, so the pulse check is extended to 30 to 45 seconds before concluding the patient has no pulse.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: field care",
+      "topic_n": 2
+    },
+    {
+      "question": "While you move a patient with severe hypothermia onto the stretcher, your partner is handling him roughly. You remind him to be gentle, because rough handling of a severely hypothermic patient can trigger which dysrhythmia?",
+      "choices": [
+        "Sinus tachycardia",
+        "Sinus bradycardia",
+        "Asystole",
+        "Ventricular fibrillation"
+      ],
+      "answer": 3,
+      "explanation": "The severely cold heart is irritable, and rough handling can throw it into ventricular fibrillation.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: field care",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following should NOT be part of treating this severely hypothermic patient?",
+      "choices": [
+        "Removing his wet clothing",
+        "Wrapping him in warm blankets",
+        "Placing heat packs on his extremities",
+        "Moving him into a heated ambulance"
+      ],
+      "answer": 2,
+      "explanation": "Warm the core, not the extremities — heat packs on the arms and legs are not appropriate for severe hypothermia. Removing wet clothing, wrapping in warm blankets, and using a heated ambulance are all appropriate.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: field care",
+      "topic_n": 2
+    },
+    {
+      "question": "Physicians disagree about CPR for a patient with severe hypothermia, partly because a chilled body needs so little metabolic support that a heart rate of only 1 to 2 beats per minute might be enough until warming begins. What do current American Heart Association guidelines recommend?",
+      "choices": [
+        "Withhold CPR until the patient has been fully rewarmed",
+        "Start CPR if the patient has no pulse or is not breathing",
+        "Perform CPR at half the normal rate until the core temperature reaches 95°F (35°C)",
+        "Start CPR only if the core temperature is above 90°F (32.2°C)"
+      ],
+      "answer": 1,
+      "explanation": "Despite the controversy, current AHA guidelines recommend initiating CPR if the severely hypothermic patient has no pulse or breathing.",
+      "source": "Assessment in Action — Chapter 33",
+      "topic": "Hypothermia: field care",
+      "topic_n": 2
+    },
+    {
+      "question": "You are dispatched to the Green Valley Mobile Home Park for a sick person. Inside the home it is very hot, and there appears to be no source of ventilation. An older man is lying on the couch, conscious but disoriented. What does the condition of the residence itself suggest about his problem?",
+      "choices": [
+        "The hot, enclosed environment may have caused hyperthermia",
+        "The heat inside the home is probably unrelated to his condition",
+        "A hot home rules out a heat-related illness",
+        "The environment suggests he is becoming hypothermic"
+      ],
+      "answer": 0,
+      "explanation": "Scene clues matter: a very hot enclosed environment may indicate hyperthermia as a possible cause of the patient's unresponsiveness, though a fever from another origin cannot be ruled out without more history.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heat emergencies: recognition",
+      "topic_n": 3
+    },
+    {
+      "question": "The man's skin is red, hot, and dry to the touch. What does that skin condition tell you?",
+      "choices": [
+        "It rules out a heat emergency because his skin is dry",
+        "It shows he has been sweating heavily",
+        "It is a classic sign of early hypothermia",
+        "It supports a heat-related emergency and suggests he may also be dehydrated"
+      ],
+      "answer": 3,
+      "explanation": "Hot, dry skin is an additional clue to environmental hyperthermia, and the skin condition also indicates the patient may be dehydrated.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heat emergencies: recognition",
+      "topic_n": 3
+    },
+    {
+      "question": "Further assessment of the man shows a temperature of 104°F, a rapid and thready pulse, low blood pressure, and pupils that are sluggish to react. His wife says he had been working out in the yard for about 2 hours in the heat before coming inside complaining he was hot and dizzy. Which condition do you most suspect?",
+      "choices": [
+        "Heat cramps",
+        "Heat exhaustion",
+        "Heatstroke",
+        "Mild hyperthermia that will resolve on its own"
+      ],
+      "answer": 2,
+      "explanation": "A temperature of 104°F with hot, dry skin and altered mental status after prolonged heat exposure is heatstroke — a life-threatening condition.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heat emergencies: recognition",
+      "topic_n": 3
+    },
+    {
+      "question": "A roofer is brought down from a roof after collapsing in the afternoon heat. A core temperature reading comes back at 103°F (39.4°C). By the standard definition, any core temperature of 101°F (38.3°C) or higher puts the body in a state called:",
+      "choices": [
+        "Heatstroke",
+        "Hyperthermia",
+        "Heat exhaustion",
+        "Homeostasis"
+      ],
+      "answer": 1,
+      "explanation": "Hyperthermia is the condition in which the body core temperature rises to 101°F (38.3°C) or more. Heat exhaustion and heatstroke are specific heat emergencies that develop on top of that overheating; the elevated core temperature itself is hyperthermia.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat emergencies: recognition",
+      "topic_n": 3
+    },
+    {
+      "question": "A warehouse worker has been sweating heavily all shift in a hot building. He is weak, nauseated, and dizzy, his skin is cool and clammy, and he is still sweating. He has lost a lot of fluid and salts, but his thinking is clear and his temperature is only mildly elevated. This presentation is:",
+      "choices": [
+        "Heat exhaustion",
+        "Heat cramps",
+        "Heatstroke",
+        "Frostbite"
+      ],
+      "answer": 0,
+      "explanation": "Heat exhaustion is the heat emergency caused by significant fluid and electrolyte loss from heavy sweating — also called heat prostration or heat collapse. Continued sweating, cool clammy skin, and clear thinking separate it from heatstroke, where sweating may stop and mental status falls apart.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat emergencies: recognition",
+      "topic_n": 3
+    },
+    {
+      "question": "A landscaper doing vigorous work in the heat has to stop when his calves seize up in painful spasms. He is otherwise well — alert, sweating normally, no nausea or dizziness — and the spasms ease when he rests and stretches. Painful muscle spasms tied to vigorous activity in a hot environment like this are:",
+      "choices": [
+        "Heat exhaustion",
+        "Heatstroke",
+        "Dysbarism injuries",
+        "Heat cramps"
+      ],
+      "answer": 3,
+      "explanation": "Heat cramps are painful muscle spasms usually associated with vigorous activity in a hot environment. When the problem grows to include heavy fluid and electrolyte loss with weakness and nausea, it has progressed toward heat exhaustion.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat emergencies: recognition",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "Your heatstroke patient has a temperature of 104°F, altered mental status, and hot, dry skin. Put the cooling care in the order you would do it.",
+      "options": [
+        "Wet his whole body and fan him to speed evaporation",
+        "Move him out of the hot environment, into the shade or the ambulance",
+        "Slow or stop active cooling if he starts shivering, or as his temperature nears normal",
+        "Remove his excess and constricting clothing"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Heatstroke care starts with getting the patient out of the heat, then removing clothing so cooling can work, then aggressive cooling — wetting the whole body and fanning is among the fastest field methods. Cooling has a floor: if he starts shivering, or the temperature nears normal, slow or stop so you do not overshoot into hypothermia.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heatstroke: treatment and cooling",
+      "topic_n": 4
+    },
+    {
+      "question": "How serious is this patient's emergency, given a temperature of 104°F, altered mental status, and hot, dry skin?",
+      "choices": [
+        "A minor problem that can be evaluated at a routine pace",
+        "Serious but stable; transport can wait until it is convenient",
+        "Life-threatening; he needs aggressive cooling and rapid transport",
+        "No longer an emergency once he is out of the hot house"
+      ],
+      "answer": 2,
+      "explanation": "With a temperature of 104°F, altered mental status, and hot, dry skin, this patient has a life-threatening condition.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heatstroke: treatment and cooling",
+      "topic_n": 4
+    },
+    {
+      "question": "The patient's wife tells you he takes furosemide (Lasix) twice a day for high blood pressure, which he was diagnosed with 4 years ago. Of what significance is that medication to his current condition?",
+      "choices": [
+        "Furosemide is a diuretic that increases urination and fluid loss, raising his risk of dehydration and heat-related illness",
+        "Furosemide directly raises the body's core temperature",
+        "Furosemide blocks sweating, which is why his skin is hot and dry",
+        "Furosemide has no relevance to a heat emergency"
+      ],
+      "answer": 0,
+      "explanation": "Furosemide is a diuretic, which causes fluid loss by increasing urination, putting the patient at higher risk of dehydration and heat-related illnesses.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heatstroke: treatment and cooling",
+      "topic_n": 4
+    },
+    {
+      "question": "During transport you are cooling the patient aggressively. What can happen if you lower a hyperthermic patient's temperature too quickly, or lower it too far?",
+      "choices": [
+        "His blood pressure will return to normal on its own",
+        "He may start shivering, which generates more body heat and works against your cooling",
+        "Cooling too quickly has no downside in a heat emergency",
+        "His skin will become hot and dry again"
+      ],
+      "answer": 1,
+      "explanation": "Cooling too quickly or too far may lead to shivering, which generates more body heat and worsens the problem; cool rapidly, but do not overshoot into hypothermia.",
+      "source": "Case Study — Chapter 33",
+      "topic": "Heatstroke: treatment and cooling",
+      "topic_n": 4
+    },
+    {
+      "question": "You are checking an elderly patient for dehydration. You gently pinch the skin on the back of her hand; instead of snapping right back, it stays tented for several seconds. The skin property you are testing — its ability to resist deformation and spring back — is called:",
+      "choices": [
+        "Homeostasis",
+        "Convection",
+        "Ambient temperature",
+        "Turgor"
+      ],
+      "answer": 3,
+      "explanation": "Turgor is the ability of the skin to resist deformation, tested by gently pinching skin on the forehead or the back of the hand. Skin that stays tented points to dehydration.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heatstroke: treatment and cooling",
+      "topic_n": 4
+    },
+    {
+      "question": "A man is pulled from a frozen lake. His skin is ice cold, and a skin reading would be far lower than the temperature deep inside him. You base your treatment decisions on his core temperature rather than his skin temperature, because core temperature is:",
+      "choices": [
+        "The temperature measured on the surface of the skin",
+        "Faster to change than skin temperature, so it is easier to track",
+        "The temperature of the central part of the body — the heart, lungs, and other vital organs",
+        "The same as the temperature of the surrounding environment"
+      ],
+      "answer": 2,
+      "explanation": "Core temperature is the temperature of the central part of the body — the heart, lungs, and other vital organs. It is the temperature that matters in hypothermia and hyperthermia, because it reflects the state of the organs that keep the patient alive.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "question": "A homeless man is found at dawn lying on the bare concrete floor of an unheated parking garage. There is no wind, his clothes are dry, and he has no insulation under him. Most of his heat has been lost straight into the cold slab where his body touches it. Heat loss of this kind is:",
+      "choices": [
+        "Conduction",
+        "Convection",
+        "Radiation",
+        "Evaporation"
+      ],
+      "answer": 0,
+      "explanation": "Conduction is the loss of heat by direct contact with a colder object — here, the concrete pulling heat out of the body where the two touch. Getting the patient off the cold surface and insulating underneath him attacks this mechanism directly.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "question": "A swimmer is pulled from cold water onto an open deck. She is still wet, and every gust of wind across her skin makes her shiver harder — the rescuers notice she cools fastest while the wind is blowing. The heat loss driven by that moving air is:",
+      "choices": [
+        "Conduction",
+        "Radiation",
+        "Evaporation",
+        "Convection"
+      ],
+      "answer": 3,
+      "explanation": "Convection is the loss of body heat caused by air movement across the body, such as wind blowing over wet skin. Sheltering the patient from the wind and drying her off slows this loss.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Each scene describes a patient gaining or losing heat. Sort each one to the transfer method doing most of the work.",
+      "targets": [
+        "Conduction",
+        "Convection",
+        "Radiation"
+      ],
+      "items": [
+        {
+          "text": "A man is found at dawn lying on the bare concrete floor of an unheated parking garage",
+          "target": 0
+        },
+        {
+          "text": "A rescuer's face steadily grows warm as she stands a few feet from a campfire on a freezing night",
+          "target": 2
+        },
+        {
+          "text": "A wet swimmer pulled onto an open deck shivers harder with every gust of wind across her skin",
+          "target": 1
+        },
+        {
+          "text": "A patient's bare back rests directly against a cold metal stretcher",
+          "target": 0
+        },
+        {
+          "text": "A fan blowing across a wet heatstroke patient speeds his cooling",
+          "target": 1
+        },
+        {
+          "text": "The sun steadily warms a hiker's skin on a clear day, without anything touching her",
+          "target": 2
+        }
+      ],
+      "explanation": "Conduction is direct contact — heat flowing into cold concrete or a metal stretcher. Convection is moving air carrying heat away — wind over a wet swimmer, or a fan over a wet patient. Radiation needs no contact at all: a campfire or the sun warms skin across open space.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "question": "You are documenting the scene of an infant found overheated in a closed apartment. For your report you note that the air inside the apartment was about 95°F (35°C). In temperature terms, that 95°F reading of the surroundings is the:",
+      "choices": [
+        "Core temperature",
+        "Ambient temperature",
+        "Turgor",
+        "Homeostasis"
+      ],
+      "answer": 1,
+      "explanation": "Ambient temperature is the temperature of the surrounding environment. It matters because a hot environment can overwhelm a patient's ability to shed heat, while a cold one drains heat away.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "question": "A healthy hiker works hard on a hot trail, yet his core temperature stays close to normal: he sweats, blood flow to his skin rises, and his breathing adjusts, all working together to hold his internal conditions steady. That coordinated balance of all the body's systems is called:",
+      "choices": [
+        "Homeostasis",
+        "Hyperthermia",
+        "Respiration",
+        "Dysbarism"
+      ],
+      "answer": 0,
+      "explanation": "Homeostasis is the balance of all systems of the body, working together to keep internal conditions such as temperature and fluids steady. Environmental emergencies are what happen when that balance is overwhelmed.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "question": "You watch a patient's chest rise and fall. With each cycle, fresh oxygen moves into the blood and carbon dioxide is carried out — the gas exchange the whole body depends on. That exchange process is called:",
+      "choices": [
+        "Convection",
+        "Evaporation",
+        "Respiration",
+        "Conduction"
+      ],
+      "answer": 2,
+      "explanation": "Respiration is the process of exchanging oxygen and carbon dioxide in the body. The other choices are heat-transfer mechanisms, not gas exchange.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Heat transfer and body temperature basics",
+      "topic_n": 5
+    },
+    {
+      "question": "A man's fingers were exposed to bitter cold for hours. They are now hard, cold, waxy-looking, and without feeling — the tissue itself has frozen. This local cold injury, in which body parts are frozen or partially frozen, is:",
+      "choices": [
+        "Hypothermia",
+        "Frostbite",
+        "Heat cramps",
+        "The bends"
+      ],
+      "answer": 1,
+      "explanation": "Frostbite is damage to tissues from exposure to cold, in which body parts are frozen or partially frozen. It is a local injury to the frozen part, unlike hypothermia, which is a cooling of the whole body's core.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A scuba diver comes up from a deep dive far faster than he should. About an hour later he complains of deep aching pain in his joints, mottled skin, and growing weakness in his legs. Coming up too fast let dissolved nitrogen come out of solution as bubbles in his tissues. This condition is:",
+      "choices": [
+        "Air embolism",
+        "Dysbarism injuries",
+        "Breath-holding syncope",
+        "Decompression sickness"
+      ],
+      "answer": 3,
+      "explanation": "Decompression sickness — commonly called the bends — is the painful condition seen in divers who ascend too quickly, in which gas, especially nitrogen, forms bubbles in blood vessels and other tissues. The aching joints and delayed onset after a too-fast ascent are the classic picture.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A diver reports a cluster of problems from one dive: a painful squeeze in his ears and sinuses during descent and an aching tooth under an old filling. Each problem traces back to the same root cause — the pressure around him no longer matching the gas pressure inside his body's tissues and air spaces. Injuries from that pressure mismatch are grouped as:",
+      "choices": [
+        "Frostbite",
+        "Dysbarism injuries",
+        "Homeostasis",
+        "Reverse triage"
+      ],
+      "answer": 1,
+      "explanation": "Dysbarism injuries are any signs and symptoms caused by the difference between the surrounding atmospheric pressure and the total gas pressure in the tissues, fluids, and cavities of the body — ear and sinus squeezes are everyday examples.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A panicked diver runs low on air, holds his breath, and bolts straight for the surface. He reaches the top unconscious, with frothy blood at his mouth and a weak, thready pulse. Air forced out of his overexpanded lungs and into his veins is now traveling toward his heart. This emergency is an:",
+      "choices": [
+        "Air embolism",
+        "Diving reflex",
+        "Antivenin",
+        "Turgor"
+      ],
+      "answer": 0,
+      "explanation": "An air embolism is the presence of air in the veins, which can lead to cardiac arrest if it reaches the heart. Bolting to the surface while holding the breath is the classic setup, because the expanding air ruptures lung tissue and enters the pulmonary veins.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A toddler is pulled from an icy pond after several minutes underwater. Rescuers are struck by how slow her heart rate is — a response triggered by cold-water submersion that may actually have protected her brain by cutting her body's oxygen needs. That cold-water slowing of the heart is known as the:",
+      "choices": [
+        "Reverse triage",
+        "Breath-holding syncope",
+        "Diving reflex",
+        "Convection"
+      ],
+      "answer": 2,
+      "explanation": "The diving reflex is the slowing of the heart rate caused by submersion in cold water. It is one reason cold-water submersion victims, especially children, are sometimes resuscitated after surprisingly long times underwater.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A teenage swimmer takes a dozen deep, fast breaths at the edge of the pool, then dives in to swim the length of the pool underwater. Halfway across he goes limp without ever struggling or signaling. Blowing off so much carbon dioxide had dulled the urge that normally forces him up for air, so he blacked out before his body ever warned him. This blackout is called:",
+      "choices": [
+        "Drowning",
+        "Heat exhaustion",
+        "Air embolism",
+        "Breath-holding syncope"
+      ],
+      "answer": 3,
+      "explanation": "Breath-holding syncope is loss of consciousness caused by a decreased breathing stimulus. Hyperventilating first lowers carbon dioxide, so the swimmer runs out of oxygen before the urge to breathe forces him to the surface.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "Not every water emergency is a drowning. For each picture, decide: three meet the definition of drowning — breathing trouble caused by being under or in the water — and three are other water-related emergencies.",
+      "columns": [
+        "Drowning",
+        "Not drowning"
+      ],
+      "rows": [
+        {
+          "text": "A toddler pulled from a pool within a minute or two, coughing hard, working to breathe, her lips dusky",
+          "answer": 0
+        },
+        {
+          "text": "A swimmer who hyperventilated, blacked out underwater, and was pulled out before inhaling water",
+          "answer": 1
+        },
+        {
+          "text": "A child rescued from a pond who inhaled water and is in respiratory distress",
+          "answer": 0
+        },
+        {
+          "text": "A diver with deep aching pain in his joints about an hour after surfacing too fast",
+          "answer": 1
+        },
+        {
+          "text": "A man found face-down in a lake and pulled out with breathing problems from being submerged",
+          "answer": 0
+        },
+        {
+          "text": "A panicked diver who held his breath and bolted for the surface, arriving unconscious with frothy blood at his mouth",
+          "answer": 1
+        }
+      ],
+      "explanation": "Drowning is defined by respiratory impairment from submersion or immersion — the toddler, the child who inhaled water, and the man pulled from the lake all fit, whether or not they survive. The hyperventilating swimmer blacked out from breath-holding syncope before any water entered his airway, the diver's joint pain is a pressure (dysbarism) injury, and the bolting diver's problem is air forced into his circulation on ascent — an air embolism, not drowning.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "You are first on scene after lightning strikes a group of hikers. Five people are down: three are walking wounded, and two are not breathing and have no pulse. At an ordinary mass-casualty incident the two in arrest would be tagged as deceased and left for last — but here you go straight to them and start CPR, because lightning victims in arrest are often the most salvageable. Working the arrest victims first in this situation is called:",
+      "choices": [
+        "Reverse triage",
+        "Homeostasis",
+        "Diving reflex",
+        "Dysbarism injuries"
+      ],
+      "answer": 0,
+      "explanation": "Reverse triage is the triage process used with multiple victims of a lightning strike, in which efforts are focused first on those in respiratory and cardiac arrest — the opposite of conventional triage, where those patients would be classified as deceased.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "At the hospital, a patient bitten by a rattlesnake is getting worse — swelling is climbing his arm and his blood is not clotting normally. The team prepares a serum, made to neutralize the venom itself, to give him. That serum is:",
+      "choices": [
+        "Homeostasis",
+        "Dysbarism injuries",
+        "Antivenin",
+        "Convection"
+      ],
+      "answer": 2,
+      "explanation": "Antivenin is a serum that counteracts the effects of venom from an animal or insect. It is a hospital treatment; field care focuses on keeping the patient still and getting him there.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient who once had a serious allergic reaction to a bee sting is now stung by a yellow jacket and is developing hives and swelling. His allergy crosses over between these insects because bees, wasps, ants, and yellow jackets all belong to the same insect family, called:",
+      "choices": [
+        "Dysbarism injuries",
+        "Homeostasis",
+        "Convection",
+        "Hymenoptera"
+      ],
+      "answer": 3,
+      "explanation": "Hymenoptera is the family of insects that includes bees, wasps, ants, and yellow jackets. That shared family is why a patient allergic to one of them is at risk from the others.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    },
+    {
+      "question": "A rescue diver goes down to search a submerged car carrying his own air supply on his back. His regulator feeds him air at whatever pressure the water around him demands, rising as he goes deeper. That self-contained breathing system is:",
+      "choices": [
+        "Scuba gear",
+        "Reverse triage",
+        "Antivenin",
+        "Air embolism"
+      ],
+      "answer": 0,
+      "explanation": "Scuba gear — self-contained underwater breathing apparatus — delivers air to the mouth and lungs at pressures that increase with the depth of the dive. Understanding that pressure relationship explains most diving injuries.",
+      "source": "Flashcards — Chapter 33",
+      "topic": "Cold injury, diving, and other environmental emergencies",
+      "topic_n": 6
+    }
+  ]
+}

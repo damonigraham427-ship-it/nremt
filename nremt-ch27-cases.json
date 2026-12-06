@@ -1,0 +1,723 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to a bar fight. A conscious, alert man was hit in the face with scalding hot coffee. His face is mottled with blisters and abrasions. How is the burn to his face classified by depth?",
+      "choices": [
+        "Partial-thickness",
+        "Superficial",
+        "Full-thickness",
+        "Electrical"
+      ],
+      "answer": 0,
+      "explanation": "Blisters with pain mean the epidermis and part of the dermis are burned, which is a partial-thickness (second-degree) burn.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Burn depth, extent, and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "Using the rule of nines, what percentage of total body surface area does this patient's head represent?",
+      "choices": [
+        "4.5%",
+        "9%",
+        "7.5%",
+        "18%"
+      ],
+      "answer": 1,
+      "explanation": "The rule of nines assigns the whole head 9% of the total body surface area.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Burn depth, extent, and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "Even though the burned area on this patient is relatively small, his burn is considered severe. Why?",
+      "choices": [
+        "It is a partial-thickness burn",
+        "His vital signs are stable",
+        "It involves his face",
+        "The coffee was scalding hot"
+      ],
+      "answer": 2,
+      "explanation": "Burns involving the face are classified as severe or critical because of the risk to the airway and eyes, regardless of the total area burned.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Burn depth, extent, and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "The rule of nines is best described as:",
+      "choices": [
+        "A scale for rating the pain a burn patient feels",
+        "A chart that matches burn depth to the temperature of the heat source",
+        "A method for deciding whether a burn is first, second, or third degree",
+        "A system that assigns percentages to sections of the body so the amount of skin surface burned can be calculated"
+      ],
+      "answer": 3,
+      "explanation": "The rule of nines divides the body into sections with assigned percentages, letting you calculate the percentage of skin surface involved in a burn.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Burn depth, extent, and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "At a garage, a mechanic's thigh was soaked in antifreeze and burned. You find three large, fist-sized blisters whose centers are very painful, surrounded by smaller blisters and a border of red, unblistered skin. How should these burns be classified?",
+      "choices": [
+        "The blistered areas are full-thickness burns and the reddened areas are partial-thickness burns",
+        "All of the areas are superficial burns",
+        "The blistered areas are partial-thickness burns and the reddened areas are superficial burns",
+        "All of the areas are full-thickness burns"
+      ],
+      "answer": 2,
+      "explanation": "Blistered, painful areas involve the epidermis and part of the dermis (partial-thickness), while skin that is only red and unblistered is a superficial (first-degree) burn.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Burn depth, extent, and severity",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You are describing burns at the hospital. Three of these findings describe a full-thickness burn and two describe a partial-thickness burn. Mark each finding.",
+      "columns": [
+        "Full-thickness burn",
+        "Partial-thickness burn"
+      ],
+      "rows": [
+        {
+          "text": "The center of the burn is charred, dry, and leathery",
+          "answer": 0
+        },
+        {
+          "text": "The patient feels no pain in the center of the burn, though the edges hurt",
+          "answer": 0
+        },
+        {
+          "text": "The skin is blistered and intensely painful",
+          "answer": 1
+        },
+        {
+          "text": "The burn is moist and mottled, with blisters and working sensation",
+          "answer": 1
+        },
+        {
+          "text": "All skin layers and the nerve endings in the area are destroyed",
+          "answer": 0
+        }
+      ],
+      "explanation": "A full-thickness burn destroys all skin layers and the nerve endings in the center, so the center is leathery, dry, and painless while the edges still hurt. A partial-thickness burn leaves nerve endings alive — which is why it blisters and hurts intensely, and why sensation still works.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Burn depth, extent, and severity",
+      "topic_n": 1
+    },
+    {
+      "question": "The man at the bar was burned when scalding hot coffee struck his face. What kind of burn is this?",
+      "choices": [
+        "Inhalation burn",
+        "Radiation burn",
+        "Chemical burn",
+        "Thermal burn"
+      ],
+      "answer": 3,
+      "explanation": "The coffee burned him with heat, so this is a thermal burn.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Burns by cause",
+      "topic_n": 2
+    },
+    {
+      "question": "A toddler pulls a pot of boiling water off the stove and spills it down his chest. This burn is best described as a:",
+      "choices": [
+        "Steam burn",
+        "Scald burn",
+        "Flash burn",
+        "Contact burn"
+      ],
+      "answer": 1,
+      "explanation": "A burn caused by hot liquids is a scald burn.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Burns by cause",
+      "topic_n": 2
+    },
+    {
+      "question": "A cook is burned when pressurized steam escapes from a kitchen line and strikes his arm. No liquid and no flame touched him. This is a:",
+      "choices": [
+        "Scald burn",
+        "Steam burn",
+        "Flame burn",
+        "Flash burn"
+      ],
+      "answer": 1,
+      "explanation": "A burn caused by exposure to hot steam is a steam burn.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Burns by cause",
+      "topic_n": 2
+    },
+    {
+      "question": "A man's shirt sleeve catches fire at a campfire, and the open flame burns his arm before the fire is smothered. This is a:",
+      "choices": [
+        "Flash burn",
+        "Contact burn",
+        "Steam burn",
+        "Flame burn"
+      ],
+      "answer": 3,
+      "explanation": "A burn caused by an open flame is a flame burn.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Burns by cause",
+      "topic_n": 2
+    },
+    {
+      "question": "A gas explosion exposes a worker to a brief burst of very intense heat that burns his exposed face and hands. This is a:",
+      "choices": [
+        "Flash burn",
+        "Flame burn",
+        "Scald burn",
+        "Contact burn"
+      ],
+      "answer": 0,
+      "explanation": "A burn caused by exposure to very intense heat, such as in an explosion, is a flash burn.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Burns by cause",
+      "topic_n": 2
+    },
+    {
+      "question": "A mechanic presses his palm against a hot exhaust manifold and burns it. This is a:",
+      "choices": [
+        "Flash burn",
+        "Steam burn",
+        "Contact burn",
+        "Scald burn"
+      ],
+      "answer": 2,
+      "explanation": "A burn caused by direct contact with a hot object is a contact burn.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Burns by cause",
+      "topic_n": 2
+    },
+    {
+      "question": "After being struck with a baseball bat, a patient has pain and swelling over his ribs, but the skin over the area is unbroken and intact. This injury is classified as a(n):",
+      "choices": [
+        "Open injury",
+        "Penetrating wound",
+        "Avulsion",
+        "Closed injury"
+      ],
+      "answer": 3,
+      "explanation": "In a closed injury, damage occurs beneath the skin but the surface of the skin remains intact; an open injury breaks the skin surface.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "A patient with an abdominal stab wound is pale and in obvious pain, and loops of intestine are protruding through the wound — an evisceration. Put the steps of his field care in order.",
+      "options": [
+        "Seal the moist dressing in place with an occlusive dressing",
+        "Keep the patient warm and treat for shock",
+        "Leave the protruding intestine in place — do not push it back into the abdomen",
+        "Transport promptly",
+        "Cover the exposed organs with a sterile dressing moistened with sterile saline"
+      ],
+      "order": [
+        2,
+        4,
+        0,
+        1,
+        3
+      ],
+      "explanation": "Exposed organs are never pushed back in — that drags contamination inside and can tear them. Cover them with a moist sterile dressing so they do not dry out, seal it with an occlusive dressing, then protect the patient from shock with warmth and get him transported. Drying out and contamination are the enemies of exposed bowel.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "A nail from a nail gun pierces a worker's boot and passes into the tissue of his foot. This injury is a:",
+      "choices": [
+        "Incision",
+        "Penetrating wound",
+        "Abrasion",
+        "Contusion"
+      ],
+      "answer": 1,
+      "explanation": "An injury resulting from a sharp, piercing object is a penetrating wound.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "A scalpel makes a sharp, smooth cut in a patient's skin. This type of wound is a(n):",
+      "choices": [
+        "Incision",
+        "Laceration",
+        "Avulsion",
+        "Abrasion"
+      ],
+      "answer": 0,
+      "explanation": "An incision is a sharp, smooth cut in the skin, unlike a laceration, which is jagged and torn.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient's forehead strikes a jagged piece of sheet metal, leaving a deep, torn, irregular cut. This wound is a:",
+      "choices": [
+        "Laceration",
+        "Incision",
+        "Abrasion",
+        "Contusion"
+      ],
+      "answer": 0,
+      "explanation": "A laceration is a deep, jagged cut in the skin; a smooth cut would be an incision.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "A cyclist slides across gravel, scraping the outer layer of skin off her forearm. This injury is a(n):",
+      "choices": [
+        "Avulsion",
+        "Abrasion",
+        "Incision",
+        "Hematoma"
+      ],
+      "answer": 1,
+      "explanation": "An abrasion is the loss of the superficial layer of skin from rubbing or scraping across a rough surface.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "A machine tears a section of skin on a worker's arm completely loose so that it hangs as a flap. This injury is a(n):",
+      "choices": [
+        "Evisceration",
+        "Abrasion",
+        "Avulsion",
+        "Amputation"
+      ],
+      "answer": 2,
+      "explanation": "An avulsion is soft tissue torn completely loose or hanging as a flap.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "An industrial accident completely severs a worker's finger at the joint. This injury is a(n):",
+      "choices": [
+        "Avulsion",
+        "Evisceration",
+        "Crushing injury",
+        "Amputation"
+      ],
+      "answer": 3,
+      "explanation": "An amputation is an injury in which part of the body is completely severed.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "A piece of rebar has pierced a worker's thigh and is still in place when you arrive. The rebar is best described as a(n):",
+      "choices": [
+        "Incision",
+        "Contusion",
+        "Impaled object",
+        "Hematoma"
+      ],
+      "answer": 2,
+      "explanation": "Objects that penetrate the skin but remain in place are impaled objects.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Wound types",
+      "topic_n": 3
+    },
+    {
+      "question": "The bar patient has facial burns, facial abrasions, a bleeding abdominal laceration, and a contusion on his right lateral chest. Which of these injuries is LEAST likely to result in infection?",
+      "choices": [
+        "The contusion on his right lateral chest",
+        "The abdominal laceration",
+        "The burns to his face",
+        "The abrasions to his face"
+      ],
+      "answer": 0,
+      "explanation": "A contusion is a closed injury with the skin intact, so infectious organisms have no opening to enter, unlike the open laceration, burns, and abrasions.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Closed injuries and crush complications",
+      "topic_n": 4
+    },
+    {
+      "question": "How should a closed injury, such as the contusion on this patient's chest, be treated?",
+      "choices": [
+        "Direct pressure followed by a tourniquet",
+        "Warm compresses and massage of the area",
+        "Probing the area to check for hidden bleeding",
+        "Rest, ice, compression, elevation, and splinting"
+      ],
+      "answer": 3,
+      "explanation": "Closed injuries are treated with rest, ice, compression, elevation, and splinting.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Closed injuries and crush complications",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Three patients have bleeding under unbroken skin after blunt trauma. Match each description to the injury it describes. Every description is used, and each one matches exactly one injury.",
+      "targets": [
+        "Contusion",
+        "Hematoma",
+        "Ecchymosis"
+      ],
+      "items": [
+        {
+          "text": "A firm, tense lump that swells beneath unbroken skin minutes after a blow, growing as blood pools in the damaged tissue",
+          "target": 1
+        },
+        {
+          "text": "A flat blue-black discoloration over an injury from yesterday, with no raised lump",
+          "target": 2
+        },
+        {
+          "text": "A tender bruise where blood has spread through the tissue around a strike, with no distinct mass",
+          "target": 0
+        },
+        {
+          "text": "Blood collecting into a distinct, expanding mass inside damaged tissue under the skin",
+          "target": 1
+        },
+        {
+          "text": "Blunt-force soreness and discoloration spread diffusely through the tissue rather than pooled in one spot",
+          "target": 0
+        }
+      ],
+      "explanation": "A hematoma is blood pooled into a distinct, expanding mass within damaged tissue — the growing, tense lump is the discriminator. A contusion is the ordinary bruise: bleeding spread through the tissue. Ecchymosis is the flat discoloration itself, blood visible under the skin with no mass raised above the surface.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Closed injuries and crush complications",
+      "topic_n": 4
+    },
+    {
+      "question": "A forklift tips a heavy load onto a patient's leg, applying a great amount of force to the limb. This type of injury is a:",
+      "choices": [
+        "Penetrating wound",
+        "Crushing injury",
+        "Avulsion",
+        "Incision"
+      ],
+      "answer": 1,
+      "explanation": "An injury that occurs when a great amount of force is applied to the body is a crushing injury.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Closed injuries and crush complications",
+      "topic_n": 4
+    },
+    {
+      "question": "Hours after a leg fracture, a patient reports severe pain and a feeling of tightness in the leg. Swelling inside the muscle compartment is building pressure that threatens to cut off blood flow. This is:",
+      "choices": [
+        "Crush syndrome",
+        "A hematoma",
+        "A contusion",
+        "Compartment syndrome"
+      ],
+      "answer": 3,
+      "explanation": "Compartment syndrome is swelling in a confined space that produces dangerous pressure, which may cut off blood flow or damage sensitive tissue.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Closed injuries and crush complications",
+      "topic_n": 4
+    },
+    {
+      "question": "A worker's legs were trapped under rubble for five hours. Before he is freed, you are warned that he may develop a significant metabolic derangement that can lead to kidney failure. This condition is:",
+      "choices": [
+        "Crush syndrome",
+        "Compartment syndrome",
+        "Excited delirium",
+        "A hematoma"
+      ],
+      "answer": 0,
+      "explanation": "Crush syndrome is a metabolic derangement that develops when crushed body parts remain trapped for prolonged periods and can lead to renal failure.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Closed injuries and crush complications",
+      "topic_n": 4
+    },
+    {
+      "question": "The bar patient's abdominal laceration is still bleeding. What is the priority for treating this open wound?",
+      "choices": [
+        "Clean it",
+        "Flush it with sterile saline",
+        "Stop the bleeding",
+        "Probe it"
+      ],
+      "answer": 2,
+      "explanation": "Controlling bleeding comes before cleaning or flushing an open wound.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Bleeding control and wound care",
+      "topic_n": 5
+    },
+    {
+      "question": "You are holding direct pressure with a sterile bandage on a bleeding wound, but blood soaks through the dressing. What should you do next?",
+      "choices": [
+        "Remove the first dressing and replace it with a fresh one",
+        "Probe the wound to find the bleeding vessel",
+        "Stop pressure and let the wound clot on its own",
+        "Apply a second dressing and roller bandage over the first"
+      ],
+      "answer": 3,
+      "explanation": "If bleeding continues through the first dressing, apply a second dressing and roller bandage over the first rather than removing it.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Bleeding control and wound care",
+      "topic_n": 5
+    },
+    {
+      "question": "Bleeding from a patient's limb wound is profuse and cannot be managed with direct pressure and dressings. What is your next step?",
+      "choices": [
+        "Elevate the limb and wait for the bleeding to slow",
+        "Remove the dressings and reapply them more tightly",
+        "Apply a tourniquet",
+        "Pack the wound with ice"
+      ],
+      "answer": 2,
+      "explanation": "When bleeding is profuse and cannot be managed with direct pressure, apply a tourniquet to stop the blood loss.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Bleeding control and wound care",
+      "topic_n": 5
+    },
+    {
+      "question": "You need a dressing that seals a wound airtight, protecting it from air and bacteria. You should use a(n):",
+      "choices": [
+        "Gauze pad",
+        "Occlusive dressing",
+        "Adhesive strip",
+        "Triangular bandage"
+      ],
+      "answer": 1,
+      "explanation": "An occlusive dressing is an airtight dressing that protects a wound from air and bacteria.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Bleeding control and wound care",
+      "topic_n": 5
+    },
+    {
+      "question": "An EMT opens a sterile dressing, then sets it down on the ambulance bench while helping to lift the patient. When she picks it up again, her partner tells her to throw it away and open a fresh one, because infectious organisms from the bench are now on the dressing. The dressing has to be discarded because of:",
+      "choices": [
+        "Contamination",
+        "Evisceration",
+        "Compartment syndrome",
+        "Hematoma"
+      ],
+      "answer": 0,
+      "explanation": "Contamination is the presence of infectious organisms on or in objects such as dressings, water, food, and needles. The dressing looked clean, but once it touched a nonsterile surface it could no longer be trusted on an open wound — that invisible transfer is exactly what contamination means.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Bleeding control and wound care",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "The bar patient has facial burns, a bleeding abdominal laceration, and a chest contusion, with stable vital signs. Two of these actions come first for this patient and three come after those first priorities. Mark each action.",
+      "columns": [
+        "Do first for this patient",
+        "Do after the first priorities"
+      ],
+      "rows": [
+        {
+          "text": "Keep the airway open",
+          "answer": 0
+        },
+        {
+          "text": "Clean any open wounds",
+          "answer": 1
+        },
+        {
+          "text": "Take a full set of vital signs",
+          "answer": 1
+        },
+        {
+          "text": "Stop the burning process",
+          "answer": 1
+        },
+        {
+          "text": "Reassess the airway for swelling caused by the facial burns",
+          "answer": 0
+        }
+      ],
+      "explanation": "Airway comes first: facial burns can swell the airway shut, so keeping it open — and rechecking it for swelling — outranks everything else. He is already away from the fire, so the burning itself is over; wound cleaning and a full set of vital signs matter, but only after the airway is secured and being watched.",
+      "source": "Assessment in Action — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "At the garage, the mechanic complains of pain in his right thigh and ankle after his ankle was pinned under a tire and antifreeze drained over his thigh. What is the best approach to his condition?",
+      "choices": [
+        "The ankle crush injury is the top threat, so splint it before any further assessment",
+        "The extremity injuries are probably not life threatening, but a thorough primary assessment must rule out airway or breathing compromise, such as from inhaling antifreeze vapor",
+        "The thigh burns are the top threat, so begin flushing them before assessing the airway",
+        "He denies loss of consciousness, so he can be treated as stable without further assessment"
+      ],
+      "answer": 1,
+      "explanation": "Do not develop tunnel vision on the obvious extremity injuries; continue the primary assessment and rapid exam to rule out airway or breathing compromise and other life threats.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "The mechanic's respiratory effort is rapid and purse-lipped. At what point should you place oxygen on this patient?",
+      "choices": [
+        "Only after a complete set of vital signs is taken",
+        "Only if his pulse oximeter reading falls below 94%",
+        "As soon as possible, because he has respiratory distress and possible airway compromise",
+        "After his burns and ankle have been fully treated"
+      ],
+      "answer": 2,
+      "explanation": "Oxygen should be applied as soon as possible because the patient has respiratory distress and potential airway or respiratory compromise.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "format": "build-list",
+      "question": "The mechanic is still lying in the garage bay where antifreeze spilled. His respiratory effort is rapid and purse-lipped, and he has thigh burns and an injured ankle. Put these actions in the order you would carry them out.",
+      "options": [
+        "Take a complete set of vital signs once he is in the ambulance",
+        "Dress the thigh burns and splint the injured ankle",
+        "Remove the mechanic from the garage bay where the antifreeze spilled",
+        "Assess his airway and breathing and place oxygen for his respiratory distress"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "Scene first: he comes out of the toxic environment before anything else, because antifreeze vapor threatens his airway — and yours. With respiratory distress, oxygen goes on as soon as possible. A complete set of vital signs waits until he is in the ambulance, clear of the spill, and the burns and ankle — probably not life threatening — are treated after the airway and breathing are handled.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "The mechanic has burns, a possible ankle fracture, and possible inhalation exposure. What determines which injury you address first?",
+      "choices": [
+        "Which injury the patient says hurts the most",
+        "Which injury is most visible on arrival",
+        "Whether an injury is life threatening or limb threatening, addressing airway, breathing, circulation, and possible spinal injury first",
+        "Which injury will take the longest to treat"
+      ],
+      "answer": 2,
+      "explanation": "Injuries that compromise airway, breathing, or circulation, or threaten the limb or spine, are addressed before less urgent injuries.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "After cutting away the mechanic's antifreeze-soaked pant legs and rinsing his legs with a hose, how should you treat his burns?",
+      "choices": [
+        "Flush the area gently with water again to remove any remaining residue, then cover with dry, sterile dressings",
+        "Apply burn ointment and cover with wet dressings",
+        "Apply ice directly to the blisters to stop the burning",
+        "Leave the burns uncovered so they can air dry"
+      ],
+      "answer": 0,
+      "explanation": "For this chemical-related burn, gently flush with water to remove remaining residue, then cover the burns with dry, sterile dressings.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "En route, the mechanic's vital signs are: respiratory rate 20 and unlabored, pulse 84 and regular, blood pressure 128/78 mm Hg, and SpO2 99%. Does he appear to be developing shock?",
+      "choices": [
+        "Yes, because all burn patients develop shock",
+        "Yes, because his respiratory rate is above normal",
+        "It is impossible to tell without his temperature",
+        "No, because he is neither tachycardic nor hypotensive"
+      ],
+      "answer": 3,
+      "explanation": "Without tachycardia or hypotension, his vital signs do not show developing shock.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "Which information should you include in your verbal report to the receiving facility about the mechanic?",
+      "choices": [
+        "His complete SAMPLE history in full detail before anything else",
+        "The mechanism of injury, the injuries found including burn degree and extent, the treatment provided and its results, and his vital signs",
+        "Only his chief complaint and your ETA",
+        "His insurance information and next of kin contact details"
+      ],
+      "answer": 1,
+      "explanation": "The report covers the mechanism of injury, a summary of injuries including burn degree and extent, treatment provided and its results, and vital signs; the full SAMPLE history is usually given on arrival unless pertinent now.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "Why is determining the degree and nature of the mechanic's burns, and including it in your verbal report, vital to his outcome?",
+      "choices": [
+        "It determines whether the hospital will accept the patient",
+        "It tells the hospital how stable he is, what immediate treatment may be needed, and what complications, such as pneumonitis from inhaled vapors or infection, may occur",
+        "It is needed so the hospital can bill the correct burn code",
+        "It replaces the need to report his vital signs"
+      ],
+      "answer": 1,
+      "explanation": "Burn degree and nature help the hospital judge his stability, prepare immediate treatment such as further flushing, and anticipate complications like pneumonitis or infection.",
+      "source": "Case Study — Chapter 27",
+      "topic": "Assessment priorities and the burn case",
+      "topic_n": 6
+    },
+    {
+      "question": "A burn patient's injury has blistered and is intensely painful, and at the hospital the surgeon notes that if this layer's sweat glands and hair follicles are destroyed, the skin will not be able to regrow itself there. The burn has reached the layer of skin that contains the follicles, glands, nerve endings, and blood vessels — the:",
+      "choices": [
+        "Epidermis",
+        "Fascia",
+        "Mucous membrane",
+        "Dermis"
+      ],
+      "answer": 3,
+      "explanation": "The dermis is the inner layer of skin containing hair follicles, sweat glands, nerve endings, and blood vessels. Its contents explain the whole picture: severed nerve endings make the burn intensely painful, its blood vessels feed the blistering, and its glands and follicles are the skin's only means of regrowing — the epidermis above it is just the thin, watertight outer layer.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Skin layers and related terms",
+      "topic_n": 7
+    },
+    {
+      "question": "While helping to expose a deep leg wound, you see the muscle wrapped in a tough, shiny, fiber-like sheet — the same kind of connective tissue you can see wrapping the tendons, ligaments, and blood vessels nearby. This wrapping tissue is called:",
+      "choices": [
+        "Fascia",
+        "Dermis",
+        "Epidermis",
+        "Hematoma"
+      ],
+      "answer": 0,
+      "explanation": "Fascia is the fiber-like connective tissue that covers arteries, veins, tendons, and ligaments — and wraps muscle as well. It is the tough sheet that gives those structures their wrapping; the dermis and epidermis are skin layers, not the wrapping of deeper structures.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Skin layers and related terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient receiving oxygen by nasal cannula complains that the inside of her nose and mouth feel painfully dry and raw. Those surfaces are lined with a moist tissue — the same kind of lining found in all body cavities and passages that communicate directly or indirectly with the outside environment. That lining tissue is the:",
+      "choices": [
+        "Fascia",
+        "Dermis",
+        "Mucous membranes",
+        "Epidermis"
+      ],
+      "answer": 2,
+      "explanation": "Mucous membranes line body cavities and passages that communicate with the outside environment — the nose, mouth, airways, and similar passages. Their moisture is part of the job, which is why dry oxygen flow leaves them raw: the lining being dried out is mucous membrane, not ordinary skin.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Skin layers and related terms",
+      "topic_n": 7
+    },
+    {
+      "question": "Police call you to a man running in and out of traffic on a hot night. He is sweating heavily, shouting at people who are not there, disoriented, and hallucinating; he seems not to feel pain, and he keeps fighting even as several officers hold him down. The crew should recognize this dangerous behavioral state as:",
+      "choices": [
+        "Crush syndrome",
+        "Compartment syndrome",
+        "Contusion",
+        "Excited delirium"
+      ],
+      "answer": 3,
+      "explanation": "Excited delirium is a serious behavioral condition in which a person exhibits agitated behavior combined with disorientation, hallucinations, or delusions. The full scene is the warning: superhuman-seeming strength, insensitivity to pain, and relentless struggling make it a medical emergency with a real risk of sudden collapse, not just a police problem.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Skin layers and related terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A young child was asleep in a bedroom where a bat was later found flying around the room. The bat was captured, and the laboratory confirmed it was infected with the rabies virus. In the crew's documentation, an animal carrying this infection is described as:",
+      "choices": [
+        "Contaminated",
+        "Avulsed",
+        "Rabid",
+        "Eviscerated"
+      ],
+      "answer": 2,
+      "explanation": "An animal infected with rabies is described as rabid. The word matters in the report because it triggers the next step: anyone exposed to a rabid animal — including a child who slept in a room with a bat, where a bite can go unnoticed — needs prompt evaluation for post-exposure treatment.",
+      "source": "Flashcards — Chapter 27",
+      "topic": "Skin layers and related terms",
+      "topic_n": 7
+    }
+  ]
+}

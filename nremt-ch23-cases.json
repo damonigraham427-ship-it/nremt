@@ -1,0 +1,507 @@
+{
+  "questions": [
+    {
+      "question": "You and your partner are dispatched to a house for an attempted suicide. A young woman runs out the front door screaming that her friend inside is crying and threatening to kill herself. What is your first step?",
+      "choices": [
+        "Begin a scene assessment and gather more information, especially whether there is any risk to your crew",
+        "Enter the house immediately and start trying to calm the patient",
+        "Ask the friend to bring the patient outside to you",
+        "Stage a block away and wait for the patient to come out on her own"
+      ],
+      "answer": 0,
+      "explanation": "Scene assessment comes first on a behavioral call: you need to know about possible weapons nearby or a toxic exposure, such as carbon monoxide or gases from mixed household cleaners, before you commit to the scene.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Scene safety and first steps",
+      "topic_n": 1
+    },
+    {
+      "question": "On that same attempted-suicide call, what is the right move regarding law enforcement?",
+      "choices": [
+        "Do not involve the police, because their presence always upsets psychiatric patients",
+        "Request law enforcement; in many jurisdictions officers enter the premises first while EMS stages at a safe distance",
+        "Call the police only after the patient actually becomes violent",
+        "Have the police transport the patient in the patrol car so EMS can clear"
+      ],
+      "answer": 1,
+      "explanation": "Law enforcement should be requested on a call like this, and in many jurisdictions officers go in first while responders stage at a safe distance; if EMS enters first, police still add security if things destabilize.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Scene safety and first steps",
+      "topic_n": 1
+    },
+    {
+      "question": "You are called to an alley for a man who is acting strangely. Bystanders say he was fighting with police a short time ago. Which scene safety plan is correct?",
+      "choices": [
+        "Approach him quickly before he has a chance to run",
+        "Park the ambulance directly behind the patient so he cannot leave the alley",
+        "Make sure police have checked him for weapons, know where your safe exit is, and park the ambulance so you can make a hasty retreat if necessary",
+        "Wait in the ambulance until the patient calms down completely on his own"
+      ],
+      "answer": 2,
+      "explanation": "Never enter a scene with a potential for violence without police assistance, confirm the patient has been relieved of weapons before approaching, and plan your egress and ambulance position for a fast retreat.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Scene safety and first steps",
+      "topic_n": 1
+    },
+    {
+      "question": "A neighbor tells you about Charlie, a 57-year-old veteran: he got back from Afghanistan about 6 months ago, he was medically discharged from the Army, his wife threw him out of the house a few weeks ago, and she says he has had frequent angry outbursts. Which of these points is the most important to your care?",
+      "choices": [
+        "He got back from Afghanistan about 6 months ago",
+        "He was in the Army but was medically discharged",
+        "She threw him out of the house a few weeks ago",
+        "His wife said he has had frequent angry outbursts"
+      ],
+      "answer": 3,
+      "explanation": "A recent pattern of angry outbursts tells you the most about how this patient is behaving and the risk he may pose; the other details are background history.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Assessing the returning veteran",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "You are piecing together Charlie's story before you approach him. Sort each detail: three tell you about his current behavior and the risk he poses tonight, and two are background history.",
+      "columns": [
+        "Current behavior — bears on tonight's risk",
+        "Background history"
+      ],
+      "rows": [
+        {
+          "text": "He has had frequent angry outbursts in recent weeks",
+          "answer": 0
+        },
+        {
+          "text": "He got back from Afghanistan about 6 months ago",
+          "answer": 1
+        },
+        {
+          "text": "He was medically discharged from the Army",
+          "answer": 1
+        },
+        {
+          "text": "He believes tonight's leftover fireworks were an IED attack",
+          "answer": 0
+        },
+        {
+          "text": "He is cowering in fear, insisting he is in Afghanistan",
+          "answer": 0
+        }
+      ],
+      "explanation": "What bears on tonight is how Charlie is behaving and what he is experiencing now: a recent pattern of angry outbursts, and a live break from reality in which fireworks become an IED attack and he believes he is back in Afghanistan. When he returned and how he was discharged are background — they explain his history, not his current behavior.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Assessing the returning veteran",
+      "topic_n": 2
+    },
+    {
+      "question": "Charlie is cowering in fear, insists he is in Afghanistan, and is reacting to an attack that did not happen. Which psychological condition best fits this presentation?",
+      "choices": [
+        "Alzheimer disease",
+        "Anxiety and a possible psychotic illness",
+        "Depression",
+        "Hypertension"
+      ],
+      "answer": 1,
+      "explanation": "His fear and anxiety, combined with believing things that are not real, fit anxiety with a possible psychotic illness; hypertension is one of his medical problems, not the psychological picture.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Assessing the returning veteran",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following statements about the returning combat veteran is true?",
+      "choices": [
+        "Guilt, shame, paranoia, and hostility are rare in combat veterans",
+        "Alcohol and drug use is a common way to activate the sympathetic nervous system",
+        "A person's altered consciousness can allow them to continue functioning under negative conditions",
+        "Suicide is rare in these patients"
+      ],
+      "answer": 2,
+      "explanation": "Altered consciousness is one way a person keeps functioning under negative conditions; the other statements are false — guilt, shame, paranoia, and hostility are not rare, and suicide is a real risk in this population.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Assessing the returning veteran",
+      "topic_n": 2
+    },
+    {
+      "question": "Charlie allows you to approach but still seems very afraid. Which statement is most likely to help you provide care for him?",
+      "choices": [
+        "I know how you feel",
+        "I'm sorry about your loss",
+        "It wasn't an IED; it was just fireworks",
+        "Come with me, and let's go to a place where they can help you"
+      ],
+      "answer": 3,
+      "explanation": "Inviting him to go somewhere he can get help moves care forward without arguing with what he believes or claiming to share feelings you cannot share.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Communication and approach",
+      "topic_n": 3
+    },
+    {
+      "question": "Charlie is anxious and fearful, and his behavior could change without warning. Which approach is best when you go up to him?",
+      "choices": [
+        "Appear relaxed and in control, use a relaxed and friendly tone, introduce yourself, and use his name",
+        "Approach silently so your voice does not startle him",
+        "Avoid using his name until he has completely calmed down",
+        "Speak in a loud, commanding voice so he feels someone is in charge"
+      ],
+      "answer": 0,
+      "explanation": "A relaxed, friendly approach, introducing yourself and using the patient's name, helps him relate to you as a person and understand you are honestly interested in helping him.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Communication and approach",
+      "topic_n": 3
+    },
+    {
+      "question": "Charlie has high blood pressure and diabetes, but he has had no medication available, and it is unclear when he last ate. Which treatment would be appropriate for him?",
+      "choices": [
+        "A sedative medication",
+        "Glucose, if ALS confirms that his level is low",
+        "Oxygen by mask",
+        "His high blood pressure medication"
+      ],
+      "answer": 1,
+      "explanation": "A diabetic who has missed medication and meals may have a low blood glucose driving his behavior, so glucose is appropriate once ALS confirms the level is low.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Medical causes behind behavior",
+      "topic_n": 4
+    },
+    {
+      "question": "Before settling on a psychiatric explanation for Charlie's behavior, which set of medical problems should you be considering?",
+      "choices": [
+        "A fractured hip, sepsis, and a stroke",
+        "Asthma, anaphylaxis, and carbon monoxide poisoning",
+        "Blood glucose that is too high or too low, head injury, hypertensive crisis, and dehydration",
+        "Appendicitis, kidney stones, and meningitis"
+      ],
+      "answer": 2,
+      "explanation": "His glucose may be high without insulin or low without food, his head is bleeding and he has a headache, his blood pressure may be uncontrolled without medication, and his heavy clothing in hot weather raises dehydration — all can drive his behavior.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Medical causes behind behavior",
+      "topic_n": 4
+    },
+    {
+      "question": "Inside the house you find a girl in her early teens, conscious and alert, threatening to kill herself. Her parents are out of town and cannot be reached, and she is home alone until tomorrow. What is your consent position for treating and transporting her?",
+      "choices": [
+        "You cannot treat or transport her until a parent gives permission",
+        "Only a law enforcement officer can consent to treatment for a minor",
+        "You must wait at the house until her parents return tomorrow afternoon",
+        "Implied consent applies, because you can assume her parents would want their child kept safe and treated"
+      ],
+      "answer": 3,
+      "explanation": "Because she is a minor whose parents cannot be reached, implied consent applies: you assume the parents would want their child to be safe and receive treatment if needed.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Consent, history, and the suicidal patient",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "Inside the house you find a girl in her early teens, conscious and alert, threatening to kill herself; her parents are out of town and cannot be reached. Put your information-gathering steps in the order they should happen.",
+      "options": [
+        "Ask about any past attempts and her psychiatric history",
+        "Determine whether she has already injured herself or taken anything",
+        "Explain that she will be transported, and keep her in direct observation",
+        "Assess her access to medications in the home, and check the scene for pill bottles",
+        "Ask whether she has a specific plan for how she would kill herself"
+      ],
+      "order": [
+        1,
+        4,
+        0,
+        3,
+        2
+      ],
+      "explanation": "Immediate safety comes first: whether she has already harmed herself, and whether she has a plan. Her history matters next — a past attempt shows she has acted on dangerous behavior before and is capable of planning a method. Then her access to medications, checked on scene. Throughout, she is told she will be transported and kept in direct observation.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Consent, history, and the suicidal patient",
+      "topic_n": 5
+    },
+    {
+      "question": "Her history includes an attempt last year, when she took an entire bottle of her mother's diazepam. Why is that history pertinent to the current situation?",
+      "choices": [
+        "It is not pertinent; every call should be judged on its own",
+        "It shows she has had emotional instability, has acted on dangerous behavior before, and is capable of planning a method to kill herself",
+        "It means pills are the only method she would ever use",
+        "It proves she is only seeking attention this time"
+      ],
+      "answer": 1,
+      "explanation": "A past attempt shows emotional instability and that she has already demonstrated the ability to plan a method of suicide, which raises the concern for this call.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Consent, history, and the suicidal patient",
+      "topic_n": 5
+    },
+    {
+      "question": "She insists she has not done anything to injure herself today, but she may not be truthful. What is your next step?",
+      "choices": [
+        "Accept her answer at face value and clear the scene",
+        "Have both crew members search the house while she waits alone",
+        "Keep asking whether she took pills or harmed herself in any way while your partner assesses the scene for pill bottles, and explain that you will be transporting her to the hospital",
+        "Ask her friend to keep an eye on her while you finish your paperwork outside"
+      ],
+      "answer": 2,
+      "explanation": "Keep communicating to build trust and keep asking about self-harm, while your partner checks the scene for pill bottles and you keep your full attention on the patient; she will be transported.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Consent, history, and the suicidal patient",
+      "topic_n": 5
+    },
+    {
+      "question": "Charlie is fearful and cowering against the wall, but he is cooperating and allowing you to care for him. Would it be wise to restrain him to the stretcher?",
+      "choices": [
+        "Yes; he is potentially violent",
+        "Yes; it is best to restrain psychiatric patients",
+        "No; restraint is unethical in every situation",
+        "No; restraint may simply aggravate the situation"
+      ],
+      "answer": 3,
+      "explanation": "He is cooperating, and restraining him could simply aggravate the situation; restraint is not routine for psychiatric patients.",
+      "source": "Assessment in Action — Chapter 23",
+      "topic": "Restraints and transport",
+      "topic_n": 6
+    },
+    {
+      "question": "The teen barricades herself in the bathroom, and police break down the door and restrain her. What should you do to treat this patient now?",
+      "choices": [
+        "Transport her to the hospital, keep talking to her in a calm, steady voice, notify the hospital that you are bringing in a possibly suicidal patient in restraints, and consider ALS medication if her combativeness increases despite the restraints",
+        "Remove the restraints now that she is in the ambulance",
+        "Transport without speaking to her, since talking will only upset her",
+        "Let law enforcement transport her alone in the patrol car"
+      ],
+      "answer": 0,
+      "explanation": "She must be transported; calm, steady reassurance continues during care, the hospital should be notified to prepare, and ALS sedation can be considered if combativeness escalates despite restraints.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Restraints and transport",
+      "topic_n": 6
+    },
+    {
+      "question": "Now that law enforcement has restrained the teen, what should you do about the restraints during transport?",
+      "choices": [
+        "Place her face down so she cannot kick at the crew",
+        "Maintain the restraints, transport her in a position that keeps her airway open and does not restrict chest wall movement, reassess circulation distal to the restraints, and have the officer ride along if handcuffs were used",
+        "Remove the restraints once the ambulance doors are closed",
+        "Loosen the restraints every few minutes so she stays comfortable"
+      ],
+      "answer": 1,
+      "explanation": "Restraints stay on once placed; positioning must protect the airway and chest movement, circulation beyond the restraints needs reassessment, and an officer should ride along if handcuffs might need to come off in an emergency.",
+      "source": "Case Study — Chapter 23",
+      "topic": "Restraints and transport",
+      "topic_n": 6
+    },
+    {
+      "question": "A wife tells you, 'He's just not acting like himself — he paces the house, won't answer questions, and stares at the walls.' On your report you document what she is describing: the way he functions and acts in response to the people and things around him. You are documenting his:",
+      "choices": [
+        "psychosis",
+        "behavioral crisis",
+        "behavior",
+        "altered mental status"
+      ],
+      "answer": 2,
+      "explanation": "Behavior is the way a person functions or acts in response to his or her environment. Changes from a patient's normal behavior are often the first sign of a behavioral or medical problem.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each presentation to the term that fits it.",
+      "targets": [
+        "Psychosis",
+        "Organic brain syndrome",
+        "Functional disorder"
+      ],
+      "items": [
+        {
+          "text": "Insists the television is sending him coded orders and hears voices commenting on his actions; he cannot be talked out of either belief",
+          "target": 0
+        },
+        {
+          "text": "Confused and repetitive an hour after a blow to the head, with bruising of the brain tissue itself",
+          "target": 1
+        },
+        {
+          "text": "Thinking and behavior clearly changed, but blood tests, scans, and toxicology all come back normal",
+          "target": 2
+        },
+        {
+          "text": "Believes the neighbors are plotting against him and hears voices, with beliefs he cannot be reasoned out of",
+          "target": 0
+        },
+        {
+          "text": "Temporary confusion after a head injury disturbs the physical functioning of the brain",
+          "target": 1
+        }
+      ],
+      "explanation": "Psychosis is a state of lost contact with reality, marked by delusions and hallucinations the patient cannot be reasoned out of. Organic brain syndrome is temporary or permanent dysfunction caused by a disturbance in the physical functioning of brain tissue itself — bruising from a head injury, for example. A functional disorder is abnormal functioning with no known physiologic reason, which is why the workup comes back normal.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient's thinking and behavior have clearly changed, so the hospital works him up for a physical cause — blood tests, scans, toxicology — and everything comes back normal. There is no known physiologic reason for the abnormal functioning. A disorder of this type is classified as a:",
+      "choices": [
+        "functional disorder",
+        "organic brain syndrome",
+        "psychosis",
+        "behavioral crisis"
+      ],
+      "answer": 0,
+      "explanation": "A functional disorder is one in which an organ system functions abnormally with no known physiologic reason. When a physical disturbance of the brain itself is found, it is an organic problem instead.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Eight months ago a woman survived a wreck in which she was trapped and believed she would die. She still has nightmares about it, avoids driving past the scene, and startles at the sound of brakes. This delayed stress reaction to that earlier incident is:",
+      "choices": [
+        "depression",
+        "posttraumatic stress disorder",
+        "excited delirium",
+        "schizophrenia"
+      ],
+      "answer": 1,
+      "explanation": "Posttraumatic stress disorder is a delayed stress reaction to a prior incident — often one involving physical harm or the threat of it — with unresolved issues about the incident that keep resurfacing.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Depression, schizophrenia, and bipolar illness look very different from one another, but they belong to one broad category: illnesses with psychological or behavioral symptoms and impairment in functioning, arising from social, psychological, genetic, physical, chemical, or biologic disturbances. That category is:",
+      "choices": [
+        "functional disorder",
+        "behavioral crisis",
+        "psychiatric disorder",
+        "organic brain syndrome"
+      ],
+      "answer": 2,
+      "explanation": "A psychiatric disorder is an illness with psychological or behavioral symptoms and impairment in functioning, caused by a social, psychological, genetic, physical, chemical, or biologic disturbance.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A man's family reports that over the past month he has stopped feeding himself, getting dressed, and bathing — the basic self-care tasks a person normally handles in a day. He is having difficulty with his:",
+      "choices": [
+        "behavioral crisis",
+        "organic brain syndrome",
+        "functional disorder",
+        "activities of daily living"
+      ],
+      "answer": 3,
+      "explanation": "Eating, dressing, and bathing are activities of daily living — the basic tasks a person usually accomplishes during a normal day. Losing the ability to do them is a key sign that a behavioral problem is interfering with life.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "For several weeks a patient has felt sad, hopeless, and discouraged nearly every day. She has lost interest in her usual activities but is eating, dressing, and caring for herself, and she denies any wish to harm herself. This persistent mood is best described as:",
+      "choices": [
+        "depression",
+        "excited delirium",
+        "behavioral crisis",
+        "functional disorder"
+      ],
+      "answer": 0,
+      "explanation": "Depression is a persistent mood of sadness, despair, and discouragement. It can be a disorder on its own or a symptom of another disorder.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A 22-year-old has gradually changed over the past year: he believes neighbors are plotting against him, hears voices, has lost interest in everything he used to enjoy, and his speech has become hard to follow. The symptoms are slowly becoming more prominent. This pattern fits:",
+      "choices": [
+        "depression",
+        "schizophrenia",
+        "psychosis",
+        "excited delirium"
+      ],
+      "answer": 1,
+      "explanation": "Schizophrenia is a complex disorder with onset typically in early adulthood; delusions, hallucinations, loss of interest in pleasure, and erratic speech develop and become more prominent over time.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Police have a man pinned on the pavement who is screaming incoherently, drenched in sweat, and fighting with what officers describe as superhuman strength. He is disoriented and appears to be hallucinating, and his skin is hot to the touch. This dangerous combination of severe agitation, disorientation, and hallucinations is:",
+      "choices": [
+        "schizophrenia",
+        "depression",
+        "excited delirium",
+        "functional disorder"
+      ],
+      "answer": 2,
+      "explanation": "Excited delirium — also called agitated delirium — is severely agitated behavior combined with disorientation, hallucinations, or delusions. It is a medical emergency: patients can overheat and die suddenly, so it is treated as both a behavioral and a medical crisis.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Not every disturbed patient is in a behavioral health emergency. Sort each situation: three have crossed into an emergency because the behavior now threatens safety, and two are crises that have not.",
+      "columns": [
+        "Behavioral health emergency — safety is threatened",
+        "Behavioral crisis — no immediate threat"
+      ],
+      "rows": [
+        {
+          "text": "Holds a knife and says he is going to kill himself tonight",
+          "answer": 0
+        },
+        {
+          "text": "Paces the house, will not answer questions, and stares at the walls",
+          "answer": 1
+        },
+        {
+          "text": "Threatens to kill his wife during an argument",
+          "answer": 0
+        },
+        {
+          "text": "Has nightmares about a wreck eight months ago and avoids driving past the scene",
+          "answer": 1
+        },
+        {
+          "text": "Screaming incoherently, drenched in sweat, fighting with what officers call superhuman strength, and hallucinating",
+          "answer": 0
+        }
+      ],
+      "explanation": "A behavioral health emergency is an emergency in which abnormal behavior threatens a person's own health and safety or the health and safety of another — a stated intent to kill himself or his wife, or the excited-delirium picture of severe agitation with disorientation and hallucinations. Disturbed behavior without that threat — withdrawal and pacing, or a delayed stress reaction with nightmares and avoidance — is a behavioral crisis: serious, but not yet an emergency.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "An hour after taking a blow to the head in a fall, a patient is confused, repetitive, and not himself. Imaging shows bruising of the brain tissue itself — a physical disturbance in how the brain tissue is functioning. This temporary dysfunction is:",
+      "choices": [
+        "organic brain syndrome",
+        "functional disorder",
+        "psychosis",
+        "behavioral crisis"
+      ],
+      "answer": 0,
+      "explanation": "Organic brain syndrome is temporary or permanent dysfunction of the brain caused by a disturbance in the physical or physiologic functioning of brain tissue — the opposite pattern from a functional disorder, in which no physiologic cause is found.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A diabetic patient's husband says, 'She was fine at breakfast, but now her thinking is cloudy and she's behaving strangely.' You recognize this change in how she thinks and behaves as a warning sign that something may be wrong in her central nervous system or elsewhere in her body. That finding is called:",
+      "choices": [
+        "behavior",
+        "altered mental status",
+        "organic brain syndrome",
+        "behavioral crisis"
+      ],
+      "answer": 1,
+      "explanation": "Altered mental status is a change in the way a person thinks and behaves that may signal disease in the central nervous system or elsewhere in the body — in this case, a medical cause like low blood sugar must be ruled out before blaming behavior.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A man's reactions to a string of bad events have grown until he can no longer eat, dress, or bathe normally, and his life has been thrown into major upheaval — but he is not threatening to harm himself or anyone else. He has reached the point of a:",
+      "choices": [
+        "behavioral health emergency",
+        "psychosis",
+        "behavioral crisis",
+        "functional disorder"
+      ],
+      "answer": 2,
+      "explanation": "A behavioral crisis is the point at which a person's reactions to events interfere with activities of daily living and cause a major interruption in life. It becomes a behavioral health emergency when the behavior threatens health or safety.",
+      "source": "Flashcards — Chapter 23",
+      "topic": "Key terms and conditions",
+      "topic_n": 7
+    }
+  ]
+}

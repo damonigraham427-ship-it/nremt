@@ -1,0 +1,629 @@
+{
+  "questions": [
+    {
+      "question": "Your unit is dispatched to a construction site for a blast injury. Fire department personnel arrived first and radio that the scene is safe. Before anything else, what is the first important factor you must consider in this scenario?",
+      "choices": [
+        "Mechanism of injury",
+        "Scene safety",
+        "Level of consciousness",
+        "Apparent injuries"
+      ],
+      "answer": 1,
+      "explanation": "Scene safety is always the first consideration, ahead of mechanism of injury, level of consciousness, and apparent injuries — even when another agency has already reported the scene safe.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Scene safety and assessment priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "With scene safety addressed for the blast patient, which factor should you consider next?",
+      "choices": [
+        "Mechanism of injury",
+        "Apparent injuries",
+        "Level of consciousness",
+        "Transport destination"
+      ],
+      "answer": 2,
+      "explanation": "After scene safety, the next factor to consider in this sequence is the patient's level of consciousness.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Scene safety and assessment priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "The blast patient was blown forward onto gravel and now has bruising across his chest and abdomen with worsening trouble breathing, yet only minor visible wounds. Which aspect of how he was injured should make you suspect a serious injury?",
+      "choices": [
+        "He never lost consciousness",
+        "He landed on a gravel surface",
+        "A blast can drive projectiles and pressure forces through anyone within the blast radius",
+        "He remembers the entire event"
+      ],
+      "answer": 2,
+      "explanation": "A blast injury can involve a varied amount of projectiles that can injure victims within the blast radius, and these injuries can be very serious even when external wounds look minor.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Scene safety and assessment priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "On examination, the blast patient has minor bleeding from his ears and tells you he cannot hear well. The bleeding from his ears is most likely an indication of:",
+      "choices": [
+        "Tympanic membrane rupture",
+        "Internal hemorrhaging",
+        "Cardiac distress",
+        "An ocular cavity injury"
+      ],
+      "answer": 0,
+      "explanation": "Bleeding from the ears after a blast, together with hearing difficulty, points to a ruptured tympanic membrane (eardrum) from the blast pressure.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "You determine that the blast patient is experiencing internal bleeding. What should you do first?",
+      "choices": [
+        "Apply pressure dressings",
+        "Administer oxygen",
+        "Immobilize the injury",
+        "Apply cold packs"
+      ],
+      "answer": 1,
+      "explanation": "For a patient with internal bleeding, the first action among these choices is to administer oxygen; pressure dressings and cold packs are measures for external injuries.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "On a trauma call you have to sort out where the bleeding is. For each picture, decide where it belongs: three describe internal bleeding — bleeding inside the body — and three describe external bleeding you can see coming out.",
+      "columns": [
+        "Internal bleeding",
+        "External bleeding"
+      ],
+      "rows": [
+        {
+          "text": "Bruised chest and abdomen, vomiting blood, blood pressure falling",
+          "answer": 0
+        },
+        {
+          "text": "Bright-red blood spurting in pulses from a deep cut on the wrist",
+          "answer": 1
+        },
+        {
+          "text": "Black, tarry stools in a patient who feels weak and lightheaded",
+          "answer": 0
+        },
+        {
+          "text": "Blood soaking through a dressing on a forearm wound",
+          "answer": 1
+        },
+        {
+          "text": "A firm, steadily enlarging mass under unbroken skin in a crushed thigh",
+          "answer": 0
+        },
+        {
+          "text": "A nosebleed, with blood running out of the nostril",
+          "answer": 1
+        }
+      ],
+      "explanation": "Internal bleeding hides: blood in the stomach or gut shows up as vomited blood or black, tarry stools, and blood collecting in tissue or a body cavity shows up as bruising, swelling, and falling pressure rather than a visible stream. External bleeding announces itself — spurting, soaking a dressing, or running from the nose.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "What should the effective primary treatment of this patient with suspected severe internal bleeding consist of?",
+      "choices": [
+        "Tourniquet use",
+        "Direct pressure",
+        "Placing the patient in the recovery position",
+        "Rapid transport"
+      ],
+      "answer": 3,
+      "explanation": "Internal bleeding cannot be controlled with pressure or a tourniquet in the field, so rapid transport to definitive care is the primary treatment.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "Which is the best position in which to immobilize and transport this patient?",
+      "choices": [
+        "Left lateral recumbent",
+        "Supine",
+        "Fowler position",
+        "Prone"
+      ],
+      "answer": 1,
+      "explanation": "This patient with suspected internal bleeding should be immobilized and transported supine.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "The patient reports that the entire front of his body hurts, but you find no deep or mortal external wounds — only cuts and bruises to his arms and bruising of his chest and abdomen. His pain is most likely the result of:",
+      "choices": [
+        "External injuries",
+        "Internal injuries",
+        "The gravel surface he landed on",
+        "Anxiety about the explosion"
+      ],
+      "answer": 1,
+      "explanation": "Since there are no apparent external deep or mortal wounds, it can be assumed the pain is the result of internal injuries.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "The blast patient's blood pressure has now fallen. What is the significance of hypotension in this patient?",
+      "choices": [
+        "It is an early, mild sign of shock",
+        "It is a late sign of shock indicating decompensation, most likely from severe internal bleeding",
+        "It shows the internal bleeding has stopped",
+        "It indicates an isolated head injury"
+      ],
+      "answer": 1,
+      "explanation": "Hypotension is a late sign of shock, indicating decompensation. Given the contusions to his chest and abdomen, he most likely has severe internal bleeding and needs prompt transport to a trauma center.",
+      "source": "Assessment in Action — Chapter 26",
+      "topic": "Internal bleeding: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "You are dispatched to a cabinetmaking shop, where a conscious 27-year-old man ran his arm into a band saw about 10 minutes ago. He is holding a rag against the wound, and the rag is saturated with bright-red blood. What does the bright-red color of the blood suggest about the injury?",
+      "choices": [
+        "It is venous bleeding",
+        "It is capillary bleeding",
+        "It is bleeding from a lymph vessel",
+        "It is arterial bleeding"
+      ],
+      "answer": 3,
+      "explanation": "Bright-red blood is usually indicative of arterial bleeding.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Controlling external bleeding",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "The cabinetmaker's arm bleeding has not stopped after roughly 10 minutes of him holding a rag on it. Put the bleeding-control steps in the order you would do them.",
+      "options": [
+        "Apply a tourniquet above the wound and note the time it was applied",
+        "Apply firm direct pressure with a dressing",
+        "Arrange rapid transport while keeping the bleeding controlled",
+        "Add a pressure dressing and maintain pressure"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Direct pressure comes first, then a pressure dressing while you keep pressure on. If life-threatening bleeding is not controlled quickly, do not keep stacking dressings — apply a tourniquet, even before addressing airway and breathing, and note the time. Then transport rapidly, keeping the bleeding controlled on the way.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Controlling external bleeding",
+      "topic_n": 3
+    },
+    {
+      "question": "During transport, you find that the dressing on the saw wound has become saturated with blood. What should you do about the saturated dressing before adding more dressings?",
+      "choices": [
+        "Leave it in place and apply additional dressings over it",
+        "Remove it so the new dressing contacts the wound directly",
+        "Remove it and irrigate the wound before redressing",
+        "Remove it and replace it with a tourniquet in all cases"
+      ],
+      "answer": 0,
+      "explanation": "Do not remove saturated dressings, because you may reopen areas that are starting to clot. Add dressings over them; if a tourniquet has been applied, you may consider tightening it further or adding a second tourniquet proximal to the first, if permitted by protocol.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Controlling external bleeding",
+      "topic_n": 3
+    },
+    {
+      "question": "A deep laceration on a patient's forearm is bleeding heavily. Direct pressure and a plain pressure dressing are not controlling it, and the wound is deep enough to pack. You open a dressing that carries an agent designed to help the blood clot faster and pack it firmly into the wound. What kind of dressing are you using?",
+      "choices": [
+        "Junctional tourniquet",
+        "Pelvic binder",
+        "Hemostatic dressing",
+        "Plain pressure dressing"
+      ],
+      "answer": 2,
+      "explanation": "A hemostatic dressing is impregnated with a chemical compound that assists with clot formation. It is the choice when a deep, packable wound keeps bleeding through plain gauze and direct pressure; a junctional tourniquet is for junction wounds, and a pelvic binder is for the pelvis.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Controlling external bleeding",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient is bleeding hard from a deep wound high in the groin, right where the leg meets the torso. The wound sits too high for a regular tourniquet to get above it, and direct pressure alone is not holding. Which device is made to compress and control bleeding at a junction like this?",
+      "choices": [
+        "Hemostatic dressing",
+        "Pelvic binder",
+        "Junctional tourniquet",
+        "Standard limb tourniquet"
+      ],
+      "answer": 2,
+      "explanation": "A junctional tourniquet provides proximal compression of severe bleeding near the axial or inguinal junction with the torso, where a standard limb tourniquet cannot be placed. A pelvic binder stabilizes the pelvis but does not compress a junction wound in this way.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Controlling external bleeding",
+      "topic_n": 3
+    },
+    {
+      "question": "While holding direct pressure on the saw wound, you check the patient's radial pulse and find it rapid and weak. Capillary refill is greater than 2 seconds, and his skin is pale, cool, and moist. What is concerning about these findings?",
+      "choices": [
+        "They show the bleeding has been adequately controlled",
+        "They indicate a localized skin infection",
+        "They are normal findings that require no change in care",
+        "They indicate hypovolemic/hemorrhagic shock is likely developing"
+      ],
+      "answer": 3,
+      "explanation": "A rapid pulse and prolonged capillary refill indicate hypovolemic/hemorrhagic shock is likely developing.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Shock: recognition, transport, and treatment",
+      "topic_n": 4
+    },
+    {
+      "question": "Given the cabinetmaker's rapid, weak pulse, prolonged capillary refill, and pale, cool, moist skin, how do these findings affect your transport decision?",
+      "choices": [
+        "Delayed transport so a full secondary assessment can be completed on scene",
+        "Rapid transport, preferably to a trauma center, with notification to the hospital; consider air medical transport if the trauma center is a considerable distance away",
+        "Transport to the nearest clinic rather than a trauma center",
+        "No transport is needed if the bleeding slows"
+      ],
+      "answer": 1,
+      "explanation": "Rapid transport, preferably to a trauma center, is indicated, with notification to the hospital staff concerning the patient's condition. If the scene is a considerable distance from the trauma center, it may be advisable to arrange for air medical transport.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Shock: recognition, transport, and treatment",
+      "topic_n": 4
+    },
+    {
+      "question": "Bleeding control is under way and you have begun rapid transport of the saw-injury patient. What type of assessment approach is most appropriate for this patient?",
+      "choices": [
+        "Stop all assessment until arrival at the hospital",
+        "Perform only a secondary assessment from this point on",
+        "Continue the primary assessment during and after bleeding control, take vital signs when possible to assess for shock, and perform a secondary assessment during transport if circumstances allow",
+        "Reassess only if the patient reports new complaints"
+      ],
+      "answer": 2,
+      "explanation": "Primary assessment can be continued during and following the bleeding control measures. Vital signs should also be taken when possible, to assess for shock. A secondary assessment can be done during transport to assess for other injuries, if circumstances allow.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Shock: recognition, transport, and treatment",
+      "topic_n": 4
+    },
+    {
+      "question": "In the ambulance, the saw-injury patient's vital signs show a rapid, thready pulse of 116 beats/min; shallow, rapid respirations of 24 breaths/min; slightly dilated, sluggish pupils; and pale, cool, clammy skin. He feels nauseated and extremely dizzy, and his blood pressure is 86/40 mm Hg. What condition do his signs and symptoms suggest?",
+      "choices": [
+        "Decompensated shock",
+        "Compensated shock",
+        "A simple fainting episode",
+        "Anxiety without shock"
+      ],
+      "answer": 0,
+      "explanation": "The patient is showing additional signs and symptoms of shock. Because the blood pressure is low, it can now be classified as decompensated shock.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Shock: recognition, transport, and treatment",
+      "topic_n": 4
+    },
+    {
+      "question": "What treatment should you provide for the saw-injury patient who is now in decompensated shock?",
+      "choices": [
+        "Place him supine in the shock position, keep him warm, apply oxygen, and consider rendezvousing with ALS if possible",
+        "Sit him upright and give him oral fluids",
+        "Apply a tourniquet to the uninjured leg",
+        "Withhold treatment until arrival at the hospital"
+      ],
+      "answer": 0,
+      "explanation": "Treat the patient for shock: place the patient in the shock position (supine), keep the patient warm, and apply oxygen. Consider rendezvousing with ALS if possible.",
+      "source": "Case Study — Chapter 26",
+      "topic": "Shock: recognition, transport, and treatment",
+      "topic_n": 4
+    },
+    {
+      "question": "An older patient tells you he has felt weak and lightheaded for two days. He has not vomited, but his stools have turned black, tarry, and foul-smelling — a sign the blood in them has been digested on its way through the gut. You document this stool finding as:",
+      "choices": [
+        "Melena",
+        "Hematemesis",
+        "Hemoptysis",
+        "Hematuria"
+      ],
+      "answer": 0,
+      "explanation": "Melena is black, foul-smelling, tarry stool containing digested blood, pointing to bleeding higher in the GI tract. Hematemesis is vomited blood, hemoptysis is coughed-up blood, and hematuria is blood in the urine.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Bleeding terms: where the blood appears",
+      "topic_n": 5
+    },
+    {
+      "question": "After a handlebar injury to the chest, a patient keeps coughing, and each cough brings up bright-red, frothy blood. He has not vomited, and he says the blood comes up when he coughs. You document that he is coughing up blood — a finding called:",
+      "choices": [
+        "Hematemesis",
+        "Epistaxis",
+        "Hemoptysis",
+        "Hematuria"
+      ],
+      "answer": 2,
+      "explanation": "Hemoptysis is the coughing up of blood, often frothy when it mixes with air from the lungs. Hematemesis is blood that is vomited from the stomach, which is the key distinction.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Bleeding terms: where the blood appears",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient with long-standing liver disease suddenly brings up a large amount of bright-red blood from his mouth during a bout of retching. It comes with vomiting, not coughing. Vomiting blood is documented as:",
+      "choices": [
+        "Hematemesis",
+        "Hemoptysis",
+        "Melena",
+        "Epistaxis"
+      ],
+      "answer": 0,
+      "explanation": "Hematemesis is vomiting blood. Hemoptysis is blood that is coughed up from the airway, and melena is digested blood passed in the stool.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Bleeding terms: where the blood appears",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient took a hard blow to the flank in a fall. When he urinates into a container for you, the urine is visibly red with blood. Blood in the urine is documented as:",
+      "choices": [
+        "Melena",
+        "Hematemesis",
+        "Epistaxis",
+        "Hematuria"
+      ],
+      "answer": 3,
+      "explanation": "Hematuria is blood in the urine — a finding that, after a flank blow, raises concern for kidney or urinary tract injury. The other terms describe blood leaving by the stool, the mouth, or the nose.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Bleeding terms: where the blood appears",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Each patient is bleeding, and where the blood shows up tells the story. Sort each picture to the term that names it.",
+      "targets": [
+        "Hematemesis",
+        "Hemoptysis",
+        "Melena"
+      ],
+      "items": [
+        {
+          "text": "Brings up a large amount of bright-red blood while retching",
+          "target": 0
+        },
+        {
+          "text": "Coughs up bright-red, frothy blood after a handlebar injury to the chest",
+          "target": 1
+        },
+        {
+          "text": "Has passed black, tarry stools and feels weak and lightheaded",
+          "target": 2
+        },
+        {
+          "text": "Vomits material that looks like coffee grounds",
+          "target": 0
+        },
+        {
+          "text": "Keeps coughing, and every cough brings up frothy blood",
+          "target": 1
+        },
+        {
+          "text": "Has had black stools for two days, without any vomiting",
+          "target": 2
+        }
+      ],
+      "explanation": "The terms name where the blood appears. Hematemesis is vomited blood — bright red, or like coffee grounds after it sits in stomach acid. Hemoptysis is blood coughed up from the lungs, typically bright red and frothy. Melena is blood that has passed through the gut and come out as black, tarry stools.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Bleeding terms: where the blood appears",
+      "topic_n": 5
+    },
+    {
+      "question": "A deep cut on a patient's wrist is producing bright-red blood that spurts out in pulses, matching his heartbeat. A vessel with thick, muscular walls that carries blood away from the heart has been cut. That vessel is a(n):",
+      "choices": [
+        "Artery",
+        "Vein",
+        "Capillary",
+        "Venule"
+      ],
+      "answer": 0,
+      "explanation": "An artery carries blood away from the heart under high pressure, which is why bleeding from one is bright red and spurts with each heartbeat. Veins return blood to the heart at lower pressure and flow steadily instead.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient's calf wound oozes dark-red blood in a steady flow rather than spurting. The cut vessel is one of the vessels that collect blood from the tissues and carry it back toward the heart. Those vessels are the:",
+      "choices": [
+        "Arteries",
+        "Veins",
+        "Arterioles",
+        "Capillaries"
+      ],
+      "answer": 1,
+      "explanation": "Veins carry blood from the tissues back to the heart, at low pressure — hence the steady, dark-red flow. Arteries carry blood away from the heart, and capillaries are where exchange with the tissues happens.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "You press on a patient's fingernail until it blanches, then release it and time how quickly the pink color returns. That refill test tells you about perfusion in the tiniest vessels — the ones whose thin walls let oxygen, nutrients, and wastes pass between the blood and the cells, linking the arterial side to the venous side. Those vessels are the:",
+      "choices": [
+        "Capillaries",
+        "Arteries",
+        "Veins",
+        "Venules"
+      ],
+      "answer": 0,
+      "explanation": "Capillaries are the small vessels that connect arterioles and venules; substances pass through their walls into and out of the interstitial fluid and on to the cells. Capillary refill is a quick bedside check of that perfusion.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient who has lost blood is pale and cool. As part of the body's compensation, the smallest branches on the arterial side — the ones just before the capillary beds — narrow down to redirect blood toward the vital organs. Those small arterial branches are the:",
+      "choices": [
+        "Venules",
+        "Veins",
+        "Capillaries",
+        "Arterioles"
+      ],
+      "answer": 3,
+      "explanation": "Arterioles are the smallest branches of the arteries, leading into the capillary network. Their narrowing and widening is a main way the body controls where blood flows. Venules sit on the venous side of the capillaries.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "Blood that has passed through a capillary bed, giving up oxygen and picking up wastes, drains next into the very small, thin-walled vessels on the venous side before reaching the larger veins. Those collecting vessels are the:",
+      "choices": [
+        "Arterioles",
+        "Venules",
+        "Arteries",
+        "Capillaries"
+      ],
+      "answer": 1,
+      "explanation": "Venules are the very small, thin-walled vessels on the venous side of the capillary network that collect blood from the capillaries. Arterioles are their counterpart on the arterial side.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient describes a sudden tearing pain that starts in his chest and bores through to his back. You suspect a problem with the largest artery in the body — the one that leaves the left ventricle and carries freshly oxygenated blood out to the whole body. That vessel is the:",
+      "choices": [
+        "Capillary",
+        "Venule",
+        "Vein",
+        "Aorta"
+      ],
+      "answer": 3,
+      "explanation": "The aorta is the main artery leaving the left side of the heart, carrying freshly oxygenated blood to the body. A tearing chest pain radiating to the back is a classic warning sign of a problem with this vessel.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient in the early stages of shock is pale, cool, and clammy. Her body is clamping down the smooth muscle in her vessel walls so the vessels narrow, holding her blood pressure up and keeping blood flowing to her vital organs. That narrowing of a blood vessel is called:",
+      "choices": [
+        "Vasodilation",
+        "Coagulation",
+        "Vasoconstriction",
+        "Perfusion"
+      ],
+      "answer": 2,
+      "explanation": "Vasoconstriction is the narrowing of a blood vessel. In early shock it is a compensation that preserves pressure and flow to vital organs; vasodilation is the opposite — a widening of the vessel.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Blood vessels",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient slices his hand on a piece of metal. Over the next few minutes the bleeding slows and stops on its own as platelets and fibrin build a plug in the openings of the injured vessels. That clot-forming process is called:",
+      "choices": [
+        "Vasoconstriction",
+        "Perfusion",
+        "Coagulation",
+        "Hemophilia"
+      ],
+      "answer": 2,
+      "explanation": "Coagulation is the formation of clots to plug openings in injured blood vessels and stop blood flow. Vasoconstriction helps by narrowing the vessel, but the plug itself is coagulation.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    },
+    {
+      "question": "A mother tells you her teenage son was born with a hereditary disorder in which his blood is missing one of its normal clotting factors. A minor cut on his hand has now oozed for over an hour despite steady pressure, and it just will not seal. His condition is:",
+      "choices": [
+        "Hemophilia",
+        "Hematoma",
+        "Melena",
+        "Vasoconstriction"
+      ],
+      "answer": 0,
+      "explanation": "Hemophilia is a hereditary condition in which the patient lacks one or more of the blood's normal clotting factors, so even minor injuries bleed far longer than they should. A hematoma, by contrast, is a collection of blood trapped in tissue.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Two patients have blood collecting in the tissues after being struck, but the pictures differ. For each finding, decide: three describe a hematoma, and three describe a contusion — a bruise.",
+      "columns": [
+        "Hematoma",
+        "Contusion (bruise)"
+      ],
+      "rows": [
+        {
+          "text": "A firm, swollen mass that keeps getting bigger under unbroken skin",
+          "answer": 0
+        },
+        {
+          "text": "A flat blue-black discoloration spreading under the skin where a pitch hit the arm",
+          "answer": 1
+        },
+        {
+          "text": "Blood collected inside the tissue, forming a lump you can feel",
+          "answer": 0
+        },
+        {
+          "text": "Skin discoloration with no swelling and no lump",
+          "answer": 1
+        },
+        {
+          "text": "A thigh crushed between two pallets, with a steadily enlarging swelling",
+          "answer": 0
+        },
+        {
+          "text": "A bruise that changes color over several days but stays flat",
+          "answer": 1
+        }
+      ],
+      "explanation": "Both are blood leaking into tissue, but a hematoma collects enough blood to form a lump — a firm, enlarging mass, like the crushed thigh. A contusion is the flat bruise: discoloration under the skin without the collected pocket of blood.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    },
+    {
+      "question": "A softball player took a pitch directly to the upper arm. The skin is intact, but a blue-black bruise is spreading where blood leaked into the tissues under the unbroken skin, with no distinct lump or expanding mass. This injury is a:",
+      "choices": [
+        "Hematoma",
+        "Hemorrhage",
+        "Contusion",
+        "Hemophilia"
+      ],
+      "answer": 2,
+      "explanation": "A contusion is a bruise from an injury that causes bleeding beneath the skin without breaking the skin; the blue-black discoloration is also described as ecchymosis. An expanding collected mass would be a hematoma instead.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    },
+    {
+      "question": "Your patient's leg wound has soaked through two trauma dressings, blood is pooling on the floor, and he is becoming pale and restless. When you call in your radio report, the medical term for this significant bleeding is:",
+      "choices": [
+        "Coagulation",
+        "Perfusion",
+        "Ecchymosis",
+        "Hemorrhage"
+      ],
+      "answer": 3,
+      "explanation": "Hemorrhage is the medical term for bleeding — here, bleeding heavy enough to threaten the patient. Coagulation is the clotting process that tries to stop it, and perfusion is the flow of blood through the tissues.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with an unstable pelvic fracture is at risk for internal blood loss. Which device is used to splint the bony pelvis to reduce hemorrhage from bone ends and venous disruption, and to reduce pain?",
+      "choices": [
+        "Junctional tourniquet",
+        "Pelvic binder",
+        "Hemostatic dressing",
+        "Limb tourniquet"
+      ],
+      "answer": 1,
+      "explanation": "A pelvic binder is a device to splint the bony pelvis to reduce hemorrhage from bone ends, venous disruption, and pain.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    },
+    {
+      "question": "A driver was crushed in a head-on collision. His pelvis is unstable, and the pattern of injury — one side of the pelvis forced outward and backward, widening the pelvic ring — puts him at risk of massive internal bleeding. This fracture pattern is called an:",
+      "choices": [
+        "Open-book pelvic fracture",
+        "Hematoma",
+        "Contusion",
+        "Junctional fracture"
+      ],
+      "answer": 0,
+      "explanation": "An open-book pelvic fracture is a life-threatening fracture in which force displaces one or both sides of the pelvis laterally and posteriorly, opening the pelvis like a book and tearing the vessels inside. It is a classic cause of hidden, massive hemorrhage.",
+      "source": "Flashcards — Chapter 26",
+      "topic": "Clotting, tissue injury, and pelvic bleeding",
+      "topic_n": 7
+    }
+  ]
+}

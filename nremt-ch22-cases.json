@@ -1,0 +1,514 @@
+{
+  "questions": [
+    {
+      "question": "Your patient is unresponsive and not breathing, and his pupils are constricted to pinpoint size. Which drug is the most likely cause of this presentation?",
+      "choices": [
+        "Cocaine",
+        "Heroin",
+        "Methamphetamine",
+        "Alcohol"
+      ],
+      "answer": 1,
+      "explanation": "Pinpoint pupils in an unresponsive, apneic patient point to an opioid such as heroin.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Opioid overdose and naloxone",
+      "topic_n": 1
+    },
+    {
+      "question": "Your partner is having trouble establishing IV access on a patient with a long history of injected drug use. Which finding best explains the difficulty?",
+      "choices": [
+        "Tachycardia",
+        "Venous scarring (track marks) from repeated needle use",
+        "Nausea and/or vomiting",
+        "Hypotension"
+      ],
+      "answer": 1,
+      "explanation": "Repeated injections scar the veins, which makes IV access difficult in chronic users of illicit intravenous drugs.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Opioid overdose and naloxone",
+      "topic_n": 1
+    },
+    {
+      "question": "You give naloxone to an apneic overdose patient and he begins breathing on his own. How long can you expect the effect of naloxone to last?",
+      "choices": [
+        "30 minutes to 1 hour",
+        "30 minutes to 9 hours",
+        "30 minutes to 7 hours",
+        "30 minutes to 5 hours"
+      ],
+      "answer": 0,
+      "explanation": "Naloxone's duration of action is 30 minutes to 1 hour, so the patient must be watched for a return of respiratory depression.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Opioid overdose and naloxone",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient has taken 10 tablets of diazepam. He is sleepy and having trouble managing his airway. Will naloxone reverse this overdose?",
+      "choices": [
+        "Yes — naloxone reverses any drug overdose",
+        "Yes — as long as it is given intranasally",
+        "Yes — if the patient is placed in a sniffing position first",
+        "No — naloxone works only on opioid overdoses, and diazepam is not an opioid"
+      ],
+      "answer": 3,
+      "explanation": "Naloxone is an antidote for opioid overdoses. Diazepam is not an opioid, so naloxone will not work for this overdose.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Opioid overdose and naloxone",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Naloxone is on your truck for these overdose patients. For each one, decide whether naloxone will reverse the overdose or will not help. Two of these overdoses respond to naloxone, and three do not.",
+      "columns": [
+        "Naloxone will reverse it",
+        "Naloxone will not reverse it"
+      ],
+      "rows": [
+        {
+          "text": "Heroin overdose with slow, shallow breathing",
+          "answer": 0
+        },
+        {
+          "text": "Oxycodone overdose, apneic",
+          "answer": 0
+        },
+        {
+          "text": "Diazepam overdose — sleepy and having trouble managing his airway",
+          "answer": 1
+        },
+        {
+          "text": "Alcohol intoxication",
+          "answer": 1
+        },
+        {
+          "text": "Cocaine overdose",
+          "answer": 1
+        }
+      ],
+      "explanation": "Naloxone is an antidote for opioid overdoses only — heroin, oxycodone, and the other opioids. Diazepam is not an opioid, and naloxone does nothing for alcohol or cocaine overdoses; those patients get airway management and ventilatory support instead.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Opioid overdose and naloxone",
+      "topic_n": 1
+    },
+    {
+      "question": "Your partner is assisting ventilations for an apneic patient while you load him into the ambulance. What should you do to assist your partner?",
+      "choices": [
+        "Take vital signs",
+        "Prepare an IV setup",
+        "Place the patient on the cardiac monitor",
+        "Begin a detailed assessment"
+      ],
+      "answer": 0,
+      "explanation": "While your partner manages the airway and ventilations, taking vital signs gives the team the baseline information it needs.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Scene safety and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "You are dispatched to an address known as a place where illicit drugs are purchased. You arrive before fire or police personnel, and several people outside are yelling and directing you inside to the patient. What is the best course of action?",
+      "choices": [
+        "Enter the building, find the patient, and begin assessment",
+        "Park the ambulance in front of the building and remain inside the vehicle",
+        "Investigate the scene yourselves to determine whether it is safe",
+        "Stage around the corner and wait for police to declare the scene safe"
+      ],
+      "answer": 3,
+      "explanation": "A scene tied to illicit drug activity may not be safe. Stage away from it and wait until police declare it safe before approaching the patient.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Scene safety and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "A man who stopped drinking three days ago is agitated and confused, with fever, sweating, and tremors. He insists he sees things that are not there. What condition is he most likely experiencing?",
+      "choices": [
+        "Delirium tremens",
+        "Opioid withdrawal",
+        "A hallucinogen overdose",
+        "Delirium from a head injury"
+      ],
+      "answer": 0,
+      "explanation": "Delirium tremens is a severe alcohol withdrawal syndrome that can develop about 1 to 7 days after a person stops drinking, with delusions, hallucinations, agitation, fever, sweating, tremors, confusion, and seizures.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Alcohol withdrawal and delirium tremens",
+      "topic_n": 3
+    },
+    {
+      "question": "You are transporting a patient in alcohol withdrawal who is hallucinating, agitated, and restless. Which approach to monitoring and care during transport is correct?",
+      "choices": [
+        "Keep him tightly restrained and avoid reassessing him so he stays calm",
+        "Have suction ready, watch carefully for vomiting and signs of hypovolemic shock, and use a calm, relaxed, reassuring approach",
+        "Give him a small amount of alcohol to ease the withdrawal",
+        "Leave suction out of reach so it does not frighten him"
+      ],
+      "answer": 1,
+      "explanation": "A patient with delirium tremens needs close monitoring: manage seizures as any other seizure, protect him from self-injury, provide oxygen as needed, watch for vomiting with suction ready, and watch for signs of hypovolemic shock while reassuring him.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Alcohol withdrawal and delirium tremens",
+      "topic_n": 3
+    },
+    {
+      "question": "A child has an itchy, spreading rash after brushing against poison ivy while playing outside. By which route did this poison enter the body?",
+      "choices": [
+        "Ingestion",
+        "Injection",
+        "Inhalation",
+        "Absorption (surface contact)"
+      ],
+      "answer": 3,
+      "explanation": "Poison ivy and poison oak are absorbed toxins — they act through surface contact with the skin, one of the four routes poisons enter the body.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Routes of exposure and hallucinogens",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of these exposures is an example of a poison entering the body by injection?",
+      "choices": [
+        "Venom delivered by a snake bite",
+        "Breathing carbon monoxide from a faulty heater",
+        "Swallowing a household cleaner",
+        "Acid splashed onto the skin"
+      ],
+      "answer": 0,
+      "explanation": "Injected toxins include medications or illicit drugs given by needle and envenomation by insects, arachnids, and reptiles such as snakes.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Routes of exposure and hallucinogens",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient who has taken phencyclidine (PCP, or angel dust) is behaving violently and has injured himself. Which statement about this drug is correct?",
+      "choices": [
+        "It causes pinpoint pupils and respiratory depression like an opioid",
+        "Its effects are reversed by naloxone",
+        "It can only be taken by injection",
+        "It is a dissociative anesthetic that causes severe behavioral changes in which people often inflict injury on themselves"
+      ],
+      "answer": 3,
+      "explanation": "PCP is a dissociative anesthetic that is highly potent and effective by oral, nasal, pulmonary, and intravenous routes. Its danger comes from severe behavioral changes that lead patients to injure themselves.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Routes of exposure and hallucinogens",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient is having a frightening reaction to a hallucinogen, with hypertension, tachycardia, anxiety, and paranoia. Care for this patient is the same as care for a patient who has taken which type of agent?",
+      "choices": [
+        "An opioid",
+        "A sympathomimetic",
+        "A sedative",
+        "An antidote"
+      ],
+      "answer": 1,
+      "explanation": "Care for a patient having a bad reaction to a hallucinogenic agent is the same as that for a patient who has taken a sympathomimetic.",
+      "source": "Assessment in Action — Chapter 22",
+      "topic": "Routes of exposure and hallucinogens",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "You are treating a 3-year-old who ingested a cleaning product at a day care center. Put your approach in the order it should happen.",
+      "options": [
+        "Contact poison control and medical control for treatment orders",
+        "Put on gloves to protect yourself from chemical residue and body fluids",
+        "Find out what the product was and how much she swallowed",
+        "Assess her airway and breathing for swelling, drooling, and abnormal sounds"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanation": "Protect yourself first: gloves guard against residue of the cleaning product and body fluids such as emesis and saliva. Then assess the airway and breathing, and pin down what the product was and how much she ingested — poison control and medical control need exactly that to direct treatment, and treatment follows their orders, not the product label.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: precautions and assessment",
+      "topic_n": 5
+    },
+    {
+      "question": "As you assess the toddler who ingested the cleaning product, which signs and symptoms should you look for?",
+      "choices": [
+        "Airway swelling or bleeding, abnormal breath sounds, nausea or drooling, and skin burns or irritation",
+        "Only her level of consciousness",
+        "Only signs of trauma from a fall",
+        "Pupil size and reaction only"
+      ],
+      "answer": 0,
+      "explanation": "Evaluate the airway for swelling, irritation, secretions, or bleeding; assess breathing for dyspnea, coughing, or unusual sounds such as stridor, wheezing, or hoarseness; and look for GI distress, drooling, and skin burns or irritation.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: precautions and assessment",
+      "topic_n": 5
+    },
+    {
+      "question": "The child vomited almost immediately after swallowing the toilet cleaner. Of what significance is the vomitus?",
+      "choices": [
+        "It most likely results from gastrointestinal irritation by the swallowed chemical, and it should be examined for blood",
+        "It proves the chemical has been fully expelled, so she is no longer in danger",
+        "It indicates she also has a head injury",
+        "It means the chemical was inhaled rather than swallowed"
+      ],
+      "answer": 0,
+      "explanation": "Vomiting after an ingestion like this is likely the result of gastrointestinal irritation from the chemicals that were swallowed, and the vomitus should be examined for blood.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: precautions and assessment",
+      "topic_n": 5
+    },
+    {
+      "question": "What should you do with the child's vomitus before leaving the day care scene?",
+      "choices": [
+        "Leave it where it is; it has no value to the hospital",
+        "Have the teacher mop it up right away",
+        "Dilute it with water and pour it down a drain",
+        "Secure it so the other children cannot come in contact with it, and bring a sample to the hospital in a container the chemical will not eat through"
+      ],
+      "answer": 3,
+      "explanation": "The vomitus must be secured so other children do not contact it, and a sample may help the hospital — especially if the product's chemical composition is unknown — as long as it travels in a container the chemical cannot eat through.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: precautions and assessment",
+      "topic_n": 5
+    },
+    {
+      "question": "The toddler swallowed toilet cleaner about 5 minutes before your arrival and now has red, blistered tissue inside her mouth. If your protocols permit activated charcoal, should you use it for this patient?",
+      "choices": [
+        "Yes — charcoal is helpful for every ingestion",
+        "Yes — but only if it is mixed with milk first",
+        "No — charcoal is of no benefit for acids, alkalis, solvents, or alcohol-based products and may cause complications, especially with mucosal burns",
+        "Yes — as long as she has already vomited"
+      ],
+      "answer": 2,
+      "explanation": "Activated charcoal should not be used for patients who have ingested acids, alkalis, organic solvents, or alcohol-based products; it offers no benefit and may cause complications, particularly when there are mucosal burns or the patient cannot protect the airway.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: treatment decisions",
+      "topic_n": 6
+    },
+    {
+      "question": "Your partner needs to contact the poison control center about the toddler's ingestion. What is the National Poison Control Center phone number?",
+      "choices": [
+        "1-800-555-1222",
+        "1-888-222-1222",
+        "1-800-222-2112",
+        "1-800-222-1222"
+      ],
+      "answer": 3,
+      "explanation": "The National Poison Control Center number is 1-800-222-1222, and it is open 24/7.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: treatment decisions",
+      "topic_n": 6
+    },
+    {
+      "question": "The toilet cleaner label states not to induce vomiting, but to drink a glass of water followed by a glass of milk and call a physician immediately. How should you decide this patient's treatment?",
+      "choices": [
+        "Follow the label exactly; the manufacturer's directions override EMS protocols",
+        "Contact medical control and follow its directions, or follow local protocols if medical control is not available",
+        "Ignore the label completely and induce vomiting",
+        "Let the day care director choose the treatment"
+      ],
+      "answer": 1,
+      "explanation": "Only medical control can provide the orders needed to treat the patient. Follow medical control's directions, or local protocols if medical control is not available, rather than the directions printed on the bottle.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: treatment decisions",
+      "topic_n": 6
+    },
+    {
+      "format": "dd-sort",
+      "question": "While your partner calls poison control and medical control about the toddler's ingestion, sort each piece of information: does it help guide her treatment, or does it not?",
+      "targets": [
+        "Guides treatment — gather it",
+        "Does not guide treatment"
+      ],
+      "items": [
+        {
+          "text": "How much of the toilet cleaner she ingested",
+          "target": 0
+        },
+        {
+          "text": "What the product was, from its label or its material safety data sheet",
+          "target": 0
+        },
+        {
+          "text": "How long ago she swallowed it",
+          "target": 0
+        },
+        {
+          "text": "Whether the day care center carries liability insurance",
+          "target": 1
+        },
+        {
+          "text": "The names of all the other children at the center",
+          "target": 1
+        }
+      ],
+      "explanation": "The amount ingested, the identity of the product, and the timing drive every treatment decision poison control and medical control make. The center's insurance and the other children's names have no bearing on her care.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: treatment decisions",
+      "topic_n": 6
+    },
+    {
+      "question": "Poison control recommended giving the patient water to dilute the chemical, and medical control agreed. Since then the child has become lethargic and unresponsive to verbal stimuli. Should you give the water now?",
+      "choices": [
+        "No — nothing should be given by mouth to a lethargic patient because of the high risk of aspiration",
+        "Yes — medical control already approved it, so the order still stands",
+        "Yes — but only in small sips",
+        "No — give her milk instead, since the label recommended it"
+      ],
+      "answer": 0,
+      "explanation": "A lethargic patient cannot protect the airway. Nothing should be given by mouth because of the high risk of aspiration, even when dilution was recommended earlier.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: treatment decisions",
+      "topic_n": 6
+    },
+    {
+      "question": "The child's breathing has slowed, her pulse is weak, and she is lethargic, with burns and blisters inside her mouth. ALS will arrive in about 2 minutes. What additional treatment should you provide?",
+      "choices": [
+        "Suction and position the airway, use a nasopharyngeal airway if needed, assist ventilation with a bag-mask device if breathing worsens, and load her for transport",
+        "Insert an oropharyngeal airway and give her the recommended water",
+        "Give activated charcoal before ALS arrives",
+        "Sit her upright and encourage her to cry to keep her airway open"
+      ],
+      "answer": 0,
+      "explanation": "Airway management comes first: suctioning and positioning, a nasopharyngeal airway if needed (an oropharyngeal airway should be avoided here because of the oral burns), and bag-mask ventilation if breathing deteriorates. Load the patient so transport can begin as soon as the paramedic arrives, or begin transport with an ALS intercept if ALS is delayed.",
+      "source": "Case Study — Chapter 22",
+      "topic": "Pediatric poisoning: treatment decisions",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient who took an unknown substance an hour ago cannot sit still. He is pacing, talking fast, sweating, and his heart is racing. A substance that revs the body up into an excited state like this is classified as a:",
+      "choices": [
+        "Sedative",
+        "Narcotic",
+        "Stimulant",
+        "Hypnotic"
+      ],
+      "answer": 2,
+      "explanation": "A stimulant is an agent that produces an excited state — the restlessness, excess activity, and racing heart here fit that picture. A sedative does the opposite, decreasing activity and excitement.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient has overdosed on fentanyl. Fentanyl works like morphine, but it is made in a laboratory rather than derived from opium. Because it is synthetic, fentanyl is classified as a(n):",
+      "choices": [
+        "Opiate",
+        "Sedative",
+        "Opioid",
+        "Antidote"
+      ],
+      "answer": 2,
+      "explanation": "An opioid is a synthetically produced narcotic agent similar to the opiate morphine but not derived from opium — fentanyl is the classic example. Opiates are the natural, nonsynthetic members of the family, taken from opium itself.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with chronic back pain tells you the oxycodone dose that controlled his pain a year ago barely touches it now, even though his injury has not changed. His body has adapted to the drug, and he needs larger amounts to get the same effect he once got from that dose. He has developed:",
+      "choices": [
+        "Addiction",
+        "Substance abuse",
+        "Tolerance",
+        "Overdose"
+      ],
+      "answer": 2,
+      "explanation": "Tolerance is the need for increasing amounts of a drug to obtain the same effect — the dose stays the same but the response shrinks, even though the underlying condition has not worsened. That is different from addiction, which is a compulsive need to keep using.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient tells you he has lost his job and been arrested twice over his drug use, and his doctor has warned him it is destroying his health — but he thinks about the drug constantly and says he cannot stop himself from using it again. This state of overwhelming obsession and physical need to keep using a substance is called:",
+      "choices": [
+        "Tolerance",
+        "Addiction",
+        "Overdose",
+        "Ingestion"
+      ],
+      "answer": 1,
+      "explanation": "Addiction is a state of overwhelming obsession or physical need to continue the use of a substance — he keeps using despite losing his job, his freedom, and his health, and feels unable to stop. Tolerance, by contrast, is only about needing larger doses to get the same effect.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "At a day care center, a child has swallowed some of the facility's cleaning product. Before you treat her, you want the manufacturer's own information on that exact chemical — its composition, its properties, its health and safety hazards, and the emergency response it calls for. Which document do you pull?",
+      "choices": [
+        "Patient care report",
+        "Poison control log",
+        "Informed consent form",
+        "Material safety data sheet"
+      ],
+      "answer": 3,
+      "explanation": "A material safety data sheet is provided by manufacturers and compounders of chemicals and contains information about chemical composition, physical and chemical properties, health and safety hazards, emergency response, and waste disposal for a specific chemical — the first reference to reach for on a chemical ingestion.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "For your radio report you need the right term for what each patient is doing. Two of these patients are vomiting blood, and two are vomiting with no blood in it at all.",
+      "columns": [
+        "Hematemesis — vomiting blood",
+        "Emesis — vomiting, no blood"
+      ],
+      "rows": [
+        {
+          "text": "Vomits a large amount of bright red blood",
+          "answer": 0
+        },
+        {
+          "text": "Vomits material that looks like coffee grounds",
+          "answer": 0
+        },
+        {
+          "text": "Vomits clear, food-streaked fluid",
+          "answer": 1
+        },
+        {
+          "text": "Vomits bile-stained fluid after a stomach virus",
+          "answer": 1
+        }
+      ],
+      "explanation": "Hematemesis is vomiting blood — bright red, or dark and coffee-ground colored after stomach acid has acted on it. Emesis is the plain term for vomiting; when there is no blood, calling it hematemesis in a report misinforms the hospital.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "A teenager tells you he took some of his brother's leftover pain pills at a party — not for any pain, but just because he likes the way they make him feel. He has no prescription and describes no dependence; he simply used the drug to get an effect he wanted. Using a substance this way is best described as:",
+      "choices": [
+        "Addiction",
+        "Substance abuse",
+        "Tolerance",
+        "Overdose"
+      ],
+      "answer": 1,
+      "explanation": "Substance abuse is the misuse of any substance to produce a desired effect — taking someone else's prescription pills just for the feeling is the classic case. Nothing here describes the compulsive need of addiction or the dose escalation of tolerance.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient is found unresponsive on a bathroom floor next to an empty pill bottle, his respirations slow and shallow. His family says he took the whole bottle — far more than any prescribed dose — within the last hour. Taking an excessive quantity of a drug like this, enough to have toxic or lethal consequences, is a(n):",
+      "choices": [
+        "Addiction",
+        "Ingestion",
+        "Overdose",
+        "Antidote"
+      ],
+      "answer": 2,
+      "explanation": "An overdose is an excessive quantity of a drug that, when taken or administered, can have toxic or lethal consequences — an entire bottle at once, with respirations already failing, fits that description. Ingestion is only the route the drug took into the body.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    },
+    {
+      "question": "A child has eaten berries from an unknown plant, and you call the regional poison center. The specialists who staff it spend their careers on poisons — what they do to the body and how their effects are treated. The study of toxic or poisonous substances that those specialists practice is called:",
+      "choices": [
+        "Ingestion",
+        "Tolerance",
+        "Toxicology",
+        "Emesis"
+      ],
+      "answer": 2,
+      "explanation": "Toxicology is the study of toxic or poisonous substances — the field behind the poison center specialists you call when a patient has taken something poisonous.",
+      "source": "Flashcards — Chapter 22",
+      "topic": "Toxicology terms and drug classes",
+      "topic_n": 7
+    }
+  ]
+}

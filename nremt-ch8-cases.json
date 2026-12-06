@@ -43,15 +43,35 @@
       "topic_n": 2
     },
     {
-      "question": "You are using a body drag to move a patient. Your back is locked and straight, the way it should be. What should your arms be doing?",
-      "choices": [
-        "Your arms should be fully extended with your elbows locked",
-        "You should bend from the waist with your feet 12 inches (30 cm) apart",
-        "Your elbows should extend only just beyond the front of your torso",
-        "Your feet should be kept close together so you can pivot"
+      "format": "options-table",
+      "question": "Three of the statements below describe correct body mechanics for moving patients, and two describe incorrect mechanics. Classify each statement.",
+      "columns": [
+        "Correct body mechanics",
+        "Incorrect body mechanics"
       ],
-      "answer": 2,
-      "explanation": "In a body drag, your elbows should extend just beyond the anterior torso — no farther. Reaching out with fully extended, locked arms pulls the load away from your center of gravity and strains your back and shoulders.",
+      "rows": [
+        {
+          "text": "During a body drag, your elbows extend only just beyond the front of your torso",
+          "answer": 0
+        },
+        {
+          "text": "You bend from the waist to lift, keeping your legs straight",
+          "answer": 1
+        },
+        {
+          "text": "Your back stays locked and straight while you move a patient",
+          "answer": 0
+        },
+        {
+          "text": "You keep your feet close together so you can pivot during a lift",
+          "answer": 1
+        },
+        {
+          "text": "You lift with your leg muscles and keep the load close to your body",
+          "answer": 0
+        }
+      ],
+      "explanation": "Good body mechanics protect your back: keep your back locked and straight, lift with your legs, keep the load close to your body, and keep a wide, stable base with your feet apart. In a body drag, your elbows should extend just beyond the front of your torso — no farther; reaching out with fully extended, locked arms pulls the load away from your center of gravity and strains your back and shoulders. Bending at the waist and keeping your feet together both invite injury.",
       "source": "Assessment in Action — Chapter 8",
       "topic": "Body mechanics and team lifting",
       "topic_n": 2
@@ -99,21 +119,21 @@
       "topic_n": 2
     },
     {
-      "question": "You grip the handle of the stretcher by sliding your hand underneath it, palm facing up and thumb extended, so the underside of the handle rests fully on your curved palm, supported by your fingers and thumb. That gripping technique is called the:",
+      "question": "You and your partner are about to lift a loaded stretcher. To keep the handle from rolling or slipping in your hands and to get the most secure hold, you should grip it by:",
       "choices": [
-        "Power lift",
-        "Diamond carry",
-        "Power grip",
-        "Extremity lift"
+        "Wrapping your fingertips over the top of the handle, palm facing down",
+        "Holding the handle loosely so your hands can slide along it as you lift",
+        "Sliding your hand underneath the handle, palm facing up with the thumb extended, so the handle rests fully on your curved palm",
+        "Pinching the handle between your thumb and first two fingers"
       ],
       "answer": 2,
-      "explanation": "That palm-up, thumb-extended grip, with the handle supported on the curved palm, is the power grip. The power lift is the leg-driven lift itself, not the way you hold the handle.",
+      "explanation": "That palm-up, thumb-extended hold, with the underside of the handle resting fully on the curved palm and supported by the fingers and thumb, is the power grip — the strongest, most secure way to hold a stretcher handle. A fingertip or pinch hold can slip under load.",
       "source": "Flashcards — Chapter 8",
       "topic": "Body mechanics and team lifting",
       "topic_n": 2
     },
     {
-      "question": "An alert patient is sitting on the floor of her apartment after a minor fall. She has no suspected spinal or extremity injuries, but she cannot stand on her own. You and your partner lift her by her arms and legs to move her onto the stretcher. Which lift did you use?",
+      "question": "An alert patient is sitting on the floor of her apartment after a minor fall. She has no suspected spinal or extremity injuries, but she cannot stand on her own, and you need to move her onto the stretcher a few feet away. Which lift is appropriate here?",
       "choices": [
         "Direct ground lift",
         "Power lift",
@@ -121,21 +141,27 @@
         "Extremity lift"
       ],
       "answer": 3,
-      "explanation": "The extremity lift is used for patients who are supine or sitting with no suspected extremity or spinal injuries, lifting by the arms and legs. The direct ground lift is only for a patient lying supine on the ground, which she is not.",
+      "explanation": "The extremity lift fits this patient: she is sitting rather than lying flat, and with no suspected extremity or spinal injuries she can safely be lifted by her arms and legs. The direct ground lift is only for a patient lying supine on the ground, which she is not.",
       "source": "Flashcards — Chapter 8",
       "topic": "Lifts and carries",
       "topic_n": 3
     },
     {
-      "question": "A man is lying flat on his back on the ground after collapsing. He has no suspected spinal injury. Three of you kneel along his sides, slide your arms under his back and legs, and lift him straight up in one motion to place him on the stretcher. Which lift is this?",
-      "choices": [
-        "Extremity lift",
-        "Direct ground lift",
-        "Clothes drag",
-        "Firefighter's carry"
+      "format": "build-list",
+      "question": "A man is lying flat on his back on the ground after collapsing. He has no suspected spinal injury, and three providers will move him onto the stretcher with a direct ground lift. Put the steps of the lift in order.",
+      "options": [
+        "On the second count, the providers stand together and carry him to the stretcher",
+        "The providers slide their arms under his neck and back, his hips, and his legs",
+        "On the leader's count, the providers lift him to their knees and roll him in toward their chests",
+        "The three providers kneel in a line on one side of the patient"
       ],
-      "answer": 1,
-      "explanation": "Lifting a supine patient straight up off the ground with providers positioned along his sides is the direct ground lift, used when there is no suspected spinal injury. The extremity lift moves the patient by his arms and legs instead.",
+      "order": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "explanation": "The direct ground lift fits a supine patient on the ground with no suspected spinal injury. The providers kneel in a line on one side of him, slide their arms under his neck and back, his hips, and his legs, then — on the leader's count — lift him to their knees and roll him in toward their chests. On the second count they stand together and carry him to the stretcher, moving as one even unit the whole way.",
       "source": "Flashcards — Chapter 8",
       "topic": "Lifts and carries",
       "topic_n": 3
@@ -239,15 +265,35 @@
       "topic_n": 4
     },
     {
-      "question": "The man pinned by the tree is finally free. Because of the significant mechanism, you are treating him as a possible spine injury. How should he be moved onto the backboard?",
-      "choices": [
-        "Extremity lift",
-        "Direct ground lift",
-        "Log roll with attention to the cervical spine",
-        "Scoop stretcher"
+      "format": "dd-sort",
+      "question": "Both of these techniques can get a patient with a possible spine injury onto a backboard, but they move the patient in very different ways. Sort each description to the technique it describes.",
+      "targets": [
+        "Scoop stretcher",
+        "Log roll"
       ],
-      "answer": 3,
-      "explanation": "The scoop stretcher is the choice here: it is fitted around him where he lies, so he can be lifted without being rolled or lifted by his extremities. That matters for a patient with a significant mechanism and possible pelvic and spinal injuries.",
+      "items": [
+        {
+          "text": "The device separates into two halves that slide under the patient from either side and latch together",
+          "target": 0
+        },
+        {
+          "text": "The team turns the patient as one unit, keeping the spine in line, while the board is slid underneath",
+          "target": 1
+        },
+        {
+          "text": "It is also called an orthopaedic or clamshell stretcher",
+          "target": 0
+        },
+        {
+          "text": "Providers roll the patient toward themselves so the board can be positioned under his back",
+          "target": 1
+        },
+        {
+          "text": "It lets you lift the patient off the ground with almost no rolling or lifting of his body",
+          "target": 0
+        }
+      ],
+      "explanation": "The scoop stretcher — also called an orthopaedic or clamshell stretcher — separates into two halves that slide under the patient from either side and latch together, so he can be lifted off the ground with almost no rolling or lifting of his body. That is why it is the choice for a patient with a significant mechanism and possible pelvic or spinal injuries. In a log roll, the team turns the patient as one unit, keeping the spine in line, so the board can be slid underneath him.",
       "source": "Assessment in Action — Chapter 8",
       "topic": "Scoop stretcher",
       "topic_n": 5
@@ -281,7 +327,7 @@
       "topic_n": 5
     },
     {
-      "question": "One stretcher does most of your everyday work: it rolls along the ground beside the patient, and its collapsible undercarriage folds so the whole unit can be loaded into the ambulance. That stretcher is the:",
+      "question": "Your everyday stretcher — the one that lives on the ambulance, rolls to the patient's side, and loads back into the rig — has gone out of service with a broken wheel, so for the rest of the shift every patient has to be carried to the rig on a spare. The stretcher that is out of service is the:",
       "choices": [
         "Portable stretcher",
         "Wheeled ambulance stretcher",
@@ -289,13 +335,13 @@
         "Basket stretcher"
       ],
       "answer": 1,
-      "explanation": "The wheeled ambulance stretcher — also just called the ambulance stretcher — is the one with wheels and a collapsible undercarriage made for loading into the ambulance. The portable and flexible stretchers have no wheels or undercarriage.",
+      "explanation": "The wheeled ambulance stretcher is the everyday stretcher: it rolls along the ground beside the patient, and its collapsible undercarriage folds so the whole unit can be loaded into the ambulance. The portable and flexible stretchers have no wheels or undercarriage, which is why losing this one turns every move into a carry.",
       "source": "Flashcards — Chapter 8",
       "topic": "Stretchers, boards, and devices",
       "topic_n": 6
     },
     {
-      "question": "In the back of the rescue truck you find a stretcher built on a strong, rectangular, tubular metal frame with rigid fabric stretched across it. No wheels, no folding parts. This is a:",
+      "question": "The main stretcher cannot reach a patient in a cramped basement, so your partner brings down the department's spare carrying device: a rigid fabric panel stretched across a strong rectangular metal frame, with no wheels and no folding parts. Which device did she bring?",
       "choices": [
         "Flexible stretcher",
         "Wheeled ambulance stretcher",
@@ -303,13 +349,13 @@
         "Portable stretcher"
       ],
       "answer": 3,
-      "explanation": "A rigid fabric panel stretched across a strong rectangular tubular metal frame describes the portable stretcher. The flexible stretcher is the one that folds or rolls up, which this frame cannot do.",
+      "explanation": "A rigid fabric panel stretched across a strong rectangular tubular metal frame describes the portable stretcher — a simple spare carrying device with no wheels or undercarriage. The flexible stretcher is the one that folds or rolls up for storage, which this rigid frame cannot do.",
       "source": "Flashcards — Chapter 8",
       "topic": "Stretchers, boards, and devices",
       "topic_n": 6
     },
     {
-      "question": "You need a carrying device for a cramped scene. The one you pick is rigid and supportive once it is secured around the patient, but when the call is over it folds or rolls up for storage. That device is the:",
+      "question": "You need to move a patient out of a tight, cluttered room where a rigid frame will not fit around the corners, and afterward the device has to store in a small compartment on the rig. Which device fits this job — supportive around the patient while in use, but able to fold or roll up when the call is over?",
       "choices": [
         "Flexible stretcher",
         "Portable stretcher",
@@ -317,7 +363,7 @@
         "Wheeled ambulance stretcher"
       ],
       "answer": 0,
-      "explanation": "Rigid around the patient in use, folded or rolled when not in use — that combination defines the flexible stretcher. The portable stretcher's metal frame stays rigid all the time.",
+      "explanation": "The flexible stretcher is rigid and supportive once it is secured around the patient, then folds or rolls up for compact storage — exactly what a cramped scene and a small compartment call for. The portable stretcher's metal frame stays rigid all the time and cannot fold away.",
       "source": "Flashcards — Chapter 8",
       "topic": "Stretchers, boards, and devices",
       "topic_n": 6
@@ -337,21 +383,41 @@
       "topic_n": 6
     },
     {
-      "question": "A hiker has to be carried out of a creek bed during a water rescue. The crew brings a rigid stretcher that surrounds and supports him while letting water drain out through holes in the bottom — the one also called a Stokes litter. This is the:",
-      "choices": [
-        "Flexible stretcher",
-        "Portable stretcher",
+      "format": "options-table",
+      "question": "Three of the jobs below call for a basket stretcher and two call for a scoop stretcher. Classify each job.",
+      "columns": [
         "Basket stretcher",
         "Scoop stretcher"
       ],
-      "answer": 2,
-      "explanation": "The basket stretcher is the rigid rescue stretcher that surrounds and supports the patient and drains water through its bottom; Stokes litter is its other name. It is the standard device for technical and water rescues.",
+      "rows": [
+        {
+          "text": "Carrying a hiker with a badly injured leg up out of a rocky creek bed during a water rescue",
+          "answer": 0
+        },
+        {
+          "text": "Lifting a supine patient with a suspected pelvic fracture off flat ground with as little movement as possible",
+          "answer": 1
+        },
+        {
+          "text": "Moving a patient over rough terrain in a rigid device that surrounds and protects him",
+          "answer": 0
+        },
+        {
+          "text": "Sliding a device in two halves under a patient who is lying on the ground",
+          "answer": 1
+        },
+        {
+          "text": "A technical rescue in which the patient must be carried over rocks and through water",
+          "answer": 0
+        }
+      ],
+      "explanation": "The basket stretcher — also called a Stokes litter — is the rigid rescue stretcher that surrounds and supports the patient and lets water drain through its bottom, which makes it the standard device for technical rescues, rough terrain, and water rescues. The scoop stretcher is for lifting a patient off the ground: its two halves slide underneath him so he can be raised with as little movement as possible, as with a suspected pelvic fracture.",
       "source": "Flashcards — Chapter 8",
       "topic": "Stretchers, boards, and devices",
       "topic_n": 6
     },
     {
-      "question": "For a patient with a suspected hip, pelvic, spinal, or lower extremity injury, you reach for the long, flat, rigid board that gives her body full support — the one your crew variously calls a spine board, a trauma board, or a longboard. Its formal name here is the:",
+      "question": "A patient fell from a ladder and has a suspected pelvic fracture and a possible spinal injury. For extrication and transport, she needs rigid support along the whole length of her body. Which device gives her that support?",
       "choices": [
         "Scoop stretcher",
         "Portable stretcher",
@@ -359,13 +425,13 @@
         "Backboard"
       ],
       "answer": 3,
-      "explanation": "The long, flat, rigid board used to support suspected hip, pelvic, spinal, and lower extremity injuries is the backboard; spine board, trauma board, and longboard are all names for the same board.",
+      "explanation": "The backboard — also called a spine board, trauma board, or longboard — is the long, flat, rigid board used to support patients with suspected hip, pelvic, spinal, and lower extremity injuries. The stair chair carries a patient sitting up, which this patient cannot do.",
       "source": "Flashcards — Chapter 8",
       "topic": "Stretchers, boards, and devices",
       "topic_n": 6
     },
     {
-      "question": "A hospital note describes a patient's long-term care plan as the management of her obesity and the diseases that come with it, handled by a dedicated specialty service. The branch of medicine concerned with the management — prevention or control — of obesity and allied diseases is called:",
+      "question": "A hospital opens a new unit with reinforced beds, oversized blood pressure cuffs, and a dedicated lift team, all for patients whose care centers on obesity and the diseases that come with it. This unit practices which branch of medicine?",
       "choices": [
         "Bariatrics",
         "Geriatrics",
@@ -373,7 +439,7 @@
         "Pediatrics"
       ],
       "answer": 0,
-      "explanation": "Bariatrics is the branch of medicine concerned with the management of obesity and allied diseases. The word itself is the giveaway once you meet it: it names the specialty, not a lifting technique or an age group.",
+      "explanation": "Bariatrics is the branch of medicine concerned with the management — prevention or control — of obesity and allied diseases, which is why the unit is built around the equipment and staffing those patients need. Geriatrics is the care of older adults, and pediatrics is the care of children.",
       "source": "Flashcards — Chapter 8",
       "topic": "Bariatrics",
       "topic_n": 7

@@ -1,0 +1,629 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to a motor vehicle crash on a rural road. An unrestrained driver was found outside his vehicle, unconscious, with obvious facial bleeding. He has a hematoma and depression of the left temporal area, blood coming from his nose and mouth, labored breathing, and a rapid, thready pulse. What is your first priority for this patient?",
+      "choices": [
+        "Assess for exsanguinating hemorrhage, then airway, breathing, and circulation",
+        "Initiate spinal motion restriction precautions",
+        "Assess the vital signs",
+        "Provide rapid transport before any further assessment"
+      ],
+      "answer": 0,
+      "explanation": "Life threats come first: check for exsanguinating hemorrhage, then work through airway, breathing, and circulation before vitals or transport decisions.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Priority care and airway management",
+      "topic_n": 1
+    },
+    {
+      "question": "The same patient's breathing is labored, and blood is coming from his nose and mouth. How should you manage his airway?",
+      "choices": [
+        "Suction the airway and give 100% oxygen via a nonrebreathing mask",
+        "Give oxygen via a nonrebreathing mask at 15 L/min",
+        "Suction the airway and assist ventilations with a bag-mask device",
+        "Give oxygen via a nasal cannula at 4 L/min"
+      ],
+      "answer": 2,
+      "explanation": "Blood in the airway must be suctioned clear, and an unconscious patient with labored breathing needs assisted ventilations with a bag-mask device rather than a passive mask.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Priority care and airway management",
+      "topic_n": 1
+    },
+    {
+      "question": "After suctioning, you want an adjunct to help keep this unconscious patient's airway patent. Which adjunct should you use?",
+      "choices": [
+        "Gastric airway",
+        "Oropharyngeal airway",
+        "Nasopharyngeal airway",
+        "Surgical cricothyrotomy"
+      ],
+      "answer": 1,
+      "explanation": "An oropharyngeal airway is the adjunct used to maintain a patent airway in an unconscious patient.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Priority care and airway management",
+      "topic_n": 1
+    },
+    {
+      "question": "On examination, one of this patient's pupils is dilated whereas the other is normal. The unequal pupils most likely indicate what type of injury?",
+      "choices": [
+        "Skull injury",
+        "Brain injury",
+        "Chest injury",
+        "Spinal cord injury"
+      ],
+      "answer": 1,
+      "explanation": "A dilated, unequal pupil after a head injury mechanism is a sign of brain injury.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Brain injury and skull fracture signs",
+      "topic_n": 2
+    },
+    {
+      "question": "Another crash patient has bruising around the ears and clear fluid coming from the nose. Which fracture is associated with these findings?",
+      "choices": [
+        "Mandibular fracture",
+        "Basilar skull fracture",
+        "Maxilla fracture",
+        "Orbit fracture"
+      ],
+      "answer": 1,
+      "explanation": "Bruising around the ears and clear fluid draining from the nose are classic findings of a basilar skull fracture.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Brain injury and skull fracture signs",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "Two facial-fracture patients are being compared at the hospital. For each finding, decide which fracture it points to: three findings point to a blow-out fracture of the orbital floor, and three point to a basilar skull fracture.",
+      "columns": [
+        "Blow-out fracture",
+        "Basilar skull fracture"
+      ],
+      "rows": [
+        {
+          "text": "The eye on the injured side will not look upward, and the patient sees double",
+          "answer": 0
+        },
+        {
+          "text": "The cheek below that eye is numb",
+          "answer": 0
+        },
+        {
+          "text": "Bruising behind the ear, over the mastoid bone",
+          "answer": 1
+        },
+        {
+          "text": "Clear fluid draining from the nose after a head injury",
+          "answer": 1
+        },
+        {
+          "text": "The floor of the eye socket is broken, trapping the muscle that moves the eye",
+          "answer": 0
+        },
+        {
+          "text": "Bruising around both eyes after a blow to the head",
+          "answer": 1
+        }
+      ],
+      "explanation": "A blow-out fracture breaks the floor of the eye socket: the trapped muscle keeps the eye from looking up, vision doubles, and the cheek below the eye goes numb. A basilar skull fracture runs into the skull base and shows itself indirectly — bruising behind the ear (Battle sign), bruising around both eyes (raccoon eyes), and clear cerebrospinal fluid leaking from the nose.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Brain injury and skull fracture signs",
+      "topic_n": 2
+    },
+    {
+      "question": "During an assessment you notice a patient's pupils are slightly different in size. He tells you they have always been that way, and he has no history of injury. What is the term for naturally occurring uneven pupil size?",
+      "choices": [
+        "Subcutaneous emphysema",
+        "Retinal detachment",
+        "Hyphema",
+        "Anisocoria"
+      ],
+      "answer": 3,
+      "explanation": "Anisocoria is naturally occurring uneven pupil size; unlike this patient, unequal pupils appearing after trauma point to brain injury.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Brain injury and skull fracture signs",
+      "topic_n": 2
+    },
+    {
+      "question": "Palpation of the crash patient's clavicles and chest reveals subcutaneous emphysema. When subcutaneous emphysema is found, what substance has accumulated under the skin?",
+      "choices": [
+        "Blood",
+        "Air",
+        "Both blood and air",
+        "Cerebrospinal fluid"
+      ],
+      "answer": 1,
+      "explanation": "Subcutaneous emphysema is air accumulated in the soft tissues under the skin.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Blood and air in the tissues",
+      "topic_n": 3
+    },
+    {
+      "question": "The crash patient has a hematoma over the left temporal area. A hematoma is best described as:",
+      "choices": [
+        "A rupture of the eye",
+        "A collection of blood within the tissues",
+        "An entrapment of air and blood in the airway",
+        "A form of cancer affecting red blood cells"
+      ],
+      "answer": 1,
+      "explanation": "A hematoma is a collection of blood within the tissues.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Blood and air in the tissues",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient has an open wound to the side of the neck, and you are concerned air could be drawn into the veins. Why is air in the veins so dangerous?",
+      "choices": [
+        "It causes one pupil to dilate",
+        "It separates the retina from the back of the eye",
+        "It traps chemicals against the surface of the eye",
+        "It can lead to cardiac arrest if it enters the heart"
+      ],
+      "answer": 3,
+      "explanation": "Air in the veins — an air embolism — can lead to cardiac arrest if the air enters the heart.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Blood and air in the tissues",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient who was struck in the face has blood visible in the front part of the eye. Bleeding in the anterior chamber of the eye is called:",
+      "choices": [
+        "Anisocoria",
+        "Hyphema",
+        "Hematoma",
+        "Conjunctivitis"
+      ],
+      "answer": 1,
+      "explanation": "Hyphema is bleeding in the anterior chamber of the eye.",
+      "source": "Assessment in Action — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "You and your partner are called to Frank's Auto Repair, where a machine exploded in a worker's face and left a large metal fragment in his right eye. You plan to bandage both eyes even though only one is injured. Why bandage the uninjured eye too?",
+      "choices": [
+        "The uninjured eye must be covered so its contact lens can be removed",
+        "Covering both eyes keeps infection from spreading from one eye to the other",
+        "Bandaging both eyes applies the pressure needed to stop the bleeding",
+        "The eyes normally move together, so covering both keeps the injured eye from moving with the uninjured eye"
+      ],
+      "answer": 3,
+      "explanation": "Unless there is nerve damage, the eyes move together; covering both eyes prevents the injured eye from moving with the uninjured eye and suffering further damage from the fragment.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "In which situation is it appropriate to remove contact lenses from a patient's eyes?",
+      "choices": [
+        "Whenever both eyes are going to be bandaged",
+        "Whenever a patient has any eye injury",
+        "When chemicals have gotten into the eye",
+        "Before irrigating any injured eye, in all cases"
+      ],
+      "answer": 2,
+      "explanation": "Contact lenses should be removed if chemicals get in an eye, because a lens traps the chemical against the eye and decreases the effectiveness of irrigation.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "The auto shop patient's right eye is bleeding moderately, and a bystander urges you to press firmly on the eye to stop it. Why should direct pressure not be applied to the eyeball?",
+      "choices": [
+        "Pressure on the eyeball can compress delicate blood vessels and damage the patient's vision",
+        "Pressure is only a last resort after irrigation has failed",
+        "Bleeding from an eye always stops on its own without treatment",
+        "Pressure is acceptable as long as a sterile dressing is used"
+      ],
+      "answer": 0,
+      "explanation": "Bleeding from an eyelid can be controlled with direct pressure, but pressure on the eyeball itself can compress delicate blood vessels, cause other damage to the eye, and harm the patient's vision.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "A metal fragment is embedded in a worker's eye and sticking out. Put the care steps in the order you would do them.",
+      "options": [
+        "Bandage both eyes so the injured eye is kept still",
+        "Stabilize the fragment in place with bulky dressings",
+        "Place a cup or shield over the eye, without pressing on it",
+        "Transport, keeping the patient as still and calm as possible"
+      ],
+      "order": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "explanation": "Never remove an embedded object and never press on the eye. Stabilize the fragment where it sits with bulky dressings, cover the eye with a cup or shield that does not press on it, then bandage both eyes — the uninjured eye moves too, and the injured eye moves with it. Transport with the patient calm and still.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "You take a SAMPLE history and learn the patient wears contact lenses. There is no chemical contamination. Should you remove the contact lens from either eye?",
+      "choices": [
+        "Yes; the lens will interfere with the dressing over that eye",
+        "Yes; lenses are removed from the uninjured eye only",
+        "No; without chemical contamination, it is best to leave the lens in place",
+        "Yes; all lenses must be removed before the eyes are bandaged"
+      ],
+      "answer": 2,
+      "explanation": "Unless there is chemical contamination of the eye, it is best to leave the lens in place, because further damage may be done when the eye is manipulated to remove it.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "Your assessment finds the left eye uninjured, the pupil round and reactive to light, and the contact lens in place; the right eye holds the embedded fragment. How should you bandage the patient for transport?",
+      "choices": [
+        "Bandage both eyes",
+        "Bandage only the injured right eye so the patient can still see",
+        "Bandage both eyes, pressing firmly over the right eye",
+        "Bandage neither eye; place only a cup over the right eye"
+      ],
+      "answer": 0,
+      "explanation": "Because this is an embedded foreign object, bandage both eyes to prevent further damage from sympathetic movement of the eyes.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "You place a cup over the dressing on the right eye and bandage both eyes. As you prepare him for transport, the patient grows increasingly anxious. What is the best response?",
+      "choices": [
+        "Remove the bandage from the uninjured eye so he can watch what you are doing",
+        "Reassure him once, then work quietly so he can rest",
+        "Loosen both bandages so he can peek during transport",
+        "Talk to him and explain everything you are doing; patients who cannot see what is happening around them often need reassurance to stay calm"
+      ],
+      "answer": 3,
+      "explanation": "Most patients have additional anxiety when they cannot see what is happening around them; emotional support, reassurance, and explaining everything you are doing keeps them calm.",
+      "source": "Case Study — Chapter 28",
+      "topic": "Eye injury care",
+      "topic_n": 4
+    },
+    {
+      "question": "A welder who was not wearing eye protection feels something strike his eye. He has sharp pain, tearing, and light sensitivity, and on exam the clear front window of the eye — the transparent layer over the pupil and iris — has a scratch across it. That injured layer is the:",
+      "choices": [
+        "Lens",
+        "Conjunctiva",
+        "Cornea",
+        "Sclera"
+      ],
+      "answer": 2,
+      "explanation": "The cornea is the transparent tissue layer in front of the pupil and iris of the eye. Its surface is exquisitely sensitive, which is why even a scratch produces sharp pain, tearing, and light sensitivity.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "In an auto shop, a grinding fragment strikes a worker's eye and is found embedded in the eye's outer coat — the tough, fibrous white shell that gives the eyeball its shape and protects the delicate structures inside. That white portion of the eye is the:",
+      "choices": [
+        "Retina",
+        "Iris",
+        "Sclera",
+        "Cornea"
+      ],
+      "answer": 2,
+      "explanation": "The sclera is the tough, fibrous, white portion of the eye that protects the more delicate inner structures and holds the eyeball's shape.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "After an eye injury, you notice the patient's colored disc behind the clear front of the eye is torn, and the pupil on that side is peaked and irregular instead of round. The injured structure — the pigmented muscle that opens and closes the pupil to regulate incoming light — is the:",
+      "choices": [
+        "Pupil",
+        "Iris",
+        "Lens",
+        "Cornea"
+      ],
+      "answer": 1,
+      "explanation": "The iris is the muscle and surrounding tissue behind the cornea that dilates and constricts the pupil; its pigment gives the eye its color. A torn iris is why this pupil is peaked instead of round.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "During your eye assessment you shine a penlight from the side and watch the black circular opening in the center of each eye shrink as the light hits it. The opening whose size and reaction you are checking is the:",
+      "choices": [
+        "Pupil",
+        "Lens",
+        "Cornea",
+        "Globe"
+      ],
+      "answer": 0,
+      "explanation": "The pupil is the circular opening in the middle of the iris that admits light to the back of the eye. Its size and reaction to light are a core part of the eye and neurologic assessment.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "An elderly patient says her vision has slowly clouded over the years, 'like looking through a fogged window.' Her doctor has told her the eye's own focusing part, sitting just behind the pupil, has gone cloudy and will be replaced in surgery. That focusing structure is the:",
+      "choices": [
+        "Cornea",
+        "Sclera",
+        "Conjunctiva",
+        "Lens"
+      ],
+      "answer": 3,
+      "explanation": "The lens is the transparent part of the eye through which images are focused on the retina. When it clouds over — a cataract — vision fogs exactly the way this patient describes.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A contact lens wearer cannot find her lens; it has slipped up under her upper eyelid and is resting against the thin, delicate membrane that lines the inside of the lids and folds over the exposed surface of the eye. That membrane is the:",
+      "choices": [
+        "Conjunctiva",
+        "Sclera",
+        "Retina",
+        "Cornea"
+      ],
+      "answer": 0,
+      "explanation": "The conjunctiva is the delicate membrane that lines the eyelids and covers the exposed surface of the eye — the surface a stray contact lens ends up resting against.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each eye picture to the condition it describes.",
+      "targets": [
+        "Conjunctivitis",
+        "Hyphema",
+        "Retinal detachment"
+      ],
+      "items": [
+        {
+          "text": "Red, itchy eyes with matted lashes and a yellowish discharge",
+          "target": 0
+        },
+        {
+          "text": "Blood visible in the front chamber of the eye after the patient was struck in the face",
+          "target": 1
+        },
+        {
+          "text": "A dark shadow, like a curtain coming down, covering part of the vision",
+          "target": 2
+        },
+        {
+          "text": "Inflammation of the membrane covering the white of the eye, spreading among classmates",
+          "target": 0
+        },
+        {
+          "text": "Bleeding inside the front of the eye after a blow from a snapped bungee cord",
+          "target": 1
+        },
+        {
+          "text": "Vision loss after a blow to the head, with the eye's light-sensing layer pulled away at the back",
+          "target": 2
+        }
+      ],
+      "explanation": "Conjunctivitis is inflammation of the membrane over the white of the eye — red, itchy, with discharge, and it spreads easily. A hyphema is blood in the front chamber of the eye after a blow. A retinal detachment pulls the light-sensing layer away at the back of the eye, classically described as a curtain or shadow coming over the vision.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient's eyes water constantly after a facial injury damaged the small glands tucked above the outer corner of each eye — the glands that manufacture the tears that keep the eye moist. Those tear-producing glands are the:",
+      "choices": [
+        "Lacrimal glands",
+        "Sclera",
+        "Iris",
+        "Conjunctiva"
+      ],
+      "answer": 0,
+      "explanation": "The lacrimal glands produce the fluids that keep the eye moist; they are also called the tear glands, and they sit above the outer corner of each eye.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient took a blow from a bungee cord that snapped back into his face. The emergency physician's note describes the eyeball itself as ruptured and leaking fluid — an open injury of the eyeball. The anatomical term the note uses for the eyeball itself is the:",
+      "choices": [
+        "Tragus",
+        "Globe",
+        "Turbinates",
+        "Pinna"
+      ],
+      "answer": 1,
+      "explanation": "The globe is the eyeball. A ruptured globe is an open injury: do not apply pressure to it, and shield the eye instead.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient loses vision in one eye after a head injury. The eye's light-sensing layer is intact and still converts images into electrical signals, but the signals never reach the brain because the cable carrying them was damaged. That cable is the:",
+      "choices": [
+        "Optic nerve",
+        "Tympanic membrane",
+        "Turbinates",
+        "Eustachian tube"
+      ],
+      "answer": 0,
+      "explanation": "The optic nerve is the cranial nerve that transmits visual information from the eye to the brain. An intact retina cannot help if the signal has no path to travel.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient describes his vision working like a camera: light enters, is focused, and lands on the light-sensitive film at the back of the eye, where the image is changed into electrical impulses for the brain. In the eye, that light-sensitive layer is the:",
+      "choices": [
+        "Retina",
+        "Cornea",
+        "Lens",
+        "Iris"
+      ],
+      "answer": 0,
+      "explanation": "The retina is the light-sensitive area at the back of the eye where images are projected and changed into electrical impulses, which the optic nerve then carries to the brain.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "A boxer took a hard blow to the head last night and now reports that a dark shadow, 'like a curtain coming down,' is covering part of his vision in one eye. There is no pain. You suspect the light-sensitive layer at the back of the eye has peeled away from its attachments. That separation is called:",
+      "choices": [
+        "Conjunctivitis",
+        "Hyphema",
+        "Retinal detachment",
+        "Air embolism"
+      ],
+      "answer": 2,
+      "explanation": "Retinal detachment is the separation of the retina from its attachments at the back of the eye. Painless vision loss described as a curtain or shadow after trauma is its classic presentation, and it is a time-sensitive threat to sight.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Eye anatomy",
+      "topic_n": 5
+    },
+    {
+      "question": "You are examining a child with an earache. You pull the outer ear up and back and insert the otoscope speculum into the passage it opens — the canal running from the outside opening to the eardrum. That canal is the:",
+      "choices": [
+        "Turbinates",
+        "Eustachian tube",
+        "External auditory canal",
+        "Mastoid process"
+      ],
+      "answer": 2,
+      "explanation": "The external auditory canal is the ear canal; it leads to the tympanic membrane, and it is the passage the otoscope speculum enters.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "A drummer's hearing test shows a small tear in the thin, semitransparent membrane stretched across the end of the ear canal. Because that membrane is what sound strikes first — vibrating and passing the vibrations on to the tiny bones of the middle ear — even a small tear dulls his hearing. That membrane is the:",
+      "choices": [
+        "Tragus",
+        "Pinna",
+        "Tympanic membrane",
+        "Conjunctiva"
+      ],
+      "answer": 2,
+      "explanation": "The tympanic membrane — the eardrum — transmits sound vibrations to the internal ear by means of the auditory ossicles. A tear in it interrupts the first step of that chain.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "A scuba diver surfaces with a painful, blocked feeling in one ear. The instructor explains that during descent, pressure in the middle ear is supposed to equalize through a small tube connecting the middle ear to the back of the throat — and his is swollen shut. That tube is the:",
+      "choices": [
+        "External auditory canal",
+        "Eustachian tube",
+        "Optic nerve",
+        "Turbinates"
+      ],
+      "answer": 1,
+      "explanation": "The eustachian tube connects the middle ear to the oropharynx. When it cannot open, middle-ear pressure cannot equalize — the blocked, painful ear divers and flyers know well.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "A skateboarder's fall tears part of the external, visible flap of his ear — the part that funnels sound toward the canal and is so often injured because it sticks out from the head. That visible outer part of the ear is the:",
+      "choices": [
+        "Tragus",
+        "Pinna",
+        "Tympanic membrane",
+        "Mastoid process"
+      ],
+      "answer": 1,
+      "explanation": "The pinna is the external, visible part of the ear. Because it protrudes, it is frequently the part torn or cut in falls and fights.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "You are reviewing the anatomy around the head before a skills check. For each structure, decide where it belongs: three are parts of the ear, and three belong to the nose or the eye.",
+      "columns": [
+        "Part of the ear",
+        "Part of the nose or eye"
+      ],
+      "rows": [
+        {
+          "text": "The tragus — the small rounded nub of flesh just in front of the ear canal opening",
+          "answer": 0
+        },
+        {
+          "text": "The pinna — the visible outer flap that funnels sound toward the canal",
+          "answer": 0
+        },
+        {
+          "text": "The turbinates — layered bony shelves inside the nasal cavity",
+          "answer": 1
+        },
+        {
+          "text": "The globe — the eyeball itself",
+          "answer": 1
+        },
+        {
+          "text": "The tympanic membrane — the thin membrane stretched across the end of the ear canal",
+          "answer": 0
+        },
+        {
+          "text": "The iris — the colored disc behind the clear front surface of the eye",
+          "answer": 1
+        }
+      ],
+      "explanation": "The tragus and pinna are both parts of the external ear, and the tympanic membrane — the eardrum — closes off the ear canal. The turbinates belong to the nose, and the globe and iris belong to the eye.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "Two days after a head injury, a patient develops a large bruise over the prominent bony mass at the base of the skull, just behind the ear — a late-appearing sign that worries you because it can indicate a fracture at the skull base. That bony landmark is the:",
+      "choices": [
+        "Sternocleidomastoid muscle",
+        "Temporomandibular joint",
+        "Tragus",
+        "Mastoid process"
+      ],
+      "answer": 3,
+      "explanation": "The mastoid process is the prominent bony mass at the base of the skull, about 1 inch (2.5 cm) posterior to the external opening of the ear. Bruising over it after head injury — Battle sign — suggests a basilar skull fracture.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient whose jaw was struck cannot close his mouth properly and has pain just in front of the ear, at the hinge where the lower jaw meets the skull. The injured hinge joint is the:",
+      "choices": [
+        "Tragus",
+        "Mastoid process",
+        "Temporomandibular joint",
+        "Turbinates"
+      ],
+      "answer": 2,
+      "explanation": "The temporomandibular joint is formed where the mandible and the cranium meet, just in front of the ear — the hinge injured here.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "After a rear-end collision, a patient holds his head stiffly and complains of spasm in the rope-like muscle running down each side of the neck, from behind the ear to the sternum and clavicle — the muscles that turn and flex the head. Those muscles are the:",
+      "choices": [
+        "Sternocleidomastoid muscles",
+        "Lacrimal glands",
+        "Turbinates",
+        "Optic nerve"
+      ],
+      "answer": 0,
+      "explanation": "The sternocleidomastoid muscles, on either side of the neck, allow movement of the head. Their rope-like course from behind the ear to the sternum makes them easy to identify in spasm after whiplash.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient with a severe cold has a badly stuffed nose, partly because the layered bony shelves inside the nasal cavity — the structures that warm, moisten, and filter incoming air — are swollen with blood and mucus. Those layers of bone are the:",
+      "choices": [
+        "Mastoid process",
+        "Pinna",
+        "Tragus",
+        "Turbinates"
+      ],
+      "answer": 3,
+      "explanation": "The turbinates are the layers of bone within the nasal cavity. Rich in blood vessels, they swell during congestion — and they are a common source of nosebleeds.",
+      "source": "Flashcards — Chapter 28",
+      "topic": "Ear, nose, and neck anatomy",
+      "topic_n": 6
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to a rollover crash. Skid marks run off the road into the dirt, and bystanders say the car rolled several times before landing on its roof. How does understanding kinetic energy help you care for the patient you find at this scene?",
+      "choices": [
+        "It lets you judge how much energy was likely transferred to the patient based on the mass and speed involved, which points to where injuries are likely",
+        "It tells you exactly which internal organs are injured, so you can skip a full assessment",
+        "It replaces the need for a physical examination, because the mechanism tells the whole story",
+        "It is mainly useful for writing the police report after the call"
+      ],
+      "answer": 0,
+      "explanation": "Kinetic energy depends on the mass of the impacting object and its speed. Reading the scene for those clues helps you estimate how much energy was transmitted to the patient and where the body may have been injured.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Energy and mechanism of injury",
+      "topic_n": 1
+    },
+    {
+      "question": "Your partner checks the wrecked car from the rollover and reports a shattered windshield, a deployed airbag, a deformed steering wheel, and about 8 inches of roof intrusion. What does this vehicle damage tell you about the patient's likely injuries?",
+      "choices": [
+        "A large amount of kinetic energy was transferred to the patient, so internal organs such as the liver may be badly damaged, with a risk of massive internal bleeding and shock",
+        "The damage is mostly cosmetic, so serious internal injury is unlikely",
+        "The airbag deployed, so the patient was protected from internal injury",
+        "Vehicle damage matters only for the tow report, not for patient care"
+      ],
+      "answer": 0,
+      "explanation": "Heavy vehicle damage shows a large amount of kinetic energy was transmitted to the patient. That energy can seriously damage internal organs, especially the liver, leading to major internal bleeding and shock.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Energy and mechanism of injury",
+      "topic_n": 1
+    },
+    {
+      "question": "Two workers fall from scaffolding on the same job. One falls 6 feet from a low platform; the other, who weighs about the same, falls 20 feet. Before either man starts to fall, the taller fall stores more of the energy that gravity and height give a raised object — the energy that will convert into motion as he falls. That stored energy is:",
+      "choices": [
+        "kinetic energy",
+        "drag",
+        "work",
+        "potential energy"
+      ],
+      "answer": 3,
+      "explanation": "Potential energy is the product of mass, gravity, and height. The higher or heavier the object, the more potential energy it holds — and during a fall it converts into kinetic energy, which is what injures the patient on impact.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Energy and mechanism of injury",
+      "topic_n": 1
+    },
+    {
+      "question": "An instructor explains why pushing a stalled ambulance 10 feet takes more out of you than pushing it 2 feet with the same force: in physics, the product of the force applied and the distance it is applied over defines a specific quantity. That quantity is:",
+      "choices": [
+        "work",
+        "potential energy",
+        "deceleration",
+        "trajectory"
+      ],
+      "answer": 0,
+      "explanation": "Work is the measure of force applied over a distance. It is one of the basic energy concepts used to understand how injury happens — the same force over more distance does more work.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Energy and mechanism of injury",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Mechanism of injury shows up in the damage it leaves behind. Three of the findings below are deceleration injuries and two are cavitation injuries. Classify each finding.",
+      "columns": [
+        "Deceleration injury",
+        "Cavitation injury"
+      ],
+      "rows": [
+        {
+          "text": "The aorta tears where it is fixed in the chest as the body stops suddenly but the heart keeps moving forward",
+          "answer": 0
+        },
+        {
+          "text": "A high-velocity bullet stretches a temporary cavity in the thigh many times wider than the bullet itself",
+          "answer": 1
+        },
+        {
+          "text": "The brain strikes the inside of the skull when the head stops abruptly in a frontal crash",
+          "answer": 0
+        },
+        {
+          "text": "Tissue along a wound track is torn by the pressure wave thrown off by a passing round",
+          "answer": 1
+        },
+        {
+          "text": "The spleen ruptures as it slams forward into the abdominal wall when the vehicle suddenly stops",
+          "answer": 0
+        }
+      ],
+      "explanation": "Deceleration injuries happen when the body stops but the organs keep moving, striking the inside of the body or tearing at their attachment points — which is why crumple zones and airbags, anything that lengthens stopping time, reduce them. Cavitation injuries come from a projectile: the pressure wave throws tissue outward and stretches a temporary cavity far wider than the bullet itself.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Energy and mechanism of injury",
+      "topic_n": 1
+    },
+    {
+      "question": "An unrestrained driver is found in a car with front-end damage and a starred windshield. He has a laceration on his forehead and a large bruise across his chest, but nothing has pierced his skin or entered his chest. The chest injury is best described as:",
+      "choices": [
+        "penetrating trauma",
+        "crushing trauma",
+        "barotrauma",
+        "blunt trauma"
+      ],
+      "answer": 3,
+      "explanation": "Blunt trauma is impact injury that does not penetrate the soft tissues or internal organs. The bruise from striking the interior of the car, with no object piercing the body, is blunt trauma.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Collision types and injury patterns",
+      "topic_n": 2
+    },
+    {
+      "question": "The same driver struck his forehead on the windshield. You know that force applied to the head can transmit energy through the brain tissue and injure the brain on the side opposite the impact. That injury is called a:",
+      "choices": [
+        "coup-contrecoup brain injury",
+        "cavitation injury",
+        "pulmonary blast injury",
+        "arterial air embolism"
+      ],
+      "answer": 0,
+      "explanation": "A coup-contrecoup brain injury occurs when force applied to the head sends energy through the brain tissue, causing injury on the opposite side of the original impact.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Collision types and injury patterns",
+      "topic_n": 2
+    },
+    {
+      "question": "In a frontal motor vehicle crash, three collisions happen in sequence. Which list gives them in the correct order?",
+      "choices": [
+        "The passenger's organs strike the body structures; the car strikes an object; the passenger strikes the car's interior",
+        "The passenger strikes the car's interior; the car strikes an object; the passenger's organs strike the body structures",
+        "The car strikes an object; the passenger's organs strike the body structures; the passenger strikes the car's interior",
+        "The car strikes an object; the passenger strikes the car's interior; the passenger's internal organs strike the solid structures of the body"
+      ],
+      "answer": 3,
+      "explanation": "First the vehicle collides with an object, then the passenger collides with the interior of the car, and finally the passenger's internal organs collide with the solid structures of the body.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Collision types and injury patterns",
+      "topic_n": 2
+    },
+    {
+      "question": "How do the injury patterns from a rollover collision typically differ from those of a lateral or frontal collision?",
+      "choices": [
+        "Rollover collisions injure only the extremities, because the patient is thrown clear",
+        "Lateral collisions injure the whole body evenly, while rollovers injure only one side",
+        "In a rollover, the impacts keep changing as the vehicle rolls, so the patient can sustain almost any combination of injuries; lateral and frontal patterns are more predictable from the direction of impact",
+        "Frontal collisions never injure the chest or abdomen, because the airbag absorbs everything"
+      ],
+      "answer": 2,
+      "explanation": "Lateral crashes injure mainly the side of impact, and frontal crashes drive the chest and abdomen into the steering wheel and airbag and the head into the windshield. In a rollover, the body keeps striking different parts of the car as it rolls, so nearly any combination of injuries is possible.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Collision types and injury patterns",
+      "topic_n": 2
+    },
+    {
+      "question": "During any motor vehicle crash, the third collision in the sequence is:",
+      "choices": [
+        "the vehicle striking another vehicle or object",
+        "the patient striking the interior of the car",
+        "the patient's internal organs colliding with the solid structures of the body, such as bones",
+        "the patient striking the ground after being ejected"
+      ],
+      "answer": 2,
+      "explanation": "After the vehicle stops and the body stops, the organs inside the body keep moving and collide with solid structures such as bones. That organ collision is the third collision, and it causes much of the hidden internal damage.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Collision types and injury patterns",
+      "topic_n": 2
+    },
+    {
+      "question": "After a high-speed crash, you stay alert for serious injuries you cannot see, simply because of how the crash happened. That awareness is called your:",
+      "choices": [
+        "mechanism of injury",
+        "index of suspicion",
+        "trauma score",
+        "multisystem trauma"
+      ],
+      "answer": 1,
+      "explanation": "The index of suspicion is your awareness that, given the mechanism of injury, unseen life-threatening injuries may exist. The mechanism is the force itself; the index of suspicion is what you do with that knowledge.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Index of suspicion and hidden injuries",
+      "topic_n": 3
+    },
+    {
+      "question": "The unrestrained driver from the frontal crash is confused, with a forehead laceration, a large chest bruise, a rapid pulse, and slightly labored breathing. Beyond the injuries you can see, which additional injuries should you suspect?",
+      "choices": [
+        "Only a wrist fracture and an ankle sprain",
+        "Head and neck injury, pulmonary and myocardial contusions, abdominal injury, internal bleeding, and pelvic injuries",
+        "Only psychological trauma from the stress of the crash",
+        "No others — the visible injuries explain all of his findings"
+      ],
+      "answer": 1,
+      "explanation": "This mechanism and presentation should raise suspicion for head and neck injury, contusions of the lungs and heart, abdominal injury, internal bleeding, and pelvic injuries, even though most of them cannot be seen from the outside.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Index of suspicion and hidden injuries",
+      "topic_n": 3
+    },
+    {
+      "question": "At the rollover scene, the patient was pulled from a vehicle that rolled multiple times and came to rest on its roof about 30 feet away. Based on your index of suspicion, which pattern of injury should you expect?",
+      "choices": [
+        "He is at risk for spinal and/or head trauma, and may also have chest, abdominal, or extremity injuries depending on how his body impacted the vehicle",
+        "He is at risk only for extremity fractures, because he ended up outside the vehicle",
+        "He is unlikely to be seriously injured, because bystanders were able to move him",
+        "He is at risk only for psychological trauma, because the vehicle absorbed the energy"
+      ],
+      "answer": 0,
+      "explanation": "The skid marks and multiple rolls point to considerable speed and repeated impacts inside the car. That puts him at risk for spinal and head trauma plus chest, abdominal, or extremity injuries.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Index of suspicion and hidden injuries",
+      "topic_n": 3
+    },
+    {
+      "question": "You arrive at the rural crash scene: a single vehicle in an embankment with front-end damage and a starred windshield, and the scene appears safe. What is your first concern in this situation?",
+      "choices": [
+        "History taking",
+        "Physical examination",
+        "Reassessment",
+        "Scene size-up"
+      ],
+      "answer": 3,
+      "explanation": "Scene size-up comes first. Before history taking, examination, or reassessment, you size up the scene for safety, mechanism of injury, and the number of patients.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Assessment and severity scores",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "As part of the Glasgow Coma Scale, eye opening is scored from 4 (best) down to 1 (none). Put these eye-opening responses in order from the highest score to the lowest.",
+      "options": [
+        "Opens his eyes only when a painful stimulus is applied",
+        "Opens his eyes on his own, without any stimulus",
+        "Does not open his eyes at all",
+        "Opens his eyes when you speak to him"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Eye opening scores 4 when it is spontaneous, 3 when the patient opens his eyes to voice, 2 when he opens them only to pain, and 1 when he does not open them at all. The driver in this chapter, who opened his eyes when spoken to, scored 3 for eye opening.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Assessment and severity scores",
+      "topic_n": 4
+    },
+    {
+      "question": "You would use the Revised Trauma Score scoring system for this patient because of the potential for which type of trauma?",
+      "choices": [
+        "Abdominal trauma",
+        "Chest trauma",
+        "Extremity trauma",
+        "Head trauma"
+      ],
+      "answer": 3,
+      "explanation": "The Revised Trauma Score is the scoring system used for patients with head trauma, and this patient's confusion and mechanism put head injury high on the list.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Assessment and severity scores",
+      "topic_n": 4
+    },
+    {
+      "question": "Your crew assigns an injured patient a single number from 1 to 16 — built from his blood pressure, respiratory rate, and consciousness level — where 16 is the best possible value, and the number tracks his likelihood of survival and expected outcome. That number is his:",
+      "choices": [
+        "Glasgow Coma Scale score",
+        "trauma score",
+        "Revised Trauma Score",
+        "index of suspicion"
+      ],
+      "answer": 1,
+      "explanation": "The trauma score runs from 1 to 16, with 16 the best possible score, and it relates to the likelihood of survival and the patient's outcome. The Glasgow Coma Scale, by contrast, scores only the neurologic picture, from 3 to 15.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Assessment and severity scores",
+      "topic_n": 4
+    },
+    {
+      "question": "The confused driver has a rapid pulse and slightly labored breathing after a significant frontal crash. Which transport decision is most correct for this patient?",
+      "choices": [
+        "Transport him to a Level I trauma center 1 hour away",
+        "Transport him to a Level III trauma center, because it is the closest facility",
+        "Call for an ALS unit to respond to the scene or intercept your BLS transport",
+        "Transport him to a Level II trauma center only if it is farther than the Level I center"
+      ],
+      "answer": 2,
+      "explanation": "Given his condition and assessment findings, the most correct move is to have ALS respond to the scene or intercept the BLS transport so advanced care reaches this deteriorating patient sooner.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Transport decisions, restraints, and handoff",
+      "topic_n": 5
+    },
+    {
+      "question": "Does this patient meet the criteria for rapid transport, and why?",
+      "choices": [
+        "No — his pulse and breathing are only slightly abnormal",
+        "Yes — because the crash happened on a rural road",
+        "No — he has only one body system injured",
+        "Yes — because he has sustained multisystem trauma"
+      ],
+      "answer": 3,
+      "explanation": "Yes. Injuries and findings across several body systems make this multisystem trauma, and multisystem trauma patients meet the criteria for rapid transport.",
+      "source": "Assessment in Action — Chapter 25",
+      "topic": "Transport decisions, restraints, and handoff",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "For each patient below, decide whether the findings and mechanism call for rapid transport or whether routine transport is acceptable.",
+      "targets": [
+        "Rapid transport — high priority",
+        "Routine transport is acceptable"
+      ],
+      "items": [
+        {
+          "text": "Unrestrained driver in a rollover with severe vehicle damage, awake but confused",
+          "target": 0
+        },
+        {
+          "text": "Restrained driver, minor vehicle damage, alert, complaining only of a sore wrist",
+          "target": 1
+        },
+        {
+          "text": "Frontal-crash patient with a rapid pulse and slightly labored breathing after a significant mechanism",
+          "target": 0
+        },
+        {
+          "text": "Ambulatory patient with an isolated ankle sprain from a low-speed parking lot collision and normal vital signs",
+          "target": 1
+        },
+        {
+          "text": "Passenger ejected from a vehicle that rolled several times",
+          "target": 0
+        }
+      ],
+      "explanation": "A significant mechanism — ejection, rollover, an unrestrained occupant, severe vehicle damage — or abnormal physiology such as confusion, a rapid pulse, or labored breathing means a high risk of multisystem trauma and rapid deterioration. Those patients get rapid transport with an ALS intercept and spinal motion restriction, with lesser injuries handled en route. A minor mechanism with normal findings does not.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Transport decisions, restraints, and handoff",
+      "topic_n": 5
+    },
+    {
+      "question": "Why does the extent of vehicle damage and the mechanism of injury matter in your written report and your verbal report to the hospital?",
+      "choices": [
+        "It matters only for the insurance claim that follows the crash",
+        "Hospital staff do not use mechanism information, so it can be left out",
+        "You are the eyes of the hospital staff at the scene; your description of the vehicle and scene points them toward less obvious internal injuries and slower-developing problems like shock",
+        "It matters only if the patient later dies from his injuries"
+      ],
+      "answer": 2,
+      "explanation": "The hospital team never sees the scene. The vehicle and scene description you pass along is what alerts them to likely hidden internal injuries and problems, such as shock, that develop more slowly.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Transport decisions, restraints, and handoff",
+      "topic_n": 5
+    },
+    {
+      "question": "Two occupants go through the same crash; one is properly restrained and one is not. Why does the restrained occupant generally come out with fewer injuries?",
+      "choices": [
+        "Seat belts prevent all injuries in a crash",
+        "The seat belt absorbs some of the impact by decreasing the distance the body moves within the vehicle, so the restrained patient is less likely to strike objects inside the car",
+        "Seat belts increase how far the body moves, which spreads out the energy",
+        "Restraint status has no effect on injury patterns"
+      ],
+      "answer": 1,
+      "explanation": "A seat belt helps absorb some of the impact and limits how far the body travels inside the vehicle. Unrestrained patients strike more objects in the car and tend to have more injuries.",
+      "source": "Case Study — Chapter 25",
+      "topic": "Transport decisions, restraints, and handoff",
+      "topic_n": 5
+    },
+    {
+      "question": "A high-velocity round passes through a patient's thigh without touching the femur or any major vessel, yet the muscle around the wound is pulped and dying well out to the sides of the bullet's track. The damage came from the pressure waves the speeding bullet threw off as it passed. That tissue damage away from the projectile's path is caused by:",
+      "choices": [
+        "drag",
+        "cavitation",
+        "trajectory",
+        "deceleration"
+      ],
+      "answer": 1,
+      "explanation": "Cavitation is the damage caused when a speeding projectile generates pressure waves that injure tissue distant from the projectile's path — the faster the projectile, the larger the temporary cavity and the wider the damage.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient was shot through the upper abdomen, and the team is trying to predict which organs are injured. The single most useful piece of information is the route the bullet took through his body after it left the weapon — its:",
+      "choices": [
+        "cavitation",
+        "drag",
+        "work",
+        "trajectory"
+      ],
+      "answer": 3,
+      "explanation": "The trajectory is the path a projectile takes once it is propelled. Knowing the trajectory helps predict which structures the projectile may have struck along the way.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A marksman explains that a bullet fired across a lake loses speed faster traveling through water spray and humid air near the surface, and that a projectile fired underwater would stop within a few feet. What slows the projectile in both cases is the resistance of the medium it pushes through, called:",
+      "choices": [
+        "drag",
+        "trajectory",
+        "cavitation",
+        "potential energy"
+      ],
+      "answer": 0,
+      "explanation": "Drag is the resistance that slows a projectile, such as air resistance — and water, being far denser, produces far more of it. Deceleration is the slowing itself; drag is the resistance that causes it.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "question": "At an explosion scene, you treat patients struck by flying debris — a chunk of metal casing, a piece of shattered wood, a stone. Whatever the material, any object hurled or propelled by force in this way is classified as a:",
+      "choices": [
+        "trajectory",
+        "projectile",
+        "cavitation",
+        "mechanism of injury"
+      ],
+      "answer": 1,
+      "explanation": "A projectile is any object propelled by force, such as a bullet by a weapon or debris by an explosion. The forces themselves are the mechanism of injury; the moving object is the projectile.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "Two blast-related conditions can both leave a patient confused and weak, but they injure the body in completely different ways. Three of the findings below point to an arterial air embolism and two point to a pulmonary blast injury. Classify each finding.",
+      "columns": [
+        "Arterial air embolism",
+        "Pulmonary blast injury"
+      ],
+      "rows": [
+        {
+          "text": "Imaging shows small bubbles of air inside the arteries of the brain",
+          "answer": 0
+        },
+        {
+          "text": "Hypoxia and coughing up blood after an explosion, with no penetrating chest wound",
+          "answer": 1
+        },
+        {
+          "text": "Confusion with weakness on one side after surfacing too fast from a dive",
+          "answer": 0
+        },
+        {
+          "text": "Alveoli are damaged and bleeding into the lungs from the pressure wave itself",
+          "answer": 1
+        },
+        {
+          "text": "Blood flow downstream is blocked where bubbles have lodged in cerebral vessels",
+          "answer": 0
+        }
+      ],
+      "explanation": "An arterial air embolism is air bubbles inside the arteries; the bubbles travel downstream and block blood flow, which can cause stroke-like injury in the brain — classically after a diver surfaces too fast. A pulmonary blast injury is damage to the lungs themselves from the pressure wave: alveoli are injured and bleed, causing hypoxia and bloody cough without any penetrating wound.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "question": "A soldier was standing a few feet from a detonating explosive device. He has no external wounds, but he is coughing blood, short of breath, and his chest imaging shows bleeding into both lungs from the pressure wave alone. These injuries are:",
+      "choices": [
+        "arterial air embolism",
+        "pulmonary blast injuries",
+        "coup-contrecoup injuries",
+        "cavitation"
+      ],
+      "answer": 1,
+      "explanation": "Pulmonary blast injuries are lung trauma resulting from short-range exposure to the detonation of high-energy explosives — the blast wave itself injures the lungs even when nothing strikes the patient.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "question": "After standing near an explosion, a patient says everything sounds muffled, and you suspect the blast pressure ruptured the thin, semitransparent membrane that separates his outer ear from his middle ear and carries sound vibrations inward — the eardrum. Its medical name is the:",
+      "choices": [
+        "tympanic membrane",
+        "trajectory",
+        "cavitation",
+        "drag"
+      ],
+      "answer": 0,
+      "explanation": "The tympanic membrane is the eardrum: a thin, semitransparent membrane that carries sound vibrations to the internal ear. Blast pressure can rupture it, which is why hearing loss after an explosion is a clue to blast exposure.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    },
+    {
+      "question": "Dispatch sends you to a man injured when a shelf fell on him at work, and then to a woman with chest pain from an illness. The first call is a ______ emergency and the second is a ______ emergency. Which pair fills the blanks correctly?",
+      "choices": [
+        "medical; trauma",
+        "trauma; trauma",
+        "trauma; medical",
+        "medical; medical"
+      ],
+      "answer": 2,
+      "explanation": "Trauma emergencies result from physical forces applied to the body. Medical emergencies are illnesses or conditions that are not caused by an outside force.",
+      "source": "Flashcards — Chapter 25",
+      "topic": "Ballistics and blast injury terms",
+      "topic_n": 6
+    }
+  ]
+}

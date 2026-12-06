@@ -1,0 +1,689 @@
+{
+  "questions": [
+    {
+      "question": "You arrive at an elementary school for an 8-year-old boy who was seen shaking in his chair and is now confused about what happened. Before you ever lay a hand on him, which tool lets you form a general impression of this child from across the room?",
+      "choices": [
+        "The pediatric assessment triangle (PAT)",
+        "The Glasgow Coma Scale",
+        "The AVPU scale",
+        "The TICLS mnemonic"
+      ],
+      "answer": 0,
+      "explanation": "The PAT is a structured tool for forming a general impression of an infant or child without touching him, using appearance, work of breathing, and circulation to the skin. The other tools require hands-on assessment.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Forming a general impression: the pediatric assessment triangle",
+      "topic_n": 1
+    },
+    {
+      "question": "To judge this 8-year-old's level of consciousness, it is not enough to note that he seems confused. What else must you assess as part of his mental status?",
+      "choices": [
+        "His skin color",
+        "His age-appropriate responses to your questions",
+        "His pupil size",
+        "His chest rise"
+      ],
+      "answer": 1,
+      "explanation": "Evaluating a child's level of consciousness means noting mental status and assessing whether his responses to your questions are appropriate for his age. Skin color, pupils, and chest rise are separate findings.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Forming a general impression: the pediatric assessment triangle",
+      "topic_n": 1
+    },
+    {
+      "question": "Using the pediatric assessment triangle, you study the boy's appearance before touching him. What does his appearance actually tell you about how well his brain is being perfused?",
+      "choices": [
+        "His appearance mainly tells you whether he has a fever",
+        "His appearance tells you his exact blood glucose level",
+        "His level of consciousness or interaction with his environment, along with his muscle tone, reflects perfusion to the brain",
+        "His appearance only reflects whether he is in pain"
+      ],
+      "answer": 2,
+      "explanation": "Appearance in the PAT means observing consciousness, interaction with the environment, and muscle tone, which give important information about perfusion to the brain — an organ that needs a large share of the body's blood flow and glucose. When the brain is deprived of oxygen or glucose, mental status and muscle tone change.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Forming a general impression: the pediatric assessment triangle",
+      "topic_n": 1
+    },
+    {
+      "question": "A toddler you are assessing is working noticeably harder to breathe than normal, with visible effort on every breath. That increased work of breathing is best understood as:",
+      "choices": [
+        "A sign that the child's airway is completely obstructed",
+        "A normal finding that needs no further attention",
+        "Proof that the child's circulation has failed",
+        "An indicator of oxygenation and ventilation that reflects the child's attempt to compensate for hypoxia"
+      ],
+      "answer": 3,
+      "explanation": "Work of breathing is an indicator of oxygenation and ventilation; when it increases, it reflects the child's attempt to compensate for hypoxia. It is one of the three legs of the pediatric assessment triangle.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Forming a general impression: the pediatric assessment triangle",
+      "topic_n": 1
+    },
+    {
+      "question": "An 8-year-old was seen shaking in his chair at school, then became confused. He has no visible injuries, his airway is open, his breathing is unlabored, and his skin is pink. Of the following, which is the LEAST likely cause of his altered mental status?",
+      "choices": [
+        "Head injury",
+        "Hypoglycemia",
+        "Drug ingestion",
+        "Hypoxia"
+      ],
+      "answer": 0,
+      "explanation": "Nothing in the presentation points to trauma — no injuries are seen and there is no history of a blow or fall. Hypoglycemia, drug ingestion, and hypoxia are all plausible causes of altered mental status in a child with this picture.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "question": "You learn the boy has a history of seizures and recently had a medication change, and the episode was a seizure. Which of the following would be the LEAST likely cause of this seizure?",
+      "choices": [
+        "Fever or infection",
+        "Head injury",
+        "Hypoglycemia",
+        "Medication changes or errors"
+      ],
+      "answer": 1,
+      "explanation": "There is no sign or story of head trauma, while fever or infection, hypoglycemia, and a recent medication change or error are all recognized triggers for a seizure in a child with a seizure history.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "An 8-year-old seized in his classroom; the teacher moved him to the floor, the shaking stopped, and he is now being assessed. Three of these findings fit the postictal state — the period right after a seizure — and two do not. Mark each finding.",
+      "columns": [
+        "Fits the postictal state",
+        "Does not fit the postictal state"
+      ],
+      "rows": [
+        {
+          "text": "Confusion after the shaking stops that slowly clears as he returns to baseline",
+          "answer": 0
+        },
+        {
+          "text": "Rapid breathing in the minutes right after the convulsions end",
+          "answer": 0
+        },
+        {
+          "text": "Rhythmic whole-body shaking with the eyes rolled back",
+          "answer": 1
+        },
+        {
+          "text": "A strange smell or odd sensation moments before the seizure starts",
+          "answer": 1
+        },
+        {
+          "text": "Sleepiness and a headache as the child settles back to normal",
+          "answer": 0
+        }
+      ],
+      "explanation": "The postictal state is the period after the seizure itself, when the patient is typically confused, breathing rapidly, and sleepy, and not yet back to baseline. The rhythmic shaking is the seizure, not what follows it — and a warning smell or sensation comes before the seizure, as an aura.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "question": "A teacher asks how long a seizure would have to last before it counts as status epilepticus. A single seizure is considered status epilepticus when it lasts longer than:",
+      "choices": [
+        "45 minutes",
+        "60 minutes",
+        "120 minutes",
+        "30 minutes"
+      ],
+      "answer": 3,
+      "explanation": "Status epilepticus is a seizure continuing every few minutes without the patient regaining consciousness, or a single seizure lasting longer than 30 minutes.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "question": "While you are caring for the postictal 8-year-old, he begins seizing again. What is your treatment priority during this new seizure?",
+      "choices": [
+        "Secure and clear the airway",
+        "Stop the seizure",
+        "Provide rapid transport",
+        "Maintain the patient's body temperature"
+      ],
+      "answer": 0,
+      "explanation": "During an active seizure, the priority is to secure and clear the airway; you cannot stop the seizure itself, and airway problems are the immediate threat to the patient.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "question": "During transport, you keep reassessing the boy, who has been confused since his seizure. Which finding will best tell you when he is no longer in the postictal state?",
+      "choices": [
+        "His respiratory rate slows down",
+        "His level of consciousness returns to normal",
+        "His muscle tone increases",
+        "His blood pressure rises"
+      ],
+      "answer": 1,
+      "explanation": "The postictal state is defined by altered consciousness after a seizure, so the return of a normal level of consciousness is the finding that shows it has ended.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "question": "A parent calls 911 because her 4-month-old sometimes stares blankly, makes sucking motions, and pedals his legs in a bicycling movement. Why should these episodes concern you as possible seizure activity?",
+      "choices": [
+        "Infants cannot have seizures, so these movements are always normal",
+        "Any repetitive movement in an infant is a generalized seizure",
+        "Seizures in infants are often subtle — an abnormal gaze, sucking motions, or bicycling leg movements — rather than full-body convulsions",
+        "Infant seizures always present as tonic-clonic convulsions"
+      ],
+      "answer": 2,
+      "explanation": "Seizure activity in infants may be easy to overlook because it often shows up as subtle movements such as an abnormal gaze, sucking motion, or bicycling of the legs. The repetitive muscle contraction and relaxation of tonic-clonic seizures becomes more common as the child matures.",
+      "source": "Assessment in Action — Chapter 35",
+      "topic": "Seizures and altered mental status in children",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient is a 6-year-old struck by a pickup truck. Compared with an adult hit the same way, why are this child's abdominal organs at greater risk of serious internal injury?",
+      "choices": [
+        "Children's abdominal organs are smaller, so they are hit less often",
+        "A child's ribs fully shield the abdomen from impact",
+        "Children's organs heal faster, so injury is less of a concern",
+        "A child's abdominal muscles are underdeveloped and the liver and spleen sit proportionally larger, lower, and more anterior, so the organs are poorly protected"
+      ],
+      "answer": 3,
+      "explanation": "Underdeveloped abdominal muscles leave a child's organs poorly protected, and the liver and spleen are proportionally larger, lower, and more anterior than an adult's, making them more susceptible to injury and internal bleeding.",
+      "source": "Case Study — Chapter 35",
+      "topic": "How children differ: anatomy and injury patterns",
+      "topic_n": 3
+    },
+    {
+      "question": "En route to the struck 6-year-old, you review how a young child's head and neck differ from an adult's. Which statement is correct?",
+      "choices": [
+        "The head is larger in proportion to the body and the skull is softer, and the shorter neck has soft tracheal cartilages that can collapse if the head is hyperextended or flexed",
+        "A child's head is proportionally smaller, so head injury is unlikely",
+        "A child's trachea is rigid and cannot be compressed",
+        "A child's neck is longer and more stable than an adult's"
+      ],
+      "answer": 0,
+      "explanation": "In young children the head is larger in proportion to body size and the skull is softer and less calcified, and the neck is shorter with softer tracheal cartilages that can collapse with hyperextension, flexion, or too much pressure. The large head is also why spinal immobilization may require padding under the shoulders.",
+      "source": "Case Study — Chapter 35",
+      "topic": "How children differ: anatomy and injury patterns",
+      "topic_n": 3
+    },
+    {
+      "question": "Thinking through a young child's chest and bones before you arrive: why can a blow to a child's chest injure the heart or lungs even without breaking a rib, and what is different about a child's breathing?",
+      "choices": [
+        "A child's ribs are stronger than an adult's and never bend",
+        "A child's ribs are soft and bend inward, bruising the heart or lungs, and because respiratory muscles are underdeveloped, the diaphragm does most of the work of ventilation — so anything limiting diaphragm movement, like abdominal bleeding, hurts ventilation",
+        "Children breathe mainly with chest muscles, so the abdomen does not matter",
+        "Soft ribs protect the heart and lungs completely from bruising"
+      ],
+      "answer": 1,
+      "explanation": "Soft ribs bend inward and can bruise the heart or lungs, potentially causing pneumothorax or even commotio cordis. Because a child's respiratory muscles are less developed, the diaphragm does much of the work of ventilation, so abdominal bleeding that impedes the diaphragm has a negative effect on ventilation.",
+      "source": "Case Study — Chapter 35",
+      "topic": "How children differ: anatomy and injury patterns",
+      "topic_n": 3
+    },
+    {
+      "question": "The truck that hit the 6-year-old shows no visible damage, and the boy is conscious and alert. Even so, why is spinal immobilization still prudent for this child?",
+      "choices": [
+        "Vehicle damage is the only thing that determines spinal risk",
+        "Alert children cannot have spinal injuries",
+        "He was likely knocked down or run over, so the potential for spinal injury is still significant",
+        "Immobilization is only needed when the patient complains of neck pain"
+      ],
+      "answer": 2,
+      "explanation": "Because the child was likely knocked down or run over, the potential for spinal injury remains significant enough to make spinal immobilization prudent, regardless of how the vehicle looks or how alert he is.",
+      "source": "Case Study — Chapter 35",
+      "topic": "How children differ: anatomy and injury patterns",
+      "topic_n": 3
+    },
+    {
+      "question": "You are assessing a 6-month-old who has had two days of vomiting and diarrhea. The soft spot on top of her head — where the skull bones have not yet grown together — looks sunken, which supports your concern that she is dehydrated. That soft area is called a:",
+      "choices": [
+        "Nares",
+        "Alveoli",
+        "Meninges",
+        "Fontanelles"
+      ],
+      "answer": 3,
+      "explanation": "Fontanelles are the areas where a neonate's or infant's skull has not fused together; they usually close by about 18 months of age. A sunken one is a useful dehydration sign in an infant, while a bulging one can signal increased pressure inside the skull.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "How children differ: anatomy and injury patterns",
+      "topic_n": 3
+    },
+    {
+      "question": "You are dispatched to a 6-year-old pedestrian struck by a pickup, conscious and breathing, with ALS 15 minutes away. What should you be doing on the way to the scene?",
+      "choices": [
+        "Considering the injuries this mechanism and age suggest — internal, head/spine, and orthopaedic — and making sure you have pediatric airway equipment, a cervical collar, and a pediatric blood pressure cuff ready",
+        "Waiting until you see the patient before thinking about equipment",
+        "Planning to use adult-sized equipment because the child is conscious",
+        "Requesting that ALS meet you back at the station afterward"
+      ],
+      "answer": 0,
+      "explanation": "Based on the mechanism of injury and the patient's age, you should anticipate injuries and prepare equipment en route: pediatric airway equipment, cervical collar and blood pressure cuff to start, plus appropriately sized gear for spinal stabilization or fracture care.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "You reach the 6-year-old who was struck by a pickup. He is conscious and breathing, and ALS is 15 minutes away. Put these treatment actions in the order you would do them.",
+      "options": [
+        "Complete a full secondary assessment",
+        "Splint abrasions and lacerations",
+        "Maintain the airway with spinal precautions and assess mental status",
+        "Check circulation and control any serious bleeding",
+        "Assess breathing and give oxygen as needed"
+      ],
+      "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "explanation": "The order is the same as with an adult: airway first — maintained with spinal precautions after this mechanism — along with mental status, then breathing, then circulation and bleeding control. The full secondary assessment and splinting scrapes and cuts wait until the life threats are handled, no matter how visible the minor injuries are.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "Why does managing this 6-year-old require a different level of suspicion and reassessment than an adult with the same mechanism?",
+      "choices": [
+        "Children show signs of shock earlier and more clearly than adults",
+        "Blood pressure is the most reliable early sign of shock in children",
+        "Children compensate longer and their injury and shock signs may develop late, so capillary refill is a better indicator of perfusion than blood pressure and frequent reassessment is essential",
+        "Once a child looks stable, reassessment is rarely needed"
+      ],
+      "answer": 2,
+      "explanation": "Children vasoconstrict effectively and keep blood pressure steady until compensation fails, so signs of injury and shock may be late to develop. Capillary refill may be a much better indicator of perfusion status than blood pressure, and reassessment is essential to catch changes.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "The boy is about 4 feet tall and weighs about 65 lb. Why is documenting his height and weight pertinent to his care?",
+      "choices": [
+        "Height and weight are only needed for the billing record",
+        "Weight matters only if the child needs surgery days later",
+        "Height determines whether spinal immobilization is needed",
+        "His height shows how much of his body the vehicle impacted, and length can be used on a length-based resuscitation tape to estimate weight and determine equipment sizes, fluid amounts, and medication doses"
+      ],
+      "answer": 3,
+      "explanation": "The height is significant to how much of the child's body was impacted, and a length-based resuscitation tape uses length to estimate weight, which helps determine equipment sizes, intravenous fluid amounts, or medication doses.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "Your assessment of the struck boy shows labored breathing at 22/min, a bounding pulse of 156, capillary refill of 4 seconds, and a BP of 88/44. He is on high-flow oxygen. What does your index of suspicion tell you?",
+      "choices": [
+        "He is likely in compensated shock from internal bleeding — the fast pulse and slow capillary refill show it, even though his blood pressure is still within the normal range for his age",
+        "He is stable because his blood pressure is normal",
+        "His slow capillary refill is explained by the abrasions on his arms",
+        "A bounding pulse rules out shock"
+      ],
+      "answer": 0,
+      "explanation": "The tachycardia and a capillary refill slower than 1–2 seconds indicate potential shock from internal bleeding, and the labored breathing may reflect chest injury or a diaphragm limited by abdominal bleeding. His BP is still normal for his age (70 + 2 × age), so this is compensated shock — children hold their blood pressure until compensation fails.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "With the struck boy showing signs of compensated shock, what is your next step in treatment?",
+      "choices": [
+        "Wait on scene until ALS arrives before moving him",
+        "Complete spinal immobilization, move him to the ambulance, perform a secondary assessment for other injuries, and start transport if ALS will be delayed, meeting them en route",
+        "Remove the oxygen so you can get a room-air reading",
+        "Give him something to drink to calm him down"
+      ],
+      "answer": 1,
+      "explanation": "Spinal immobilization should be completed and the child moved to the ambulance; a secondary assessment looks for other signs of injury, and transport should start if ALS will be delayed, meeting ALS en route.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "During the secondary assessment, the boy's abdomen is rigid and tender and, although still responsive, his mental status is becoming altered. What do these findings indicate?",
+      "choices": [
+        "A simple stomach ache from crying",
+        "Improvement, since he is still responsive",
+        "Internal bleeding, with worsening shock as his perfusion status decreases",
+        "A head injury unrelated to the abdominal findings"
+      ],
+      "answer": 2,
+      "explanation": "The rigid, tender abdomen indicates internal bleeding, while the alteration in mental status shows the child's perfusion status is decreasing with worsening shock.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "ALS is now about 4 minutes out and the boy's shock is worsening. Which treatment plan fits this situation?",
+      "choices": [
+        "Wait for ALS no matter how long it takes, since ground transport is never appropriate",
+        "Reassess vital signs every 15 minutes because he is still conscious",
+        "Transport to the closest urgent care clinic to save time",
+        "Decide whether to wait for ALS or start for the hospital based on distance and whether ALS can rendezvous en route; monitor vital signs including BP and capillary refill every 5 minutes, transport to a trauma center if possible with early notification, and consider air medical transport if the distance is considerable"
+      ],
+      "answer": 3,
+      "explanation": "The decision to wait for ALS or start transport depends on hospital distance and whether ALS can rendezvous en route. Vital signs should be monitored every 5 minutes, transport should be to a trauma center if possible with early notification, and air medical transport can be considered if the distance is considerable.",
+      "source": "Case Study — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "A child in shock has pulses at the wrist too weak to feel — the body is sacrificing flow to the limbs to protect the core. So you check for a pulse at the neck and the groin, close to the core of the body where the vital organs are. The carotid and femoral pulses you are checking are:",
+      "choices": [
+        "Central pulses",
+        "Peripheral pulses",
+        "Pedal pulses",
+        "Radial pulses"
+      ],
+      "answer": 0,
+      "explanation": "Central pulses are the pulses closest to the core of the body, where the vital organs are located; they include the carotid, femoral, and apical pulses. They are the last to disappear as shock deepens, which is why you check them when peripheral pulses are gone.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "You check a toddler's capillary refill by pressing on her chest for a few seconds and watching. The skin under your finger turns white where you pressed, then the pink color returns in about two seconds. The turning white under pressure is described by the term:",
+      "choices": [
+        "Grunting",
+        "Blanch",
+        "Stridor",
+        "Cyanosis"
+      ],
+      "answer": 1,
+      "explanation": "To blanch is to turn white, as skin does when pressed during a capillary refill check. Watching for the color to return afterward is how the refill time is judged.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "The struck child: shock recognition and trauma care",
+      "topic_n": 4
+    },
+    {
+      "question": "Parents call at 2 a.m. for their 3-year-old, who woke up with a harsh, barking, seal-like cough and noisy breathing on inhalation. He has only a low-grade fever, is not drooling, and is fairly comfortable sitting up. This viral upper-airway picture is most consistent with:",
+      "choices": [
+        "Epiglottitis",
+        "Bronchiolitis",
+        "Croup",
+        "Pertussis"
+      ],
+      "answer": 2,
+      "explanation": "Croup is a viral inflammatory disease of the upper respiratory system that may cause a partial airway obstruction and is characterized by a barking cough, usually in children. The nighttime onset, barking cough, and absence of drooling separate it from epiglottitis.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "A 4-year-old sits bolt upright, leaning forward and drooling, with a high fever that came on over just a few hours. He looks anxious and toxic, barely coughs, and his throat pain seems far worse than a cold would explain. The bacterial infection you should suspect — in which swelling just above the voice box threatens to close off the upper airway — is:",
+      "choices": [
+        "Croup",
+        "Tracheitis",
+        "Bronchiolitis",
+        "Epiglottitis"
+      ],
+      "answer": 3,
+      "explanation": "Epiglottitis is a bacterial infection in which the epiglottis becomes inflamed and enlarged and may cause an upper airway obstruction. The drooling, tripod posture, high fever, and lack of cough are the warning signs — and why nothing should be put in the child's mouth to look.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Three young children come in with airway illnesses. Match each description to the condition it describes. Every description is used, and each one matches exactly one condition.",
+      "targets": [
+        "Bronchiolitis",
+        "Croup",
+        "Epiglottitis"
+      ],
+      "items": [
+        {
+          "text": "An 18-month-old in midwinter, two days of runny nose, now wheezing with crackles and working harder to breathe",
+          "target": 0
+        },
+        {
+          "text": "A 3-year-old who wakes at night with a harsh, barking, seal-like cough and noisy breathing when he breathes in",
+          "target": 1
+        },
+        {
+          "text": "A 4-year-old sitting bolt upright, leaning forward and drooling, with a high fever that came on in just a few hours",
+          "target": 2
+        },
+        {
+          "text": "A toddler under 2 with poor feeding and wheezing after a cold, infected with respiratory syncytial virus",
+          "target": 0
+        },
+        {
+          "text": "A young child with a barking cough and hoarse voice who can still swallow and has no drooling",
+          "target": 1
+        }
+      ],
+      "explanation": "Bronchiolitis is inflammation of the bronchioles, usually in children younger than 2 and often caused by respiratory syncytial virus — the wheezing and crackles place it in the lower airways. Croup is the upper-airway illness with the barking cough. Epiglottitis is the dangerous one: high fever, toxic appearance, sitting up and drooling because swallowing is too painful.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "A 4-year-old has repeated coughing attacks followed by a “whoop” sound on inspiration. He is feverish, and the illness is highly contagious through droplet infection. This airborne bacterial infection, seen mostly in children younger than 6 years, is:",
+      "choices": [
+        "Croup",
+        "Pertussis",
+        "Epiglottitis",
+        "Meningitis"
+      ],
+      "answer": 1,
+      "explanation": "Pertussis is an airborne bacterial infection affecting mostly children younger than 6 years; patients are feverish and exhibit a “whoop” sound on inspiration after a coughing attack, and it is highly contagious through droplet infection.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "A child who first looked like a bad case of croup — barking cough and noisy inhalation — is now much sicker: high fever, toxic appearance, and the usual croup treatments are barely helping. A bacterial infection has taken hold in the main airway passage below the voice box. The term for inflammation there is:",
+      "choices": [
+        "Bronchiolitis",
+        "Epiglottitis",
+        "Tracheitis",
+        "Laryngitis"
+      ],
+      "answer": 2,
+      "explanation": "Tracheitis is inflammation of the trachea. Bacterial tracheitis often starts like croup but turns toxic and responds poorly to croup treatments, which is the pattern that should raise suspicion.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "A 7-year-old has a high fever, a pounding headache, and a stiff neck — she cries when you flex her chin toward her chest — and she squints against the light. You are worried about an infection of the protective coverings around the brain and spinal cord. That condition is:",
+      "choices": [
+        "Epiglottitis",
+        "Tracheitis",
+        "Bronchiolitis",
+        "Meningitis"
+      ],
+      "answer": 3,
+      "explanation": "Meningitis is an inflammation of the meningeal coverings of the brain and spinal cord, usually caused by a virus or a bacterium. Fever with neck stiffness and light sensitivity is the picture that should trigger the suspicion.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "A teenager goes from fever and feeling unwell to desperately ill in a matter of hours: a purplish rash that does not fade when pressed, plummeting blood pressure, and shock. This is the form of bacterial meningitis notorious for its speed and for killing through shock. The organism responsible is:",
+      "choices": [
+        "Neisseria meningitidis meningitis",
+        "Viral meningitis",
+        "Croup",
+        "Pertussis"
+      ],
+      "answer": 0,
+      "explanation": "Neisseria meningitidis is a form of bacterial meningitis characterized by rapid onset of symptoms, often leading to shock and death — which is why it is separated from meningitis in general. The non-fading purpuric rash with shock is its signature.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "You are listening to a sick infant with pneumonia who is working hard to breathe. With every breath out, she makes a short, soft “uh” sound — a noise she produces as she tries to keep her smallest air sacs from collapsing at the end of each breath. That sound is called:",
+      "choices": [
+        "Stridor",
+        "Grunting",
+        "Wheezing",
+        "Blanching"
+      ],
+      "answer": 1,
+      "explanation": "Grunting is an “uh” sound heard during exhalation; it reflects the child's attempt to keep the alveoli open and is a sign of increased work of breathing. It is a lower-airway sound, unlike the harsh upper-airway noise of stridor.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "A sick child's breathing has become slow, and the rate keeps dropping. Why is this slow respiratory rate especially alarming in a child?",
+      "choices": [
+        "A slow rate means the child is finally resting comfortably",
+        "Slow breathing in children is normal during illness",
+        "Bradypnea is an ominous sign in a child that indicates impending respiratory arrest",
+        "A dropping rate means the child's oxygen level is improving"
+      ],
+      "answer": 2,
+      "explanation": "Bradypnea — a slow respiratory rate — is an ominous sign in a child that indicates impending respiratory arrest. (Rapid respirations, by contrast, are called tachypnea.)",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "Two children with airway trouble are positioned differently. One sits leaning forward onto two outstretched arms with the head and chin thrust forward; the other sits upright with just the head and chin slightly forward. The child leaning forward onto his arms is in the:",
+      "choices": [
+        "Sniffing position",
+        "Recovery position",
+        "Prone position",
+        "Tripod position"
+      ],
+      "answer": 3,
+      "explanation": "The tripod position is an upright position in which the patient leans forward onto two arms stretched forward and thrusts the head and chin forward. The sniffing position is upright with only the head and chin thrust slightly forward to keep the airway open.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "Before you place a nasal cannula on a child, you look at the external openings of the nostrils to be sure they are clear and to size the prongs. Those openings are called the:",
+      "choices": [
+        "Nares",
+        "Fontanelles",
+        "Bronchioles",
+        "Alveoli"
+      ],
+      "answer": 0,
+      "explanation": "The nares are the external openings of the nostrils; a single opening is called a naris. Checking them first matters because young infants breathe mainly through the nose.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Pediatric airway and infectious emergencies",
+      "topic_n": 5
+    },
+    {
+      "question": "At a well-child visit you adapt how you assess and handle a healthy 2-year-old — expecting her to be wary of strangers, to explore constantly, and to resist being held still. The age classification that carries those expectations, covering ages 1 to 3 years, is:",
+      "choices": [
+        "Preschool-age child",
+        "Toddler",
+        "School-age child",
+        "Adolescent"
+      ],
+      "answer": 1,
+      "explanation": "A toddler is a child age 1 to 3 years. For comparison: preschool-age is 3 to 6 years, school age is 6 to 12 years, and an adolescent is 12 to 18 years. The classification drives what you expect developmentally during the assessment.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    },
+    {
+      "question": "A 9-year-old is brought in after a playground fall. Because children from 6 to 12 years share similar development, vital-sign ranges, and ability to reason and cooperate, you classify her in the age group called:",
+      "choices": [
+        "Toddler",
+        "Preschool-age",
+        "School age",
+        "Infant"
+      ],
+      "answer": 2,
+      "explanation": "School age describes a person who is 6 to 12 years of age. The first year of life is infancy, and the classification guides everything from normal vital signs to how you explain procedures.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "You are reviewing infant deaths and frightening infant events. Two of these are consistent with sudden infant death syndrome and three are not. Mark each one.",
+      "columns": [
+        "Consistent with sudden infant death syndrome",
+        "Not sudden infant death syndrome"
+      ],
+      "rows": [
+        {
+          "text": "An infant is found dead in his crib, and a complete autopsy and investigation find no cause",
+          "answer": 0
+        },
+        {
+          "text": "An infant's death remains unexplained after the scene, the history, and the autopsy are all reviewed",
+          "answer": 0
+        },
+        {
+          "text": "An infant is found with injuries that fully explain the death",
+          "answer": 1
+        },
+        {
+          "text": "A baby stops breathing in a frightening episode but is revived and survives",
+          "answer": 1
+        },
+        {
+          "text": "An infant dies from an infection identified at autopsy",
+          "answer": 1
+        }
+      ],
+      "explanation": "Sudden infant death syndrome is the death of an infant or young child that remains unexplained after a complete investigation and autopsy — a diagnosis of exclusion, reached only when no other explanation is found. A death with an identified cause is not SIDS, and an infant who is revived has had an apparent life-threatening event, not a death at all.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    },
+    {
+      "question": "Parents call 911 in a panic: their infant suddenly became unresponsive, turned blue, and stopped breathing, then started breathing again after they stimulated him. This event is called an:",
+      "choices": [
+        "Apparent life-threatening event",
+        "Sudden infant death syndrome",
+        "Generalized seizure",
+        "Episode of croup"
+      ],
+      "answer": 0,
+      "explanation": "An apparent life-threatening event is an event that causes unresponsiveness, cyanosis, and apnea in an infant, who then resumes breathing with stimulation.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    },
+    {
+      "question": "An infant is brought in limp and seizing. Imaging shows bleeding over the surface of the brain from torn veins and rising pressure inside the skull, yet there is not a mark on him, and the caregiver's story — that he “just went limp” — does not explain injuries this severe. This pattern, seen in abused infants, is:",
+      "choices": [
+        "Apparent life-threatening event",
+        "Shaken baby syndrome",
+        "Sudden infant death syndrome",
+        "Neglect"
+      ],
+      "answer": 1,
+      "explanation": "Shaken baby syndrome is seen in abused infants and children who have been subjected to violent, whiplash-type shaking, which may cause coma, seizures, and increased intracranial pressure from tearing of the cerebral veins with bleeding into the brain. Severe internal head injury with no matching external trauma or believable story is the red flag.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    },
+    {
+      "question": "On a home visit you find a thin, listless child in soiled clothes that clearly have not been changed in days. There is almost no food in the house, and the parent has not sought care for the child's obvious, untreated ear infection and rash. This pattern — a caregiver's ongoing failure to provide the basic necessities of life — is called:",
+      "choices": [
+        "Shaken baby syndrome",
+        "An apparent life-threatening event",
+        "Neglect",
+        "Munchausen syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Neglect is the refusal or failure on the part of the parent or caregiver to provide life necessities. It falls under the general term child abuse, which applies to all forms of abuse and neglect of children.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    },
+    {
+      "question": "A 4-year-old is in cardiac arrest and nobody knows her weight, but you need drug doses and the right equipment sizes now. You lay a measuring tape alongside her body and read off her estimated weight, drug doses, and equipment sizes printed at the mark that matches her length. That tool is a:",
+      "choices": [
+        "Pediatric assessment triangle",
+        "Glasgow Coma Scale",
+        "Capillary refill gauge",
+        "Length-based resuscitation tape"
+      ],
+      "answer": 3,
+      "explanation": "A length-based resuscitation tape is used to estimate an infant's or child's weight on the basis of body length, and appropriate drug doses and equipment sizes are listed on the tape. It removes the guesswork when a weight cannot be obtained.",
+      "source": "Flashcards — Chapter 35",
+      "topic": "Age groups and special situations",
+      "topic_n": 6
+    }
+  ]
+}

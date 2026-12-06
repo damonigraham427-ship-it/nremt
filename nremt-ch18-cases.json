@@ -1,0 +1,603 @@
+{
+  "questions": [
+    {
+      "question": "You are assessing a 68-year-old man whose wife says a severe headache started about an hour ago. He is leaning to one side, his speech is slurred, he cannot move his left side, and as you get ready to transport he has a generalized seizure. With everything going on, what should you be most concerned with?",
+      "choices": [
+        "Maintaining his airway, breathing, and circulation",
+        "Finishing a complete detailed assessment before transport",
+        "Giving him oral glucose to correct his blood sugar",
+        "Determining exactly which type of stroke he is having"
+      ],
+      "answer": 0,
+      "explanation": "Stroke and seizure can both threaten the airway and breathing, so keeping the ABCs intact comes before sorting out the exact diagnosis.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "A 68-year-old patient has slurred speech, a droop on one side of his face, and weakness in one arm. Which prehospital stroke scale is built around checking exactly those three things: facial droop, arm drift, and speech?",
+      "choices": [
+        "Cincinnati Prehospital Stroke Scale",
+        "Philadelphia Stroke Scale",
+        "Camden Stroke Scale",
+        "Chicago Prehospital Stroke Scale"
+      ],
+      "answer": 0,
+      "explanation": "Facial droop, arm drift, and abnormal speech are the three components of the Cincinnati Prehospital Stroke Scale.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "format": "build-list",
+      "question": "You are assessing a patient with a suspected stroke. Put the assessment steps in the order you would do them.",
+      "options": [
+        "Check the blood glucose to rule out a stroke mimic",
+        "Facial droop — have the patient smile and show his teeth",
+        "Speech — have the patient repeat a simple sentence",
+        "Arm drift — have the patient hold both arms out, palms up, with eyes closed",
+        "Establish the last known well time and transport to a stroke center"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0,
+        4
+      ],
+      "explanation": "The stroke scale comes first, in its own order: facial droop, arm drift, then speech. Next, check the blood glucose — low blood sugar can imitate a stroke almost perfectly, and it is the one mimic you can find and fix on the spot. Finally, pin down the last known well time, because the hospital's treatment window runs from it, and transport to a stroke center.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at an apartment for a 70-year-old man with a severe headache and decreased level of consciousness. A few minutes ago he told his wife his head hurt badly; now he stares at you blankly, drools from the right side of his mouth, and dropped a glass of water she tried to hand him. What should you suspect?",
+      "choices": [
+        "An anxiety attack brought on by the headache",
+        "A low blood sugar episode from skipping breakfast",
+        "A stroke or transient ischemic attack",
+        "A migraine headache that will pass on its own"
+      ],
+      "answer": 2,
+      "explanation": "Sudden onset of drooling, lost muscle control, altered consciousness, and severe headache point to an acute stroke or TIA until proven otherwise.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "For the same 70-year-old patient — blank stare, drooling, severe headache, and a dropped glass — which group of checks will best help you confirm what is going on?",
+      "choices": [
+        "Asking his wife to describe his diet and sleep habits over the past month",
+        "A full set of orthostatic vital signs and a 12-lead ECG before anything else",
+        "Stroke scale, hand grip, extremity motion and sensation, AVPU and Glasgow Coma Scale, oxygen saturation, and blood glucose",
+        "A detailed review of his medications and a complete head-to-toe exam before moving him"
+      ],
+      "answer": 2,
+      "explanation": "Grip, movement, sensation, the stroke scale, level-of-consciousness scales, oxygen saturation, and glucose all test for the one-sided weakness, speech problems, and mimics you need to sort out.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You are running the Cincinnati Prehospital Stroke Scale on a suspected stroke patient. For each task, decide: three tasks are part of the scale, and three are checks that belong to other assessments.",
+      "columns": [
+        "Part of the Cincinnati Stroke Scale",
+        "Not part of the scale"
+      ],
+      "rows": [
+        {
+          "text": "Ask the patient to smile and show his teeth, watching for one side of the face to droop",
+          "answer": 0
+        },
+        {
+          "text": "Have him hold both arms out, palms up, eyes closed, watching for one arm to drift",
+          "answer": 0
+        },
+        {
+          "text": "Have him repeat a simple sentence, listening for slurred or wrong words",
+          "answer": 0
+        },
+        {
+          "text": "Check his hand grip strength and whether he can wiggle his toes",
+          "answer": 1
+        },
+        {
+          "text": "Check his pupil reaction while he follows a moving finger with his eyes",
+          "answer": 1
+        },
+        {
+          "text": "Ask him to state his name, the date, and where he is",
+          "answer": 1
+        }
+      ],
+      "explanation": "The Cincinnati scale has exactly three parts: facial droop (smile), arm drift (arms out, palms up, eyes closed), and speech (repeat a sentence). Grip strength, pupil checks, and orientation questions are all useful elsewhere in the exam, but they are not part of this scale.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "En route, the paramedic asks your stroke patient to hold his hands out in front of him, palms up, eyes closed, and then to repeat a simple declarative statement. Which findings on those two tasks would further indicate a stroke?",
+      "choices": [
+        "He opens his eyes during the arm test, and asks what the sentence means before repeating it",
+        "Both arms stay up evenly, and he repeats the sentence word for word",
+        "One arm drifts down after he closes his eyes, and he cannot repeat the sentence correctly",
+        "His arms tremble slightly from the cold, and he repeats the sentence slowly but correctly"
+      ],
+      "answer": 2,
+      "explanation": "Arm drift on one side and an inability to repeat the sentence are positive stroke-scale findings.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke assessment and priorities",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient's brain tissue is damaged because blood flow to that part of the brain was cut off by a blockage inside a vessel. What is this called?",
+      "choices": [
+        "Hemorrhagic stroke",
+        "Status epilepticus",
+        "Ischemic stroke",
+        "Seizure"
+      ],
+      "answer": 2,
+      "explanation": "A blockage cutting off blood flow causes an ischemic stroke; a hemorrhagic stroke comes from bleeding, not blockage.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke types and the treatment window",
+      "topic_n": 2
+    },
+    {
+      "question": "Two patients have the same stroke-like symptoms. One is left with permanent damage; the other's symptoms fade completely within a day. What separates the second patient's event, a transient ischemic attack, from a stroke?",
+      "choices": [
+        "The blockage was in a leg vein instead of a brain vessel",
+        "Brain cells only stopped functioning temporarily from too little oxygen, so the symptoms resolve within 24 hours without permanent damage",
+        "The symptoms were caused by low blood sugar rather than blood flow",
+        "The patient was younger, so the brain healed the damage overnight"
+      ],
+      "answer": 1,
+      "explanation": "In a TIA the oxygen shortage is temporary and symptoms resolve within 24 hours; a stroke causes permanent damage.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke types and the treatment window",
+      "topic_n": 2
+    },
+    {
+      "question": "On every suspected stroke call, you work hard to pin down the exact time the patient was last seen acting normal. Why does that one fact matter so much?",
+      "choices": [
+        "It decides whether the patient is still inside the first-few-hours window for clot-busting treatment at a stroke center",
+        "It determines whether the crew or the family is legally responsible for the call",
+        "It tells the hospital which insurance authorization to request",
+        "It sets the order in which patients are seen in the emergency department"
+      ],
+      "answer": 0,
+      "explanation": "Clot-busting treatment for ischemic stroke must be given within the first few hours of onset, so the last-seen-normal time drives the hospital's decision.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke types and the treatment window",
+      "topic_n": 2
+    },
+    {
+      "question": "A family member asks why the hospital cannot just give every stroke patient the clot-busting drug. What is the correct explanation?",
+      "choices": [
+        "It can be given for any stroke, but the family has to sign a waiver first",
+        "It is only stocked at a few hospitals, so most patients cannot get it in time",
+        "It works on every stroke, but only if the patient is under 65 years old",
+        "It only works on strokes caused by a clot blocking a vessel, and it can never be given for a bleeding-type stroke because it would increase the bleeding"
+      ],
+      "answer": 3,
+      "explanation": "Clot-busting medication treats ischemic (blocked-vessel) strokes; giving it for a hemorrhagic stroke would worsen the bleeding, and it is also time-limited.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke types and the treatment window",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient's stroke symptoms — facial droop, arm weakness, slurred speech — began an hour ago but are now fading, and by the time you reach the hospital they are completely gone, well within 24 hours of onset. What is his condition now called?",
+      "choices": [
+        "A completed stroke",
+        "A transient ischemic attack",
+        "A hemorrhagic stroke",
+        "A postictal state"
+      ],
+      "answer": 1,
+      "explanation": "Stroke-like symptoms that fully resolve within 24 hours of onset define a transient ischemic attack, sometimes called a mini-stroke.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke types and the treatment window",
+      "topic_n": 2
+    },
+    {
+      "question": "A 68-year-old man's wife calls 911 because, twenty minutes ago, he suddenly slumped in his chair: his face droops on the left, he cannot lift his left arm, and his speech is garbled. You note the exact time he was last seen normal, because treatment depends on it. This sudden loss of brain function, from an interrupted blood supply to part of the brain, is a:",
+      "choices": [
+        "Syncope",
+        "Seizure",
+        "Delirium",
+        "Stroke"
+      ],
+      "answer": 3,
+      "explanation": "A stroke is an interruption of blood flow to the brain that causes loss of brain function; it is also known as a cerebrovascular accident (CVA). Recording the last-known-well time is critical because the most effective treatments are time-limited.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Stroke types and the treatment window",
+      "topic_n": 2
+    },
+    {
+      "question": "After his stroke, a patient consistently eats only from the right side of his tray and does not respond to people standing on his injured left side, as if that side of his world does not exist. What is this condition called?",
+      "choices": [
+        "Neglect",
+        "Aphasia",
+        "Hemiparesis",
+        "Ataxia"
+      ],
+      "answer": 0,
+      "explanation": "Neglect is when a stroke patient forgets about or ignores the injured side; hemiparesis is weakness, and aphasia is a speech problem.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "A 68-year-old man has slurred speech, a facial droop, and one-sided weakness that look exactly like a stroke, and then he has a seizure in front of you. His blood glucose reads 70 mg/dL. Which condition can both mimic a stroke and cause a seizure?",
+      "choices": [
+        "Meningitis",
+        "Hypoglycemia",
+        "Migraine headache",
+        "Postictal state"
+      ],
+      "answer": 1,
+      "explanation": "Low blood sugar can produce stroke-like signs and can also trigger seizures, which is why glucose is checked on these calls.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "Your patient presents with sudden drooling, a severe headache, and altered consciousness that look like a stroke. Which list names other conditions whose symptoms can also look like a stroke?",
+      "choices": [
+        "The postictal state after a seizure, hypoglycemia, hypoxia, and brain trauma",
+        "Low blood pressure, a urinary infection, vertigo, and a pinched nerve",
+        "An allergic reaction, a fever, a sprained neck, and insomnia",
+        "A migraine, a panic attack, an ear infection, and dehydration"
+      ],
+      "answer": 0,
+      "explanation": "Postictal states, low blood sugar, low oxygen, and brain trauma can all produce stroke-like symptoms.",
+      "source": "Case Study — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "On assessment, a stroke patient can neither get her own words out nor follow simple spoken commands. Her problem is with understanding and producing speech itself. This is:",
+      "choices": [
+        "Dysarthria",
+        "Neglect",
+        "Aphasia",
+        "Hemiparesis"
+      ],
+      "answer": 2,
+      "explanation": "Aphasia is the inability to understand and/or produce speech; dysarthria is slurred speech where the language itself is intact.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient who had a stroke yesterday speaks in full, correct sentences, but every word comes out slurred and hard to understand. His language is fine — the speech sounds are the problem. This is:",
+      "choices": [
+        "Aphasia and neglect combined",
+        "Aphasia",
+        "Delirium",
+        "Dysarthria"
+      ],
+      "answer": 3,
+      "explanation": "Slurred speech with intact language is dysarthria.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "After his stroke, a patient can still move his left arm and leg, but they are noticeably weaker than the right side when he pushes against your hands. This finding is:",
+      "choices": [
+        "Ataxia",
+        "Hemiplegia so complete he cannot move them at all",
+        "Hemiparesis",
+        "Ischemia"
+      ],
+      "answer": 2,
+      "explanation": "Weakness on one side of the body is hemiparesis; it is weakness, not total paralysis.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "A diabetic patient's glucose meter reads 486 mg/dL. His family says that over the past two days he has been constantly thirsty, urinating far more than usual, and growing steadily more confused. This slow-building problem is:",
+      "choices": [
+        "Ischemia",
+        "Hyperglycemia",
+        "Hypoglycemia",
+        "Status epilepticus"
+      ],
+      "answer": 1,
+      "explanation": "Hyperglycemia is an abnormally high blood glucose level; the slow onset with thirst and frequent urination fits a high, not low, sugar. Hypoglycemia usually comes on fast, with sweating, shakiness, and hunger.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Stroke mimics and deficits",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with a stroke begins seizing during transport. What must happen before this patient meets the criteria for status epilepticus?",
+      "choices": [
+        "He has several seizures but returns to normal consciousness between each one",
+        "The seizure is preceded by an aura",
+        "The patient is incontinent during the seizure",
+        "The seizure lasts longer than 30 minutes"
+      ],
+      "answer": 3,
+      "explanation": "Status epilepticus is a seizure lasting longer than 30 minutes (or recurring without regaining consciousness); an aura or incontinence does not define it.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient has a seizure at home. There is no brain tumor, no head injury, and no brain abscess or infection — but his blood glucose is dangerously low. Which of these is a metabolic cause of a seizure?",
+      "choices": [
+        "Brain abscess",
+        "Head trauma",
+        "Brain tumor",
+        "Hypoglycemia"
+      ],
+      "answer": 3,
+      "explanation": "Low blood sugar is a metabolic cause of seizures; tumors, trauma, and abscesses are structural causes.",
+      "source": "Assessment in Action — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "Bystanders report that a man suddenly stiffened, fell to the ground, and then shook violently, with twitching of all his muscles, for about three minutes. He also lost bladder control during the episode and is now slowly waking up. This type of seizure is a:",
+      "choices": [
+        "Febrile seizure",
+        "Syncope",
+        "Generalized seizure",
+        "Focal seizure"
+      ],
+      "answer": 2,
+      "explanation": "A generalized seizure involves severe twitching of all the body's muscles, typically lasting several minutes, often with incontinence; it was formerly called a grand mal seizure. A focal seizure, by contrast, stays limited to one part of the body.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each seizure picture to the type it describes.",
+      "targets": [
+        "Focal seizure",
+        "Generalized seizure",
+        "Febrile seizure"
+      ],
+      "items": [
+        {
+          "text": "A woman's right arm twitches rhythmically while she stays awake and aware of everything around her",
+          "target": 0
+        },
+        {
+          "text": "A man suddenly stiffens, falls to the ground, and shakes violently, with twitching of all his muscles",
+          "target": 1
+        },
+        {
+          "text": "A 2-year-old with a temperature of 104°F (40°C) stiffens and shakes all over for about a minute",
+          "target": 2
+        },
+        {
+          "text": "A patient gets a strange smell and a rising feeling in her stomach, and stays aware throughout",
+          "target": 0
+        },
+        {
+          "text": "Bystanders report the patient stiffened, then shook all over and was unresponsive",
+          "target": 1
+        },
+        {
+          "text": "A toddler with a high fever convulses briefly at home, terrifying her parents",
+          "target": 2
+        }
+      ],
+      "explanation": "A focal seizure stays in one part of the body and the patient stays aware — one twitching arm, or a warning aura of a strange smell. A generalized seizure takes the whole body: stiffening, then violent shaking of all the muscles, with unresponsiveness. A febrile seizure is a generalized-looking convulsion in a young child driven by a high fever.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "The convulsions stopped about ten minutes ago, but your patient is still not himself — breathing hard, confused, and drowsy, though slowly improving. This in-between period that follows a seizure, typically lasting 5 to 30 minutes before the patient clears, is the:",
+      "choices": [
+        "Status epilepticus",
+        "Delirium",
+        "Postictal state",
+        "Aura"
+      ],
+      "answer": 2,
+      "explanation": "The postictal state follows a seizure for 5 to 30 minutes and is marked by labored respirations and altered mental status. It is not another seizure — status epilepticus would mean the seizure activity never stopped.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient with a known seizure disorder tells you she sometimes gets a strange smell and a rising feeling in her stomach a minute or two before a seizure starts, and she has learned it means one is coming. That warning sensation is called an:",
+      "choices": [
+        "Premonition reflex",
+        "Aura",
+        "Postictal state",
+        "Focal point"
+      ],
+      "answer": 1,
+      "explanation": "An aura is a sensation experienced before a seizure that serves as a warning sign one is about to occur.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "A 2-year-old with a temperature of 104°F (40°C) suddenly stiffens and shakes all over for about a minute at home, terrifying her parents. By the time you arrive she is sleepy but recovering, and she has never had a seizure while well. This type of seizure is a:",
+      "choices": [
+        "Epileptic seizures",
+        "Febrile seizures",
+        "Focal seizures",
+        "Postictal seizures"
+      ],
+      "answer": 1,
+      "explanation": "Febrile seizures are seizures resulting from sudden high fevers, most often seen in children. The combination of a very young child, a high fever, and a brief generalized seizure is the classic picture.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "A man in his thirties tells you he has had seizures since his teens — they come without fever or any other trigger, several times a year, and he takes a daily medication to control them. The chronic disorder behind his recurring, unprovoked seizures is:",
+      "choices": [
+        "Delirium",
+        "Epilepsy",
+        "Aneurysm",
+        "Atherosclerosis"
+      ],
+      "answer": 1,
+      "explanation": "Epilepsy is the disorder of abnormal electrical discharges in the brain that produces recurring seizures. Recurrence without a provoking cause like fever is what separates it from one-off seizures.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "A man standing in a hot, crowded room suddenly feels lightheaded and nauseated, then slumps to the floor unconscious. About 20 seconds later he wakes up clear-headed — no confusion, no twitching — and he remembers feeling faint just before it happened. This episode is best described as:",
+      "choices": [
+        "Syncope",
+        "A generalized seizure",
+        "A postictal state",
+        "A coma"
+      ],
+      "answer": 0,
+      "explanation": "Syncope is a fainting spell or transient loss of consciousness. The quick, clear recovery and the absence of twitching and post-seizure confusion separate it from a seizure.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Seizures and the postictal state",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient complains of a headache that hit like a thunderclap — “the worst headache of my life” — then vomits and rapidly becomes less responsive. His blood pressure is 214/118 mmHg. A stroke from a blockage usually does not announce itself this violently; this picture points instead to a:",
+      "choices": [
+        "Hemorrhagic stroke",
+        "Focal seizure",
+        "Ischemic stroke",
+        "Transient ischemic attack"
+      ],
+      "answer": 0,
+      "explanation": "A hemorrhagic stroke is caused by bleeding inside the brain; the thunderclap headache, vomiting, and rapid decline are its hallmarks. An ischemic stroke is caused by a blockage and typically presents with deficits rather than this explosive headache picture.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Blood flow and vessel problems in the brain",
+      "topic_n": 5
+    },
+    {
+      "question": "Imaging on a stroke patient shows the blockage sitting in a cerebral artery exactly where years of plaque had narrowed it. The clot did not arrive from somewhere else — it built up gradually at that very spot until it closed the vessel off. A clot that forms in place within the vessel system like this is a:",
+      "choices": [
+        "Aura",
+        "Thrombosis",
+        "Embolus",
+        "Aneurysm"
+      ],
+      "answer": 1,
+      "explanation": "A thrombosis is a blood clot formed in the arterial or venous system; in a cerebral artery it can interrupt flow and cause a stroke. An embolus, by contrast, forms elsewhere and travels.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Blood flow and vessel problems in the brain",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient with an irregular heartbeat — atrial fibrillation — develops sudden stroke symptoms while eating breakfast. The likely story: a clot that formed in his heart broke loose, rode the bloodstream up into the brain, and wedged into a vessel too small for it, blocking flow. That clot is an:",
+      "choices": [
+        "Embolus",
+        "Ischemia",
+        "Thrombosis",
+        "Aneurysm"
+      ],
+      "answer": 0,
+      "explanation": "An embolus is a clot or other substance that travels through the circulatory system until it lodges and blocks flow. Atrial fibrillation is a classic source, because blood pooling in the quivering heart forms clots that can break free.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Blood flow and vessel problems in the brain",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Two stroke patients both have a blocked brain artery, but the clots formed in different ways. For each picture, decide: three describe a thrombotic stroke, and three describe an embolic stroke.",
+      "columns": [
+        "Thrombotic stroke",
+        "Embolic stroke"
+      ],
+      "rows": [
+        {
+          "text": "The blockage sits in a cerebral artery exactly where years of plaque had narrowed it",
+          "answer": 0
+        },
+        {
+          "text": "A patient with atrial fibrillation suddenly develops symptoms at breakfast, as a clot from the heart reaches the brain",
+          "answer": 1
+        },
+        {
+          "text": "Brief episodes of weakness that clear within the hour, with plaque narrowing both carotid arteries",
+          "answer": 0
+        },
+        {
+          "text": "A clot fragment breaks free somewhere else in the body and lodges in a brain vessel",
+          "answer": 1
+        },
+        {
+          "text": "A clot forms on the spot, building on plaque inside the artery itself",
+          "answer": 0
+        },
+        {
+          "text": "Sudden stroke symptoms in a patient with an irregular heartbeat, with no narrowing where the vessel is blocked",
+          "answer": 1
+        }
+      ],
+      "explanation": "A thrombotic stroke forms its clot on the spot, on top of plaque — atherosclerosis — that has been narrowing the artery for years, sometimes warning first with brief, clearing episodes. An embolic stroke is a traveler: a clot forms elsewhere, classically in a fibrillating heart, breaks free, and lodges in a brain vessel that was not narrowed there.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Blood flow and vessel problems in the brain",
+      "topic_n": 5
+    },
+    {
+      "question": "A headache patient's CT scan shows a spot on one of the arteries at the base of the brain where the wall has weakened and ballooned outward. It has not ruptured, but the team treats it as a ticking time bomb because of what could happen if it bursts. That weakened, ballooned section of vessel wall is an:",
+      "choices": [
+        "Thrombosis",
+        "Aneurysm",
+        "Ischemic plaque",
+        "Embolus"
+      ],
+      "answer": 1,
+      "explanation": "An aneurysm is a swelling or enlargement of a blood vessel wall caused by weakening of that wall. In the brain, rupture of one produces a hemorrhagic stroke.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Blood flow and vessel problems in the brain",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient's family called because since yesterday he is “just not thinking or acting like himself” — slower, oddly quiet, and not following conversations the way he normally does. Any change like this can signal a problem in the central nervous system or elsewhere in the body, so you note it in your documentation as:",
+      "choices": [
+        "Altered mental status",
+        "Delirium by definition",
+        "Neglect",
+        "Syncope"
+      ],
+      "answer": 0,
+      "explanation": "Altered mental status is a change in the way a person thinks and behaves, and it can point to disease in the central nervous system or elsewhere in the body. It is a sign to investigate, not a diagnosis by itself — delirium is one specific form it can take.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Altered mental status",
+      "topic_n": 6
+    },
+    {
+      "question": "Over the course of a single day, a patient becomes disorganized in his thoughts, inattentive, disoriented, forgetful, and starts hallucinating and describing things that are not there. This temporary change in mental status is:",
+      "choices": [
+        "A postictal state lasting all day",
+        "Aphasia",
+        "Coma",
+        "Delirium"
+      ],
+      "answer": 3,
+      "explanation": "Delirium is a temporary change marked by disorganized thoughts, inattention, memory loss, disorientation, and sometimes hallucinations or delusions.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Altered mental status",
+      "topic_n": 6
+    },
+    {
+      "question": "After a severe head injury, a patient lies completely unresponsive. He does not open his eyes, does not speak, and does not move — even when you apply a painful stimulus — and nothing you do rouses him at all. His condition is best described as a:",
+      "choices": [
+        "Postictal state",
+        "Delirium",
+        "Syncope",
+        "Coma"
+      ],
+      "answer": 3,
+      "explanation": "A coma is a state of profound unconsciousness from which the patient cannot be roused. It goes far beyond the confusion of delirium or the brief unresponsiveness of syncope.",
+      "source": "Flashcards — Chapter 18",
+      "topic": "Altered mental status",
+      "topic_n": 6
+    }
+  ]
+}

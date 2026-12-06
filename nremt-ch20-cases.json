@@ -1,0 +1,508 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to a locker room for a volleyball player with diabetes who feels weak and dizzy. Diabetes is a metabolic disorder — the body's ability to metabolize which substance is impaired?",
+      "choices": [
+        "Protein",
+        "Fats",
+        "Glucose",
+        "Electrolytes"
+      ],
+      "answer": 2,
+      "explanation": "Diabetes is a metabolic disorder in which the body's ability to metabolize glucose is impaired.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Diabetes basics and the endocrine system",
+      "topic_n": 1
+    },
+    {
+      "question": "As a patient's blood glucose concentration falls, the body releases a hormone that helps other organs convert stored sugars back into usable sugar. That hormone is:",
+      "choices": [
+        "Glucagon",
+        "Insulin",
+        "Epinephrine",
+        "Dopamine"
+      ],
+      "answer": 0,
+      "explanation": "When blood glucose drops, the body releases glucagon, which assists other organs in converting stored sugars into usable sugars.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Diabetes basics and the endocrine system",
+      "topic_n": 1
+    },
+    {
+      "question": "A 52-year-old man tells you his pancreas still makes insulin, but his body's cells have stopped responding to it properly, so sugar backs up in his blood. He controls it with diet, exercise, and pills — he has never needed insulin shots. His condition is:",
+      "choices": [
+        "Type 1 diabetes",
+        "Type 2 diabetes",
+        "Diabetic ketoacidosis",
+        "Hyperosmolar hyperglycemic nonketotic syndrome"
+      ],
+      "answer": 1,
+      "explanation": "In type 2 diabetes the body still produces insulin but develops resistance to it as blood glucose rises; it is managed with diet, exercise, and often oral medications. In type 1 diabetes, the pancreas cannot produce insulin at all.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Diabetes basics and the endocrine system",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient takes a shot of a pancreatic hormone before meals. Without it, the glucose from his food stays in his bloodstream instead of moving into the cells that need it for energy. The hormone in the shot — the same one the islets of Langerhans normally release — is:",
+      "choices": [
+        "Glucagon",
+        "Epinephrine",
+        "Dopamine",
+        "Insulin"
+      ],
+      "answer": 3,
+      "explanation": "Insulin, produced by the islets of Langerhans in the pancreas, is what enables glucose in the blood to enter cells. Glucagon does roughly the opposite, raising blood glucose.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Diabetes basics and the endocrine system",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Two body systems coordinate distant organs, but they do it differently. Sort each action: three are the endocrine system at work, sending hormones through the blood, and two are the nervous system sending signals along nerves.",
+      "columns": [
+        "Endocrine — hormone carried in the blood",
+        "Nervous — signal along a nerve"
+      ],
+      "rows": [
+        {
+          "text": "Insulin released by the pancreas moves glucose from the blood into the cells",
+          "answer": 0
+        },
+        {
+          "text": "Glucagon raises the blood glucose level",
+          "answer": 0
+        },
+        {
+          "text": "A hand jerks off a hot stove through a reflex arc",
+          "answer": 1
+        },
+        {
+          "text": "Thyroid hormone sets how fast the body's cells burn energy",
+          "answer": 0
+        },
+        {
+          "text": "A signal travels down a motor neuron to make a muscle contract",
+          "answer": 1
+        }
+      ],
+      "explanation": "The endocrine system is the body's chemical message and control network: its glands release hormones into the blood to regulate distant organs — insulin and glucagon from the pancreas, thyroid hormone for metabolic rate. The nervous system instead sends signals along nerves, as in a reflex arc or a motor neuron firing a muscle.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Diabetes basics and the endocrine system",
+      "topic_n": 1
+    },
+    {
+      "question": "A gland deep in the body releases a substance into the bloodstream, and minutes later it is changing how fast cells all over the body burn energy and how warm the body stays. Substances like this — made in glands, carried to distant cells, and regulating functions such as metabolism, growth, and temperature — are called:",
+      "choices": [
+        "Enzymes",
+        "Antibodies",
+        "Hormones",
+        "Electrolytes"
+      ],
+      "answer": 2,
+      "explanation": "Hormones are substances formed in specialized organs or glands and carried in the blood to another organ or group of cells, where they regulate functions such as metabolism, growth, and body temperature.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Diabetes basics and the endocrine system",
+      "topic_n": 1
+    },
+    {
+      "question": "The volleyball player you are assessing has diabetes and just finished an intense championship match. Patients with diabetes who overexert themselves are prone to rapid:",
+      "choices": [
+        "Drops in their ability to sweat",
+        "Drops in their blood glucose levels",
+        "Increases in their blood pressure",
+        "Increases in their blood glucose levels"
+      ],
+      "answer": 1,
+      "explanation": "Overexertion burns through available glucose, so patients with diabetes who overexert themselves are prone to rapid drops in their blood glucose levels.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "When the body's glucose level stays too low, which organ can rapidly sustain permanent damage?",
+      "choices": [
+        "Brain",
+        "Heart",
+        "Kidney",
+        "Liver"
+      ],
+      "answer": 0,
+      "explanation": "The brain depends on a constant supply of glucose and can rapidly sustain permanent damage when the glucose level is too low.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "The player is weak and dizzy, takes insulin regularly, and has just played a full match. Which question should you ask her first?",
+      "choices": [
+        "Are you having any pain?",
+        "Do you feel short of breath?",
+        "When was your last menstrual cycle?",
+        "When was the last time you ate?"
+      ],
+      "answer": 3,
+      "explanation": "For an insulin-using patient who has been exerting herself, finding out when she last ate comes first — too much insulin activity relative to food intake is the classic setup for hypoglycemia.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "Besides weakness and dizziness, which sudden-onset finding may this patient exhibit?",
+      "choices": [
+        "A slow, bounding pulse",
+        "Rapid, deep respirations",
+        "Pale, moist skin",
+        "Nausea and vomiting"
+      ],
+      "answer": 2,
+      "explanation": "Hypoglycemia typically comes on suddenly and can present with pale, moist skin.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "An insulin-using player becomes weak and dizzy during a championship game after her routine changed and she exerted herself heavily. The most likely problem is:",
+      "choices": [
+        "Diabetic ketoacidosis from a missed insulin dose",
+        "Hypoglycemia brought on by exertion and a changed routine",
+        "Hyperglycemia from overeating before the game",
+        "A stroke"
+      ],
+      "answer": 1,
+      "explanation": "The likely problem is hypoglycemia secondary to changes in routine (with dehydration from improper fluid replacement during the event as the other possibility).",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "A 43-year-old man is pulled over for weaving in traffic. He is pale and sweaty, his hands are trembling, and he answers every question with “I need to go home.” He does not appear drunk. Which condition best fits these findings and can mimic alcohol intoxication?",
+      "choices": [
+        "A stroke",
+        "A head injury",
+        "Hypoglycemia",
+        "Hypothermia"
+      ],
+      "answer": 2,
+      "explanation": "Hypoglycemia can cause altered mental status that looks like alcohol intoxication; the pale, diaphoretic skin, trembling, and sudden onset point to low blood glucose rather than the other mimics listed.",
+      "source": "Case Study — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "The man pulled over for weaving in traffic has a glucose reading of 45 mg/dL — and on this call he is NOT alert enough to swallow and self-administer oral glucose. Put your management steps in order.",
+      "options": [
+        "Transport rapidly to the hospital if ALS is not available",
+        "Check his blood glucose with the glucometer",
+        "Request ALS for intravenous glucose or intramuscular glucagon",
+        "Confirm he cannot safely swallow, and protect his airway"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanation": "Confirm the low reading first. A patient who cannot safely swallow cannot receive oral glucose — the aspiration risk is too high — so the airway decision comes next. If ALS is available, intravenous glucose or intramuscular glucagon can be given; if not, rapid transport to the hospital is the management.",
+      "source": "Case Study — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "After oral glucose, the man is fully alert and refuses transport. Before he leaves with his friend, you should:",
+      "choices": [
+        "Tell him nothing further is needed once he feels better",
+        "Allow him to drive himself home since his mentation is normal",
+        "Advise him to skip his next insulin dose",
+        "Repeat his glucose check and vital signs, make sure someone responsible will watch for returning symptoms and that he eats protein or complex carbohydrates, and document everything with a signed refusal"
+      ],
+      "answer": 3,
+      "explanation": "Glucose levels commonly drop again shortly after treatment, so before a refusal is accepted you recheck glucose and vitals, arrange for someone to watch for returning symptoms, direct him to eat protein or complex carbohydrates, and document everything including the signed refusal.",
+      "source": "Case Study — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "A diabetic man took his insulin this morning but skipped lunch. His wife says he turned sweaty and shaky, then combative and confused. Your glucometer reads 45 mg/dL. His low blood sugar has become severe enough to change his mental status — a presentation called:",
+      "choices": [
+        "Symptomatic hyperglycemia",
+        "Symptomatic hypoglycemia",
+        "Diabetic ketoacidosis",
+        "Hyperosmolar hyperglycemic nonketotic syndrome"
+      ],
+      "answer": 1,
+      "explanation": "Symptomatic hypoglycemia is hypoglycemia severe enough to change mental status — confusion, irritability, combativeness — typically after insulin without food. The treatment is glucose, fast.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Hypoglycemia: recognition and care",
+      "topic_n": 2
+    },
+    {
+      "question": "Your partner performs a fingerstick to check a patient's glucose level. Which reading is a normal glucose level?",
+      "choices": [
+        "20 mg/dL",
+        "140 mg/dL",
+        "80 mg/dL",
+        "200 mg/dL"
+      ],
+      "answer": 2,
+      "explanation": "A glucose level of 80 mg/dL falls in the normal range; 20 is dangerously low and 140 and 200 are elevated.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Glucose testing and telling high from low",
+      "topic_n": 3
+    },
+    {
+      "question": "Which statement correctly distinguishes hyperglycemia from hypoglycemia and its urgency?",
+      "choices": [
+        "Hypoglycemia is the more immediate emergency; a conscious patient with a gag reflex can be given oral glucose",
+        "Hyperglycemia should always be treated first with sugar by mouth",
+        "Hypoglycemia develops slowly over days to weeks",
+        "Both conditions are treated first with insulin in the field"
+      ],
+      "answer": 0,
+      "explanation": "Hypoglycemia is low blood glucose and is an emergent event needing immediate sugar supplementation — oral glucose if the patient is conscious with a gag reflex. Hyperglycemia is high blood glucose and develops over longer time frames.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Glucose testing and telling high from low",
+      "topic_n": 3
+    },
+    {
+      "question": "Your patient is altered, pale, and sweaty, and you suspect a diabetic problem. What is one of the simplest ways to tell hypoglycemia from hyperglycemia?",
+      "choices": [
+        "Check whether his skin is dry",
+        "Ask whether he has been thirsty lately",
+        "Smell his breath for a fruity odor",
+        "Perform a blood glucose test"
+      ],
+      "answer": 3,
+      "explanation": "Besides skin condition and speed of onset, a blood glucose test is one of the simplest ways to discern between hypoglycemia and hyperglycemia.",
+      "source": "Case Study — Chapter 20",
+      "topic": "Glucose testing and telling high from low",
+      "topic_n": 3
+    },
+    {
+      "question": "The patient cannot tell you his history. Which find during your assessment would point to the patient having diabetes?",
+      "choices": [
+        "A bottle of aspirin in his glove box",
+        "An insulin pump worn on his hip",
+        "A pair of reading glasses",
+        "A rescue inhaler in his pocket"
+      ],
+      "answer": 1,
+      "explanation": "Medical jewelry or ID, medication bottles or insulin, or an insulin pump all point to diabetes; some pumps are worn on the hip and provide a continual insulin infusion.",
+      "source": "Case Study — Chapter 20",
+      "topic": "Glucose testing and telling high from low",
+      "topic_n": 3
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each finding to the diabetic problem it points to.",
+      "targets": [
+        "Hypoglycemia",
+        "Diabetic ketoacidosis"
+      ],
+      "items": [
+        {
+          "text": "Pale, clammy skin with trembling and sweating",
+          "target": 0
+        },
+        {
+          "text": "A fruity, ketone odor on the breath",
+          "target": 1
+        },
+        {
+          "text": "Deep, rapid respirations",
+          "target": 1
+        },
+        {
+          "text": "Sudden confusion and combativeness after taking insulin without food",
+          "target": 0
+        },
+        {
+          "text": "Excessive thirst and urination building over days",
+          "target": 1
+        },
+        {
+          "text": "Rapid onset of weakness and shakiness after heavy exertion",
+          "target": 0
+        }
+      ],
+      "explanation": "Hypoglycemia comes on fast — pale, clammy skin, trembling, sweating, and altered behavior — often after insulin, heavy exertion, or a missed meal, and it can mimic alcohol intoxication. Diabetic ketoacidosis builds over days: a fruity ketone odor on the breath, deep rapid (Kussmaul) respirations, and excessive urination and thirst from dehydration. A blood glucose test is the simplest way to tell them apart.",
+      "source": "Assessment in Action — Chapter 20",
+      "topic": "Hyperglycemia, ketoacidosis, and type 1 diabetes",
+      "topic_n": 4
+    },
+    {
+      "question": "You are performing a secondary assessment on a patient with type 1 diabetes. Which finding would suggest diabetic ketoacidosis rather than hypoglycemia?",
+      "choices": [
+        "Deep, rapid respirations with dry mucous membranes and a rapid, weak, thready pulse",
+        "Pale, clammy skin with a weak, rapid pulse",
+        "A slow, bounding pulse with warm, flushed skin",
+        "Pinpoint pupils and a depressed respiratory rate"
+      ],
+      "answer": 0,
+      "explanation": "Type 1 diabetics may develop diabetic ketoacidosis, which presents with deep, fast (Kussmaul) respirations, signs of dehydration such as dry mucous membranes and skin, rapid weak thready pulses, and often hypotension.",
+      "source": "Case Study — Chapter 20",
+      "topic": "Hyperglycemia, ketoacidosis, and type 1 diabetes",
+      "topic_n": 4
+    },
+    {
+      "question": "A 9-year-old is diagnosed after her own immune system attacked and destroyed the insulin-producing beta cells in her pancreas. Her body now makes essentially no insulin, so she will need insulin injections for the rest of her life. Her diagnosis is:",
+      "choices": [
+        "Type 2 diabetes",
+        "Hyperosmolar hyperglycemic nonketotic syndrome",
+        "Symptomatic hyperglycemia",
+        "Type 1 diabetes"
+      ],
+      "answer": 3,
+      "explanation": "Type 1 diabetes is an autoimmune disorder in which the immune system produces antibodies against the pancreatic beta cells, so the pancreas cannot produce insulin. Onset in childhood is common.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Hyperglycemia, ketoacidosis, and type 1 diabetes",
+      "topic_n": 4
+    },
+    {
+      "question": "An 84-year-old woman with type 2 diabetes is found with a glucose of 890 mg/dL, profound dehydration, and a dropping level of consciousness. Her family says there has been no fruity smell to her breath, and labs show no ketone buildup — but the high sugar alone is starting to damage her organs. This life-threatening condition is:",
+      "choices": [
+        "Diabetic ketoacidosis",
+        "Hyperosmolar hyperglycemic nonketotic syndrome",
+        "Symptomatic hypoglycemia",
+        "Vasoocclusive crisis"
+      ],
+      "answer": 1,
+      "explanation": "Hyperosmolar hyperglycemic nonketotic syndrome is a life-threatening state of very high blood glucose, typically in older adults, that causes altered mental status, severe dehydration, and organ damage — without the ketone production seen in ketoacidosis.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Hyperglycemia, ketoacidosis, and type 1 diabetes",
+      "topic_n": 4
+    },
+    {
+      "question": "A man with uncontrolled diabetes is found unconscious. His glucose is extremely high, he is severely dehydrated from days of urinating huge volumes, and his breathing is deep and rapid as acids from fat breakdown build up in his blood. This state of unconsciousness driven by high blood sugar is called:",
+      "choices": [
+        "Symptomatic hypoglycemia",
+        "Vasoocclusive crisis",
+        "Symptomatic hyperglycemia",
+        "Thrombosis"
+      ],
+      "answer": 2,
+      "explanation": "Symptomatic hyperglycemia is a state of unconsciousness resulting from the combination of hyperglycemia, ketoacidosis, and dehydration from excessive urination — the mirror image of symptomatic hypoglycemia.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Hyperglycemia, ketoacidosis, and type 1 diabetes",
+      "topic_n": 4
+    },
+    {
+      "question": "Because his cells cannot use the glucose in his blood, a diabetic patient's body tries to flush the excess sugar out through his kidneys, pulling water with it. He is urinating huge volumes, drinking constantly yet always thirsty, and eating constantly because his cells are still starving. That classic trio of findings is:",
+      "choices": [
+        "Polyuria, polydipsia, and polyphagia",
+        "Polydipsia, polyphagia, and oliguria",
+        "Polyuria, dyspnea, and polyphagia",
+        "Hematuria, polydipsia, and polyuria"
+      ],
+      "answer": 0,
+      "explanation": "Polyuria (unusually large urine volume), polydipsia (excessive thirst that persists despite drinking), and polyphagia (excessive eating) are the classic three signs that the body cannot use glucose properly.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Hyperglycemia, ketoacidosis, and type 1 diabetes",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient with a puzzling blood disorder is referred to the branch of medicine that specializes in studying blood and in preventing and treating blood-related disorders. That specialty is:",
+      "choices": [
+        "Cardiology",
+        "Neurology",
+        "Oncology",
+        "Hematology"
+      ],
+      "answer": 3,
+      "explanation": "Hematology is the branch of medicine concerned with the study and prevention of blood-related disorders.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Blood and clotting disorders",
+      "topic_n": 5
+    },
+    {
+      "question": "A 40-year-old has now had three unexplained blood clots in two years. Testing finds an abnormality in his coagulation system that makes his blood clot too easily — an inherited tendency toward forming clots. That tendency is called:",
+      "choices": [
+        "Hemophilia",
+        "Thrombophilia",
+        "Thrombosis",
+        "Anemia"
+      ],
+      "answer": 1,
+      "explanation": "Thrombophilia is a tendency toward developing blood clots caused by an abnormality of the system of coagulation — the opposite problem from hemophilia, in which clotting factors are missing.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Blood and clotting disorders",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Two clotting terms sound alike and mean different things. Sort each description: two describe the tendency to form clots, and three describe an actual clot blocking a vessel.",
+      "columns": [
+        "Thrombophilia — the tendency to clot",
+        "Thrombosis — the clot itself"
+      ],
+      "rows": [
+        {
+          "text": "An inherited abnormality of the coagulation system that makes the blood clot too easily",
+          "answer": 0
+        },
+        {
+          "text": "A clot inside a cerebral artery blocks blood flow and causes a stroke",
+          "answer": 1
+        },
+        {
+          "text": "A clot formed in a leg vein obstructs blood flow",
+          "answer": 1
+        },
+        {
+          "text": "Testing after three unexplained clots shows a lifelong tendency toward forming them",
+          "answer": 0
+        },
+        {
+          "text": "A clot lodged in a coronary artery interrupts blood flow to heart muscle",
+          "answer": 1
+        }
+      ],
+      "explanation": "Thrombophilia is a tendency toward developing blood clots, caused by an abnormality of the system of coagulation. A thrombosis is the blood clot itself, in an artery or a vein — in a cerebral artery it interrupts blood flow and causes a stroke. The tendency and the clot are not interchangeable terms.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Blood and clotting disorders",
+      "topic_n": 5
+    },
+    {
+      "question": "A young woman has a hereditary blood disease in which her red blood cells, normally round, stiffen into crescent shapes whenever their oxygen level drops, jamming small blood vessels as they pass through. The disease is:",
+      "choices": [
+        "Sickle cell disease",
+        "Hemophilia",
+        "Thrombophilia",
+        "Diabetic ketoacidosis"
+      ],
+      "answer": 0,
+      "explanation": "Sickle cell disease is a hereditary disease that causes normally round red blood cells to become oblong or sickle shaped, especially when oxygen levels fall.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Blood and clotting disorders",
+      "topic_n": 5
+    },
+    {
+      "question": "A man with sickle cell disease calls 911 with severe pain in his back and legs. His stiffened, sickle-shaped red cells have bunched up and blocked blood flow to the tissues there, leaving them starved of oxygen. He is having a:",
+      "choices": [
+        "Thrombosis",
+        "Symptomatic hypoglycemia",
+        "Hemophilia flare",
+        "Vasoocclusive crisis"
+      ],
+      "answer": 3,
+      "explanation": "A vasoocclusive crisis is the ischemia and pain that result when sickle-shaped red blood cells obstruct blood flow to a portion of the body.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Blood and clotting disorders",
+      "topic_n": 5
+    },
+    {
+      "question": "A 7-year-old boy is still bleeding steadily an hour after a small cut, and his mother says this always happens — he was born missing one of the clotting factors that normal blood needs in order to clot. His hereditary condition is:",
+      "choices": [
+        "Thrombophilia",
+        "Hemophilia",
+        "Sickle cell disease",
+        "Thrombosis"
+      ],
+      "answer": 1,
+      "explanation": "Hemophilia is a hereditary condition in which the patient lacks one or more of the blood's normal clotting factors, so bleeding continues far longer than normal.",
+      "source": "Flashcards — Chapter 20",
+      "topic": "Blood and clotting disorders",
+      "topic_n": 5
+    }
+  ]
+}

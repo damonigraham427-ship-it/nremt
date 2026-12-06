@@ -1,0 +1,642 @@
+{
+  "questions": [
+    {
+      "question": "You are called to an automotive body shop for a 44-year-old man who was struck on the side of the head with a tire iron and was unconscious for about 3 minutes. During your secondary assessment you find a depressed area above his left ear. This finding indicates that the patient could have:",
+      "choices": [
+        "An epidural hematoma",
+        "A subdural hematoma",
+        "A subarachnoid hemorrhage",
+        "An intracerebral hemorrhage"
+      ],
+      "answer": 0,
+      "explanation": "A depressed fracture over the side of the skull can tear the artery beneath it, so blood collects between the skull and the dura mater — an epidural hematoma.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Bleeding inside the skull",
+      "topic_n": 1
+    },
+    {
+      "question": "Imaging confirms a linear skull fracture in a patient whose bleeding is collecting between the skull and the dura mater. A bleed of this type is nearly always the result of a blow that produces a linear fracture in which region of the cranium?",
+      "choices": [
+        "Frontal",
+        "Parietal",
+        "Temporal",
+        "Occipital"
+      ],
+      "answer": 2,
+      "explanation": "An epidural hematoma is nearly always caused by a blow to the head that produces a linear fracture in the temporal region of the cranium.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Bleeding inside the skull",
+      "topic_n": 1
+    },
+    {
+      "question": "Two patients have bleeding around the brain. The first has blood collecting between the skull and the dura mater after a blow to the head; he was knocked out briefly, then seemed to recover. The second has blood collecting below the dura after a rapid deceleration crash, and her symptoms built up slowly over time. Why do the second patient's symptoms typically present more slowly?",
+      "choices": [
+        "Because arterial bleeding under the skull is slower than venous bleeding",
+        "Because the bleeding comes from ruptured veins that bridge the cerebral cortex and the dura, so blood accumulates gradually",
+        "Because cerebrospinal fluid absorbs the blood as fast as it leaks",
+        "Because the skull expands to make room for the blood"
+      ],
+      "answer": 1,
+      "explanation": "A subdural hematoma is blood below the dura mater but outside the brain, usually from veins bridging the cortex and dura; because the bleeding is venous, symptoms often present more slowly than with an epidural hematoma.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Bleeding inside the skull",
+      "topic_n": 1
+    },
+    {
+      "question": "Four head-injured patients are being discussed at the hospital. Which one's bleeding is located inside the brain tissue itself, rather than in one of the spaces around the brain?",
+      "choices": [
+        "A torn artery has filled the space between the skull and the outer membrane covering the brain",
+        "Blood has layered into the space just under the membrane that wraps the brain",
+        "Blood has mixed into the fluid that circulates around the brain and spinal cord",
+        "A vessel ruptured deep inside the brain, and the blood has collected within the tissue itself"
+      ],
+      "answer": 3,
+      "explanation": "Bleeding that collects within the brain tissue (parenchyma) itself is an intracerebral hematoma. The other three choices describe bleeding into spaces around the brain: epidural (between skull and dura), subdural (under the dura), and subarachnoid (into the cerebrospinal fluid).",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Bleeding inside the skull",
+      "topic_n": 1
+    },
+    {
+      "question": "A 52-year-old man tells you his headache came on all at once, like a thunderclap, and is 'the worst headache of my life.' He has vomited twice and his neck feels stiff. There was no blow to his head. Which bleeding problem best fits this picture?",
+      "choices": [
+        "An epidural hematoma",
+        "A subarachnoid hemorrhage",
+        "An intracerebral hematoma",
+        "A subdural hematoma"
+      ],
+      "answer": 1,
+      "explanation": "A sudden, thunderclap 'worst-ever' headache with vomiting and neck stiffness, without trauma, is the classic picture of a subarachnoid hemorrhage — bleeding into the space where cerebrospinal fluid circulates around the brain, often from a ruptured aneurysm. The other hematomas here are usually tied to trauma and collect in or around the tissue rather than in the fluid space.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Bleeding inside the skull",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "A patient is struck on the head, and over the next hours several kinds of damage show up. Some happened at the instant of impact; others developed afterward as swelling, pressure, and poor circulation injured more of the brain. For each item, decide where it belongs: three of them are primary (direct) injuries from the impact itself, and three are secondary (indirect) injuries that developed after it.",
+      "columns": [
+        "Primary (direct) injury",
+        "Secondary (indirect) injury"
+      ],
+      "rows": [
+        {
+          "text": "Brain tissue torn and bruised at the exact spot where the head was struck",
+          "answer": 0
+        },
+        {
+          "text": "Cerebral edema that builds in the hours after the injury",
+          "answer": 1
+        },
+        {
+          "text": "A laceration of brain tissue from a bone fragment driven in at the moment of impact",
+          "answer": 0
+        },
+        {
+          "text": "Rising pressure inside the skull squeezing brain tissue",
+          "answer": 1
+        },
+        {
+          "text": "A contusion where the brain slammed into the skull at the moment of the blow",
+          "answer": 0
+        },
+        {
+          "text": "Further brain damage after a period of low blood pressure and low oxygen following the injury",
+          "answer": 1
+        }
+      ],
+      "explanation": "The primary injury is the damage done at the instant of impact — contusions, lacerations, torn tissue. Everything that follows from it — swelling, rising intracranial pressure, and damage from low blood pressure or low oxygen — is secondary injury, and preventing it is the whole point of good head-injury care after the fact.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Primary, secondary, and pressure injuries to the brain",
+      "topic_n": 2
+    },
+    {
+      "question": "Your head-injured patient's brain has already taken its initial damage. Which set of actions best helps keep further brain damage from developing during your care?",
+      "choices": [
+        "Carefully monitor the patient, recognize and correct hypoxia and hypotension, and manage the patient properly",
+        "Avoid reassessing the patient so nothing delays transport",
+        "Give oxygen only if the patient's breathing becomes agonal",
+        "Keep the patient flat and still and skip vital signs en route"
+      ],
+      "answer": 0,
+      "explanation": "The brain is very sensitive to low levels of perfusion and oxygen; careful monitoring and recognizing and managing hypoxia and hypotension help prevent secondary brain injury.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Primary, secondary, and pressure injuries to the brain",
+      "topic_n": 2
+    },
+    {
+      "question": "During transport, you reassess the patient who was struck with the tire iron and find that his left pupil is now dilated and fixed. What does this indicate?",
+      "choices": [
+        "Decreased blood pressure",
+        "Increased blood pressure",
+        "Drug abuse",
+        "Increased intracranial pressure"
+      ],
+      "answer": 3,
+      "explanation": "A dilated, fixed pupil in a head-injured patient is a sign of increased intracranial pressure.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Primary, secondary, and pressure injuries to the brain",
+      "topic_n": 2
+    },
+    {
+      "question": "A head-injured patient was stable when you arrived, but two hours later his level of consciousness has dropped. A repeat scan shows no new collection of blood; instead, the brain tissue itself is swollen throughout. What process is driving his decline?",
+      "choices": [
+        "A concussion",
+        "Cerebral edema",
+        "A lucid interval",
+        "A coup-contrecoup injury"
+      ],
+      "answer": 1,
+      "explanation": "Cerebral edema is swelling of the brain tissue itself. Inside the rigid skull there is no room to expand, so the swelling raises pressure and squeezes the brain — which is why a patient can keep getting worse hours after the injury even when no new bleeding has occurred.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Primary, secondary, and pressure injuries to the brain",
+      "topic_n": 2
+    },
+    {
+      "question": "A head-injured patient with rising pressure inside the skull begins breathing deeply and rapidly. The pattern looks like Kussmaul respirations, but there is no acetone odor on the patient's breath. This breathing pattern is:",
+      "choices": [
+        "Kussmaul respirations",
+        "Agonal respirations",
+        "Central neurogenic hyperventilation",
+        "Normal respirations for a head injury"
+      ],
+      "answer": 2,
+      "explanation": "Central neurogenic hyperventilation is an abnormal breathing pattern associated with increased intracranial pressure, characterized by deep, rapid breathing similar to Kussmaul respirations but without an acetone breath odor.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Primary, secondary, and pressure injuries to the brain",
+      "topic_n": 2
+    },
+    {
+      "question": "Shortly after a blow to the head, which set of findings would you expect as the initial signs of a head injury?",
+      "choices": [
+        "A runny nose and watering eyes",
+        "Dizziness and coughing",
+        "A decrease in blood pressure, pulse, and respirations",
+        "Decreased level of consciousness, confusion, and nausea"
+      ],
+      "answer": 3,
+      "explanation": "The initial signs of a head injury include a decreased level of consciousness, confusion, and nausea.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "The patient struck with the tire iron was unconscious for about 3 minutes at the scene. During transport he loses consciousness again. The period of consciousness between the two episodes of unconsciousness is referred to as the:",
+      "choices": [
+        "Lucid interval",
+        "Recognition period",
+        "Danger zone",
+        "Coherent stage"
+      ],
+      "answer": 0,
+      "explanation": "The time between two periods of unconsciousness — classically seen with an epidural hematoma — is called the lucid interval.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "Your patient fell and struck the top of her head. Nobody hit her in the face, yet during your exam you find bruising under both of her eyes — a finding called raccoon eyes. Why does this finding worry you?",
+      "choices": [
+        "It shows the patient has a concussion",
+        "It can mean the base of the skull is fractured, even though the blow was elsewhere",
+        "It means blood is collecting between the skull and the brain's outer covering",
+        "It shows the brain is swelling inside the skull"
+      ],
+      "answer": 1,
+      "explanation": "Raccoon eyes — bruising under the eyes — may indicate a basilar skull fracture. Blood from a fracture at the base of the skull tracks forward and settles around the eyes, so the bruising can appear even when the eyes themselves were never struck.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "A man was struck on the side of the head yesterday. Today you notice bruising behind his ear, over the mastoid bone. Your partner shrugs it off as just a bruise from the blow. Why is this bruise different from an ordinary one?",
+      "choices": [
+        "It is over the mastoid artery, so it means the artery is torn",
+        "It is a sign of a fracture at the base of the skull, not just bruising of the skin",
+        "It shows the patient also has an injury on the opposite side of the brain",
+        "It means the patient's blood is not clotting normally"
+      ],
+      "answer": 1,
+      "explanation": "Bruising behind the ear over the mastoid process is called Battle sign, and it may indicate a basilar skull fracture. Blood from the fracture at the skull base seeps down and shows up behind the ear — sometimes a day or more after the injury — so it is a fracture sign, not a simple surface bruise.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "Two head-injured patients are describing memory problems. One cannot remember anything that happened after his injury. The other cannot remember the events leading up to the injury. The second patient — the one who cannot remember events before the injury — has:",
+      "choices": [
+        "Anterograde amnesia",
+        "A concussion",
+        "A lucid interval",
+        "Retrograde amnesia"
+      ],
+      "answer": 3,
+      "explanation": "Retrograde amnesia is the inability to remember events leading up to a head injury; anterograde amnesia is the inability to remember events after the injury.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "Four athletes are evaluated after blows to the head. Which one has the injury that disturbs how the brain works without physically damaging the brain itself?",
+      "choices": [
+        "A wrestler whose scan shows a pocket of blood collected inside the brain tissue",
+        "A boxer whose brain tissue has swollen inside the skull after a hard round",
+        "A football player who was dazed and confused for a few minutes after a hit, whose scan is normal, and whose symptoms clear",
+        "A soccer player whose brain was bruised at the front and also at the back, opposite the blow"
+      ],
+      "answer": 2,
+      "explanation": "A concussion is a temporary loss or alteration of part or all of the brain's abilities to function without actual physical damage to the brain — the player is dazed, the scan shows no structural injury, and function returns. The other three describe physical damage: a blood collection, swelling, and bruising on opposite sides of the brain.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "A driver hits the windshield with the front of his head. Imaging shows brain injury at the front of the brain — and a second injury at the very back, where nothing struck him. What explains the injury at the back?",
+      "choices": [
+        "Blood from the front injury drained to the back of the skull",
+        "The force was transmitted through the brain tissue, so the brain was injured on the side opposite the impact as well",
+        "The patient's neck snapped forward and tore the back of the brain",
+        "Swelling starting at the front spread until it damaged the back"
+      ],
+      "answer": 1,
+      "explanation": "That is a coup-contrecoup injury pattern. When force is applied to the head, energy is transmitted through the brain tissue, and the brain can be injured on the opposite side of the original impact as well as at the point of impact.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Recognizing a head injury",
+      "topic_n": 3
+    },
+    {
+      "question": "Four patients have skull fractures. Which one's fracture runs down into the base of the skull — the type that can be hard to spot on a plain radiograph?",
+      "choices": [
+        "A patient with a single straight crack across the top of the skull that stops there",
+        "A patient whose crack continues down to the skull base, with clear fluid leaking from one ear and bruising forming under both eyes",
+        "A patient with a fragment of skull pushed inward toward the brain",
+        "A patient with a scalp wound and brain tissue showing through it"
+      ],
+      "answer": 1,
+      "explanation": "Basilar skull fractures result from extension of a linear fracture to the base of the skull, usually after diffuse impact to the head. They can be difficult to diagnose with a radiograph; instead, they announce themselves with signs like raccoon eyes, Battle sign, and clear fluid (cerebrospinal fluid) leaking from the ear or nose. The other choices describe a linear, a depressed, and an open fracture.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Skull fractures and types of head injury",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient has a penetrating head wound with brain tissue visible through it. Because this injury is open rather than closed, which concern now drives part of your care?",
+      "choices": [
+        "The brain is exposed to the outside environment, so contamination and infection are real risks",
+        "The injury must be minor, because the bleeding is easy to see",
+        "You should press directly on the exposed brain tissue to stop the bleeding",
+        "The skull is intact, so pressure cannot build up inside it"
+      ],
+      "answer": 0,
+      "explanation": "An open head injury — often from a penetrating object, with bleeding and exposed brain tissue — breaks the barrier that protects the brain. Care has to account for the exposure: cover the wound with a sterile dressing, do not remove an impaled object, and do not press directly on exposed brain tissue.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Skull fractures and types of head injury",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient was beaten with a bat. His brain is injured, but the skin is unbroken and there is no visible bleeding, so a bystander says it can't be serious. Why can this kind of injury still kill him?",
+      "choices": [
+        "The skin almost always breaks open later and causes the damage",
+        "Bleeding and swelling can build up inside the unbroken skull with nowhere to go, raising the pressure on the brain",
+        "Closed injuries always include a fractured skull",
+        "The brain cannot be injured unless the skin is broken"
+      ],
+      "answer": 1,
+      "explanation": "In a closed head injury the brain has been injured but the skin has not been broken and there is no obvious bleeding. The danger is hidden: blood and swelling inside the rigid, unbroken skull raise intracranial pressure, and there may be few outside signs while it happens — which is why these patients need close monitoring and transport even when they look undamaged.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Skull fractures and types of head injury",
+      "topic_n": 4
+    },
+    {
+      "question": "Eight months after a crash, a patient still has memory trouble, a changed personality, and has lost his job because he cannot keep up with the work. His doctors group all of these lasting effects — physical, intellectual, emotional, social, and vocational — under one diagnosis. Which term covers that whole picture?",
+      "choices": [
+        "Concussion",
+        "Secondary injury",
+        "Traumatic brain injury",
+        "Cerebral edema"
+      ],
+      "answer": 2,
+      "explanation": "A traumatic brain injury is a traumatic insult to the brain capable of producing physical, intellectual, emotional, social, and vocational changes — the whole lasting picture, not just the moment of injury. A concussion is a temporary disturbance of function; cerebral edema is swelling; a secondary injury is damage that follows the initial insult.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Skull fractures and types of head injury",
+      "topic_n": 4
+    },
+    {
+      "question": "Terms like 'subdural' and 'epidural' describe bleeding by where it sits next to one of the membranes that wrap the brain. Those membranes — three distinct layers of tissue that surround and protect the brain and the spinal cord inside the skull and spinal canal — are called, as a group, the:",
+      "choices": [
+        "Intervertebral disks",
+        "Meninges",
+        "Vertebrae",
+        "Dura folds"
+      ],
+      "answer": 1,
+      "explanation": "The meninges are the three distinct layers of tissue that surround and protect the brain and the spinal cord within the skull and the spinal canal. Bleeds around the brain are named by their position relative to these layers — above the dura (epidural) or below it (subdural).",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Skull fractures and types of head injury",
+      "topic_n": 4
+    },
+    {
+      "question": "Your unit is on standby at a college gymnastics tournament when a bystander reports that a 19-year-old gymnast fell headfirst from the balance beam and is awake 'but not moving well or breathing right.' Based on this initial information, what should your first reaction be?",
+      "choices": [
+        "She most likely has only extremity fractures, since she is awake",
+        "Wait at your standby location until she is brought to you",
+        "Breathing complaints rule out a spinal injury, so spinal gear can stay behind",
+        "Based on the mechanism of injury, head and/or spinal injury are distinct possibilities"
+      ],
+      "answer": 3,
+      "explanation": "A headfirst fall from height makes head and/or spinal injury distinct possibilities, so the mechanism of injury should drive your preparation before you arrive.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "question": "Before you arrive at the gymnast's side, which equipment should you make sure to bring based on the report?",
+      "choices": [
+        "Equipment for spinal stabilization, particularly a cervical collar, and equipment for ventilation support if breathing is compromised",
+        "Extremity splints only, since she is awake",
+        "A backboard, but no airway equipment, because bystanders exaggerate",
+        "Only a cervical collar; breathing support will not be needed"
+      ],
+      "answer": 0,
+      "explanation": "Given the mechanism, it is prudent to bring equipment for spinal cord stabilization, particularly a cervical collar, and for ventilation support if breathing is compromised.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "question": "You reach the gymnast and find her prone on a rubber mat, awake, and breathing normally, with no immediate life threats observed. What is the next step in providing care to this patient?",
+      "choices": [
+        "Log roll her onto her back immediately so you can examine her front",
+        "Apply manual stabilization of her head and a cervical collar",
+        "Sit her up so you can assess her balance and coordination",
+        "Have bystanders help her stand to test whether she can walk"
+      ],
+      "answer": 1,
+      "explanation": "With a mechanism suggesting spinal injury, manual stabilization of the patient's head and application of a cervical collar are the next step.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "The gymnast fell headfirst from about 6 feet. She has no external head wound, but a bystander said she was 'not moving well.' Sort each finding from her case by what it should make you suspect.",
+      "targets": [
+        "Possible brain injury",
+        "Possible spinal injury"
+      ],
+      "items": [
+        {
+          "text": "She struck her head in the fall, yet there is no visible wound",
+          "target": 0
+        },
+        {
+          "text": "She reports tingling in her arms and legs",
+          "target": 1
+        },
+        {
+          "text": "Her grip strength is weak in both hands",
+          "target": 1
+        },
+        {
+          "text": "Her pupils are unequal when you reassess her",
+          "target": 0
+        },
+        {
+          "text": "She pushes only weakly against your hands with her feet",
+          "target": 1
+        },
+        {
+          "text": "Her headache worsens and she begins vomiting during transport",
+          "target": 0
+        }
+      ],
+      "explanation": "A closed head injury can be serious with no wound to see, so mechanism plus signs like unequal pupils, worsening headache, and vomiting point at the brain. Tingling, weak grip, and weak leg push point below the brain — to the spinal cord — which is why she gets full spinal immobilization even though she is awake and talking.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "question": "Which information about this patient's mechanism of injury is most important to determine?",
+      "choices": [
+        "What event she was scheduled to compete in next",
+        "Whether she lost consciousness, how she landed, what surface she landed on, and from what height she fell",
+        "How long she has been training as a gymnast",
+        "Whether the balance beam was regulation height for the tournament"
+      ],
+      "answer": 1,
+      "explanation": "It is very important to determine whether the patient lost consciousness and, if possible, how the patient landed, on what surface, and from what height the fall occurred.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "question": "The gymnast tells you she fell about 6 feet during a tumbling move, felt pain right away, and has tingling in her arms and legs. During the full-body exam, which assessments are most important?",
+      "choices": [
+        "Checking only the arms and legs where she feels tingling",
+        "Measuring her grip strength and nothing else",
+        "Skipping palpation of the spine so she is not disturbed",
+        "Checking for tenderness of the head and spine, pain, weakness, or difficulty moving, changes in sensation such as numbness, memory and responses, pupil inequality, and bruising around the eyes or by the mastoid processes"
+      ],
+      "answer": 3,
+      "explanation": "The full-body exam should check tenderness of the head and spine, pain, weakness, movement difficulty, and sensation changes, plus head-injury signs such as memory or response changes, unequal pupils, and bruising around the eyes or by the mastoid processes.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "question": "During the gymnast's SAMPLE history, you gather signs and symptoms, allergies, medications, and past history. Which element is singled out as especially important for this patient, and why?",
+      "choices": [
+        "Her last meal — it may be especially important if the patient has to go to surgery",
+        "Her allergies — they determine whether she can be immobilized",
+        "Her medications — they determine which collar size to use",
+        "Her past history — it determines whether the fall was her fault"
+      ],
+      "answer": 0,
+      "explanation": "The rest of the SAMPLE history helps the hospital staff evaluate the patient, and last meal (last oral intake) may be especially important if the patient has to go to surgery.",
+      "source": "Case Study — Chapter 29",
+      "topic": "The gymnast case: suspicion and first care",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "You are securing a head-injured patient to a long backboard for transport. Put the securing steps in the order they should be done.",
+      "options": [
+        "Secure the lower legs",
+        "Secure the head with the immobilization device",
+        "Secure the upper torso",
+        "Secure the pelvis"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "The body is secured before the head: upper torso first, then pelvis, then the lower legs, and the head is secured last. Securing the head first would let the body shift and move the neck if the patient struggles or the board tilts.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "question": "Your transport time with the head-injured tire-iron patient to the appropriate hospital is going to be 30 minutes. Based on your assessment and findings, what support should you call for?",
+      "choices": [
+        "Additional drivers",
+        "A police escort",
+        "Another transport unit",
+        "An ALS intercept"
+      ],
+      "answer": 3,
+      "explanation": "With a significant head injury and a long transport time, an ALS intercept is the support to request.",
+      "source": "Assessment in Action — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "question": "You and your partner place the gymnast onto a long backboard for complete spinal immobilization. What should you reassess once she is immobilized?",
+      "choices": [
+        "Her symptoms, and whether there is any change in her movement, sensation, and circulation after the position change",
+        "Only her blood pressure, since movement and sensation were already checked",
+        "Her SAMPLE history, to make sure nothing was missed",
+        "The size of the cervical collar only"
+      ],
+      "answer": 0,
+      "explanation": "After immobilizing — and after any move — reassess the patient's symptoms and evaluate whether there is any change in movement, sensation, and circulation.",
+      "source": "Case Study — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "question": "The gymnast is now completely immobilized supine on a long backboard. What is a major concern with caring for a patient in this position?",
+      "choices": [
+        "The collar will loosen as she breathes",
+        "She may develop pressure sores during a short transport",
+        "Maintaining her airway if she vomits — suction should be kept handy and the backboard tilted to the side if needed",
+        "Her tingling will spread because of the straps"
+      ],
+      "answer": 2,
+      "explanation": "A major concern with a patient immobilized supine on a backboard is maintenance of the airway, especially if the patient vomits; keep suction handy and tilt the backboard to the side if needed.",
+      "source": "Case Study — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "question": "The immobilized gymnast is anxious. Why is it important to explain to her what you are doing and why?",
+      "choices": [
+        "So she can document the call herself afterward",
+        "Explaining reassures her, so she will be more likely to cooperate and less likely to move",
+        "So she stops asking about her injuries",
+        "It is required before a cervical collar can be applied"
+      ],
+      "answer": 1,
+      "explanation": "The patient will be anxious and may have some confusion; explaining things helps reassure her, and she will be more likely to cooperate and less likely to move.",
+      "source": "Case Study — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "question": "During transport of the gymnast, which changes in her condition should you be watching for?",
+      "choices": [
+        "Improvement in her grip strength, which would mean she can be released",
+        "Hunger, since she may need surgery",
+        "A change in her allergies as the collar settles",
+        "A change in mental status if intracranial pressure increases from a worsening head injury, and worsening sensation or movement if swelling increases in the spinal cord"
+      ],
+      "answer": 3,
+      "explanation": "Mental status may change if intracranial pressure increases from a worsening head injury, and if swelling increases in the spinal cord there may be worsening changes in sensation or movement.",
+      "source": "Case Study — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "The gymnast has no life threats at the moment and her vital signs are stable, but a head- or spine-injured patient can go downhill fast. For each finding, classify it: three findings argue for treating her as a critical patient — rapid transport, early hospital notification, thorough documentation — and three are reassuring findings.",
+      "columns": [
+        "Treat as critical — rapid transport",
+        "Reassuring finding"
+      ],
+      "rows": [
+        {
+          "text": "Weak grip strength and a weak push with her feet",
+          "answer": 0
+        },
+        {
+          "text": "Airway open and breathing normally",
+          "answer": 1
+        },
+        {
+          "text": "Tingling in her arms and legs",
+          "answer": 0
+        },
+        {
+          "text": "Vital signs stable",
+          "answer": 1
+        },
+        {
+          "text": "Her level of consciousness starts to drop during transport",
+          "answer": 0
+        },
+        {
+          "text": "Alert and answering questions appropriately",
+          "answer": 1
+        }
+      ],
+      "explanation": "Stable vitals and normal breathing are reassuring, but new weakness, tingling, and a dropping level of consciousness are signs of a brain or spinal cord injury that can deteriorate quickly. That combination is treated as critical: transport quickly, notify the hospital early, and document everything.",
+      "source": "Case Study — Chapter 29",
+      "topic": "Immobilization and transport care",
+      "topic_n": 6
+    },
+    {
+      "question": "You are securing a patient with a suspected spinal injury for transport. To keep the head in a neutral, in-line position, you should place it so that:",
+      "choices": [
+        "The chin is tucked down toward the chest",
+        "The head is turned to one side to keep the airway open",
+        "The eyes are looking straight ahead, with the head and torso in line",
+        "The head is tilted back as far as it comfortably goes"
+      ],
+      "answer": 2,
+      "explanation": "That is the eyes-forward position: the patient's eyes look straight ahead and the head and torso are in line. It keeps the spine in neutral alignment while you secure the patient; tucking, turning, or tilting the head can move an injured spine.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Spine anatomy and movement",
+      "topic_n": 7
+    },
+    {
+      "question": "Which of these mechanisms loads the spine along its vertical axis — the pattern behind axial loading injuries?",
+      "choices": [
+        "A driver whose head whips forward and back in a rear-end crash",
+        "A diver who strikes the top of his head on the bottom of the pool, driving the force straight down his spine",
+        "A worker whose torso is twisted sharply as he falls off a ladder",
+        "A passenger thrown sideways against the door in a side-impact crash"
+      ],
+      "answer": 1,
+      "explanation": "Axial loading injuries occur when load is applied along the vertical or longitudinal axis of the spine and transmitted along the entire vertebral column — classically a fall from a height landing on the feet, or a diver driving head-first into the bottom. The other mechanisms bend or twist the spine rather than loading it end to end.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Spine anatomy and movement",
+      "topic_n": 7
+    },
+    {
+      "question": "An MRI report says the cushion between two of a patient's vertebrae has bulged outward and is pressing on a nerve. That cushion — one of the tough, elastic structures between adjoining vertebrae that act as the spine's shock absorbers — is a(n):",
+      "choices": [
+        "Meninge",
+        "Vertebra",
+        "Dura mater",
+        "Intervertebral disk"
+      ],
+      "answer": 3,
+      "explanation": "Intervertebral disks are the tough, elastic structures between adjoining vertebrae that act as shock absorbers for the spine. When one bulges or ruptures, it can press on nearby nerves — the familiar 'slipped disk.'",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Spine anatomy and movement",
+      "topic_n": 7
+    },
+    {
+      "question": "You are assessing a patient. Which of the following is an activity his body carries out on its own, with no conscious thought involved?",
+      "choices": [
+        "He squeezes your fingers when you ask him to",
+        "His pupils narrow when you shine a light in his eyes",
+        "He points to where it hurts",
+        "He holds his injured arm still so it doesn't move"
+      ],
+      "answer": 1,
+      "explanation": "Pupils narrowing in response to light is an involuntary activity — an action of the body not under a person's conscious control. The other three are voluntary activities: he has to decide and direct the muscles to squeeze, point, or hold still.",
+      "source": "Flashcards — Chapter 29",
+      "topic": "Spine anatomy and movement",
+      "topic_n": 7
+    }
+  ]
+}

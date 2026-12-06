@@ -1,0 +1,519 @@
+{
+  "questions": [
+    {
+      "question": "A bull rider is thrown off and lands hard on his right side, and he says he heard a loud pop. There is a large bruise on the right side of his chest, and when you press on it he yells in pain and says he cannot take a deep breath. What should you suspect?",
+      "choices": [
+        "Cardiac tamponade",
+        "Spontaneous pneumothorax",
+        "Pulmonary contusion",
+        "Rib fractures"
+      ],
+      "answer": 3,
+      "explanation": "Localized bruising with sharp pain on palpation after blunt trauma to one side of the chest points to fractured ribs at that spot.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Rib fractures and what they can damage",
+      "topic_n": 1
+    },
+    {
+      "question": "Fractured ribs can lead to several serious complications inside the chest. Which of the following is NOT a complication of fractured ribs?",
+      "choices": [
+        "Tension pneumothorax",
+        "Pneumothorax",
+        "Upper airway obstruction",
+        "Hemothorax"
+      ],
+      "answer": 2,
+      "explanation": "Broken rib ends can puncture lung tissue and blood vessels, causing air or blood to collect in the pleural space, but they do not block the upper airway.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Rib fractures and what they can damage",
+      "topic_n": 1
+    },
+    {
+      "question": "A fractured rib leaves a sharp bone fragment right next to the vessels that run along the rib itself. Which blood vessel can that fragment tear?",
+      "choices": [
+        "Intercostal artery or vein",
+        "Aorta",
+        "Brachial artery",
+        "Jugular vein"
+      ],
+      "answer": 0,
+      "explanation": "The intercostal artery and vein run along the ribs, so a rib fragment can lacerate them and bleed into the chest.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Rib fractures and what they can damage",
+      "topic_n": 1
+    },
+    {
+      "question": "Your patient is having trouble taking a deep breath and can only speak a few words at a time. Based on that alone, what should your first intervention be?",
+      "choices": [
+        "Immobilize the patient on a backboard",
+        "Administer high-flow oxygen",
+        "Take a full set of vital signs",
+        "Apply a bulky dressing to the right side of the chest"
+      ],
+      "answer": 1,
+      "explanation": "Difficulty breathing and speaking means the respiratory system is struggling, so high-flow oxygen comes before anything else.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "First care: oxygen, monitoring, and reassessment",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "Reassessment intervals depend on how stable the patient is. For each patient, pick the right interval: three of these patients must be reevaluated every 5 minutes, and two are stable enough for every 15 minutes.",
+      "columns": [
+        "Reassess every 5 minutes",
+        "Reassess every 15 minutes"
+      ],
+      "rows": [
+        {
+          "text": "A chest injury patient who is unstable, with a falling blood pressure",
+          "answer": 0
+        },
+        {
+          "text": "A patient sliding into shock from bleeding into the chest",
+          "answer": 0
+        },
+        {
+          "text": "A patient whose breathing is worsening, with signs of a tension pneumothorax",
+          "answer": 0
+        },
+        {
+          "text": "An alert patient with an isolated rib fracture and normal vital signs",
+          "answer": 1
+        },
+        {
+          "text": "A stable patient with a small chest contusion, comfortable and unchanged",
+          "answer": 1
+        }
+      ],
+      "explanation": "An unstable patient can deteriorate quickly, so reassessment happens every 5 minutes. A stable patient with reassuring, unchanged findings is reevaluated every 15 minutes.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "First care: oxygen, monitoring, and reassessment",
+      "topic_n": 2
+    },
+    {
+      "question": "You want a quick read on how well your patient's respiratory system is actually working. Which diagnostic tool is most commonly used for that?",
+      "choices": [
+        "Automated blood pressure cuff",
+        "Pulse oximeter",
+        "Peak flow meter",
+        "Noninvasive transcutaneous thermometer"
+      ],
+      "answer": 1,
+      "explanation": "The pulse oximeter is the tool most commonly used to evaluate how effectively the respiratory system is oxygenating the blood.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "First care: oxygen, monitoring, and reassessment",
+      "topic_n": 2
+    },
+    {
+      "question": "On the way to the hospital your patient suddenly grabs your arm and says he can't breathe. He is pale, sweaty, and extremely anxious. Breath sounds are now diminished on the right side and you feel subcutaneous emphysema. What is developing?",
+      "choices": [
+        "Myocardial contusion",
+        "Pulmonary contusion",
+        "Cardiac tamponade",
+        "Tension pneumothorax"
+      ],
+      "answer": 3,
+      "explanation": "Worsening breathing with diminished breath sounds on one side and air crackling under the skin means air is building up under pressure in the chest — a tension pneumothorax.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Tension pneumothorax: recognition and management",
+      "topic_n": 3
+    },
+    {
+      "question": "You are still 30 minutes from the hospital and your patient is showing signs of a tension pneumothorax. Working as an EMT, what is the most appropriate management?",
+      "choices": [
+        "Assist ventilations with a bag-mask device and just continue transport",
+        "Call for ALS assistance and continue transport",
+        "Reassure the patient and continue transport",
+        "Attempt to place a needle in the right side of the chest"
+      ],
+      "answer": 1,
+      "explanation": "This patient needs an intervention beyond the EMT level, so the right move is to request ALS assistance while continuing transport.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Tension pneumothorax: recognition and management",
+      "topic_n": 3
+    },
+    {
+      "question": "Your partner asks how a broken rib can turn into a tension pneumothorax. Which explanation is right?",
+      "choices": [
+        "Blood from the rib fills the pericardium and squeezes the heart",
+        "A rib fragment punctures the lung, air escapes into the pleural space and builds pressure, collapsing the lung and pressing on the great vessels and trachea",
+        "The fractured rib paralyzes the diaphragm so air cannot leave the chest",
+        "Air enters through the skin wound and pushes the heart into the pericardial sac"
+      ],
+      "answer": 1,
+      "explanation": "A great deal of anatomy lies under the ribs. A fragment can puncture lung tissue so air escapes into the pleural cavity; as pressure builds, the lung collapses and begins compressing the great vessels, causing JVD, and pressing on the trachea, causing tracheal deviation.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Tension pneumothorax: recognition and management",
+      "topic_n": 3
+    },
+    {
+      "question": "A construction worker fell onto a piece of metal and has an open chest wound. Why does that wound need to be sealed as quickly as possible?",
+      "choices": [
+        "Sealing the wound stops the lung from leaking blood into the pleural space",
+        "With every breath in, air rushes through the wound into the chest, raising pressure in the chest cavity and possibly turning a simple pneumothorax into a tension pneumothorax",
+        "Sealing the wound prevents the ribs from fracturing further",
+        "An open wound lets the heart shift out of the pericardial sac"
+      ],
+      "answer": 1,
+      "explanation": "Air rushes into the chest through the wound when the patient inhales, increasing pressure in the chest cavity and potentially worsening a simple pneumothorax into a tension pneumothorax.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Open chest wounds and occlusive dressings",
+      "topic_n": 4
+    },
+    {
+      "question": "On scene you find a penetrating injury on the right front of the chest, just below the nipple. There is a small amount of bleeding, and the blood bubbles as the patient breathes. What is your next step?",
+      "choices": [
+        "Place an occlusive dressing over the wound",
+        "Apply a bulky pressure dressing and hold firm pressure",
+        "Leave the wound open so air can escape freely",
+        "Pack the wound tightly with gauze"
+      ],
+      "answer": 0,
+      "explanation": "Bubbling blood means air is moving through the wound — a sucking chest wound. An occlusive dressing seals it so no more outside air enters the chest cavity.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Open chest wounds and occlusive dressings",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient with the sealed chest wound is short of breath. Does he need supplemental oxygen, and if so, how should you give it?",
+      "choices": [
+        "No — oxygen makes a pneumothorax expand faster",
+        "Yes — all chest injury patients get oxygen, by nonrebreathing mask, or by bag-mask device if ventilation is compromised",
+        "Only if his oxygen saturation falls below 90 percent",
+        "Yes — nasal cannula at 2 liters per minute is enough for any chest injury"
+      ],
+      "answer": 1,
+      "explanation": "All chest injury patients should receive oxygen, either with a nonrebreathing mask or, if ventilation is compromised, with a bag-mask device.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Open chest wounds and occlusive dressings",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "Your patient has a penetrating injury on the right front of the chest, just below the nipple, and the blood at the wound bubbles as he breathes. Put your care in the order it should happen.",
+      "options": [
+        "Reassess his breathing and watch for signs of trapped air building up",
+        "Seal the wound with an occlusive dressing",
+        "Loosen one side of the dressing to let trapped air escape if he gets worse",
+        "Administer high-flow oxygen"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Bubbling blood means air is moving through the wound — a sucking chest wound — so seal it first with an occlusive dressing. Every chest injury patient then gets oxygen, by nonrebreathing mask or bag-mask device if ventilation is compromised. Keep reassessing: if air becomes trapped in the pleural space and he deteriorates, loosen one side of the dressing so the trapped air can escape.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Open chest wounds and occlusive dressings",
+      "topic_n": 4
+    },
+    {
+      "question": "Per your local protocol, the occlusive dressing was taped down on all four sides. En route your patient gets worse, with signs that air is trapped in the pleural space. What should you do with the dressing?",
+      "choices": [
+        "Add a second dressing on top and tape it down tighter",
+        "Remove the dressing completely and leave the wound open",
+        "Switch the dressing for a dry gauze pad",
+        "Loosen one side of the dressing to let the trapped air escape"
+      ],
+      "answer": 3,
+      "explanation": "If all four sides are taped down and a tension pneumothorax develops, loosening one side lets the trapped air escape.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Open chest wounds and occlusive dressings",
+      "topic_n": 4
+    },
+    {
+      "question": "Your partner tapes an occlusive dressing to the chest on three sides and leaves the fourth side open, so air can get out of the chest but cannot be drawn back in. That arrangement works as a:",
+      "choices": [
+        "Flutter valve",
+        "Vented chest seal",
+        "Pericardial window",
+        "Chest tube"
+      ],
+      "answer": 0,
+      "explanation": "A one-way valve that lets air leave the chest cavity but not return is a flutter valve; it can be formed by taping three sides of an occlusive dressing and leaving the fourth side open.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Open chest wounds and occlusive dressings",
+      "topic_n": 4
+    },
+    {
+      "question": "The case discussion turns to the heart itself. What can a blunt injury to the heart cause, and what can a penetrating injury cause?",
+      "choices": [
+        "Blunt injury causes a tension pneumothorax; penetrating injury causes a simple pneumothorax",
+        "Blunt injury causes traumatic asphyxia; penetrating injury causes a flail chest",
+        "Blunt injury only bruises the lung; penetrating injury only breaks ribs",
+        "Blunt injury can cause commotio cordis with cardiac arrest, myocardial contusion, or cardiac tamponade; penetrating injury can also cause tamponade, plus lacerations to the heart or its vessels"
+      ],
+      "answer": 3,
+      "explanation": "Blunt injury to the heart can cause commotio cordis with cardiac arrest, myocardial contusion, or cardiac tamponade, as well as injuries to the vessels coming off the heart. Penetrating trauma can also cause cardiac tamponade, as well as lacerations to the heart or vessels.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Injuries to the heart",
+      "topic_n": 5
+    },
+    {
+      "question": "A player takes a sudden, direct blow to the chest at exactly the critical moment in his heartbeat and collapses in cardiac arrest, with no other visible injury. This is called:",
+      "choices": [
+        "Cardiac tamponade",
+        "Commotio cordis",
+        "Myocardial contusion",
+        "Traumatic asphyxia"
+      ],
+      "answer": 1,
+      "explanation": "Commotio cordis is a blunt chest injury caused by a sudden, direct blow that lands only during the critical portion of the heartbeat.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Injuries to the heart",
+      "topic_n": 5
+    },
+    {
+      "question": "Your sealed chest wound patient is packaged for transport. Which set of findings would tell you his pneumothorax is getting worse?",
+      "choices": [
+        "A slower pulse, warm dry skin, and improving breath sounds",
+        "A narrowing pulse pressure with clear, equal breath sounds",
+        "Paradoxical chest wall movement, increased work of breathing with tachypnea and accessory muscle use, falling oxygen saturation, and possibly subcutaneous emphysema",
+        "Equal breath sounds on both sides and rising oxygen saturation"
+      ],
+      "answer": 2,
+      "explanation": "Watch for signs of a worsening pneumothorax: paradoxical chest wall movement; increased work of breathing, including tachypnea and accessory muscle use; decreased oxygen saturation; and potentially subcutaneous emphysema. Breath sounds may also decrease on the affected side, with lethargy or cyanosis.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Watching for deterioration and shock",
+      "topic_n": 6
+    },
+    {
+      "question": "During transport your patient's breathing rate drops to 8 breaths per minute and gets shallow. What should you consider doing?",
+      "choices": [
+        "Turn his oxygen down so his breathing speeds up on its own",
+        "Reassess him again in 15 minutes before intervening",
+        "Ventilate him with a bag-mask device",
+        "Sit him upright and coach him to breathe faster"
+      ],
+      "answer": 2,
+      "explanation": "Ventilation with a bag-mask device is important if ventilations are too fast, too slow, or very shallow to provide adequate oxygenation.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Watching for deterioration and shock",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient with a hemothorax is bleeding into his chest and sliding into shock. Which picture matches what you would expect to see?",
+      "choices": [
+        "Pale or cyanotic skin that is cool and clammy, confusion or decreased mental status, tachycardia, then a narrowing pulse pressure and falling blood pressure",
+        "Flushed, warm skin with a slow pulse and rising blood pressure",
+        "Pink, dry skin and a respiratory rate of 10",
+        "Normal mental status with a widening pulse pressure and strong pulses"
+      ],
+      "answer": 0,
+      "explanation": "With blood loss the patient becomes pale or cyanotic with cool, clammy skin and possible confusion; tachycardia develops, the pulse pressure may narrow, and then the blood pressure starts to decrease. Breath sounds may also be decreased on the affected side as blood compresses the lung.",
+      "source": "Case Study — Chapter 30",
+      "topic": "Watching for deterioration and shock",
+      "topic_n": 6
+    },
+    {
+      "question": "Spinal cord injury should be suspected in patients with chest injury, because the intercostal muscles depend on spinal nerves. According to the text, the nerves that stimulate the intercostal muscles originate in which region?",
+      "choices": [
+        "The sacral region",
+        "The lumbar region",
+        "The thoracic regions T10 and T11",
+        "The cervical regions C6 and C7"
+      ],
+      "answer": 3,
+      "explanation": "The spinal nerves originating in the cervical regions C6 and C7 provide nervous stimulation to the intercostal muscles, giving the thoracic cage the ability to elevate during inspiration.",
+      "source": "Assessment in Action — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each presentation to the chest injury it describes.",
+      "targets": [
+        "Traumatic asphyxia",
+        "Commotio cordis",
+        "Flail chest"
+      ],
+      "items": [
+        {
+          "text": "A forklift pins a worker; his face and neck are swollen and dusky blue, and his eyes are bloodshot",
+          "target": 0
+        },
+        {
+          "text": "A teenager struck in the chest by a baseball collapses in sudden cardiac arrest",
+          "target": 1
+        },
+        {
+          "text": "A section of the chest wall moves inward when the patient breathes in and outward when he breathes out",
+          "target": 2
+        },
+        {
+          "text": "Pinpoint hemorrhages cover the upper chest after a crushing load is lifted off the patient",
+          "target": 0
+        },
+        {
+          "text": "Several ribs, each broken in two places, leave a segment that moves opposite the rest of the chest",
+          "target": 2
+        }
+      ],
+      "explanation": "Traumatic asphyxia follows a severe crushing force to the chest: blood is forced backward out of the great vessels into the head and neck, leaving the face swollen and dusky blue, the eyes bloodshot, and pinpoint hemorrhages over the upper chest. Commotio cordis is sudden cardiac arrest from a blow to the chest. A flail segment — ribs fractured in two places each — moves paradoxically, inward on inhalation and outward on exhalation.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient has a small collection of air in the pleural space after a rib fracture. He is talking comfortably, his oxygen saturation is 98%, and his blood pressure and heart rate have not changed since you arrived. Because there are no drastic physiologic changes, this is best described as a:",
+      "choices": [
+        "Simple pneumothorax",
+        "Spontaneous pneumothorax",
+        "Open pneumothorax",
+        "Tension pneumothorax"
+      ],
+      "answer": 0,
+      "explanation": "A simple pneumothorax is any pneumothorax that is free from significant physiologic changes and does not cause drastic changes in the patient's vital signs — unlike a tension pneumothorax, where pressure builds and vital signs collapse.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "After a steering-wheel impact, a section of a patient's chest wall sinks inward every time he breathes in, while the rest of his chest rises. X-ray shows the cause: two neighboring ribs are each broken in two places, leaving that whole segment of the chest wall detached from the rest of the rib cage. This injury is a:",
+      "choices": [
+        "Closed chest injury",
+        "Flail chest",
+        "Sucking chest wound",
+        "Pulmonary contusion"
+      ],
+      "answer": 1,
+      "explanation": "In a flail chest, two or more adjacent ribs are fractured in two or more places (or the sternum is fractured), detaching a segment of the chest wall from the rest of the thoracic cage — which is why that segment moves on its own.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "You keep watching the detached segment of your flail chest patient's chest wall: it caves in when he inhales and bulges out when he exhales — exactly backward from the rest of his chest. That reversed movement of the segment is called:",
+      "choices": [
+        "Paradoxical motion",
+        "Traumatic asphyxia",
+        "Subcutaneous emphysema",
+        "Crepitus"
+      ],
+      "answer": 0,
+      "explanation": "Paradoxical motion is the motion of the detached portion of the chest wall in a flail chest — in during inhalation and out during exhalation, the opposite of normal chest wall motion.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A stab-wound patient is becoming hypotensive with muffled heart sounds and distended neck veins. Blood is collecting inside the tough fibrous sac that encloses the heart, squeezing it so it cannot fill. That sac is called the:",
+      "choices": [
+        "Pleural cavity",
+        "Mediastinum",
+        "Pericardium",
+        "Peritoneum"
+      ],
+      "answer": 2,
+      "explanation": "The pericardium is the fibrous sac that surrounds the heart; when blood or fluid builds up inside it, the heart is compressed and cannot fill — cardiac tamponade.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "After a blunt blow to the chest, a patient is coughing up blood and his oxygen level keeps falling. Imaging shows bruising of the lung tissue itself, with bleeding into it, though the chest wall over it is intact. This injury is a:",
+      "choices": [
+        "Myocardial contusion",
+        "Hemothorax",
+        "Pulmonary contusion",
+        "Flail chest"
+      ],
+      "answer": 2,
+      "explanation": "A pulmonary contusion is injury or bruising of lung tissue that results in hemorrhage; it often worsens over the first day or two as the bruised lung stiffens and oxygen exchange fails.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A chest tube placed in your trauma patient first drains a rush of air, then a steady flow of blood — imaging had shown both air and blood collected together in the pleural space. That combination is called a:",
+      "choices": [
+        "Hemopneumothorax",
+        "Hemothorax",
+        "Pneumothorax",
+        "Tension pneumothorax"
+      ],
+      "answer": 0,
+      "explanation": "A hemopneumothorax is the accumulation of both blood and air in the pleural space of the chest — a hemothorax plus a pneumothorax in the same space.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Two chest findings can both feel like crunching under your fingers, and they are not the same thing. Sort each description: three describe crepitus, and two describe subcutaneous emphysema.",
+      "columns": [
+        "Crepitus — bone ends grating",
+        "Subcutaneous emphysema — air under the skin"
+      ],
+      "rows": [
+        {
+          "text": "A coarse, grating sensation over fractured ribs as the broken ends shift against each other",
+          "answer": 0
+        },
+        {
+          "text": "A crackling, bubble-wrap feeling under the skin of the neck and chest",
+          "answer": 1
+        },
+        {
+          "text": "A grinding sensation when a fractured joint is moved",
+          "answer": 0
+        },
+        {
+          "text": "Air crackling under the skin after a chest injury, felt with the fingertips",
+          "answer": 1
+        },
+        {
+          "text": "A crunching felt as broken rib ends rub against each other",
+          "answer": 0
+        }
+      ],
+      "explanation": "Crepitus is a grating or grinding sensation caused by fractured bone ends or joints rubbing together. Subcutaneous emphysema is air trapped under the skin, which crackles under the fingertips — a different finding, and in a chest patient a warning that air is leaking where it should not be.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A tall, thin 19-year-old is sitting in class when he suddenly develops sharp chest pain and shortness of breath. Nobody touched him and there was no accident — imaging shows a bleb on his lung simply gave way and leaked air into the pleural space. This is a:",
+      "choices": [
+        "Spontaneous pneumothorax",
+        "Traumatic asphyxia",
+        "Simple pneumothorax",
+        "Open pneumothorax"
+      ],
+      "answer": 0,
+      "explanation": "A spontaneous pneumothorax occurs when a weak area on the lung ruptures in the absence of major injury, allowing air to leak into the pleural space. It classically strikes tall, thin young men.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient is struck in the chest by a falling beam. The skin over his chest is completely unbroken — all the damage is underneath, from the blunt force itself. This injury is classified as a:",
+      "choices": [
+        "Open chest injury",
+        "Penetrating chest injury",
+        "Sucking chest wound",
+        "Closed chest injury"
+      ],
+      "answer": 3,
+      "explanation": "A closed chest injury is one in which the skin is not broken, usually caused by blunt trauma; the danger is the hidden damage to the ribs, lungs, and heart beneath intact skin.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    },
+    {
+      "question": "Your patient's chart shows a respiratory rate of 30 breaths per minute, counted over a full minute. He insists he feels fine and denies any feeling of breathlessness. On your report, a breathing rate that fast is documented as:",
+      "choices": [
+        "Apnea",
+        "Bradypnea",
+        "Tachypnea",
+        "Dyspnea"
+      ],
+      "answer": 2,
+      "explanation": "Tachypnea means rapid respirations — a rate finding you count and document, whether or not the patient feels short of breath. Dyspnea is the patient's own feeling of breathlessness, which this patient denies.",
+      "source": "Flashcards — Chapter 30",
+      "topic": "Chest injury conditions and terms",
+      "topic_n": 7
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "questions": [
+    {
+      "question": "You are called to a home for a 25-year-old man with abdominal pain. He tells you he was tackled playing football 3 days ago and the pain keeps getting worse. You find bruising over his right upper quadrant. Bruising in that quadrant points most strongly to injury of which organ?",
+      "choices": [
+        "Liver",
+        "Kidney",
+        "Appendix",
+        "Colon"
+      ],
+      "answer": 0,
+      "explanation": "The liver sits in the right upper quadrant, so bruising over that quadrant raises suspicion for a liver injury.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Quadrants, organs, and referred pain",
+      "topic_n": 1
+    },
+    {
+      "question": "The same patient says his pain radiates up to his right shoulder. Pain referred to the right shoulder in this setting most likely comes from irritation involving which organ?",
+      "choices": [
+        "Liver",
+        "Bladder",
+        "Intestine",
+        "Kidney"
+      ],
+      "answer": 0,
+      "explanation": "Pain from the liver can be referred to the right shoulder, matching this patient's complaint.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Quadrants, organs, and referred pain",
+      "topic_n": 1
+    },
+    {
+      "question": "His bruising also crosses the left upper quadrant. Which pair of organs lies in the left upper quadrant and could be injured?",
+      "choices": [
+        "Spleen and ascending colon",
+        "Spleen and gallbladder",
+        "Spleen and stomach",
+        "Spleen and liver"
+      ],
+      "answer": 2,
+      "explanation": "The spleen and stomach are the organs found in the left upper quadrant.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Quadrants, organs, and referred pain",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Knowing which structures sit in a quadrant tells you what may be injured when a patient is struck there. Three of the structures below lie in the left lower quadrant and two lie in the right upper quadrant. Classify each structure.",
+      "columns": [
+        "Left lower quadrant",
+        "Right upper quadrant"
+      ],
+      "rows": [
+        {
+          "text": "Descending colon",
+          "answer": 0
+        },
+        {
+          "text": "Liver",
+          "answer": 1
+        },
+        {
+          "text": "Sigmoid colon",
+          "answer": 0
+        },
+        {
+          "text": "Gallbladder",
+          "answer": 1
+        },
+        {
+          "text": "Left ovary and fallopian tube (in a female patient)",
+          "answer": 0
+        }
+      ],
+      "explanation": "The left lower quadrant holds the large and small intestines — notably the descending colon and the sigmoid colon — along with the left ureter and, in a female patient, the left ovary and fallopian tube. The right upper quadrant holds the liver and the gallbladder, which is why a blow there raises concern for those organs instead.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Quadrants, organs, and referred pain",
+      "topic_n": 1
+    },
+    {
+      "question": "The football player is pale and sweaty, with a pulse of 130 beats/min, a blood pressure of 90/60 mm Hg, and respirations of 24 breaths/min. What is the most important management step for this patient?",
+      "choices": [
+        "A heating pad over the bruised quadrants",
+        "Reassessment at home in a few hours, transporting only if the pain worsens",
+        "Oral fluids to bring his blood pressure up",
+        "Prompt transport to a hospital for evaluation of internal bleeding"
+      ],
+      "answer": 3,
+      "explanation": "His findings point to internal bleeding with shock, so prompt transport for hospital care is the priority.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Shock: recognition, care, and monitoring",
+      "topic_n": 2
+    },
+    {
+      "question": "Taken together — a blunt injury 3 days ago, steadily worsening pain, pale and sweaty skin, a pulse of 130, and a blood pressure of 90/60 — these findings best describe which condition?",
+      "choices": [
+        "Multisystem trauma",
+        "Altered mental status",
+        "Respiratory distress",
+        "Shock resulting from blunt trauma"
+      ],
+      "answer": 3,
+      "explanation": "The mechanism, falling blood pressure, rapid pulse, and pale, sweaty skin add up to shock from the blunt injury.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Shock: recognition, care, and monitoring",
+      "topic_n": 2
+    },
+    {
+      "question": "The football player's pulse is 130 beats/min, his blood pressure is 90/60 mm Hg, his respirations are 24 breaths/min, he lies curled in the fetal position, and his pain has grown steadily worse over 3 days. Which of these findings is the most concerning?",
+      "choices": [
+        "The 3 days that have passed since the injury",
+        "The steadily worsening pain level",
+        "The rapid pulse and rapid breathing",
+        "The curled-up fetal position"
+      ],
+      "answer": 2,
+      "explanation": "Tachycardia and tachypnea are signs the body is compensating for shock, which makes them the most concerning findings.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Shock: recognition, care, and monitoring",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient with an abdominal injury is bleeding internally and beginning to develop shock. Which set of findings would you expect as the shock develops?",
+      "choices": [
+        "A rapid pulse with cool, pale, clammy skin",
+        "A normal pulse with warm, dry, pink skin",
+        "A rapid pulse with a rising blood pressure and clear thinking",
+        "A slow pulse with warm, flushed skin"
+      ],
+      "answer": 0,
+      "explanation": "A patient going into shock from an abdominal injury is typically tachycardic and may have cool, pale, clammy skin; falling blood pressure and altered mental status follow as shock decompensates.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Shock: recognition, care, and monitoring",
+      "topic_n": 2
+    },
+    {
+      "question": "During transport of the glass-works patient, his pulse is 120 beats/min. What does that tell you, and how should he be managed on the way to the hospital?",
+      "choices": [
+        "He is stable; sit him upright and give him fluids by mouth",
+        "He should be placed in a seated position to make breathing easier",
+        "He is probably in the early stages of shock; keep monitoring for bleeding and worsening shock, and keep him warm and supine",
+        "The fast pulse is only anxiety; no further monitoring is needed"
+      ],
+      "answer": 2,
+      "explanation": "A tachycardic patient should be continually monitored for bleeding and worsening shock and kept warm and supine; the rapid pulse suggests he is probably in the early stages of shock.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Shock: recognition, care, and monitoring",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient with an abdominal injury develops peritonitis. Peritonitis develops when:",
+      "choices": [
+        "Blood collects in the space behind the abdominal cavity",
+        "A hollow organ is bruised but stays intact",
+        "The abdominal muscles spasm after a direct blow",
+        "Blood, or the contents of the stomach or urinary bladder, empties into the peritoneal cavity"
+      ],
+      "answer": 3,
+      "explanation": "Peritonitis is caused by blood, stomach, or urinary bladder contents emptying into the peritoneal cavity.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Peritonitis and the peritoneum",
+      "topic_n": 3
+    },
+    {
+      "question": "On examination, the football player keeps his abdominal wall muscles tightly contracted and resists any movement of his belly. What does this guarding tell you?",
+      "choices": [
+        "It is a sign of peritonitis and should raise suspicion that significant internal injuries have occurred",
+        "It means the injury is minor and limited to the abdominal wall",
+        "It indicates the internal bleeding has stopped",
+        "It shows he is protecting a fractured rib"
+      ],
+      "answer": 0,
+      "explanation": "Guarding is the abdominal wall muscles contracting to minimize movement of the peritoneal contents; it is a sign of peritonitis and, with his signs of shock, points to a life-threatening emergency.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Peritonitis and the peritoneum",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with a ruptured appendix is spilling infected material across the membrane that lines the inside of the abdominal wall and wraps around the abdominal organs — and the inflammation of that membrane is why his entire abdomen is now rigid and exquisitely tender. The membrane is the:",
+      "choices": [
+        "Peritoneum",
+        "Peritoneal cavity",
+        "Retroperitoneum",
+        "Flank"
+      ],
+      "answer": 0,
+      "explanation": "The peritoneum is the membrane lining the abdominal cavity (the parietal layer) and covering the abdominal organs (the visceral layer). When it becomes inflamed — peritonitis — the abdomen classically turns rigid and very tender. The peritoneal cavity is the space the membrane lines, not the membrane itself.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Peritonitis and the peritoneum",
+      "topic_n": 3
+    },
+    {
+      "question": "A trauma patient took a blow to the left upper abdomen. His blood pressure is drifting down, and imaging shows free fluid — blood from his injured spleen — loose in the space that holds the abdominal organs. That blood is collecting in the:",
+      "choices": [
+        "Flank",
+        "Peritoneum",
+        "Retroperitoneum",
+        "Peritoneal cavity"
+      ],
+      "answer": 3,
+      "explanation": "The peritoneal cavity is the abdominal cavity — the space holding the abdominal organs — and it is where blood from an injured spleen collects. The peritoneum is the membrane that lines that space, not the space itself.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Peritonitis and the peritoneum",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient was struck hard in the back, tearing a kidney. His abdomen stays surprisingly soft, but bruising blooms across his flank and his blood pressure falls — the blood is collecting in the potential space behind the abdominal cavity rather than inside it. That space is the:",
+      "choices": [
+        "Retroperitoneum",
+        "Peritoneal cavity",
+        "Peritoneum",
+        "Flank"
+      ],
+      "answer": 0,
+      "explanation": "The retroperitoneum is the potential space located posterior to — behind — the peritoneal cavity of the abdomen. The kidneys sit there, which is why a torn kidney can bleed heavily into that space while the abdomen itself stays soft.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Peritonitis and the peritoneum",
+      "topic_n": 3
+    },
+    {
+      "question": "Dispatch tells you a worker at a glass works was struck in the abdomen by a piece of broken glass. Beyond the visible soft-tissue wound, which internal injuries should you anticipate?",
+      "choices": [
+        "Injury limited to the skin and the abdominal muscles",
+        "Only a surface cut; glass cannot reach the internal organs",
+        "Damage to organs such as the liver, spleen, pancreas, stomach, or intestines, with possible shock from internal bleeding or peritonitis",
+        "Fractures of the pelvis and lower ribs only"
+      ],
+      "answer": 2,
+      "explanation": "In addition to the obvious penetrating injury through the soft tissues, the glass may have damaged the liver, spleen, pancreas, stomach, or intestines, and may result in shock from internal bleeding or peritonitis.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Penetrating injury and impaled objects",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "A piece of glass is protruding from your patient's abdomen, and there is bleeding on and under his hands around it. Put your care in order, from first to last.",
+      "options": [
+        "Stabilize the glass in place with bulky dressings",
+        "Transport promptly, watching for signs of shock",
+        "Expose the wound and check the injury",
+        "Control bleeding with direct pressure around the glass, taking care not to move it"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "Care of an impaled object follows a fixed order: expose and assess the wound, control the bleeding with direct pressure around the object, then stabilize the object in place with bulky dressings so it cannot move, and transport while watching for shock. Never remove the glass — pulling it out could reopen or worsen the wound and increase bleeding or damage to the organs underneath.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Penetrating injury and impaled objects",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "On closer examination, a patient has an abdominal laceration with a section of intestine protruding from it. Sort each action into appropriate care for this evisceration or something you must never do.",
+      "targets": [
+        "Appropriate care",
+        "Never do this"
+      ],
+      "items": [
+        {
+          "text": "Cover the protruding organs with a saline-moistened sterile dressing",
+          "target": 0
+        },
+        {
+          "text": "Push the protruding intestine back into the abdomen",
+          "target": 1
+        },
+        {
+          "text": "Cover the moist dressing with a large bulky or occlusive dressing",
+          "target": 0
+        },
+        {
+          "text": "Pull away the shirt material that is stuck to the organs",
+          "target": 1
+        },
+        {
+          "text": "Leave the wound open to the air so you can keep an eye on it",
+          "target": 1
+        }
+      ],
+      "explanation": "Protruding organs are covered with a saline-moistened sterile dressing and then a large bulky or occlusive dressing to keep them moist and warm. They are never pushed back into the abdomen, anything stuck to them — like the patient's shirt — is left in place and cut around rather than pulled loose, and the wound is never left open to the air, which dries and cools the tissues.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Evisceration care and transport decisions",
+      "topic_n": 5
+    },
+    {
+      "question": "The patient's shirt material is stuck to the protruding organs. Should you pull it loose?",
+      "choices": [
+        "Yes — pull it free quickly so the dressing can sit flat",
+        "No — cut the protruding organs free of the fabric instead",
+        "Yes — soak it until it releases, then remove it",
+        "No — it may be trimmed with scissors, but pulling it away could remove clots that have formed, reopen the wound edges, and increase bleeding"
+      ],
+      "answer": 3,
+      "explanation": "Material stuck to the wound should never be pulled away, because that could remove any clots that have formed, reopening the wound edges and increasing bleeding; it may be trimmed with scissors.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Evisceration care and transport decisions",
+      "topic_n": 5
+    },
+    {
+      "question": "The ALS unit that was minutes away is now delayed well beyond a few minutes. Your evisceration patient may need rapid surgical intervention. What should you do?",
+      "choices": [
+        "Wait on scene for a supervisor to make the decision",
+        "Begin transport to a hospital, preferably a trauma center, and rendezvous with ALS on the way if possible",
+        "Stay on scene until ALS arrives, however long the delay",
+        "Transport him to the closest urgent care clinic"
+      ],
+      "answer": 1,
+      "explanation": "Because this patient may need rapid surgical intervention, he needs timely transport to a hospital, preferably a trauma center; begin transport if there would be more than a few minutes' delay, and ALS may rendezvous en route.",
+      "source": "Case Study — Chapter 31",
+      "topic": "Evisceration care and transport decisions",
+      "topic_n": 5
+    },
+    {
+      "question": "Bleeding from solid organs may be causing the football player's shock. Which of the following pairs names solid organs?",
+      "choices": [
+        "Spleen and stomach",
+        "Pancreas and spleen",
+        "Kidneys and bladder",
+        "Liver and intestines"
+      ],
+      "answer": 1,
+      "explanation": "The pancreas and spleen are solid organs; the stomach, intestines, and bladder are hollow structures.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Solid and hollow organs; open and closed injuries",
+      "topic_n": 6
+    },
+    {
+      "question": "A driver whose abdomen slammed into the steering wheel has a seatbelt mark across his belly, worsening abdominal pain, and a falling blood pressure — but there is no cut, puncture, or break in the skin anywhere on his abdomen. Imaging later confirms damage to organs inside. This is classified as a:",
+      "choices": [
+        "Hollow organ injury",
+        "Evisceration",
+        "Closed abdominal injury",
+        "Open abdominal injury"
+      ],
+      "answer": 2,
+      "explanation": "A closed abdominal injury is one in which there is soft-tissue damage inside the body but the skin remains intact — blunt force did the damage without breaking the skin, which is why serious internal bleeding can hide behind an unbroken abdomen.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Solid and hollow organs; open and closed injuries",
+      "topic_n": 6
+    },
+    {
+      "question": "A worker fell against a shattered storefront window, and a sheet of glass has sliced his abdomen open, breaking the skin and leaving deeper tissue exposed to contamination from the scene. This is classified as a:",
+      "choices": [
+        "Closed abdominal injury",
+        "Open abdominal injury",
+        "Guarding",
+        "Melena"
+      ],
+      "answer": 1,
+      "explanation": "An open abdominal injury involves a break in the surface of the skin or mucous membrane, exposing deeper tissue to potential contamination — the sliced-open abdomen here. A closed injury leaves the skin intact no matter how much damage lies underneath.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Solid and hollow organs; open and closed injuries",
+      "topic_n": 6
+    },
+    {
+      "question": "A stabbing victim has several abdominal organs injured. One of them is a hollow structure — and because it was perforated, the material that passes through it is now spilling into his abdomen, a contamination problem the solid-organ injuries do not create. Which injured organ is the hollow one?",
+      "choices": [
+        "Stomach",
+        "Liver",
+        "Spleen",
+        "Pancreas"
+      ],
+      "answer": 0,
+      "explanation": "The stomach is a hollow organ — one of the structures through which materials pass, along with the small intestines, large intestines, ureters, and urinary bladder. Perforate a hollow organ and its contents spill; the liver, spleen, and pancreas are solid organs, which bleed rather than spill.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Solid and hollow organs; open and closed injuries",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "Both of these terms describe bleeding, but from two different body systems. Three of the findings below are hematuria and two are hemoptysis. Classify each finding.",
+      "columns": [
+        "Hematuria",
+        "Hemoptysis"
+      ],
+      "rows": [
+        {
+          "text": "Blood in the urine after a kick to the flank",
+          "answer": 0
+        },
+        {
+          "text": "Bright red, frothy blood coughed up after a chest injury",
+          "answer": 1
+        },
+        {
+          "text": "Pink-tinged urine after a blow to the back over the kidney",
+          "answer": 0
+        },
+        {
+          "text": "Blood coughed up from the lungs",
+          "answer": 1
+        },
+        {
+          "text": "Blood found in the urine of a patient with an abdominal injury",
+          "answer": 0
+        }
+      ],
+      "explanation": "The kidney filters blood into urine, so blood appearing in the urine — hematuria — points to a kidney injury, as after a blow or kick to the flank. Hemoptysis is blood coughed up from the lungs; it is typically bright red and frothy and points to the chest, not the kidneys. Keeping the two straight keeps you looking at the right body system.",
+      "source": "Assessment in Action — Chapter 31",
+      "topic": "Signs and terms: kidney injury, flank, and stool findings",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient kicked in the side during an assault points to his pain: below the rib cage and above the hip, toward his back, where a bruise is forming over the kidney. That region of the body is called the:",
+      "choices": [
+        "Peritoneal cavity",
+        "Flank",
+        "Peritoneum",
+        "Retroperitoneum"
+      ],
+      "answer": 1,
+      "explanation": "The flank is the region below the rib cage and above the hip. Pain and bruising there after a blow to the side should raise your suspicion for an injured kidney underneath.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Signs and terms: kidney injury, flank, and stool findings",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient with a stomach ulcer has been passing black, tarry, foul-smelling stools for two days. The dark color tells you the blood in them has been digested on its way through the gut — a sign the bleeding started higher up. This finding is called:",
+      "choices": [
+        "Hematemesis",
+        "Hematuria",
+        "Melena",
+        "Guarding"
+      ],
+      "answer": 2,
+      "explanation": "Melena is black, foul-smelling, tarry stool containing digested blood — the digestion is what turns it black, pointing to a bleed higher in the GI tract. Hematemesis is vomiting blood, and hematuria is blood in the urine.",
+      "source": "Flashcards — Chapter 31",
+      "topic": "Signs and terms: kidney injury, flank, and stool findings",
+      "topic_n": 7
+    }
+  ]
+}

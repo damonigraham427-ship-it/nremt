@@ -1,0 +1,645 @@
+{
+  "questions": [
+    {
+      "question": "You are assessing an 86-year-old man who is short of breath and having difficulty speaking. Which interview technique should you use when addressing him?",
+      "choices": [
+        "Refer to the patient by his first name to build rapport",
+        "Speak loudly and slowly so he can follow you",
+        "Listen carefully to the answers the patient provides",
+        "Have both you and your partner ask questions at the same time"
+      ],
+      "answer": 2,
+      "explanation": "With a patient who is struggling to speak, careful listening lets you gather what he can tell you without rushing or confusing him.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "During the call you note that the patient's older home is in disrepair, with seven cats and a strong odor of stale cat food and litter boxes. Observing and documenting the condition of the home is which part of the GEMS assessment?",
+      "choices": [
+        "General",
+        "Medical",
+        "Social",
+        "Environmental"
+      ],
+      "answer": 3,
+      "explanation": "The GEMS diamond's environmental component covers what you observe about the patient's living conditions and surroundings.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "Why is performing a social assessment an important part of caring for a geriatric patient?",
+      "choices": [
+        "It determines whether the patient is able to pay for transport",
+        "As people age, their support networks tend to shrink as children move away and spouses and friends die, so your observations and documentation are often what gets the patient the help he needs",
+        "It replaces the medical assessment in older patients",
+        "It is only necessary when you suspect abuse"
+      ],
+      "answer": 1,
+      "explanation": "Older patients may be unable to perform basic tasks of daily living and in considerable need of assistance; a social assessment identifies that shrinking support network.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "You are dispatched to an 86-year-old woman complaining of shortness of breath. Which set of chronic conditions should you most expect you might find in a patient of this age?",
+      "choices": [
+        "Exactly the same conditions, at the same rates, as a healthy 30-year-old",
+        "Only one condition at a time; older patients rarely have more than a single problem",
+        "COPD and emphysema, congestive heart failure, diabetes, arthritis, and osteoporosis",
+        "No chronic conditions; illness at this age is almost always a new injury"
+      ],
+      "answer": 2,
+      "explanation": "Geriatric patients commonly carry a wide variety of chronic conditions, including respiratory and cardiac disease, diabetes, arthritis, and osteoporosis; dementia and hearing or vision impairments may also complicate assessment.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "How should your care of this 86-year-old patient differ from your care of a younger adult?",
+      "choices": [
+        "Keep a higher index of suspicion for potential problems, because aging changes, chronic disease, medications, and communication issues can make problems less obvious",
+        "Skip the assessment and transport immediately in every case",
+        "Assume her complaints are simply a normal part of getting old",
+        "Avoid asking about her medications because there will be too many"
+      ],
+      "answer": 0,
+      "explanation": "The assessment process is similar to other adults, but problems may be less obvious in older patients for all of these reasons, so suspicion must be higher.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You find Ms. McCoy on her couch, lethargic and only moaning when spoken to. Your partner has cared for her before and knows her baseline well. Three of these observations are changes from her baseline and two are her normal baseline. Mark each one.",
+      "columns": [
+        "Changed from her baseline — a warning sign",
+        "Her normal baseline"
+      ],
+      "rows": [
+        {
+          "text": "She only moans when spoken to, though she is normally alert and conversational",
+          "answer": 0
+        },
+        {
+          "text": "She is lethargic and difficult to rouse compared with her usual self",
+          "answer": 0
+        },
+        {
+          "text": "She cannot say where she is or what day it is, though she normally can",
+          "answer": 0
+        },
+        {
+          "text": "She gets around with the walker she has used for years",
+          "answer": 1
+        },
+        {
+          "text": "Her slow, deliberate way of speaking that her partner says is simply how she talks",
+          "answer": 1
+        }
+      ],
+      "explanation": "Altered mental status is judged against the patient's own baseline, not against a textbook normal. Moaning, lethargy, and disorientation in a woman who is normally alert are changes — and a change like that could have a variety of causes. Long-standing traits, like her walker and her slow way of speaking, are baseline, and the partner who knows her is the key to telling the two apart.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "What is your first step in treating Ms. McCoy?",
+      "choices": [
+        "Give her something to eat and drink right away",
+        "Assess the ABCs to determine whether her airway, breathing, or perfusion is compromised",
+        "Confront the family about the condition of the home",
+        "Load her onto the stretcher before performing any assessment"
+      ],
+      "answer": 1,
+      "explanation": "As with any patient with altered mental status, assessing the ABCs comes first to find any compromise to ventilation, breathing, or perfusion.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "Your patient tells you he takes numerous medications for his heart and blood pressure but cannot remember their names. He points to a plastic bag containing 11 prescription bottles, including similar medications and some that were not prescribed to him. What problem might this situation pose?",
+      "choices": [
+        "He should be told to throw all of the medications away",
+        "None; extra bottles by the bedside are harmless",
+        "He may be spreading out doses to make medications last, not refilling prescriptions because of cost, or taking medication not prescribed to him, which can worsen his conditions or cause new problems",
+        "The only problem is that the bottles take up too much space"
+      ],
+      "answer": 2,
+      "explanation": "Many older people live on a fixed income while medications are expensive, leading to stretched doses, unfilled prescriptions, and shared medications. Document these findings and share them with hospital staff.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Geriatric assessment and the GEMS diamond",
+      "topic_n": 1
+    },
+    {
+      "question": "An 86-year-old man explains that he was awakened from sleep by a sudden feeling of suffocation and respiratory distress. His symptoms are characteristic of which condition?",
+      "choices": [
+        "Exertional dyspnea",
+        "Paroxysmal nocturnal dyspnea",
+        "Intermittent sleep apnea",
+        "Orthopnea"
+      ],
+      "answer": 1,
+      "explanation": "Sudden nighttime awakening with a feeling of suffocation and respiratory distress is the classic presentation of paroxysmal nocturnal dyspnea.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "Which assessment question should you ask to help clarify this patient's sudden nighttime feeling of suffocation and respiratory distress?",
+      "choices": [
+        "How many hours of sleep do you get each night?",
+        "How many pillows do you sleep on?",
+        "Do you take any medication to help you sleep at night?",
+        "In what position do you normally sleep?"
+      ],
+      "answer": 1,
+      "explanation": "You find him propped up on four pillows; asking how many pillows he sleeps on clarifies how much he needs to be elevated to breathe, which tracks the severity of his nighttime symptoms.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "On auscultation of the patient's lungs, your partner hears crackles. These lung sounds are caused by air passing through:",
+      "choices": [
+        "Fluid in the alveoli",
+        "Inflamed airways",
+        "Thick secretions in the airways",
+        "Constricted airways"
+      ],
+      "answer": 0,
+      "explanation": "Crackles are produced by air passing through fluid in the alveoli, a finding consistent with fluid backing up into the lungs.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "The pulse oximeter is unable to provide an accurate reading on this patient. What is a possible cause for this finding?",
+      "choices": [
+        "Fever",
+        "Hypertension",
+        "Poor circulation",
+        "Increased red blood cell count"
+      ],
+      "answer": 2,
+      "explanation": "A pulse oximeter depends on adequate peripheral blood flow at the sensor site; poor circulation in an older patient can prevent an accurate reading.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "Which condition is considered to be a risk factor for congestive heart failure?",
+      "choices": [
+        "Coronary artery disease",
+        "Emphysema",
+        "Dementia",
+        "Diabetes"
+      ],
+      "answer": 0,
+      "explanation": "Coronary artery disease damages and weakens the heart muscle over time and is a recognized risk factor for congestive heart failure.",
+      "source": "Assessment in Action — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "An older woman with heart failure sits bolt upright on the edge of her bed, leaning forward with her hands on her knees. She can only get out two or three words at a time and tells you she feels like she cannot get enough air. Her shortness of breath — the difficulty breathing she is describing — is documented as:",
+      "choices": [
+        "Ascites",
+        "Dyspnea",
+        "Syncope",
+        "Hemoptysis"
+      ],
+      "answer": 1,
+      "explanation": "Dyspnea is the term for shortness of breath or difficulty breathing. Speaking in two- or three-word phrases is a classic sign of how severe it is.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient has fluid overload from heart failure. You sit him up at about 45 degrees and look at his neck: the veins on both sides stand out, full and bulging, even in that upright position — a sign pressure is backing up behind the right side of his heart. That neck-vein finding is called:",
+      "choices": [
+        "Neuropathy",
+        "Ascites",
+        "Jugular vein distention",
+        "Kyphosis"
+      ],
+      "answer": 2,
+      "explanation": "Jugular vein distention is a visible bulging of the jugular veins that can be caused by fluid overload, pressure in the chest, cardiac tamponade, or tension pneumothorax. Seeing it with the patient sitting up makes it more significant.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "Three days after hip surgery, an older patient suddenly develops sharp chest pain, rapid breathing, and a racing pulse, and one of her calves is swollen — the picture of a pulmonary embolism. Put the events that produced it in the order they happened.",
+      "options": [
+        "The clot lodges in a vessel in the lung and blocks blood flow to part of the lung",
+        "A clot forms in a deep vein of the leg",
+        "The clot is carried through the right side of the heart",
+        "The clot breaks loose and enters the moving bloodstream"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanation": "The clot forms first, sitting in a leg vein — at that point it is a deep venous thrombosis. The emergency begins when it breaks loose and travels: through the right side of the heart and into the pulmonary circulation, where it lodges and blocks blood flow to part of the lung. A clot still sitting in the vein is a thrombosis; a clot that breaks free and lodges in the pulmonary vessels is a pulmonary embolism.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Breathing and cardiac problems in older adults",
+      "topic_n": 2
+    },
+    {
+      "question": "Ms. McCoy is conscious but disoriented, with pale, cool skin. She is thin and frail, her daughter says she refuses to eat or take care of herself, and there is a strong smell of urine and feces. What should your index of suspicion include?",
+      "choices": [
+        "Dehydration or hypoglycemia from poor nutrition, or an infectious process such as a urinary tract infection",
+        "A traumatic brain injury from an unwitnessed fall",
+        "Nothing; this is simply normal aging",
+        "Only a primary psychiatric problem"
+      ],
+      "answer": 0,
+      "explanation": "Poor intake points toward dehydration and hypoglycemia, the strong urine odor points toward a possible urinary tract infection, and cardiac or respiratory problems may also be contributing.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "Which additional resources could you request to help with Ms. McCoy's situation?",
+      "choices": [
+        "ALS, to further evaluate the causes of her altered mental status and provide fluids or medication, and a referral to elder service agencies if neglect is possible or she will return to this environment",
+        "A taxi voucher so she can travel to the hospital alone",
+        "None; no resources exist for a patient like this",
+        "Law enforcement only, to arrest the daughter at the scene"
+      ],
+      "answer": 0,
+      "explanation": "ALS can evaluate and treat causes of altered mental status, and elder service agencies can help if the patient cannot continue living at home without support.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "You find a number of bedsores on Ms. McCoy's back and buttocks, and she still only moans in response. What treatment should you provide?",
+      "choices": [
+        "Check her oxygen saturation and blood glucose, apply oxygen if hypoxia may be causing her altered mental status, transport her, and thoroughly document and report your findings to the hospital",
+        "Leave her at home with instructions to eat more",
+        "Give her food and oral fluids before doing anything else",
+        "Remain on scene until she is able to answer your questions"
+      ],
+      "answer": 0,
+      "explanation": "Hypoxia and hypoglycemia are treatable causes of altered mental status to check for, and transport with good communication and thorough documentation of the scene and assessment is essential.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "Given the obvious signs of neglect, your partner wants to confront the daughter about her mother's physical condition. What should you do?",
+      "choices": [
+        "Refuse to transport the patient until the daughter explains herself",
+        "Accuse her of abuse in front of the patient",
+        "Confront her together so she understands how serious this is",
+        "Do not confront her; confrontation can make her less cooperative. Report your findings objectively and focus on the patient's current needs"
+      ],
+      "answer": 3,
+      "explanation": "It is not the role of EMS to be judgmental; objective reporting and attention to the patient's needs keep the family cooperative and the patient cared for.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "When dealing with a possible elder abuse or neglect situation, what is your best and most appropriate course of action?",
+      "choices": [
+        "Confront the suspected abuser at the scene",
+        "Investigate the home and gather evidence before transporting",
+        "Document only what the family tells you happened",
+        "Treat, transport, and report: removing the patient from the situation, giving the receiving facility a complete report, and documenting every aspect of the call"
+      ],
+      "answer": 3,
+      "explanation": "Never confront the suspected abuser; treating, transporting, and reporting — including notifying adult protective services — is the appropriate course, and removing the patient is the best treatment you can provide.",
+      "source": "Case Study — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "An 84-year-old woman's family calls because she has become confused and “not herself” over two days. She has no fever to speak of, but she is urinating frequently, her urine smells strong, and she mentions burning when she goes. In an older patient, this easily missed infection of the bladder and urethra is a common hidden cause of altered mental status. It is a:",
+      "choices": [
+        "Peptic ulcer disease",
+        "Ascites",
+        "Urinary tract infection",
+        "Pneumonia"
+      ],
+      "answer": 2,
+      "explanation": "A urinary tract infection — an infection, usually of the lower urinary tract (urethra and bladder), that occurs when normal flora bacteria enter the urethra and grow — is a common and easily missed cause of altered mental status in older patients.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "Two confused patients are described to you. The first has had the slow onset of progressive disorientation, shortened attention span, and loss of cognitive function over years, and it is chronic and irreversible. The second has a temporary change in mental status with disorganized thoughts, inattention, and hallucinations. Which pairing is correct?",
+      "choices": [
+        "Both patients: dementia",
+        "Both patients: delirium",
+        "First: dementia; second: delirium",
+        "First: delirium; second: dementia"
+      ],
+      "answer": 2,
+      "explanation": "Dementia is the slow, progressive, generally chronic and irreversible loss of cognitive function; delirium is a temporary change in mental status with disorganized thoughts, inattention, and possible hallucinations or delusions.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "During a visit, an older woman quietly tells you her son has moved in, taken control of her bank card, and threatens to stop driving her to appointments unless she signs her house over to him. He is using his position in her life to take her money and property and to pressure her emotionally for his own benefit. This pattern is best described as:",
+      "choices": [
+        "Polypharmacy",
+        "An advance directive",
+        "Geriatrics",
+        "Elder abuse"
+      ],
+      "answer": 3,
+      "explanation": "Elder abuse covers any action by a family member, caregiver, or other associated person that takes advantage of an older person's person, property, or emotional state. Financial exploitation backed by threats, as here, is a form of it — and it must be reported.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Altered mental status, neglect, and reporting",
+      "topic_n": 3
+    },
+    {
+      "question": "Which pairing correctly distinguishes two diseases of the arteries?",
+      "choices": [
+        "Both terms describe a blood clot forming in a leg vein",
+        "Arteriosclerosis: the arteries thicken, harden, and calcify; atherosclerosis: cholesterol and calcium build up inside the vessel walls, forming plaque that blocks blood flow",
+        "Arteriosclerosis: plaque builds up inside the vessel walls; atherosclerosis: the arteries thicken, harden, and calcify",
+        "Both terms describe a weakening of a blood vessel wall"
+      ],
+      "answer": 1,
+      "explanation": "Arteriosclerosis is the thickening, hardening, and calcifying of the arteries; atherosclerosis is the buildup of cholesterol and calcium plaque inside the walls that narrows or blocks flow.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient who has spent three weeks in bed recovering from surgery now has one calf that is swollen, warm, and tender, while the other leg looks normal. You suspect a clot has formed in one of the large, deep veins of that leg during his long immobility. That clot is a:",
+      "choices": [
+        "Deep venous thrombosis",
+        "Pulmonary embolism",
+        "Atherosclerosis",
+        "Abdominal aortic aneurysm"
+      ],
+      "answer": 0,
+      "explanation": "A deep venous thrombosis is a clot formed within the larger veins of an extremity, typically following prolonged immobilization; if it breaks off and travels to the lungs it becomes a pulmonary embolism. One-sided calf swelling after weeks in bed is the textbook warning.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Three older patients have abdominal and chest complaints. Match each description to the condition it describes. Every description is used, and each one matches exactly one condition.",
+      "targets": [
+        "Abdominal aortic aneurysm",
+        "Pulmonary embolism",
+        "Peptic ulcer"
+      ],
+      "items": [
+        {
+          "text": "Sudden, severe abdominal pain boring through to the back, a pulsating abdominal mass, and falling blood pressure",
+          "target": 0
+        },
+        {
+          "text": "Sudden sharp chest pain and breathlessness three days after hip surgery, with one swollen calf",
+          "target": 1
+        },
+        {
+          "text": "Burning upper-abdominal pain that eases with food and antacids, with stable vital signs and no mass",
+          "target": 2
+        },
+        {
+          "text": "An older man, pale and sweaty, with tearing back pain and a pulsing mass in his belly",
+          "target": 0
+        },
+        {
+          "text": "Racing pulse and rapid breathing with sudden chest pain after a long, immobile flight",
+          "target": 1
+        }
+      ],
+      "explanation": "An abdominal aortic aneurysm is the weakening and ballooning of the abdominal aorta; when it leaks, the picture is severe abdominal or back pain with a pulsatile mass and falling pressure — a condition that can kill in minutes. A pulmonary embolism announces itself in the chest after a clot travels from the leg. A peptic ulcer burns in the upper abdomen and eases with food or antacids, with none of the vascular drama.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient with advanced liver disease has a belly that has grown steadily more swollen and tight over weeks. When you examine him, you can feel fluid shifting inside the abdominal cavity — far more fluid than belongs there. That excess fluid in the peritoneal cavity is called:",
+      "choices": [
+        "Jugular vein distention",
+        "Melena",
+        "Ascites",
+        "Kyphosis"
+      ],
+      "answer": 2,
+      "explanation": "Ascites is an abnormal accumulation of excess fluid in the peritoneal cavity. In a patient with liver disease, a progressively distending, fluid-filled abdomen is its hallmark.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "question": "An older patient taking blood thinners feels weak and looks pale. He tells you his stools have turned black, tarry, and foul-smelling — the blood in them digested during its passage through the gut. You document this finding as:",
+      "choices": [
+        "Melena",
+        "Hemoptysis",
+        "Dyspnea",
+        "Ascites"
+      ],
+      "answer": 0,
+      "explanation": "Melena is black, foul-smelling, tarry stool containing digested blood; hemoptysis, by contrast, is coughing up blood. In a patient on blood thinners, melena means GI bleeding until proven otherwise.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "question": "During your assessment, a patient with a severe chest infection coughs hard and brings up blood-streaked sputum into a tissue. He is not vomiting — the blood clearly comes up with the cough. You document coughing up blood as:",
+      "choices": [
+        "Dyspnea",
+        "Hemoptysis",
+        "Melena",
+        "Syncope"
+      ],
+      "answer": 1,
+      "explanation": "Hemoptysis is the coughing up of blood. Documenting it correctly matters because it points to the airway and lungs, unlike melena, which is digested blood in the stool.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "question": "An older man who takes anti-inflammatory painkillers every day for arthritis describes months of burning pain high in his abdomen that eases when he eats, and today he vomited material that looks like coffee grounds. The likely source is an eroded sore in the lining of his stomach or the first part of his small intestine. This condition is:",
+      "choices": [
+        "Peptic ulcer disease",
+        "Pneumonia",
+        "Arteriosclerosis",
+        "Ascites"
+      ],
+      "answer": 0,
+      "explanation": "Peptic ulcer disease is an abrasion (ulcer) of the stomach or small intestine. Daily anti-inflammatory use, burning epigastric pain, and coffee-ground vomit are the classic clues.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Vascular and blood conditions",
+      "topic_n": 4
+    },
+    {
+      "question": "Your service is building a falls-prevention and medication-review program aimed at patients age 65 and older, and the medical director describes it as practicing the branch of medicine devoted to assessing and treating disease in older adults. That branch is known as:",
+      "choices": [
+        "Geriatrics",
+        "Presbycusis",
+        "Polypharmacy",
+        "Neuropathy"
+      ],
+      "answer": 0,
+      "explanation": "Geriatrics is the assessment and treatment of disease in patients age 65 years or older. Its patients' multiple medications and overlapping conditions are what make the specialty distinct.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "An 82-year-old woman trips on a rug, falls from standing height, and fractures her hip. Her daughter mentions she has lost two inches of height over the years and once broke her wrist in a minor fall. Her bones have been quietly losing mass for years, leaving them fragile enough to break under forces that should not break them. That bone disease is:",
+      "choices": [
+        "Kyphosis",
+        "Cataracts",
+        "Osteoporosis",
+        "Arteriosclerosis"
+      ],
+      "answer": 2,
+      "explanation": "Osteoporosis is the generalized reduction in bone mass that leads to fractures after minimal trauma; it is commonly associated with postmenopausal women. Fractures from standing-height falls are its signature.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "An older patient says his vision has slowly grown cloudy over the past couple of years, as if he is looking through a fogged window, and headlights glare badly at night. Examination shows the lens of his eye has clouded over. This condition is:",
+      "choices": [
+        "Kyphosis",
+        "Cataracts",
+        "Presbycusis",
+        "Neuropathy"
+      ],
+      "answer": 1,
+      "explanation": "Cataracts are a clouding of the lens of the eye or its surrounding transparent membranes. The slow, painless clouding of vision with glare is typical.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "You notice an elderly patient whose upper back has developed a pronounced forward curve — a hunchback shape — so that she stands stooped and has trouble looking straight ahead. This forward curling of the back from an abnormal increase in spinal curvature is called:",
+      "choices": [
+        "Jugular vein distention",
+        "Osteoporosis",
+        "Ascites",
+        "Kyphosis"
+      ],
+      "answer": 3,
+      "explanation": "Kyphosis is the forward curling of the back caused by an abnormal increase in spinal curvature. It is common in older patients, especially where bone loss has weakened the vertebrae.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "An 80-year-old man keeps asking you to repeat yourself. His family says his hearing has faded gradually in both ears over years, and he hears low voices much better than high-pitched ones like his granddaughter's. This age-related hearing loss is called:",
+      "choices": [
+        "Cataracts",
+        "Neuropathy",
+        "Delirium",
+        "Presbycusis"
+      ],
+      "answer": 3,
+      "explanation": "Presbycusis is the age-related condition of the ear producing progressive bilateral hearing loss, most noted at higher frequencies — which is why high-pitched voices are the hardest for him to follow.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "You are sorting findings from several older patients. Three of them fit peripheral neuropathy — damage to the nerves carrying signals between the spinal cord and the limbs — and two do not. Mark each finding.",
+      "columns": [
+        "Fits peripheral neuropathy",
+        "Does not fit neuropathy"
+      ],
+      "rows": [
+        {
+          "text": "Burning, tingling, and numbness in both feet in a stocking pattern in a patient with long-standing diabetes",
+          "answer": 0
+        },
+        {
+          "text": "Some sensations exaggerated and others lost, because damaged nerves distort the signals they carry",
+          "answer": 0
+        },
+        {
+          "text": "Brief loss of consciousness after standing up quickly, resolving once he is lying down",
+          "answer": 1
+        },
+        {
+          "text": "Progressive memory loss and confusion developing over years",
+          "answer": 1
+        },
+        {
+          "text": "Numbness and tingling in both hands as well as the feet",
+          "answer": 0
+        }
+      ],
+      "explanation": "Neuropathy is a group of conditions in which the nerves leaving the spinal cord are damaged, distorting signals to or from the brain — the stocking-glove pattern of burning and numbness in a diabetic patient is the classic example. Fainting on standing is syncope, and years of progressive memory loss is dementia; neither is nerve damage in the limbs.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "An older man stands up quickly after a long church service, feels lightheaded and nauseated, and briefly loses consciousness, slumping to the floor. Within a minute he is fully alert again, with no confusion and no twitching. This brief fainting episode — a transient loss of consciousness with quick recovery — is called:",
+      "choices": [
+        "Dyspnea",
+        "Melena",
+        "Delirium",
+        "Syncope"
+      ],
+      "answer": 3,
+      "explanation": "Syncope is a fainting spell or transient loss of consciousness. The quick, clear-headed recovery, with no twitching or lingering confusion, separates it from a seizure.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "A competent patient hands you a signed, written document before transport. In it she has spelled out exactly which medical treatments she does and does not want if a time comes when she can no longer speak for herself or make decisions. That document is an:",
+      "choices": [
+        "GEMS assessment",
+        "Advance directive",
+        "Abuse report",
+        "Medication list"
+      ],
+      "answer": 1,
+      "explanation": "An advance directive is written documentation specifying medical treatment for a competent patient should the patient become unable to make decisions. It speaks for the patient when the patient cannot.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "Which pairing correctly distinguishes two antibiotic-resistant organisms?",
+      "choices": [
+        "Both names describe the same organism",
+        "MRSA: intestinal bacteria resistant to vancomycin; VRE: a Staphylococcus aureus bacterium resistant to common antibiotics",
+        "Both are viruses spread only through droplets",
+        "MRSA: a Staphylococcus aureus bacterium resistant to commonly used antibiotics, found on skin, in wounds, and in the bloodstream, lungs, and urinary tract; VRE: bacteria normally in the intestines and female reproductive tract that are resistant to vancomycin"
+      ],
+      "answer": 3,
+      "explanation": "Methicillin-resistant Staphylococcus aureus is the resistant staph bacterium; vancomycin-resistant enterococci are gut and reproductive-tract bacteria resistant to vancomycin.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    },
+    {
+      "question": "In midwinter, a nursing home reports several residents with worsening coughs and congestion, and one is now developing pneumonia. The culprit spreading through the facility by droplets is a highly contagious virus that infects the lungs and breathing passages and is better known for causing bronchiolitis in infants. This virus is:",
+      "choices": [
+        "Peptic ulcer disease",
+        "Vancomycin-resistant enterococci",
+        "Methicillin-resistant Staphylococcus aureus",
+        "Respiratory syncytial virus"
+      ],
+      "answer": 3,
+      "explanation": "Respiratory syncytial virus (RSV) infects the lungs and breathing passages, is spread through droplets, and can lead to bronchiolitis and pneumonia. In older adults it can be just as dangerous as in infants.",
+      "source": "Flashcards — Chapter 36",
+      "topic": "Aging changes and other geriatric terms",
+      "topic_n": 5
+    }
+  ]
+}

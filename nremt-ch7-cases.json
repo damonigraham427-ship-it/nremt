@@ -57,18 +57,38 @@
       "explanation": "Sleep pattern changes are tied to the nervous system, so age-related illness affecting that system can disturb an older adult's sleep."
     },
     {
-      "topic": "Communication and psychosocial issues",
-      "topic_n": 2,
-      "source": "Assessment in Action — Chapter 7",
-      "question": "You are interviewing the 72-year-old after her fall. She seems to understand you, but her answers come slowly. What is the best way to handle the conversation?",
-      "choices": [
-        "Speak as loudly as you can so she hears every word",
-        "Stand directly in front of her at all times because her peripheral vision is gone",
-        "Give her extra time to respond, since older adult patients may take longer to answer questions",
-        "Assume she cannot follow you and direct all of your questions to the nurse"
+      "format": "options-table",
+      "question": "You are interviewing a 72-year-old who understands you but answers slowly. Three of the approaches below are appropriate for communicating with an older adult, and two are not. Classify each approach.",
+      "columns": [
+        "Appropriate with an older adult",
+        "Not appropriate"
       ],
-      "answer": 2,
-      "explanation": "It may simply take an older adult patient more time to respond to your questions. Giving her that time works better than shouting or talking around her."
+      "rows": [
+        {
+          "text": "Give her extra time to respond before repeating or rephrasing the question",
+          "answer": 0
+        },
+        {
+          "text": "Speak as loudly as you can so she hears every word",
+          "answer": 1
+        },
+        {
+          "text": "Face her, speak clearly at a normal pace, and avoid rushing her",
+          "answer": 0
+        },
+        {
+          "text": "Direct all of your questions to the nurse instead of to her",
+          "answer": 1
+        },
+        {
+          "text": "Allow pauses and let her finish before moving on to the next question",
+          "answer": 0
+        }
+      ],
+      "explanation": "It may simply take an older adult more time to respond to your questions. Giving her that time — facing her, speaking clearly at a normal pace, and letting her finish — works far better than shouting at her or talking around her by directing your questions to someone else.",
+      "source": "Assessment in Action — Chapter 7",
+      "topic": "Communication and psychosocial issues",
+      "topic_n": 2
     },
     {
       "topic": "Communication and psychosocial issues",
@@ -169,18 +189,26 @@
       "explanation": "Infants have a less rigid, more horizontal rib cage and depend on their diaphragm, so the abdomen commonly moves with ventilations. Unless it comes with retractions, poor color, or other distress signs, belly breathing is considered normal for an infant."
     },
     {
-      "topic": "Infant assessment",
-      "topic_n": 4,
-      "source": "Case Study — Chapter 7",
-      "question": "The baby's mother hands him to you and walks away to check on the other children. He does not react to you, does not respond when you say his name, and does not fuss as she leaves. For a 9-month-old, why does that worry you?",
-      "choices": [
-        "It should not — babies this age never react to strangers",
-        "A baby his age should react to strangers and show some separation anxiety when his mother walks away, so this flat response suggests altered mental status, possibly from hypoxia or dehydration",
-        "It proves he has a head injury",
-        "It means his fever has broken and he is improving"
+      "format": "build-list",
+      "question": "Put these gross motor milestones in the order a typically developing infant reaches them, from earliest to latest.",
+      "options": [
+        "Sits without support",
+        "Takes her first steps walking alone",
+        "Holds her head up steadily when held upright",
+        "Pulls herself up to a standing position",
+        "Rolls over from her stomach to her back"
       ],
-      "answer": 1,
-      "explanation": "A 9-month-old should react to strangers and show separation anxiety when his mother leaves. His decreased reaction may come from fatigue from coughing or dehydration from poor formula intake, and altered mental status can also be a sign of hypoxia from the respiratory infection."
+      "order": [
+        2,
+        4,
+        0,
+        3,
+        1
+      ],
+      "explanation": "Development runs from the head down. An infant first holds her head up steadily (about 2 to 3 months), then rolls over (about 4 to 5 months), sits without support (about 6 to 8 months), pulls herself up to stand (about 9 to 10 months), and finally takes her first steps walking alone (about 12 months). Knowing the order helps you spot an infant whose development is behind.",
+      "source": "Case Study — Chapter 7",
+      "topic": "Infant assessment",
+      "topic_n": 4
     },
     {
       "topic": "Toddler and adolescent assessment",
@@ -253,74 +281,99 @@
       "explanation": "Older adults have decreased immune function and white blood cells that are less aggressive at fighting infection. Vital capacity falls with decreased respiratory muscle mass and strength, decreased alveolar surface area, and a stiffening thoracic cage; fewer cilia and weaker cough and gag reflexes make clearing the airway harder and raise the risk of aspiration, especially alongside chronic disease like her COPD."
     },
     {
-      "topic": "Infant assessment",
-      "topic_n": 4,
-      "source": "Flashcards — Chapter 7",
-      "question": "During a well-baby check, a loud noise startles a 3-week-old newborn. She throws her arms out wide, spreads her fingers, and then seems to grab at the air. This response is an example of the:",
-      "choices": [
-        "Palmar grasp reflex",
+      "format": "dd-sort",
+      "question": "Each description below shows a newborn reflex at work. Sort each description to the reflex it demonstrates.",
+      "targets": [
         "Moro reflex",
-        "Sucking reflex",
-        "Rooting reflex"
+        "Rooting reflex",
+        "Palmar grasp reflex"
       ],
-      "answer": 1,
-      "explanation": "A startled infant who throws the arms out wide, spreads the fingers, and seems to grab at things is showing the Moro reflex. The palmar grasp reflex is gripping an object placed in the palm, and the sucking reflex starts when the lips are stroked."
+      "items": [
+        {
+          "text": "A loud noise startles the baby; her arms fling out wide with fingers spread, then come back in toward her body",
+          "target": 0
+        },
+        {
+          "text": "You stroke the baby's cheek; she turns her head toward your finger",
+          "target": 1
+        },
+        {
+          "text": "A finger placed in the baby's palm is gripped tightly as her fingers curl around it",
+          "target": 2
+        },
+        {
+          "text": "The baby is jostled suddenly; her arms extend out to the sides before flexing back in",
+          "target": 0
+        },
+        {
+          "text": "Touching the corner of the baby's mouth makes her turn and search, ready to suck",
+          "target": 1
+        },
+        {
+          "text": "Pressure against the palm makes the newborn's hand close in a grip",
+          "target": 2
+        }
+      ],
+      "explanation": "The Moro reflex is the startle response: a loud noise or sudden jostling makes the newborn's arms fling out wide with fingers spread, then come back in toward the body. The rooting reflex makes her turn her head toward a stroked cheek or the corner of her mouth, searching to suck. The palmar grasp reflex makes her fingers curl tightly around anything pressed into her palm.",
+      "source": "Flashcards — Chapter 7",
+      "topic": "Infant assessment",
+      "topic_n": 4
     },
     {
       "topic": "Infant assessment",
       "topic_n": 4,
       "source": "Flashcards — Chapter 7",
-      "question": "You place your gloved finger into the palm of a 2-month-old during your assessment, and she immediately curls her fingers tightly around it and holds on. This response is the:",
+      "question": "You want to check the newborn response that makes an infant grip something placed against her palm. Which action on your part tests for it?",
       "choices": [
-        "Sucking reflex",
-        "Moro reflex",
-        "Palmar grasp reflex",
-        "Trust versus mistrust stage"
+        "Stroke the infant's lips and watch for sucking",
+        "Make a sudden loud noise near the infant",
+        "Place your gloved finger into the infant's palm",
+        "Stroke the infant's cheek and watch whether she turns toward it"
       ],
       "answer": 2,
-      "explanation": "An infant who grasps an object placed in the palm is showing the palmar grasp reflex. The sucking reflex is triggered by stroking the lips, and the Moro reflex is the startle response with the arms thrown wide."
+      "explanation": "The palmar grasp reflex is tested by placing an object — here, your gloved finger — into the infant's palm; the normal response is for her fingers to curl tightly around it and hold on. Stroking the lips tests the sucking reflex, a loud noise tests the Moro (startle) reflex, and stroking the cheek tests rooting."
     },
     {
       "topic": "Infant assessment",
       "topic_n": 4,
       "source": "Flashcards — Chapter 7",
-      "question": "A first-time mother is worried because she can feel a soft, flat spot on top of her 5-month-old's head where the skull bones do not seem to meet. There is no injury and the baby is acting normally. What are you feeling?",
+      "question": "A first-time mother is worried because she can feel a soft, flat spot on top of her 5-month-old's head where the skull bones do not seem to meet. There is no injury and the baby is acting normally. What should you do?",
       "choices": [
-        "The fontanelles — areas where the infant's skull has not yet fused together",
-        "A depressed skull fracture",
-        "A sign of dangerous pressure building inside the skull",
-        "A bulging artery under the scalp"
+        "Reassure her that this is a normal finding — a soft spot where the skull has not yet fused — and that it typically closes by about 18 months",
+        "Cover the spot with a rigid dressing to protect the brain until you reach the hospital",
+        "Treat it as a depressed skull fracture and immobilize the baby's head and neck",
+        "Treat it as dangerous pressure building inside the skull and transport emergently"
       ],
       "answer": 0,
-      "explanation": "The soft spots are the fontanelles, areas where the neonate's or infant's skull has not yet fused together. They are a normal finding at 5 months and usually disappear at approximately 18 months of age."
+      "explanation": "The soft spots are the fontanelles, areas where the infant's skull has not yet fused together. They are a normal finding at 5 months and usually disappear at approximately 18 months of age — so the right move is reassurance, not dressings, immobilization, or an emergency workup."
     },
     {
       "topic": "Life span stages and development",
       "topic_n": 7,
       "source": "Flashcards — Chapter 7",
-      "question": "You are helping orient a new EMT and quiz her on the pediatric life span stages. Which set of age ranges is matched correctly?",
+      "question": "You are called to assess a 4-year-old girl who fell off a porch step. Knowing which life span stage she is in helps you pitch your approach and your questions at her level. She falls in which stage?",
       "choices": [
-        "Neonate: birth to 1 year; Infant: 1 to 3 years; Toddler: 3 to 6 years",
-        "Preschooler: 6 to 12 years; School age: 3 to 6 years; Adolescent: 19 to 40 years",
-        "Infant: birth to 1 month; Toddler: 6 to 12 years; School age: 1 to 3 years",
-        "Neonate: birth to 1 month; Infant: 1 month to 1 year; Toddler: 1 to 3 years; Preschooler: 3 to 6 years; School age: 6 to 12 years; Adolescent: 12 to 18 years"
+        "Infant — 1 month to 1 year",
+        "Toddler — 1 to 3 years",
+        "School age — 6 to 12 years",
+        "Preschooler — 3 to 6 years"
       ],
       "answer": 3,
-      "explanation": "The pediatric stages run in order: neonate (birth to 1 month), infant (1 month to 1 year), toddler (1 to 3 years), preschooler (3 to 6 years), school age (6 to 12 years), and adolescent (12 to 18 years). Every other set scrambles at least one of those ranges."
+      "explanation": "A 4-year-old is a preschooler. The stages run in order: neonate (birth to 1 month), infant (1 month to 1 year), toddler (1 to 3 years), preschooler (3 to 6 years), school age (6 to 12 years), and adolescent (12 to 18 years). Matching the stage to the child's age tells you what cooperation and communication to expect."
     },
     {
       "topic": "Life span stages and development",
       "topic_n": 7,
       "source": "Flashcards — Chapter 7",
-      "question": "A training slide lists the adult life span stages for a class of new EMTs. Which grouping is correct?",
+      "question": "Your patient is 45 years old. For life span development purposes — the body changes and health risks you would expect at his age — he falls in which stage?",
       "choices": [
-        "Early adult: 41 to 60 years; Middle adult: 61 years and older; Older adult: 19 to 40 years",
-        "Early adult: 19 to 40 years; Middle adult: 41 to 60 years; Older adult: 61 years and older",
-        "Early adult: 12 to 18 years; Middle adult: 19 to 40 years; Older adult: 41 to 60 years",
-        "Early adult: 19 to 40 years; Middle adult: 61 years and older; Older adult: 41 to 60 years"
+        "Early adult — 19 to 40 years",
+        "Middle adult — 41 to 60 years",
+        "Older adult — 61 years and older",
+        "Adolescent — 12 to 18 years"
       ],
       "answer": 1,
-      "explanation": "The adult stages are early adult (19 to 40 years), middle adult (41 to 60 years), and older adult (61 years and older). The other groupings swap the middle and older adult ranges or pull the adolescent years into adulthood."
+      "explanation": "At 45, the patient is a middle adult: early adult runs 19 to 40 years, middle adult 41 to 60 years, and older adult 61 years and older. Knowing the stage frames what development and health changes are normal for his age."
     },
     {
       "topic": "Life span stages and development",
@@ -337,38 +390,58 @@
       "explanation": "Looking for approval from peers and society is conventional reasoning. Preconventional reasoning is acting almost purely to avoid punishment or get what you want, and postconventional reasoning is basing decisions on your own conscience."
     },
     {
-      "topic": "Life span stages and development",
-      "topic_n": 7,
-      "source": "Flashcards — Chapter 7",
-      "question": "A 10-month-old is brought in by parents who keep her days predictable — regular feeding times, a steady routine, and the same caregivers day after day. According to life span development theory, an infant growing up in this kind of planned, organized, routine world is working through which stage?",
-      "choices": [
-        "Trust versus mistrust",
-        "Conventional reasoning",
-        "Postconventional reasoning",
-        "Preconventional reasoning"
+      "format": "options-table",
+      "question": "An infant in the trust versus mistrust stage (birth to about 18 months) learns whether the world is reliable from how her days go. Three of the patterns below build trust, and two build mistrust. Classify each pattern.",
+      "columns": [
+        "Builds trust",
+        "Builds mistrust"
       ],
-      "answer": 0,
-      "explanation": "From birth to approximately 18 months of age, infants are in the trust versus mistrust stage. When their world is planned, organized, and routine, they learn to trust their parents or caregivers."
+      "rows": [
+        {
+          "text": "Regular feeding times and a steady daily routine",
+          "answer": 0
+        },
+        {
+          "text": "The same caregivers caring for her day after day",
+          "answer": 0
+        },
+        {
+          "text": "Crying left unanswered for long stretches, with needs met unpredictably",
+          "answer": 1
+        },
+        {
+          "text": "Comforting that comes promptly when she is hungry, wet, or frightened",
+          "answer": 0
+        },
+        {
+          "text": "Care that changes from day to day with no predictable pattern",
+          "answer": 1
+        }
+      ],
+      "explanation": "When an infant's world is planned, organized, and routine — regular feeding times, the same caregivers day after day, and comforting that comes when she needs it — she learns to trust her caregivers. Unpredictable care, with needs left unmet for long stretches, teaches mistrust instead.",
+      "source": "Flashcards — Chapter 7",
+      "topic": "Life span stages and development",
+      "topic_n": 7
     },
     {
       "topic": "Body systems and injury terms",
       "topic_n": 8,
       "source": "Flashcards — Chapter 7",
-      "question": "A 68-year-old man with chest pain tells you his doctor has warned him for years about cholesterol and calcium building up inside the walls of his arteries, forming plaque that is slowly narrowing them and blocking blood flow. That buildup is known as:",
+      "question": "A 68-year-old man tells you his doctor has warned him for years about plaque slowly narrowing the arteries of his heart. Now he gets chest pain whenever he climbs stairs, and it eases off when he sits down and rests. Why does the pain show up with exertion but not at rest?",
       "choices": [
-        "Hypertension",
-        "An embolism",
-        "Aneurysm",
-        "Atherosclerosis"
+        "The plaque has completely sealed the artery, so no blood reaches the heart muscle at any time",
+        "The narrowed artery leaks blood into the chest whenever his heart beats faster",
+        "The pain comes from the plaque pressing on nerves in the chest wall",
+        "The narrowed arteries can pass enough blood for a resting heart, but they cannot increase flow to meet a harder-working heart's demand"
       ],
       "answer": 3,
-      "explanation": "Atherosclerosis is the disorder in which cholesterol and calcium build up inside the walls of the blood vessels, forming plaque. That plaque eventually leads to a partial or complete blockage of blood flow."
+      "explanation": "That narrowing is atherosclerosis — cholesterol and calcium building up inside the walls of the arteries, forming plaque that partially blocks blood flow. At rest the narrowed vessels still deliver enough, but when exertion makes the heart work harder, flow cannot rise to match demand and the starved muscle hurts. A completely sealed artery would cause pain that does not ease with rest."
     },
     {
       "topic": "Body systems and injury terms",
       "topic_n": 8,
       "source": "Flashcards — Chapter 7",
-      "question": "A dialysis nurse explaining kidney function to a patient's family says the kidneys do all of their filtering in millions of tiny working units. Those basic filtering units are called:",
+      "question": "A man with long-standing kidney disease now needs dialysis three times a week because too few of his kidneys' tiny filtering units still work. The machine is doing the job of the:",
       "choices": [
         "Alveoli",
         "Nephrons",
@@ -376,21 +449,21 @@
         "Cilia"
       ],
       "answer": 1,
-      "explanation": "The nephrons are the basic filtering units in the kidneys. Alveoli are the air sacs of the lungs, cilia are tiny hair-like structures that move mucus, and fontanelles are the soft spots of an infant's skull."
+      "explanation": "The nephrons are the basic filtering units in the kidneys; when too few of them work, waste and fluid build up in the blood and dialysis has to do the filtering instead. Alveoli are the air sacs of the lungs, cilia are tiny hair-like structures that move mucus, and fontanelles are the soft spots of an infant's skull."
     },
     {
       "topic": "Body systems and injury terms",
       "topic_n": 8,
       "source": "Flashcards — Chapter 7",
-      "question": "Reviewing a chart, you read that a small child who was ventilated with too much pressure during a resuscitation developed a lung injury caused by that excess pressure on the enclosed surfaces of the lungs. This type of injury is called:",
+      "question": "You are ventilating a small child with a bag-valve mask during a resuscitation. Squeezing the bag too hard or too fast can injure her lungs with excess pressure. To avoid that pressure injury, you should:",
       "choices": [
-        "A contusion",
-        "Atherosclerosis",
-        "Barotrauma",
-        "A laceration"
+        "Squeeze the bag as hard as you can so plenty of air gets in with every breath",
+        "Ventilate as fast as possible, since small children need volume quickly",
+        "Squeeze just enough to make the chest rise, giving slow, gentle ventilations",
+        "Hold each squeeze for several seconds so the lungs fully inflate every time"
       ],
       "answer": 2,
-      "explanation": "Barotrauma is injury caused by pressure to enclosed body surfaces, for example from too much pressure in the lungs. It is a risk whenever a patient — especially a small child — is ventilated with excessive pressure."
+      "explanation": "Barotrauma is injury caused by pressure to enclosed body surfaces — in the lungs, from ventilating with excessive pressure. It is a particular risk in small children, and the defense is gentle technique: squeeze only until the chest rises, at a controlled rate."
     }
   ]
 }

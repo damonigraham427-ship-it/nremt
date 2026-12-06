@@ -1,0 +1,809 @@
+{
+  "questions": [
+    {
+      "question": "A 27-year-old woman who is 38 weeks pregnant tells you her water broke as she walked to the kitchen, and she began having contractions shortly afterward. Which event marks the onset of her labor?",
+      "choices": [
+        "The onset of uterine contractions",
+        "Rupture of the amniotic sac",
+        "The fetus entering the birth canal",
+        "The woman developing an urge to push"
+      ],
+      "answer": 0,
+      "explanation": "Labor begins with the onset of uterine contractions. The amniotic sac may rupture before or after contractions start, so the rupture itself does not mark the onset of labor.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "question": "You are assessing a woman in labor and want to judge how soon delivery is likely to occur. Which question gives you the most useful information?",
+      "choices": [
+        "Do you use drugs or drink alcohol?",
+        "Have you had a previous complicated pregnancy?",
+        "Is this your first baby?",
+        "Is there a chance of multiple deliveries?"
+      ],
+      "answer": 2,
+      "explanation": "Labor generally progresses more slowly with a first baby, so knowing whether this is her first delivery best helps you estimate how imminent delivery is.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at a bank and find Jane, a teller in her mid-30s, lying on a couch in the manager's office. She is alert and oriented, moaning and holding her abdomen, breathing in rapid panting breaths, with a strong, bounding pulse and pale, clammy skin. After introducing yourselves, what should you do first?",
+      "choices": [
+        "Examine her for crowning before asking any questions",
+        "Obtain a history to determine how imminent delivery is and whether complications are expected",
+        "Time her contractions for 10 minutes before doing anything else",
+        "Apply high-flow oxygen and load her for immediate transport without asking questions"
+      ],
+      "answer": 1,
+      "explanation": "Your first step is to get a better history: how imminent delivery is, whether complications such as prematurity or multiple births are expected, and whether additional resources such as ALS are needed.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "question": "Jane tells you she is 1 week past her due date, has been having contractions for the past hour, and her water broke just before your arrival. She now says she urgently needs to use the restroom. Why is this significant?",
+      "choices": [
+        "It means her amniotic sac is about to rupture",
+        "It has no clinical significance during labor",
+        "It is a reliable sign of a urinary tract infection",
+        "It suggests the baby's head is pressing on her perineum, which can mean she is fully dilated and feeling an urge to push"
+      ],
+      "answer": 3,
+      "explanation": "The pressure of the baby's head on the perineum is commonly misinterpreted as a need to have a bowel movement. It can signal full dilation and an approaching urge to push, so she should not be sent to the restroom.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "question": "Jane has been contracting for an hour and her water broke just before you arrived. Which additional question is most important in deciding how close she is to delivery?",
+      "choices": [
+        "Has she picked a name for the baby?",
+        "What type of insurance does she carry?",
+        "Does she feel an urge to push?",
+        "When did she last eat a full meal?"
+      ],
+      "answer": 2,
+      "explanation": "Asking about an urge to push — along with loss of the mucus plug or bloody show and how dilated she was at a recent obstetrician visit — helps you judge how imminent delivery is.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Three of these findings tell you delivery is near, and two describe early labor. Sort each finding.",
+      "columns": [
+        "Delivery is near",
+        "Early labor"
+      ],
+      "rows": [
+        {
+          "text": "Contractions lasting 45 seconds and coming less than a minute apart",
+          "answer": 0
+        },
+        {
+          "text": "An urge to push, with the baby's head pressing on the perineum",
+          "answer": 0
+        },
+        {
+          "text": "The top of the baby's head stays visible at the vaginal opening between contractions",
+          "answer": 0
+        },
+        {
+          "text": "Contractions still irregular, mild, and 10 to 15 minutes apart",
+          "answer": 1
+        },
+        {
+          "text": "The mucus plug was lost about an hour ago, with the first mild contractions",
+          "answer": 1
+        }
+      ],
+      "explanation": "As delivery approaches, contractions become more regular, closer together, and longer — 45 seconds long and under a minute apart means delivery is near, as do the urge to push and crowning, when the head stays visible between contractions. Irregular, widely spaced contractions and the loss of the mucus plug mark the beginning of true labor, not its end.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "question": "During your history, Jane tells you she lost her mucus plug about 1 hour ago. What does this indicate?",
+      "choices": [
+        "The mucus plug is usually discharged at the beginning of true labor",
+        "The placenta is separating from the uterine wall",
+        "Delivery is guaranteed to occur within the next few minutes",
+        "She has developed a vaginal infection"
+      ],
+      "answer": 0,
+      "explanation": "The mucus plug usually dissolves and is discharged at the beginning of true labor, so its loss is a sign that true labor has begun.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "format": "build-list",
+      "question": "Put the four stages of labor in the order they occur, from first to last.",
+      "options": [
+        "Third stage — the placenta delivers",
+        "First stage — the cervix dilates as contractions, bloody show, and possible rupture of the amniotic sac begin labor",
+        "Fourth stage — recovery, as the uterus stays firm and bleeding is controlled",
+        "Second stage — the baby is delivered"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Labor runs in order: the first stage dilates the cervix, the second stage delivers the baby, the third stage delivers the placenta, and the fourth stage is recovery, when a firm uterus keeps bleeding controlled. Jane — contracting for an hour, water broken, cervix dilating — is in the first stage.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Assessing labor and imminent delivery",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient who is 38 weeks pregnant tells you she has been on reduced activity for the past 7 weeks because she was diagnosed with preeclampsia. Why is this condition especially dangerous?",
+      "choices": [
+        "The high blood pressure can hide signs of shock",
+        "It causes swelling of the hands and feet",
+        "It can lead to eclampsia and seizures",
+        "The headache it causes can be a sign of a stroke"
+      ],
+      "answer": 2,
+      "explanation": "Preeclampsia is dangerous because it can progress to eclampsia, which involves seizure activity and is life-threatening to mother and fetus.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman in labor tells you her amniotic fluid was green, and she is worried. What causes the green color?",
+      "choices": [
+        "Premature rupture of the membranes",
+        "Prolonged gestation",
+        "Maternal infection",
+        "The presence of meconium"
+      ],
+      "answer": 3,
+      "explanation": "Green amniotic fluid is colored by meconium, which is fetal stool passed into the fluid.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "During a delivery you note thick, dark green meconium in the amniotic fluid. Why should you notify the receiving hospital about this early?",
+      "choices": [
+        "Meconium only means the pregnancy has gone past the due date",
+        "Meconium is fetal stool that signals fetal distress, and a newborn who inhales it is at high risk of respiratory distress and pneumonia",
+        "Meconium permanently stains the newborn's skin and must be washed off at the hospital",
+        "Meconium in the fluid proves the mother has an infection"
+      ],
+      "answer": 1,
+      "explanation": "Meconium in the amniotic fluid signifies fetal distress. If the newborn inhales it during or after delivery, the risk of respiratory distress and pneumonia is high, so the hospital needs to be prepared to treat the newborn.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A pregnant woman with no previous history of hypertension now has a blood pressure of 146/92 mm Hg. She has no headache, no visual changes, and no protein in her urine. Which condition best fits these findings?",
+      "choices": [
+        "Gestational hypertension",
+        "Preeclampsia",
+        "Eclampsia",
+        "Supine hypotensive syndrome"
+      ],
+      "answer": 0,
+      "explanation": "A blood pressure at or above 140/90 in a pregnant woman without previously diagnosed hypertension and without systemic effects is gestational hypertension. Systemic effects such as blurred vision, headache, or protein in the urine would point to preeclampsia.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman in late pregnancy is lying flat on her back on the stretcher when she becomes dizzy and her blood pressure drops. What is the most likely cause?",
+      "choices": [
+        "Premature separation of the placenta from the uterine wall",
+        "A pregnancy developing in a fallopian tube",
+        "Diabetes that developed during the pregnancy",
+        "Compression of the inferior vena cava by the weight of the pregnant uterus"
+      ],
+      "answer": 3,
+      "explanation": "When a pregnant woman lies supine, the weight of the uterus compresses the inferior vena cava and reduces venous return, causing supine hypotensive syndrome.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman in her third trimester falls down a flight of stairs. Since the fall she has had constant, severe abdominal pain, her abdomen feels rigid and tender, and she has dark vaginal bleeding. Which complication do these findings point to?",
+      "choices": [
+        "Placenta previa",
+        "Abruptio placentae",
+        "Ectopic pregnancy",
+        "Prolapse of the umbilical cord"
+      ],
+      "answer": 1,
+      "explanation": "These findings point to abruptio placentae — the premature separation of the placenta from the wall of the uterus, here after trauma. The pattern separates it from placenta previa: abruptio bleeding comes with constant severe pain and a rigid abdomen, while previa bleeding is typically painless.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman at 34 weeks of pregnancy reports vaginal bleeding that is bright red. She is surprised that it does not hurt at all — she has had no trauma, no contractions, and her abdomen is soft and nontender. Which complication best fits this picture?",
+      "choices": [
+        "Abruptio placentae",
+        "Placenta previa",
+        "Ectopic pregnancy",
+        "Spontaneous abortion"
+      ],
+      "answer": 1,
+      "explanation": "In placenta previa, the placenta develops over and covers the cervix, and it classically causes painless vaginal bleeding late in pregnancy. The absence of pain is the key discriminator: separation of the placenta (abruptio) presents with severe pain and a rigid abdomen instead.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman who missed her period and has a positive pregnancy test complains of sharp, one-sided pelvic pain. She looks pale, her pulse is rapid, and her abdomen is tender — signs she may be bleeding internally. Which life-threatening condition must the crew suspect?",
+      "choices": [
+        "Gestational diabetes",
+        "Placenta previa",
+        "An ectopic pregnancy",
+        "A spontaneous abortion"
+      ],
+      "answer": 2,
+      "explanation": "An ectopic pregnancy develops outside the uterus, typically in a fallopian tube. As it grows it can rupture the tube and cause life-threatening internal bleeding — which is why a positive pregnancy test with sharp one-sided pain and signs of internal blood loss is treated as an ectopic pregnancy until proven otherwise.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman at 16 weeks of pregnancy arrives with cramping and bleeding, and she passed tissue at home. She is clear that she had no procedure and took nothing to end the pregnancy — the loss happened on its own. How is this loss classified?",
+      "choices": [
+        "An induced abortion",
+        "A spontaneous abortion",
+        "An ectopic pregnancy",
+        "Gestational hypertension"
+      ],
+      "answer": 1,
+      "explanation": "The loss of a pregnancy before 20 weeks of gestation without any preceding surgical or medical intervention is a spontaneous abortion, often called a miscarriage. The absence of any intervention is what separates it from an induced abortion.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "You are reviewing a clinic chart that documents a pregnancy deliberately ended by a procedure at 9 weeks, well before the fetus could have survived outside the uterus. The chart documents this as:",
+      "choices": [
+        "An ectopic pregnancy",
+        "A miscarriage",
+        "An induced abortion",
+        "A spontaneous abortion"
+      ],
+      "answer": 2,
+      "explanation": "An induced abortion is the elective termination of a pregnancy before the time of viability. The deliberate procedure is the deciding fact: a pregnancy that ends on its own, with no intervention, is a spontaneous abortion (a miscarriage) instead.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A woman who has never had a blood-sugar problem in her life has a glucose level well above normal at her 28-week pregnancy screening, and her baby is measuring large. She will need glucose monitoring for the rest of the pregnancy, and her newborn will need glucose checks after birth. This condition, appearing for the first time during her pregnancy, is:",
+      "choices": [
+        "Preeclampsia",
+        "Gestational hypertension",
+        "Fetal alcohol syndrome",
+        "Gestational diabetes"
+      ],
+      "answer": 3,
+      "explanation": "Gestational diabetes is diabetes that develops during pregnancy in a woman who did not have diabetes before pregnancy. It matters beyond the label: the extra glucose grows a larger baby, and once the baby is cut off from that supply at birth, the newborn's own blood sugar can drop — hence the monitoring on both sides of delivery.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "A newborn shows growth problems, physical abnormalities, and developmental delays after his mother consumed alcohol throughout her pregnancy. These findings are characteristic of:",
+      "choices": [
+        "Fetal alcohol syndrome",
+        "Spina bifida",
+        "Eclampsia",
+        "Gestational diabetes"
+      ],
+      "answer": 0,
+      "explanation": "Fetal alcohol syndrome is caused by a pregnant woman's consumption of alcohol and is characterized by growth and physical problems, intellectual disability, and congenital abnormalities in the child.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Pregnancy complications",
+      "topic_n": 2
+    },
+    {
+      "question": "You are dispatched to a bank for a woman in active labor. En route, you and your partner discuss how to prepare. Which preparation is most important before you arrive?",
+      "choices": [
+        "Bring in an obstetrics kit and neonatal resuscitation supplies, including a neonatal/pediatric bag-mask device and extra linens to dry and wrap the baby",
+        "Call the hospital and ask them to prepare an operating room",
+        "Request a helicopter before assessing the patient",
+        "Bring in only a standard trauma kit"
+      ],
+      "answer": 0,
+      "explanation": "You should bring an obstetrics kit and supplies for neonatal resuscitation — including a neonatal/pediatric bag-mask device — plus extra linens or supplies to dry and then wrap the baby.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "You are preparing to assist with a delivery, where there is a high likelihood of body fluids being splashed. In addition to gloves, which standard precautions should you take?",
+      "choices": [
+        "No additional precautions are needed beyond gloves",
+        "Wear a protective face shield or goggles, as well as a gown",
+        "Wear a surgical mask only",
+        "Wear a second pair of gloves only"
+      ],
+      "answer": 1,
+      "explanation": "Because body fluids are likely to be splashed during delivery, you should wear a protective face shield or goggles and a gown in addition to gloves.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "As you deliver the head of a newborn, you observe that the umbilical cord is wrapped once around the baby's neck. What should you do?",
+      "choices": [
+        "Ask the patient not to push and prepare for immediate transport",
+        "Pull on the cord to speed the delivery",
+        "Try to slip the cord gently over the head",
+        "Clamp and cut the cord, then remove it from around the neck"
+      ],
+      "answer": 2,
+      "explanation": "A cord wrapped around the neck (a nuchal cord) should first be slipped gently over the head. You should never pull on the cord.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "A woman is in active labor when her water breaks before the baby's head has settled into the pelvis. On exam you find a loop of umbilical cord in the vagina, ahead of the baby — and with each contraction, the baby's heart rate drops. Which emergency is this?",
+      "choices": [
+        "A nuchal cord",
+        "A breech presentation",
+        "Abruptio placentae",
+        "Prolapse of the umbilical cord"
+      ],
+      "answer": 3,
+      "explanation": "This is a prolapse of the umbilical cord: the cord has come out of the vagina before the fetus. It is an emergency because the baby's body can compress the cord against the pelvis and cut off its own circulation — exactly what the dropping heart rate with each contraction is telling you.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "A woman is in advanced labor and pushing, but the baby is not descending. The presenting part you can see at the vaginal opening is a single arm. This presentation is a:",
+      "choices": [
+        "Vertex presentation",
+        "Limb presentation",
+        "Crowning",
+        "Breech presentation"
+      ],
+      "answer": 1,
+      "explanation": "A limb presentation is a delivery in which the presenting part is a single arm or leg. It is an abnormal presentation that generally cannot be delivered in the field — the baby cannot pass this way — so the priority is rapid transport rather than attempting delivery.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "As a delivery progresses, the first parts of the baby to emerge are the buttocks and feet, with the head still inside the mother. This presentation is a:",
+      "choices": [
+        "Prolapsed cord",
+        "Limb presentation",
+        "Breech presentation",
+        "Vertex presentation"
+      ],
+      "answer": 2,
+      "explanation": "A breech presentation is a delivery in which the buttocks come out first. It is the reverse of the normal vertex presentation, where the head leads — and because the largest part, the head, comes last, breech deliveries carry extra risk and are not routine field deliveries.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each description by the presentation it describes.",
+      "targets": [
+        "Vertex presentation",
+        "Breech presentation",
+        "Limb presentation"
+      ],
+      "items": [
+        {
+          "text": "The top of the baby's head appears first with each push",
+          "target": 0
+        },
+        {
+          "text": "The baby is born head-first",
+          "target": 0
+        },
+        {
+          "text": "The buttocks emerge first, with the head still inside the mother",
+          "target": 1
+        },
+        {
+          "text": "The feet come out first, ahead of the body",
+          "target": 1
+        },
+        {
+          "text": "A single arm presents at the vaginal opening",
+          "target": 2
+        },
+        {
+          "text": "A single leg presents first",
+          "target": 2
+        }
+      ],
+      "explanation": "In a vertex presentation the head leads — the normal delivery, and the safest, because the largest part comes first. In a breech presentation the buttocks or feet come first and the head comes last, which is where the risk sits. A limb presentation — a single arm or leg — generally cannot be delivered in the field at all, so the priority becomes rapid transport.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "During a contraction, the top of the baby's head is visible at the vaginal opening — and this time, when the contraction ends, the head stays visible instead of slipping back. What does this finding tell the crew?",
+      "choices": [
+        "Delivery is imminent, and the crew should prepare to deliver where they are",
+        "Labor is only just beginning, so there is plenty of time to transport",
+        "The placenta is about to deliver before the baby",
+        "The mother should stop pushing and rest until the next hour"
+      ],
+      "answer": 0,
+      "explanation": "This finding is crowning — the appearance of the fetus's head at the vaginal opening, staying visible between contractions. Crowning signals that delivery is imminent, so the crew's decision changes: prepare to deliver on the spot rather than loading the patient for transport.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "You have just delivered a baby girl who is gasping and has a lot of airway secretions. When you suction this baby, which do you suction first, and why?",
+      "choices": [
+        "Suctioning should be avoided in a newborn who is gasping",
+        "Either order is equally safe in a newborn with respiratory distress",
+        "The nose first, because nasal secretions always drain into the mouth",
+        "The mouth first, because it is larger and more likely to hold secretions that can be aspirated"
+      ],
+      "answer": 3,
+      "explanation": "If the baby has a compromised airway or respiratory distress, suction the mouth first because it is larger and more likely to have secretions that can be aspirated or cause airway problems; then suction the nose.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "After suctioning the newborn's mouth and then her nose, what is your next step?",
+      "choices": [
+        "Dry the baby and wrap her in a dry towel or blanket; the cord is cut a few minutes after birth or when it stops pulsating",
+        "Cut the umbilical cord immediately before doing anything else",
+        "Lay the baby on a cold surface to stimulate a first breath",
+        "Begin chest compressions to stimulate breathing"
+      ],
+      "answer": 0,
+      "explanation": "After suctioning, the baby should be dried and then wrapped in a different dry towel, blanket, or swaddler to keep her warm. The umbilical cord is cut a few minutes after birth or when the cord itself stops pulsating.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "question": "You have delivered a baby girl in a bank office. The baby is stable, the cord has been cut, the placenta has delivered, and the mother is stable. What should you do next?",
+      "choices": [
+        "Transport the baby in the front seat so you can watch her more easily",
+        "Remain on scene until ALS personnel discharge both patients",
+        "Prepare for transport, keeping the baby warm in a rear-facing car seat in the cab of the vehicle, and reassess both patients frequently",
+        "Transport the mother first and return for the baby with a second unit"
+      ],
+      "answer": 2,
+      "explanation": "If the baby and mother are stable, prepare for transport to the hospital. The baby should be kept warm and transported in a car seat in a rear-facing position in the cab of the vehicle, not the front, and both mother and baby should be reassessed frequently.",
+      "source": "Case Study — Chapter 34",
+      "topic": "Delivery and cord emergencies",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "A newborn is not breathing adequately after delivery. Put your first resuscitation actions in order, from first to last.",
+      "options": [
+        "Begin ventilations with an infant bag-mask device at 40 to 60 breaths per minute",
+        "Dry the newborn and wrap her warm",
+        "Assess the heart rate at the brachial pulse",
+        "Stimulate breathing by gently rubbing the newborn's back"
+      ],
+      "order": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "explanation": "The order is: dry and keep the newborn warm first, then stimulate breathing by gently rubbing the back, then judge the heart rate — the key measure of whether resuscitation is working or needed — and ventilate with an infant bag-mask device at 40 to 60 gentle breaths a minute if breathing is still inadequate. Slapping the buttocks is outdated and is never part of the sequence.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Newborn assessment and resuscitation",
+      "topic_n": 4
+    },
+    {
+      "question": "What is the best way to assess a newborn's circulation?",
+      "choices": [
+        "Assess for cyanosis in the extremities",
+        "Palpate the brachial pulse",
+        "Check capillary refill on the sole of the foot",
+        "Palpate the carotid pulse"
+      ],
+      "answer": 1,
+      "explanation": "The brachial pulse is the best site for assessing a newborn's circulation and heart rate.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Newborn assessment and resuscitation",
+      "topic_n": 4
+    },
+    {
+      "question": "A newborn now has an adequate respiratory effort after delivery. What is the next most important measure in determining whether this newborn needs resuscitation?",
+      "choices": [
+        "Heart rate",
+        "Pulse oximetry",
+        "Apgar score",
+        "Blood pressure"
+      ],
+      "answer": 0,
+      "explanation": "Once an appropriate respiratory effort is present, heart rate is the next most important measure in determining the newborn's need for resuscitation.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Newborn assessment and resuscitation",
+      "topic_n": 4
+    },
+    {
+      "question": "A newborn is not breathing adequately despite positioning and stimulation, and her breathing rate is well below normal. Which ventilatory assistance is correct?",
+      "choices": [
+        "Begin chest compressions without providing ventilations",
+        "Use an adult bag-mask device at 12 breaths per minute",
+        "Use an infant bag-mask device covering the nose and mouth, delivering breaths at 40 to 60 per minute on high-flow oxygen, squeezing gently enough to produce subtle chest rise",
+        "Hold oxygen tubing near the face and wait for spontaneous breathing"
+      ],
+      "answer": 2,
+      "explanation": "Newborns are airway dependent and normally breathe 40 to 60 times per minute. Ventilatory assistance uses an infant bag-mask device covering the nose and mouth, attached to a high-flow oxygen source, with gentle squeezes that produce subtle chest rise.",
+      "source": "Assessment in Action — Chapter 34",
+      "topic": "Newborn assessment and resuscitation",
+      "topic_n": 4
+    },
+    {
+      "question": "One minute after a delivery, the crew evaluates the newborn: her body is pink with blue hands and feet, her heart rate is 110, she grimaces and coughs with suctioning, she is moving actively, and she has a strong cry. The crew assigns a number to each of these five areas and adds them together to describe the newborn's status. The scoring system they are using is the:",
+      "choices": [
+        "Supine hypotensive syndrome",
+        "Gestational hypertension",
+        "Fetal alcohol syndrome",
+        "Apgar score"
+      ],
+      "answer": 3,
+      "explanation": "The Apgar score is the scoring system for assessing the status of a newborn. It assigns a number value to each of five areas — appearance (color), pulse, grimace (reflex response), activity, and respirations — giving the crew a quick, shared picture of how the newborn is doing and whether resuscitation is needed.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Newborn assessment and resuscitation",
+      "topic_n": 4
+    },
+    {
+      "format": "options-table",
+      "question": "Three of these are parts of the uterus itself, and two are not. Sort each one.",
+      "columns": [
+        "Part of the uterus",
+        "Not part of the uterus"
+      ],
+      "rows": [
+        {
+          "text": "Cervix — the lower neck of the uterus that dilates during labor",
+          "answer": 0
+        },
+        {
+          "text": "Fundus — the dome-shaped top of the uterus",
+          "answer": 0
+        },
+        {
+          "text": "Endometrium — the inner lining of the uterus",
+          "answer": 0
+        },
+        {
+          "text": "Perineum — the skin between the vagina and the anus",
+          "answer": 1
+        },
+        {
+          "text": "Placenta — the organ attached to the uterine wall that nourishes the baby",
+          "answer": 1
+        }
+      ],
+      "explanation": "The uterus itself is made of the cervix at its lower end, the fundus at its top, and the endometrium lining its inside. The perineum is skin outside the uterus entirely, and the placenta is a separate organ that attaches to the uterine wall — attached to it, but not part of it.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "After the baby delivers, you place a hand on the mother's abdomen and palpate the topmost part of the uterus, massaging it to help it stay firm and contract so bleeding is controlled. The part of the uterus you are assessing is the:",
+      "choices": [
+        "Cervix",
+        "Endometrium",
+        "Birth canal",
+        "Fundus"
+      ],
+      "answer": 3,
+      "explanation": "The fundus is the dome-shaped top of the uterus. After delivery it is the part you can feel through the abdomen, and checking that it is firm — and massaging it if it is soft — is a standard way to control postpartum bleeding.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "Each cycle, a blood-rich tissue builds up inside the uterus. If no pregnancy occurs, it is shed as a menstrual period; if an embryo arrives, it implants into this same tissue and is nourished there. This inner lining of the uterus is the:",
+      "choices": [
+        "Placenta",
+        "Endometrium",
+        "Perineum",
+        "Cervix"
+      ],
+      "answer": 1,
+      "explanation": "The endometrium is the lining of the inside of the uterus. Its cycle is the giveaway: it builds up in preparation for an embryo, is shed during menstruation when there is no pregnancy, and receives the implanting embryo when there is.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "As the baby's head stretches the vaginal opening during delivery, you support the area of skin between the vagina and the anus with a gloved hand to help control the delivery and reduce tearing. That area is the:",
+      "choices": [
+        "Perineum",
+        "Endometrium",
+        "Cervix",
+        "Fundus"
+      ],
+      "answer": 0,
+      "explanation": "The perineum is the area of skin between the vagina and the anus. It is the tissue under maximum stretch as the head delivers, which is why supporting it matters — and pressure on it is also what produces the urge to push late in labor.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "During the second stage of labor, the baby leaves the uterus by traveling through two structures in sequence: first the cervix, then the vagina, on its way to the outside. Together, those two structures form the passage known as the:",
+      "choices": [
+        "Endometrium",
+        "Amniotic sac",
+        "Birth canal",
+        "Fundus"
+      ],
+      "answer": 2,
+      "explanation": "The birth canal is made up of the vagina and the cervix — the passage the fetus travels through during delivery. Knowing its two parts explains the order of labor: the cervix must open first, then the baby descends through the vagina.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "About twenty minutes after a baby is born, the mother delivers a flat, spongy organ. Throughout the pregnancy it was attached to the wall of the uterus and carried oxygen and nutrients from the mother to the baby through the cord. This organ is the:",
+      "choices": [
+        "Endometrium",
+        "Placenta",
+        "Amniotic sac",
+        "Vernix caseosa"
+      ],
+      "answer": 1,
+      "explanation": "The placenta is the tissue attached to the uterine wall that nourishes the fetus through the umbilical cord. Its delivery after the baby is a normal final stage of childbirth — and an organ that exchanged everything between mother and baby without their bloodstreams mixing.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "A laboring woman's 'water breaks' with a gush of clear fluid before the baby is born. That fluid was held in the fluid-filled, baglike membrane that surrounded and protected the baby throughout the pregnancy. The membrane is the:",
+      "choices": [
+        "Amniotic sac",
+        "Birth canal",
+        "Placenta",
+        "Endometrium"
+      ],
+      "answer": 0,
+      "explanation": "The amniotic sac is the fluid-filled, baglike membrane in which the fetus develops. When it ruptures — the 'water breaking' — the fluid escapes, which is both a normal sign of labor and a change that starts the clock on delivery.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "After a delivery, you examine the structure that connected the baby to the placenta and count its vessels: two smaller arteries and one larger vein, exactly as expected. This structure is:",
+      "choices": [
+        "The amniotic sac",
+        "The birth canal",
+        "The endometrium",
+        "The umbilical cord"
+      ],
+      "answer": 3,
+      "explanation": "The umbilical cord connects the pregnant woman to the fetus via the placenta, and its vessel count is its fingerprint: two arteries and one vein. Checking the cord after delivery is a quick way to confirm the anatomy is as it should be.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Anatomy of pregnancy",
+      "topic_n": 5
+    },
+    {
+      "question": "Your patient is pregnant and tells you this is her fourth pregnancy: she has two children at home and lost one pregnancy early. In your documentation, a woman who has had previous pregnancies like her is called a:",
+      "choices": [
+        "Menopause",
+        "Menarche",
+        "Primigravida",
+        "Multigravida"
+      ],
+      "answer": 3,
+      "explanation": "A multigravida is a woman who has had previous pregnancies — this patient has had three before the current one. A primigravida, by contrast, is experiencing her first pregnancy. The count of pregnancies, not children delivered, is what the term records.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "An ultrasound at 14 weeks shows a developing baby with a beating heart, and the pregnancy is well past the first 10 weeks after fertilization. At this stage, the developing, unborn infant is properly called a:",
+      "choices": [
+        "Menarche",
+        "Fetus",
+        "Embryo",
+        "Lightening"
+      ],
+      "answer": 1,
+      "explanation": "The developing infant is an embryo during the first 10 weeks after fertilization and a fetus from 10 weeks until birth. At 14 weeks this pregnancy is past the dividing line, so 'fetus' is the correct term — the timing is what decides it.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "While taking a history, a 30-year-old patient mentions that she was 12 years old when she had her very first menstrual period. The medical term for that first menstrual cycle in a female's life is:",
+      "choices": [
+        "Menarche",
+        "Vernix caseosa",
+        "Menopause",
+        "Bloody show"
+      ],
+      "answer": 0,
+      "explanation": "Menarche is the first menstrual cycle — the onset of the first menstrual bleeding in females. It marks the beginning of the reproductive years, the bookend opposite menopause, which marks their end.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "A 52-year-old woman tells you she has not had a menstrual period in over a year, and her doctor has told her this is the normal, permanent end of her reproductive years, typical at her stage of life. This cessation of menstruation is called:",
+      "choices": [
+        "Lightening",
+        "Menarche",
+        "Menopause",
+        "Eclampsia"
+      ],
+      "answer": 2,
+      "explanation": "Menopause is the cessation of menstruation, typically occurring in the fourth or fifth decade of life. A full year without a period at age 52 fits that pattern — it is the end of the reproductive years, where menarche was the beginning.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "A newborn you have just delivered is coated in a white, cheesy substance, and the new mother asks whether something is wrong with her baby's skin. You can reassure her: this is a normal, protective coating babies are born with. The substance is:",
+      "choices": [
+        "Bloody show",
+        "Endometrium",
+        "Vernix caseosa",
+        "Meconium"
+      ],
+      "answer": 2,
+      "explanation": "Vernix caseosa is the white, cheesy substance that covers the body of the fetus and is often present on a newborn at delivery. It is normal and protective — unlike meconium, the baby's first stool, whose presence in the fluid before delivery can be a warning sign instead.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "Two weeks before her due date, a first-time mother tells you something has changed: she can suddenly breathe much more easily than she could last month, but now she feels constant pressure low in her pelvis and has to urinate all the time. This late-pregnancy change is called:",
+      "choices": [
+        "Bloody show",
+        "Lightening",
+        "Limb presentation",
+        "Crowning"
+      ],
+      "answer": 1,
+      "explanation": "This is lightening — the movement of the fetus down into the pelvis late in pregnancy. The symptom pattern is the proof: with the baby lower, the diaphragm has room again so breathing eases, while the bladder and pelvis take the pressure instead. It is a sign the body is preparing for labor.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "A pregnant patient's blood work shows her red blood cell count is well below normal. She reports constant fatigue, she looks pale, and with so few red blood cells her blood cannot transport as much oxygen around her body as it should. She is described as:",
+      "choices": [
+        "Anemic",
+        "Having gestational hypertension",
+        "Experiencing lightening",
+        "In menopause"
+      ],
+      "answer": 0,
+      "explanation": "A patient with too few red blood cells — and therefore a decreased ability to transport oxygen throughout the body — is described as anemic. The fatigue and pallor fit the mechanism: fewer red blood cells means less oxygen delivered, so ordinary exertion wears the patient out.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    },
+    {
+      "question": "During your assessment of a newborn, you find a small sac protruding from the baby's lower back, over the spine, where part of the spinal cord or its coverings has pushed through an opening in the vertebrae. This developmental defect is called:",
+      "choices": [
+        "Gestational diabetes",
+        "Fetal alcohol syndrome",
+        "Abruptio placentae",
+        "Spina bifida"
+      ],
+      "answer": 3,
+      "explanation": "Spina bifida is a developmental defect in which a portion of the spinal cord or meninges may protrude outside the vertebrae, usually in the lumbar area. Finding the sac over the lower spine on a newborn exam is the classic presentation — the defect is in the spine's closure, not in the cord's function alone.",
+      "source": "Flashcards — Chapter 34",
+      "topic": "Obstetric terminology",
+      "topic_n": 6
+    }
+  ]
+}

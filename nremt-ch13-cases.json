@@ -1,0 +1,629 @@
+{
+  "questions": [
+    {
+      "question": "A patient in shock has a circulatory system that can no longer deliver enough blood for every body part to do its job. That condition — the failure of circulation to provide enough blood for normal cellular function — is called:",
+      "choices": [
+        "Shock (hypoperfusion)",
+        "Perfusion",
+        "Homeostasis",
+        "Compensation"
+      ],
+      "answer": 0,
+      "explanation": "Shock, also called hypoperfusion, is the condition in which the circulatory system fails to provide sufficient circulation for every body part to perform its function.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Shock and perfusion basics",
+      "topic_n": 1
+    },
+    {
+      "question": "Even while your patient is seriously ill, her body keeps working to hold all of its systems in balance. The term for that balanced state of all body systems is:",
+      "choices": [
+        "Hypothermia",
+        "Autonomic nervous system",
+        "Perfusion",
+        "Homeostasis"
+      ],
+      "answer": 3,
+      "explanation": "Homeostasis is the balance of all systems of the body.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Shock and perfusion basics",
+      "topic_n": 1
+    },
+    {
+      "question": "After your patient's tissues use oxygen, the carbon dioxide they produce has to get back to the lungs to be breathed out. Which of the following is NOT one of the ways the blood carries carbon dioxide?",
+      "choices": [
+        "Dissolved in the plasma",
+        "Combined with water in the form of bicarbonate",
+        "Attached to platelets",
+        "Attached to hemoglobin"
+      ],
+      "answer": 2,
+      "explanation": "Carbon dioxide is carried three ways: dissolved in the plasma, combined with water as bicarbonate, or attached to hemoglobin. Platelets are not part of carbon dioxide transport.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Shock and perfusion basics",
+      "topic_n": 1
+    },
+    {
+      "question": "Early in shock, your patient's body compensates on its own: his heart rate climbs, his blood vessels tighten, and his digestion slows — none of it under his conscious control. The part of the nervous system running these automatic adjustments is the:",
+      "choices": [
+        "Somatic nervous system",
+        "Autonomic nervous system",
+        "Central nervous system",
+        "Voluntary motor system"
+      ],
+      "answer": 1,
+      "explanation": "The autonomic nervous system controls the involuntary activities of the body, such as heart rate, blood pressure, and digestion — which is why shock compensation happens automatically, without the patient choosing any of it.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Shock and perfusion basics",
+      "topic_n": 1
+    },
+    {
+      "question": "As your shock patient compensates, the tiny ring-like muscles at the entrance to his capillary beds squeeze shut, shunting blood away from the skin toward the core — one reason his skin looks pale and feels cool. Those ring-like muscles are called:",
+      "choices": [
+        "Sphincters",
+        "Valves",
+        "Tendons",
+        "Ligaments"
+      ],
+      "answer": 0,
+      "explanation": "Sphincters are muscles that encircle a duct, tube, or opening and, by contracting, constrict it. The precapillary sphincters do exactly this at the capillary beds, and their closing is part of how the body rations blood flow in compensated shock.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Shock and perfusion basics",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Two patients are in shock. One has a failing pump; the other has lost volume. For each finding, decide which patient it fits: three findings point to cardiogenic shock (pump failure), and three point to hypovolemic shock (volume loss).",
+      "columns": [
+        "Cardiogenic shock — pump failure",
+        "Hypovolemic shock — volume loss"
+      ],
+      "rows": [
+        {
+          "text": "Severe chest pain that began just before the collapse",
+          "answer": 0
+        },
+        {
+          "text": "Crackles heard in all lung fields",
+          "answer": 0
+        },
+        {
+          "text": "A deep wound that has soaked through several dressings with blood",
+          "answer": 1
+        },
+        {
+          "text": "A large heart attack earlier today, with a normal blood volume",
+          "answer": 0
+        },
+        {
+          "text": "Two days of vomiting and diarrhea with almost no fluid intake",
+          "answer": 1
+        },
+        {
+          "text": "Dry mucous membranes, and skin that tents when pinched",
+          "answer": 1
+        }
+      ],
+      "explanation": "In cardiogenic shock the pump itself has failed — classically after a large heart attack — so blood backs up and crackles appear in the lungs even though the volume is normal. In hypovolemic shock the volume is gone: blood loss, or fluid loss from vomiting and diarrhea, leaves dry membranes and tenting skin.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Cardiogenic shock and the failing pump",
+      "topic_n": 2
+    },
+    {
+      "question": "Thinking of the cardiovascular system in parts — the fluid, the container, the pump, and the control — which part is failing in this woman, whose chest pain, crackles, and weak irregular pulse all trace back to her heart?",
+      "choices": [
+        "The fluid (blood)",
+        "The container (vessels)",
+        "The control (nervous system)",
+        "The pump (heart)"
+      ],
+      "answer": 3,
+      "explanation": "Her blood volume and vessels are not the problem; the heart itself is failing to pump, so the pump is the failing part.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Cardiogenic shock and the failing pump",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient is given a medication that dilates his veins, so more of his blood pools out in the veins and less of it returns to the heart. His cardiac output drops — mainly because the pressure of the blood filling the heart just before it contracts has fallen. That precontraction filling pressure is called:",
+      "choices": [
+        "Afterload",
+        "Pulse pressure",
+        "Preload",
+        "Myocardial contractility"
+      ],
+      "answer": 2,
+      "explanation": "Preload is the precontraction pressure in the heart as the volume of blood builds up — it rises and falls with the volume of blood returning to the heart. Pool blood in dilated veins and less returns, so preload falls and cardiac output falls with it.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Cardiogenic shock and the failing pump",
+      "topic_n": 2
+    },
+    {
+      "question": "Your patient's blood vessels have clamped down hard throughout his body. His heart is filling normally, but it now has to push against much greater resistance to force blood out into those tightened vessels, and it is starting to struggle. The force or resistance against which the heart pumps is called:",
+      "choices": [
+        "Preload",
+        "Afterload",
+        "Perfusion",
+        "Contractility"
+      ],
+      "answer": 1,
+      "explanation": "Afterload is the force or resistance against which the heart pumps. When vessels clamp down, afterload climbs, and the heart must work harder to eject the same amount of blood.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Cardiogenic shock and the failing pump",
+      "topic_n": 2
+    },
+    {
+      "question": "After a large heart attack, a patient's blood volume is normal and his vessels are neither clamped down nor dilated — but his cardiac output keeps falling, because the heart muscle itself can no longer squeeze with its normal strength. The property that has failed is called:",
+      "choices": [
+        "Myocardial contractility",
+        "Preload",
+        "Afterload",
+        "Homeostasis"
+      ],
+      "answer": 0,
+      "explanation": "Myocardial contractility is the ability of the heart muscle to contract. When the muscle itself is damaged, output falls even with normal filling (preload) and normal resistance (afterload) — the pump, not the plumbing, is the problem.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Cardiogenic shock and the failing pump",
+      "topic_n": 2
+    },
+    {
+      "question": "Back to the 58-year-old woman: she is anxious and her pulse is rapid, but she is awake and talking to you and her blood pressure is 92/60 mm Hg — her body is still holding on. What stage of shock is she in?",
+      "choices": [
+        "Decompensated shock",
+        "Irreversible shock",
+        "Psychogenic shock",
+        "Compensated shock"
+      ],
+      "answer": 3,
+      "explanation": "She is still conscious with a systolic pressure above 90, so her body can still compensate — this is compensated shock.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "question": "You are watching her carefully for signs that she is slipping into the next stage of shock. Which change would tell you she is moving into decompensated shock?",
+      "choices": [
+        "Her pulse slows back toward normal and her skin warms up",
+        "Her breathing becomes slow, deep, and regular",
+        "Her systolic blood pressure falls below 90 mm Hg and she becomes less responsive",
+        "Her blood pressure climbs back above 120 mm Hg systolic"
+      ],
+      "answer": 2,
+      "explanation": "Decompensated shock shows a decreased level of consciousness, ashen or cyanotic skin, thready pulses, labored or irregular respirations, and a systolic blood pressure below 90 mm Hg.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "question": "During your assessment, the woman grabs your arm and says, “I feel like I am going to die.” How should you take that statement?",
+      "choices": [
+        "As ordinary anxiety that calls for no change in your care",
+        "As a sign that she is compensating well",
+        "As a warning sign — a sense of impending doom can mean she senses death is near and her shock may be worsening",
+        "As a reason to slow down and reassure her before transporting"
+      ],
+      "answer": 2,
+      "explanation": "A feeling of impending doom can indicate the patient senses death is imminent; it is treated as a sign of decompensated shock, not brushed off as nerves.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "question": "Your crash patient started out pale with a pulse of 115 beats/min and a blood pressure of 110/75 mm Hg. On reassessment his pulse is up to 120, his respirations are 28, his blood pressure has slipped to 104/70, and his skin has turned clammy. What do these changes tell you?",
+      "choices": [
+        "He is improving as his body settles down",
+        "His shock is getting worse",
+        "These are normal changes that mean nothing after a crash",
+        "He has skipped straight to irreversible shock"
+      ],
+      "answer": 1,
+      "explanation": "Clammy skin, a rising pulse, and a falling blood pressure together indicate that his shock is worsening.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "A shock patient's condition changes over time as his body first copes, then fails. Put these pictures of a patient in order, from the earliest stage of shock to the final stage.",
+      "options": [
+        "Pulse 126 and respirations 30, with the blood pressure down to 96/68 mm Hg",
+        "Anxious and restless, pulse rapid, blood pressure still normal",
+        "Unresponsive, with a barely detectable pulse and negligible blood pressure",
+        "Pale, cool, clammy skin with a narrowing pulse pressure"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Shock moves in one direction when it is not reversed: first the body compensates — anxiety and a fast pulse with the pressure still held up. Then compensation strains — pale, cool, clammy skin and a narrowing pulse pressure. Then it fails — the blood pressure falls while pulse and respirations climb. Finally the patient is unresponsive with a barely detectable pulse: irreversible shock.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "question": "Your shock patient's blood pressure is 88/68 mm Hg, and the gap between the two numbers has narrowed — an early warning that his stroke volume is falling. That gap, the difference between the systolic and the diastolic pressures, is called the:",
+      "choices": [
+        "Preload",
+        "Afterload",
+        "Perfusion pressure",
+        "Pulse pressure"
+      ],
+      "answer": 3,
+      "explanation": "Pulse pressure is the difference between the systolic and diastolic pressures: 88 minus 68 equals 20 mm Hg. A narrowing pulse pressure in a shock patient tells you each beat is moving less blood, well before the systolic number itself crashes.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "question": "You need to check a dark-skinned patient for the blue discoloration that comes from too little oxygen in the blood. Paleness and color changes can be hard to see on general observation of dark skin, so where should you look?",
+      "choices": [
+        "Only the palms of the hands under bright light",
+        "The patient's back, where the skin is thinnest",
+        "The mucous membranes inside the inner lower eyelid, and check capillary refill",
+        "Nowhere — skin color cannot be assessed in dark-skinned patients"
+      ],
+      "answer": 2,
+      "explanation": "In dark-skinned patients, paleness and cyanosis are best detected by examining the mucous membranes inside the inner lower eyelid and by capillary refill; on general observation the patient may appear ashen or gray.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Stages of shock and deterioration",
+      "topic_n": 3
+    },
+    {
+      "question": "You respond to a two-car crash. Your patient, a 25-year-old man, was restrained with airbag deployment, but the steering wheel is damaged. Based on your scene size-up, which injuries should you most suspect?",
+      "choices": [
+        "Only the laceration on his knee",
+        "An isolated head injury with no risk to the torso",
+        "Chest or abdominal injuries, with possible spinal or extremity injury as well",
+        "Airbag burns as the main concern"
+      ],
+      "answer": 2,
+      "explanation": "Steering wheel damage and airbag deployment point to potential chest or abdominal injuries in particular, as well as possible spinal or extremity injury.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Trauma assessment and mechanism of injury",
+      "topic_n": 4
+    },
+    {
+      "question": "The patient is sitting outside the car, and you notice his skin is pale. In your general impression, what does that pale skin most likely tell you?",
+      "choices": [
+        "He is simply frightened and needs no further assessment",
+        "He may be in shock, possibly from internal bleeding or another serious injury",
+        "He has a minor skin condition unrelated to the crash",
+        "Pale skin is expected after any crash and means nothing"
+      ],
+      "answer": 1,
+      "explanation": "Pale skin may indicate shock, which in this setting could result from abdominal trauma, internal bleeding, tension pneumothorax, or cardiac tamponade.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Trauma assessment and mechanism of injury",
+      "topic_n": 4
+    },
+    {
+      "question": "He is alert and lets you take his vital signs: pulse 115 beats/min, respirations 26 breaths/min, blood pressure 110/75 mm Hg, and a laceration where his knee hit the dashboard. Which plan best fits your next assessment steps?",
+      "choices": [
+        "Consider spinal stabilization, take a SAMPLE history and an OPQRST evaluation of any pain, repeat vital signs often, and do a secondary head-to-toe assessment during transport with attention to the chest and abdomen",
+        "Bandage the knee, let him sign a refusal, and clear the scene",
+        "Take one set of vital signs and wait on scene for someone else to decide",
+        "Skip the history and load him without any further assessment"
+      ],
+      "answer": 0,
+      "explanation": "With a significant mechanism, he needs assessment for spinal stabilization, a SAMPLE history, OPQRST for pain, frequent vital signs to catch worsening shock, and a secondary assessment focused on the chest and abdomen.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Trauma assessment and mechanism of injury",
+      "topic_n": 4
+    },
+    {
+      "question": "Your partner asks whether this crash counts as a significant mechanism of injury. What is the best answer?",
+      "choices": [
+        "No — the seat belt and airbag rule out serious injury",
+        "No — he is awake and talking, so the mechanism does not matter",
+        "Only if the car had rolled over",
+        "Yes — the damaged steering wheel shows his body took a significant impact, so serious internal injuries are possible"
+      ],
+      "answer": 3,
+      "explanation": "The damage to the steering wheel tells you there was significant impact with the patient's body, which indicates the potential for serious internal injuries despite the restraints.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Trauma assessment and mechanism of injury",
+      "topic_n": 4
+    },
+    {
+      "question": "While you talk with him, the patient mentions he recently had strep throat. Why does that recent illness matter for this trauma patient?",
+      "choices": [
+        "It does not matter at all once the infection is gone",
+        "It means his injuries will heal faster than usual",
+        "His overall health has been weakened by the recent infection, so he is more likely to develop shock or added complications from his injuries",
+        "It rules out internal bleeding as a cause of shock"
+      ],
+      "answer": 2,
+      "explanation": "A patient weakened by a recent infection is more likely to develop shock or experience additional complications of traumatic injuries.",
+      "source": "Case Study — Chapter 13",
+      "topic": "Trauma assessment and mechanism of injury",
+      "topic_n": 4
+    },
+    {
+      "question": "For the 58-year-old woman in cardiogenic shock — labored breathing at 28 breaths/min and an SpO2 of 90% — what treatment should be initiated first?",
+      "choices": [
+        "Administration of nitroglycerin",
+        "High-flow oxygen",
+        "Rapid transport",
+        "Maintain warmth"
+      ],
+      "answer": 1,
+      "explanation": "With labored breathing and an SpO2 of 90%, high-flow oxygen is the first treatment to start for this patient.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Shock treatment priorities",
+      "topic_n": 5
+    },
+    {
+      "question": "The woman is having trouble breathing, and you hear crackles in all lung fields. What position should she be placed in?",
+      "choices": [
+        "Supine",
+        "Fowler position (sitting up)",
+        "Prone",
+        "Left lateral recumbent"
+      ],
+      "answer": 1,
+      "explanation": "A patient who is having trouble breathing with fluid in the lungs is placed in the Fowler position, sitting up.",
+      "source": "Assessment in Action — Chapter 13",
+      "topic": "Shock treatment priorities",
+      "topic_n": 5
+    },
+    {
+      "question": "A shock patient pulled from a cold lake shivers hard, then stops shivering as he gets worse. His core temperature reads 94°F. This condition — an internal body temperature fallen dangerously low, which will also interfere with his blood's ability to clot — is called:",
+      "choices": [
+        "Hypothermia",
+        "Hyperthermia",
+        "Homeostasis",
+        "Hypoperfusion"
+      ],
+      "answer": 0,
+      "explanation": "Hypothermia is a condition in which the internal body temperature falls below 95°F (35°C). Shock patients lose heat easily, and a cold patient clots poorly — which is why keeping a shock patient warm is part of care, not comfort.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Shock treatment priorities",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each patient by the type of shock the picture describes.",
+      "targets": [
+        "Hypovolemic shock",
+        "Neurogenic shock",
+        "Septic shock"
+      ],
+      "items": [
+        {
+          "text": "Lost a large amount of blood from a deep wound; heart racing, skin cool and pale",
+          "target": 0
+        },
+        {
+          "text": "Spinal cord injury from a diving accident; blood pressure low, but the skin is warm and dry",
+          "target": 1
+        },
+        {
+          "text": "A severe urinary tract infection for days; now confused, skin warm and flushed, blood pressure falling",
+          "target": 2
+        },
+        {
+          "text": "Days of vomiting and diarrhea with almost no intake; mucous membranes dry, skin tents when pinched",
+          "target": 0
+        },
+        {
+          "text": "A spinal injury patient whose blood vessels have lost their tone, so blood pools in the dilated vessels",
+          "target": 1
+        },
+        {
+          "text": "Blood volume and heart are both normal, but a spreading infection has dilated the vessels",
+          "target": 2
+        }
+      ],
+      "explanation": "Hypovolemic shock is lost volume — blood or fluid — with the classic cool, pale, clammy picture. Neurogenic shock follows spinal cord injury: the vessels lose tone and dilate, so the skin stays warm and dry despite the low pressure. Septic shock is also a vessel problem, driven by severe infection, with warm, flushed skin and confusion.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient with a spinal cord injury from a diving accident is hypotensive — but unlike most shock patients, his skin is warm and dry and his heart rate is only 52. The nerves that control the size of his blood vessels are damaged, so the vessels have dilated widely and his pressure has fallen. This circulatory failure is:",
+      "choices": [
+        "Septic shock",
+        "Psychogenic shock",
+        "Neurogenic shock",
+        "Hypovolemic shock"
+      ],
+      "answer": 2,
+      "explanation": "Neurogenic shock is circulatory failure caused by paralysis of the nerves that control blood vessel size, leading to widespread dilation; it is seen in spinal cord injuries. The warm skin and the heart rate that refuses to race — the sympathetic signals cannot get through — are the clues that separate it from bleeding.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "An older patient has had a severe urinary tract infection for days. Now she is confused, her skin is warm and flushed, and her blood pressure is falling even though she has not lost any blood and her heart is pumping normally. Her shock is most likely:",
+      "choices": [
+        "Neurogenic shock",
+        "Septic shock",
+        "Cardiogenic shock",
+        "Psychogenic shock"
+      ],
+      "answer": 1,
+      "explanation": "Septic shock is shock caused by severe infection, usually a bacterial infection. A days-old infection with confusion and falling pressure — with no blood loss and a working heart — points to the infection itself as the cause.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "A healthy teenager watching a blood draw turns pale, says he feels faint, and slumps over. You lay him flat, and within moments he wakes up and says he feels completely fine. This brief faint is:",
+      "choices": [
+        "Septic shock",
+        "Psychogenic shock",
+        "Obstructive shock",
+        "Decompensated shock"
+      ],
+      "answer": 1,
+      "explanation": "Psychogenic shock is caused by a sudden, temporary reduction in blood supply to the brain, which causes fainting (syncope). The trigger — the sight of blood — plus the instant recovery once he is flat are the giveaways.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient with a severe infection has warm, flushed skin and a falling blood pressure. Her blood volume is normal and her heart is strong — the problem is that her small arterioles and venules have dilated widely, so the container has outgrown the volume inside it. Her shock belongs to the same family as neurogenic and anaphylactic shock. That family is:",
+      "choices": [
+        "Distributive shock",
+        "Obstructive shock",
+        "Hypovolemic shock",
+        "Cardiogenic shock"
+      ],
+      "answer": 0,
+      "explanation": "Distributive shock is the condition that occurs when there is widespread dilation of the small arterioles, small venules, or both — the shared mechanism behind neurogenic, septic, and anaphylactic shock. The volume is normal; it is the size of the container that has changed.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "Minutes after a bee sting, a patient develops hives, swelling, wheezing, and trouble breathing, and her blood pressure is falling. This extreme, life-threatening allergic reaction that includes shock and respiratory failure is:",
+      "choices": [
+        "Sensitization",
+        "Psychogenic shock",
+        "Septic shock",
+        "Anaphylactic shock (anaphylaxis)"
+      ],
+      "answer": 3,
+      "explanation": "Anaphylaxis is an extreme, life-threatening, systemic allergic reaction that may include shock and respiratory failure; severe shock caused by an allergic reaction is anaphylactic shock.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient took penicillin last year with no reaction at all, but this time she breaks out in hives shortly after the dose. Why can a substance cause a reaction now when it caused none on the first exposure?",
+      "choices": [
+        "The medication must have been expired this time",
+        "Reactions on a second exposure happen purely by chance",
+        "The first exposure sensitized her — she developed a sensitivity to the substance",
+        "Her body stored the drug from last year and it built up"
+      ],
+      "answer": 2,
+      "explanation": "Sensitization is developing a sensitivity to a substance that initially caused no allergic reaction — the first exposure sets up the reaction to later ones.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Types of shock",
+      "topic_n": 6
+    },
+    {
+      "question": "After a stab wound to the chest, a patient is deteriorating fast: his blood pressure is falling, his neck veins are bulging, and his heart sounds are muffled and distant. Blood is building up inside the sac around his heart and squeezing it. This compression of the heart is called:",
+      "choices": [
+        "Pericardial effusion",
+        "Cardiac tamponade",
+        "Pulmonary embolism",
+        "Aneurysm"
+      ],
+      "answer": 1,
+      "explanation": "Cardiac tamponade is compression of the heart from a buildup of blood or other fluid in the pericardial sac, leading to decreased cardiac output. Falling pressure, bulging neck veins, and muffled heart sounds after chest trauma are its classic picture.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Imaging done for an unrelated problem finds a collection of fluid sitting between the pericardial sac and a patient's heart muscle. She feels fine, her blood pressure is normal, and the fluid is not squeezing the heart. That fluid collection is called a:",
+      "choices": [
+        "Pericardial effusion",
+        "Cardiac tamponade",
+        "Aneurysm",
+        "Edema"
+      ],
+      "answer": 0,
+      "explanation": "A pericardial effusion is a collection of fluid between the pericardial sac and the myocardium. It becomes cardiac tamponade only when that fluid builds up enough to compress the heart — which is why this patient, with normal pressure and no symptoms, has an effusion and not tamponade.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Two patients are deteriorating because something is blocking the heart from filling and pumping properly. For each finding, decide which condition it fits: three findings point to a pulmonary embolism, and three point to pericardial tamponade.",
+      "columns": [
+        "Pulmonary embolism",
+        "Pericardial tamponade"
+      ],
+      "rows": [
+        {
+          "text": "Sudden sharp chest pain and severe shortness of breath after days immobile in bed",
+          "answer": 0
+        },
+        {
+          "text": "One calf swollen and tender",
+          "answer": 0
+        },
+        {
+          "text": "Neck veins bulging while the blood pressure falls, after a stab wound to the chest",
+          "answer": 1
+        },
+        {
+          "text": "Fluid collecting in the sac around the heart, squeezing it",
+          "answer": 1
+        },
+        {
+          "text": "A clot that traveled from the leg veins up into the lungs",
+          "answer": 0
+        },
+        {
+          "text": "Muffled, distant-sounding heart sounds with a falling blood pressure",
+          "answer": 1
+        }
+      ],
+      "explanation": "A pulmonary embolism is a clot — usually from the leg veins, which is why the swollen, tender calf matters — lodging in the lungs and causing sudden sharp pain and breathlessness. Tamponade is fluid or blood in the pericardial sac squeezing the heart: falling pressure, bulging neck veins, and muffled heart sounds.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Two of your recent patients went into shock for the same basic reason. One had blood building up in the sac around his heart after a chest wound; the other had a large clot blocking blood flow through his lungs. In both, something physically blocked the flow of blood in the heart or the great vessels, starving the tissues downstream. Shock from a blockage like this is called:",
+      "choices": [
+        "Distributive shock",
+        "Hypovolemic shock",
+        "Psychogenic shock",
+        "Obstructive shock"
+      ],
+      "answer": 3,
+      "explanation": "Obstructive shock occurs when there is a block to blood flow in the heart or great vessels, causing an insufficient blood supply to the body's tissues — cardiac tamponade and a large pulmonary embolism are its two classic causes.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient's earlier imaging showed one section of his aorta where the wall had weakened and bulged outward. Tonight he clutches his back, describes a tearing pain, and his blood pressure crashes — you suspect that weakened, bulging section has ruptured. That lesion is an:",
+      "choices": [
+        "Edema",
+        "Embolism",
+        "Aneurysm",
+        "Effusion"
+      ],
+      "answer": 2,
+      "explanation": "An aneurysm is a swelling or enlargement of the wall of a blood vessel that results from weakening of the vessel wall. When one ruptures, the patient can bleed massively inside the body — hence the tearing pain and crashing pressure.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "Your heart-failure patient has gained 5 pounds in three days, and both of his ankles are noticeably swollen — pressing a thumb into the swelling leaves a dent. Abnormally large amounts of fluid have collected between the cells of the tissues there. That swelling is called:",
+      "choices": [
+        "Dehydration",
+        "Edema",
+        "Pericardial effusion",
+        "Cyanosis"
+      ],
+      "answer": 1,
+      "explanation": "Edema is the presence of abnormally large amounts of fluid between cells in body tissues, causing swelling of the affected area. In a heart-failure patient, new pitting swelling with rapid weight gain means fluid is backing up — a finding worth reporting, not just noting.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    },
+    {
+      "question": "After two days of vomiting and diarrhea with almost no fluid intake, your patient's mucous membranes are dry, his skin tents when pinched, his heart is racing, and he gets dizzy when he sits up. His tissues have lost a significant amount of water. This state is:",
+      "choices": [
+        "Dehydration",
+        "Edema",
+        "Homeostasis",
+        "Syncope"
+      ],
+      "answer": 0,
+      "explanation": "Dehydration is the loss of water from the tissues of the body. Two days of fluid losses with no intake, dry membranes, tenting skin, a racing heart, and dizziness on sitting up are its classic picture.",
+      "source": "Flashcards — Chapter 13",
+      "topic": "Obstructive and related conditions",
+      "topic_n": 7
+    }
+  ]
+}

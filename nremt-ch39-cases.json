@@ -1,0 +1,500 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to a crash where a gasoline tanker truck has struck a small passenger van. Where should you park the ambulance?",
+      "choices": [
+        "Uphill and upwind from the hazard",
+        "Downhill and downwind from the hazard",
+        "Downhill and upwind from the hazard",
+        "Uphill and downwind from the hazard"
+      ],
+      "answer": 0,
+      "explanation": "Parking uphill and upwind keeps your crew clear of leaking fuel, which flows downhill, and of fumes, which are carried downwind.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "At the same crash, the van rests against a power pole and power lines are down near the vehicles. How should you handle this situation?",
+      "choices": [
+        "Ask the fire department to bring the patients to the ambulance, since the firefighters are wearing turnout gear",
+        "Wait for the power company to tell you the scene is safe before approaching either vehicle",
+        "Use a public address system to instruct all patients who can walk to come to the ambulance",
+        "Approach carefully and avoid stepping on the power lines"
+      ],
+      "answer": 1,
+      "explanation": "Downed lines can energize the vehicles and the ground around them. Only the power company can confirm the power is off and the scene is safe to approach.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "While you are providing care for an entrapped occupant of the van, you notice the unstable power pole begin to sway. What should you do first?",
+      "choices": [
+        "Advise the safety officer or incident commander and continue providing care",
+        "Move to the far side of the vehicle and continue care from there",
+        "Immediately cease care and leave the scene",
+        "Request that the extrication be halted to address the problem while you continue to provide care"
+      ],
+      "answer": 2,
+      "explanation": "A pole that starts to sway can fall without warning. Your own safety comes first, so stop care and get out of the area immediately.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at a crash between a passenger vehicle and a tractor-trailer tanker truck resting against an electrical pole. As you perform a 360-degree scene assessment, which group of hazards should you be checking for?",
+      "choices": [
+        "Traffic hazards only, because both vehicles have come to a stop",
+        "Fire risk only, because the tanker truck is the dangerous vehicle",
+        "Patient injuries only, because scene hazards are the fire department's responsibility",
+        "Vehicle stability, spilled hazardous materials, downed electrical wires, and injury risks from the extrication itself, such as twisted metal, broken glass, and undeployed airbags"
+      ],
+      "answer": 3,
+      "explanation": "A full scene assessment looks at the stability of the vehicles, spillage of hazardous material, downed wires, traffic, and the dangers the extrication process itself creates, from twisted metal and glass to undeployed airbags and seat belt tensioners.",
+      "source": "Case Study — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "At this crash between a passenger vehicle and a tanker truck resting against an electrical pole, sort each area or action by zone. Three belong to the danger zone, where no one works until hazards are neutralized, and two belong to the safe zone.",
+      "columns": [
+        "Danger zone — stay out until cleared",
+        "Safe zone — staging and support"
+      ],
+      "rows": [
+        {
+          "text": "The area around the downed power line and the pooling gasoline",
+          "answer": 0
+        },
+        {
+          "text": "Inside the crushed car before the battery is disconnected and the vehicle stabilized",
+          "answer": 0
+        },
+        {
+          "text": "The marked vehicle down the street where the incident commander and support staff run the operation with radios and maps",
+          "answer": 1
+        },
+        {
+          "text": "The area immediately around the wreck, with broken glass and twisted metal",
+          "answer": 0
+        },
+        {
+          "text": "The staging area two blocks away, where crews wait until they are called in",
+          "answer": 1
+        }
+      ],
+      "explanation": "The danger zone — also called the hot zone — is the area immediately around the hazard itself: downed wires, leaking fuel, sharp metal, and an unstabilized vehicle. Nobody enters until hazards are neutralized and the incident commander advises the scene is safe. The command post and staging sit in the safe zone, away from the hazard.",
+      "source": "Case Study — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "Extrication is finished: the door was removed, the dash rolled, and the roof opened, and the driver has been turned over to you. What safety concerns remain at this scene?",
+      "choices": [
+        "None, because the rescue phase of the incident is over",
+        "The damaged vehicle, broken glass, and any spilled or utilized foams and fluids may still present a hazard until they are properly cleaned up",
+        "The patient's blood and body fluids are the only remaining concern",
+        "Passing traffic is the only remaining concern"
+      ],
+      "answer": 1,
+      "explanation": "The wreck itself, broken glass, and spilled or applied foams and fluids remain hazards to everyone still at the scene until they are properly cleaned up.",
+      "source": "Case Study — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at a car-versus-pole crash. A power line is down across the hood, fuel is pooling under the engine, and broken glass covers the pavement around the car. A bystander starts walking in to check on the driver, and your officer orders everyone to stay back until the fire crew clears the hazards. The bystander is about to walk into the:",
+      "choices": [
+        "extrication",
+        "safe zone",
+        "danger zone",
+        "command post"
+      ],
+      "answer": 2,
+      "explanation": "The area immediately around the hazard itself — downed wires, leaking fuel, sharp metal, broken glass — is the danger zone, also called the hot zone. Nobody enters it until the hazards are controlled; crews wait in the safe zone instead.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "While firefighters work on the wreck, your crew is sent to wait at a spot a safe distance away, shielded from the downed wires and leaking fuel, where you can set up your equipment and be ready to move in the moment you are called. Your crew is waiting in the:",
+      "choices": [
+        "danger zone",
+        "command post",
+        "tactical situation",
+        "safe zone"
+      ],
+      "answer": 3,
+      "explanation": "The safe zone is the protected area, clear of the hazards of the danger zone, where crews stage and prepare until it is safe to enter.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Scene safety and hazard awareness",
+      "topic_n": 1
+    },
+    {
+      "question": "Once the scene is deemed safe to approach, you attempt to gain access to the patients inside the van. Which of the following is an example of simple access?",
+      "choices": [
+        "Opening a rear door",
+        "Breaking a side window",
+        "Removing the windshield",
+        "Prying open a door"
+      ],
+      "answer": 0,
+      "explanation": "Simple access is easily achieved without the use of tools or force — for example, simply opening a door. Removing glass or prying a door requires tools or force.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Access and extrication",
+      "topic_n": 2
+    },
+    {
+      "question": "The incident commander has declared the area safe, and the vehicle has been stabilized and secured. The driver's door is jammed. Which approach to reaching the patient fits this situation?",
+      "choices": [
+        "Remove the windshield and climb in through the opening",
+        "Try the passenger side, using a hand punch to break a window so you can open the locks; if that is not an option, wait for the rescue unit",
+        "Begin cutting the roof off with the rescue tools yourself",
+        "Force the jammed driver's door open with a pry bar yourself"
+      ],
+      "answer": 1,
+      "explanation": "Once the area is declared safe, access may be gained through the passenger side using simple tools such as a hand punch to break the window and open the locks. If that is not possible, wait for the rescue unit.",
+      "source": "Case Study — Chapter 39",
+      "topic": "Access and extrication",
+      "topic_n": 2
+    },
+    {
+      "question": "The driver is trapped and the doors are crushed shut. Reaching him will take the rescue crew's hydraulic cutters and spreaders, plus the training to use them safely. Getting to this patient requires:",
+      "choices": [
+        "entrapment",
+        "size-up",
+        "complex access",
+        "simple access"
+      ],
+      "answer": 2,
+      "explanation": "Complex access means entry that requires special tools, special training, and the use of force — hydraulic rescue tools on a crushed door are the classic example. Simple access needs none of that: an unlocked door or an open window is enough.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Access and extrication",
+      "topic_n": 2
+    },
+    {
+      "question": "Rescuers force a rear door and you climb in, reach the trapped driver, and start assessing him while holding his head still — but he is still pinned and nowhere near out of the car. At this point you have gained ______; the removal itself comes later.",
+      "choices": [
+        "size-up",
+        "entrapment",
+        "extrication",
+        "access"
+      ],
+      "answer": 3,
+      "explanation": "Access is gaining entry and reaching the patient. Removing him from the wreck is extrication, a separate step that follows access.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Access and extrication",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "Put the phases of this vehicle rescue in the order they should happen.",
+      "options": [
+        "Gain access to the patient and begin care",
+        "Perform a 360-degree size-up and identify the hazards",
+        "Remove the patient from the wreck — extrication",
+        "Stabilize the vehicle and neutralize hazards such as fuel leaks and electrical lines"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Size-up comes first — you cannot work a hazard you have not found. The vehicle is stabilized and hazards neutralized before anyone goes in. Then rescuers gain access — entry to reach the patient — and begin care. Extrication, the removal of the patient from where he was trapped, is the last phase, not the first.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Access and extrication",
+      "topic_n": 2
+    },
+    {
+      "question": "The driver is awake and talking, and you have reached him through the broken window, but the crushed dashboard has his legs pinned fast and there is no way he can climb out on his own. Until the crew frees him, his situation is best described as:",
+      "choices": [
+        "a tactical situation",
+        "entrapment",
+        "extrication",
+        "complex access"
+      ],
+      "answer": 1,
+      "explanation": "Entrapment means being caught or trapped — in a vehicle, room, or container — with no way out, including having a limb or body part pinned. Reaching him is access; getting him out is extrication.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Access and extrication",
+      "topic_n": 2
+    },
+    {
+      "question": "As an EMT, what is your primary responsibility at the scene of this crash?",
+      "choices": [
+        "To extricate the patients",
+        "To provide safe entrance and access to the patients",
+        "To assess and provide immediate medical care",
+        "To provide traffic control and direction"
+      ],
+      "answer": 2,
+      "explanation": "Access, extrication, and traffic control are handled by other responders. The EMT's primary responsibility is to assess the patients and provide immediate medical care.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Patient care at the rescue scene",
+      "topic_n": 3
+    },
+    {
+      "question": "You note three occupants in the van: two adults in the front and a small child in a child safety seat in the rear. Patient care should be initiated:",
+      "choices": [
+        "based on the mechanism of injury",
+        "in the order you reach each patient",
+        "in the order of age, beginning with the youngest",
+        "only after all patients have been triaged"
+      ],
+      "answer": 3,
+      "explanation": "With multiple patients, all patients are triaged first so that care is directed to those who need it most urgently, not simply to whoever is reached first.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Patient care at the rescue scene",
+      "topic_n": 3
+    },
+    {
+      "question": "Once the scene is safe to approach, what steps should you take to perform a primary assessment and provide care prior to the initiation of extrication?",
+      "choices": [
+        "Provide manual stabilization to protect the cervical spine, open the airway, provide high-flow oxygen, assist or provide for adequate ventilation, control any significant external bleeding, and treat all critical injuries",
+        "Obtain a complete SAMPLE history and contact medical control before touching the patient",
+        "Wait until the patient is fully extricated before giving oxygen or controlling bleeding",
+        "Complete a full secondary assessment and obtain a complete set of vital signs before any treatment"
+      ],
+      "answer": 0,
+      "explanation": "Care before extrication begins follows the primary assessment: protect the cervical spine, open the airway, give high-flow oxygen, support ventilation, control significant bleeding, and treat critical injuries.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Patient care at the rescue scene",
+      "topic_n": 3
+    },
+    {
+      "question": "The rescue unit has removed the driver's door, rolled the dash, and opened the roof, and the patient is turned over to you for continued care and transport. What initial emergency care should be provided to the trapped driver?",
+      "choices": [
+        "A detailed neurologic examination and full medical history before transport",
+        "A primary assessment with spinal immobilization, airway and bleeding control, oxygen administration, and ventilation measures as needed",
+        "A complete secondary assessment before any treatment is started",
+        "Splinting of every extremity before the patient is moved"
+      ],
+      "answer": 1,
+      "explanation": "Initial care is the primary assessment — spinal immobilization, airway and bleeding control, oxygen, and ventilation as needed. Other treatment for critical injuries may need to wait until the patient is safely extricated.",
+      "source": "Case Study — Chapter 39",
+      "topic": "Patient care at the rescue scene",
+      "topic_n": 3
+    },
+    {
+      "question": "Given the tanker truck, the entrapped occupants, and the downed power lines, what additional resources would you request in this situation?",
+      "choices": [
+        "The power company only, because electricity is the main hazard",
+        "Law enforcement and a tow truck only",
+        "Extrication equipment, fire suppression, law enforcement, utility companies, hazmat units, advanced life support units, and air transport",
+        "Advanced life support units only, because this is a medical incident"
+      ],
+      "answer": 2,
+      "explanation": "A crash combining entrapment, a fuel tanker, and downed lines calls for extrication equipment, fire suppression, law enforcement, utility companies, hazmat units, ALS units, and air transport.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "question": "After a difficult rescue, the team reviews what went wrong and realizes they badly underestimated how much equipment and how many personnel the incident would require. In the FAILURE mnemonic for reasons for rescue failure, this is:",
+      "choices": [
+        "F – Failure to understand the environment or underestimating it",
+        "I – Inadequate rescue skills",
+        "E – Equipment not mastered",
+        "U – Underestimating the logistics of the incident"
+      ],
+      "answer": 3,
+      "explanation": "In the FAILURE mnemonic, U stands for underestimating the logistics of the incident — the people, equipment, and support the rescue actually requires.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each description: is it the incident commander, or the command post?",
+      "targets": [
+        "Incident commander — the person",
+        "Command post — the place"
+      ],
+      "items": [
+        {
+          "text": "The one individual who holds overall authority for the incident in the field",
+          "target": 0
+        },
+        {
+          "text": "The marked vehicle down the street where the chief and his support staff are set up with radios and maps, running the operation",
+          "target": 1
+        },
+        {
+          "text": "The person every agency and crew on scene works under",
+          "target": 0
+        },
+        {
+          "text": "The designated field location where the command staff run the incident",
+          "target": 1
+        }
+      ],
+      "explanation": "The incident commander is a person — the one individual who has overall command of the incident in the field, and every agency and crew works under that person's authority. The command post is a place — the designated field location where the incident commander and support staff run the incident. One is a person, the other is a location.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "question": "You are told to take your report to the chief running the incident. You find him at the marked vehicle down the street where he and his support staff are set up with radios and maps, running the operation from there. That designated field location is the:",
+      "choices": [
+        "danger zone",
+        "command post",
+        "technical rescue situation",
+        "safe zone"
+      ],
+      "answer": 1,
+      "explanation": "The command post is the designated field location where the incident commander and support staff run the incident — a place, not a person. The person in charge is the incident commander.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "question": "You assessed the crash when you arrived, but ten minutes in you are walking the scene again — checking the spreading fuel leak, recounting patients, and rethinking your plan as conditions change. That ongoing cycle of gathering information and re-evaluating the scene is called:",
+      "choices": [
+        "entrapment",
+        "access",
+        "size-up",
+        "extrication"
+      ],
+      "answer": 2,
+      "explanation": "Size-up is not a one-time look. It is the ongoing process of gathering information and evaluating the scene to determine strategies and tactics, and it continues for the entire incident.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "question": "A hiker has fallen into a narrow cave shaft. Your crew has ropes and first aid gear, but freeing him will take responders with specialized cave-rescue training and equipment your department does not carry. This call is best classified as a:",
+      "choices": [
+        "structure fire",
+        "simple access",
+        "tactical situation",
+        "technical rescue situation"
+      ],
+      "answer": 3,
+      "explanation": "A technical rescue situation is one that requires special technical skills and specialized equipment in a specialized area — cave, rope, dive, or trench rescue, for example.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "question": "Dispatch advises that help is coming from across the county: a standing team of specially trained responders drawn from several departments in the region, kept on call for exactly these specialized rescues. That team is a:",
+      "choices": [
+        "technical rescue group",
+        "command post",
+        "incident commander",
+        "special weapons and tactics team"
+      ],
+      "answer": 0,
+      "explanation": "A technical rescue group is a team of responders from one or more departments in a region who are trained and on call for certain types of technical rescue.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Command, resources, and rescue organization",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following best defines a hazardous material?",
+      "choices": [
+        "Any chemical that produces a visible cloud of vapor",
+        "Any substance that is toxic, poisonous, radioactive, flammable, or explosive and can cause injury or death with exposure",
+        "Any liquid that leaks from a damaged vehicle",
+        "Any substance transported in a tanker truck"
+      ],
+      "answer": 1,
+      "explanation": "A hazardous material is defined by its properties — toxic, poisonous, radioactive, flammable, or explosive — and its ability to cause injury or death with exposure, not by the container it travels in.",
+      "source": "Assessment in Action — Chapter 39",
+      "topic": "Hazards, PPE, and special situations",
+      "topic_n": 5
+    },
+    {
+      "question": "Depending on the circumstances and how involved you will be with the extrication process, what personal protective gear may you need at this crash scene?",
+      "choices": [
+        "A helmet only, because you will not be operating the rescue tools",
+        "Standard examination gloves and a gown only",
+        "Turnout gear, helmet, hearing and eye protection, blood/fluid-impermeable gloves, and possibly leather gloves",
+        "A self-contained breathing apparatus for every responder in every case"
+      ],
+      "answer": 2,
+      "explanation": "PPE at an extrication scene can include turnout gear, a helmet, hearing and eye protection, blood/fluid-impermeable gloves, and possibly leather gloves, matched to how involved you are in the process.",
+      "source": "Case Study — Chapter 39",
+      "topic": "Hazards, PPE, and special situations",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Protective equipment is matched to the hazard. Sort each situation: three require a self-contained breathing apparatus with its own independent air supply, and two are handled with standard protective gear such as turnout gear, a helmet, and gloves.",
+      "columns": [
+        "Needs SCBA — independent air supply",
+        "Standard protective gear is enough"
+      ],
+      "rows": [
+        {
+          "text": "Entering a smoke-filled warehouse where the air itself could kill",
+          "answer": 0
+        },
+        {
+          "text": "Working in an oxygen-deficient confined space",
+          "answer": 0
+        },
+        {
+          "text": "Providing patient care at an extrication, with broken glass and body fluids",
+          "answer": 1
+        },
+        {
+          "text": "Entering an atmosphere filled with toxic gas",
+          "answer": 0
+        },
+        {
+          "text": "Directing traffic at the scene perimeter",
+          "answer": 1
+        }
+      ],
+      "explanation": "A self-contained breathing apparatus carries its own independent air supply, which is what makes it safe to enter toxic, smoke-filled, or oxygen-deficient atmospheres. Where the air is safe to breathe, the hazards are physical and fluid-borne, and turnout gear, a helmet, eye and hearing protection, and gloves are the matched protection.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Hazards, PPE, and special situations",
+      "topic_n": 5
+    },
+    {
+      "question": "Dispatch sends fire crews to a working fire inside a three-story office building, with flames showing from the second-floor windows. A fire burning inside a building of any kind — a house, school, warehouse, or office — is classified as a:",
+      "choices": [
+        "structure fire",
+        "technical rescue situation",
+        "hazardous material",
+        "tactical situation"
+      ],
+      "answer": 0,
+      "explanation": "A structure fire is a fire in a house, apartment building, office, school, plant, warehouse, or other building.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Hazards, PPE, and special situations",
+      "topic_n": 5
+    },
+    {
+      "question": "Police on scene advise that a robbery suspect is still inside the store, shots were fired minutes ago, and the gunman may still be active. Your crew stages two blocks away until law enforcement secures the scene. Because the threat of violence is still live, this is classified as a:",
+      "choices": [
+        "technical rescue situation",
+        "tactical situation",
+        "structure fire",
+        "simple access"
+      ],
+      "answer": 1,
+      "explanation": "A tactical situation involves threatened or actual armed violence — a hostage situation, robbery, or shooting — in which the threat of violence remains. EMS stages clear until law enforcement secures the scene.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Hazards, PPE, and special situations",
+      "topic_n": 5
+    },
+    {
+      "question": "For the armed barricade across town, the police department deploys its specialized tactical unit — the team trained and equipped specifically for hostage rescues and armed standoffs. That unit is the:",
+      "choices": [
+        "hazmat unit",
+        "command post",
+        "special weapons and tactics team",
+        "technical rescue group"
+      ],
+      "answer": 2,
+      "explanation": "The special weapons and tactics team is law enforcement's specialized tactical unit for high-risk situations such as armed standoffs and hostage incidents.",
+      "source": "Flashcards — Chapter 39",
+      "topic": "Hazards, PPE, and special situations",
+      "topic_n": 5
+    }
+  ]
+}

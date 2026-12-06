@@ -1,0 +1,618 @@
+{
+  "questions": [
+    {
+      "question": "During your annual competency review, you're asked which body defines the features found in a modern ambulance. Which agency is it?",
+      "choices": [
+        "Department of Transportation",
+        "National Research Council of the National Academy of Sciences",
+        "National Association of EMS Directors",
+        "American Ambulance Association"
+      ],
+      "answer": 1,
+      "explanation": "The features found in a modern ambulance are defined by the National Research Council of the National Academy of Sciences.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "Your partner skips the morning ambulance check to save time. Mid-shift, you reach for the AED and find its battery dead, and the main oxygen tank is nearly empty. What does this situation show?",
+      "choices": [
+        "Ambulance checks only matter for the driver's compartment",
+        "Supplies used on a call are automatically replaced before the next one",
+        "Oxygen levels and battery charge do not affect patient care",
+        "Equipment that is not checked may be missing, depleted, or not working when a patient needs it"
+      ],
+      "answer": 3,
+      "explanation": "A complete check catches missing supplies, depleted oxygen tanks, and dead or low AED and monitor batteries, and confirms the vehicle and equipment work well enough to reach the patient and transport safely.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "Of all the safety equipment installed on your ambulance, which does the case identify as essential for keeping crew members safely restrained if the vehicle stops suddenly or is in a crash?",
+      "choices": [
+        "Scene lights and emergency lights",
+        "The jump kit",
+        "Seat belts and shoulder restraints",
+        "The CPR board"
+      ],
+      "answer": 2,
+      "explanation": "Seat belts and shoulder restraints are the essential pieces of ambulance safety equipment for keeping crew members restrained while the vehicle is in motion.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "You've transferred care at the hospital, and your partner has cleaned and disinfected the ambulance and restocked the equipment used on the patient. Before the next call, what else may still need to be done?",
+      "choices": [
+        "Nothing — the ambulance is always fully ready at that point",
+        "Repeat the entire patient assessment at the hospital",
+        "Replace oxygen cylinders or other supplies, refuel the vehicle, or clean beyond what was done at the hospital",
+        "Wait at the hospital until dispatch assigns the cleaning"
+      ],
+      "answer": 2,
+      "explanation": "Preparing for the next call can also require replacing oxygen cylinders or other supplies, refueling, or cleaning beyond what was done at the hospital.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "A crew member is under significant stress and is showing signs of exhaustion partway through a busy shift. Which of the following is listed as a cause of fatigue?",
+      "choices": [
+        "Family interaction",
+        "Working during the day",
+        "Sleeping only 6 hours",
+        "Stress"
+      ],
+      "answer": 3,
+      "explanation": "Stress is a recognized cause of fatigue in EMS providers.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You are sent into a third-floor apartment for a man who is choking while your partner brings the stretcher up. You can carry one bag in with you on the first trip. For each item, decide: three belong in the jump kit you carry in, and three stay on the ambulance.",
+      "columns": [
+        "In the jump kit",
+        "Stays on the ambulance"
+      ],
+      "rows": [
+        {
+          "text": "A bag-valve mask and oral airways",
+          "answer": 0
+        },
+        {
+          "text": "Trauma dressings and a tourniquet",
+          "answer": 0
+        },
+        {
+          "text": "The stretcher",
+          "answer": 1
+        },
+        {
+          "text": "A portable oxygen cylinder with a regulator",
+          "answer": 0
+        },
+        {
+          "text": "The CPR board",
+          "answer": 1
+        },
+        {
+          "text": "The long backboard",
+          "answer": 1
+        }
+      ],
+      "explanation": "The jump kit is the first-in bag: it carries what you need in the first minutes — airway gear, oxygen, and bleeding control — because the first trip in is for a choking man, not for moving him. The stretcher, CPR board, and backboard are transport and procedure equipment that come after, with your partner and the stretcher.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "Dispatch needs a unit for a stroke patient who will need oxygen, monitoring, and treatment on the way to the hospital, not just a ride. A nearby first-response unit can get there sooner but cannot carry a patient. Which type of vehicle must be sent to both treat her and carry her to the hospital?",
+      "choices": [
+        "First-responder vehicle",
+        "Ambulance",
+        "Jump kit",
+        "CPR board"
+      ],
+      "answer": 1,
+      "explanation": "An ambulance is the specialized vehicle designed for treating and transporting sick and injured patients, with a patient compartment where care continues en route. A first-responder vehicle brings equipment and personnel to the scene but is not set up to transport the patient.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "At a mutual-aid crash, your officer tells you to load the patient into the vehicle marked with a six-pointed star emblem, rather than into an unmarked support vehicle nearby. What does that emblem tell you about the marked vehicle?",
+      "choices": [
+        "The vehicle is approved to serve as a helicopter landing zone",
+        "The vehicle is carrying hazardous materials",
+        "The vehicle meets federal specifications as a licensed or certified ambulance",
+        "The vehicle belongs to a first responder's private fleet"
+      ],
+      "answer": 2,
+      "explanation": "The six-pointed star is the Star of Life. It identifies a vehicle that meets federal specifications as a licensed or certified ambulance, which is why the officer chose that vehicle — not an unmarked support vehicle — for patient transport.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "During CPR in the back of the ambulance, compressions on the soft stretcher mattress are not achieving adequate depth. Which device provides a firm surface under the patient's torso?",
+      "choices": [
+        "CPR board",
+        "Jump kit",
+        "Spotter",
+        "Star of Life"
+      ],
+      "answer": 0,
+      "explanation": "A CPR board provides a firm surface under the patient's torso so compressions can be effective.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "The first unit to reach a rural crash starts CPR and applies the AED, but its crew tells you they will have to hand the patient over to your unit for the trip to the hospital because their vehicle has no stretcher or patient compartment. What kind of vehicle did that first crew arrive in?",
+      "choices": [
+        "First-responder vehicle",
+        "Ambulance",
+        "Air ambulance",
+        "Jump kit"
+      ],
+      "answer": 0,
+      "explanation": "A first-responder vehicle is a specialized vehicle used to get EMS equipment and personnel to the scene quickly so care can begin, but it is not designed to transport the patient. Transport has to wait for a vehicle with a patient compartment — an ambulance.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Ambulance readiness and equipment",
+      "topic_n": 1
+    },
+    {
+      "question": "You are on an emergency call with your warning lights and siren turned on. Which of the following may you be allowed to do?",
+      "choices": [
+        "Proceed through a red traffic light or stop sign without stopping",
+        "Drive faster than the posted speed limit",
+        "Drive against the flow of traffic on an interstate in the left lane",
+        "Pass a stopped school bus with the stop sign out"
+      ],
+      "answer": 1,
+      "explanation": "With lights and siren on, an emergency vehicle may be allowed to exceed the posted speed limit; the other actions listed are not permitted.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "While driving the ambulance, you keep a safe distance from the vehicle in front of you, check for tailgaters behind you, and stay aware of objects in your mirrors' blind spots. Together, these habits are considered maintaining a(n):",
+      "choices": [
+        "Buffer zone",
+        "Open space",
+        "Evasion area",
+        "Cushion of safety"
+      ],
+      "answer": 3,
+      "explanation": "Keeping distance ahead, watching for tailgaters, and monitoring blind spots maintains your cushion of safety.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "To make sure you have enough reaction time to avoid hitting a motorist who does not move over, you should drive at least how far behind vehicles traveling at an average speed?",
+      "choices": [
+        "About 2 seconds",
+        "About 6 seconds",
+        "About 8 seconds",
+        "About 4 seconds"
+      ],
+      "answer": 3,
+      "explanation": "You should stay at minimum about 4 seconds behind vehicles traveling at an average speed to preserve reaction time.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "A new EMT asks what rules govern your ambulance's speed during an emergency response, what you should do at intersections, and the regulations for passing other vehicles. What is the correct answer?",
+      "choices": [
+        "These rules are identical in every community in the country",
+        "These specifics are set by local traffic protocols, which vary from community to community",
+        "Each driver decides them based on personal preference",
+        "No rules of this kind apply to ambulances"
+      ],
+      "answer": 1,
+      "explanation": "Local protocols vary by community and cover things like emergency speed requirements, intersection behavior, and rules for passing other vehicles.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "Even though your lights and siren are on, why should you come to a complete stop before advancing through each intersection?",
+      "choices": [
+        "Siren sound cannot travel outside the ambulance at all",
+        "So dispatch can record your exact location at each intersection",
+        "To give your partner time to read the route on the map",
+        "Drivers on the cross streets may not see or hear you in time, and the brief stop lets you judge whether it is safe to proceed"
+      ],
+      "answer": 3,
+      "explanation": "Cross traffic may not see you because of buildings or road elevation, and may not hear the siren over a radio or other distractions; a brief stop lets the driver evaluate whether it is safe to proceed and costs only a few seconds.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "Responding through town with lights and siren, you shut them down as you enter the freeway and turn them back on once you are safely in the left-hand lane. Why shut them down for the merge?",
+      "choices": [
+        "It decreases confusion for other drivers and avoids the safety risks created as they try to figure out how to respond to your movements",
+        "Freeways prohibit the use of sirens at all times",
+        "It conserves the ambulance's battery for the scene lights",
+        "It keeps the patient in the back from becoming anxious"
+      ],
+      "answer": 0,
+      "explanation": "Shutting off lights and siren until you reach the left lane on the highway decreases other drivers' confusion and the safety risks as they react to your movements.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "You check your mirrors, signal, and start moving left. A horn blasts — a car that never appeared in either mirror is right beside your rear wheel well. You pull back and check over your shoulder before trying again. Which hazard explains why that car stayed hidden from your mirrors?",
+      "choices": [
+        "Blind spots",
+        "Cushions of safety",
+        "Hydroplaning zones",
+        "Jump kit areas"
+      ],
+      "answer": 0,
+      "explanation": "Blind spots are the areas of the road blocked from the driver's view by the vehicle and its mirrors. A vehicle traveling in one stays invisible in the mirrors, which is why a shoulder check is needed before changing lanes — the car beside the wheel well was there the whole time.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "Rain is pooling on the highway when the steering suddenly feels light, the rear end starts to drift, and easing off the accelerator — without hard braking — lets the tires regain grip as you slow. Which condition were you experiencing while the vehicle felt like it was floating?",
+      "choices": [
+        "Decontamination",
+        "Hydroplaning",
+        "Sterilization",
+        "A cushion of safety"
+      ],
+      "answer": 1,
+      "explanation": "Hydroplaning occurs when water piles up underneath the tires and lifts them off the road surface, so the vehicle feels as though it is floating and steering control fades. Slowing down lets the tires cut through the water and regain contact with the road.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each driving behavior by what it does for the crew.",
+      "targets": [
+        "Safe practice",
+        "Dangerous practice"
+      ],
+      "items": [
+        {
+          "text": "Coming to a complete stop at each intersection before advancing, even with lights and siren on",
+          "target": 0
+        },
+        {
+          "text": "Assuming cross-street drivers have seen and heard you and will yield",
+          "target": 1
+        },
+        {
+          "text": "Using a spotter to guide you whenever you back the ambulance",
+          "target": 0
+        },
+        {
+          "text": "Keeping a safe following distance so you have time to react",
+          "target": 0
+        },
+        {
+          "text": "Driving too fast for rain that is pooling on the highway",
+          "target": 1
+        },
+        {
+          "text": "Backing up using only your mirrors when you cannot see what is behind the vehicle",
+          "target": 1
+        }
+      ],
+      "explanation": "Lights and siren do not guarantee that anyone has seen you — stopping at intersections, keeping a following distance, and using a spotter when backing are what actually protect the crew. Assuming other drivers will yield, outdriving wet-road conditions, and backing blind on mirrors alone are how ambulance crashes happen.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Emergency driving and road safety",
+      "topic_n": 2
+    },
+    {
+      "question": "You arrive on the scene of a mass-casualty incident. What is the first thing you should do?",
+      "choices": [
+        "Ask for additional resources",
+        "Declare the area a crime scene",
+        "Direct traffic until law enforcement arrives",
+        "Begin treating patients"
+      ],
+      "answer": 0,
+      "explanation": "On arrival at a mass-casualty incident, the first step is to ask for additional resources.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Scene operations and incident management",
+      "topic_n": 3
+    },
+    {
+      "question": "You are responding to a scene where smoke or possible hazardous materials are present. Where is it best to park the ambulance?",
+      "choices": [
+        "Uphill and downwind",
+        "Downhill and downwind",
+        "Downhill and upwind",
+        "Uphill and upwind"
+      ],
+      "answer": 3,
+      "explanation": "Near smoke or possible hazardous materials, park uphill and upwind of the scene.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Scene operations and incident management",
+      "topic_n": 3
+    },
+    {
+      "question": "A crash involves multiple vehicles and at least 12 patients, with resources coming from several organizations. Why is an incident commander needed on this scene?",
+      "choices": [
+        "To personally treat the most seriously injured patient",
+        "To direct traffic until the highway reopens",
+        "To oversee and coordinate the scene so all patients receive the safest, most efficient care and the scene can later be returned to normal",
+        "To give statements to the media about the crash"
+      ],
+      "answer": 2,
+      "explanation": "With many patients and resources from multiple organizations, an incident commander oversees and coordinates the scene for safe, efficient care of all patients and for demobilization afterward.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Scene operations and incident management",
+      "topic_n": 3
+    },
+    {
+      "question": "At the MCI, a patient is transferred into your care, but you never saw the vehicle she was riding in. Before leaving the scene with her, what information should you gain?",
+      "choices": [
+        "Only the name of her insurance company",
+        "The names and statements of every other driver involved",
+        "The mechanism of injury, damage to the vehicle, her position in relation to the damage, seat belt use, any need for extrication, and any assessment findings or care already provided",
+        "Nothing — the hospital can get the whole story from the patient"
+      ],
+      "answer": 2,
+      "explanation": "Because you did not see her vehicle, you need the mechanism of injury, vehicle damage, her position relative to the damage, seat belt use, extrication needs, and any findings or care provided before your arrival.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Scene operations and incident management",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "Put the phases of an ambulance call in the order they happen, from the start of the shift to the end of the call.",
+      "options": [
+        "Postrun — restock, clean, and return the unit to service",
+        "En route — travel to the scene while reviewing the dispatch information",
+        "Preparation — check the unit and its equipment before the shift",
+        "Dispatch — receive the call and its details",
+        "Arrival at the hospital — transfer the patient's care to the staff",
+        "Arrival at the scene — make contact and begin patient care"
+      ],
+      "order": [
+        2,
+        3,
+        1,
+        5,
+        4,
+        0
+      ],
+      "explanation": "A call runs in a fixed order: preparation before anything happens, then dispatch, then en route — which is when the crew reviews the dispatch information — then arrival at the scene, then arrival at the hospital where care is transferred, and finally the postrun phase of restocking and cleaning so the unit is ready for the next call.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Phases of the call and care en route",
+      "topic_n": 4
+    },
+    {
+      "question": "You are treating a 45-year-old woman with chest pain. Her blood pressure is 92/40 mm Hg, her pulse is 132 beats/min and irregular, and her respirations are 24 breaths/min and labored. Although lights and siren can increase a chest-pain patient's anxiety, why can using them still be the right call for her?",
+      "choices": [
+        "Lights and siren are required on every transport regardless of the patient",
+        "She is potentially unstable — borderline hypotensive, tachycardic with an irregular pulse, and breathing fast and labored — so reaching advanced care quickly can outweigh the risks, depending on traffic, distance, and road conditions",
+        "Her vital signs are normal, so the choice makes no difference either way",
+        "Lights and siren calm chest-pain patients and lower their heart rate"
+      ],
+      "answer": 1,
+      "explanation": "Her borderline hypotension, severe pain, tachycardia with an irregular pulse, and labored respirations make her potentially unstable, so the benefit of rapid transport to the closest appropriate facility can outweigh the anxiety risk of lights and siren.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Phases of the call and care en route",
+      "topic_n": 4
+    },
+    {
+      "question": "Your trauma patient has remained relatively stable during transport, so you are running in nonemergency mode. How often should you repeat her vital signs, and what would change that interval?",
+      "choices": [
+        "Every 5 minutes no matter how stable she is",
+        "Every 15 minutes while she is stable; every 5 minutes if her condition worsens",
+        "Only once, when you arrive at the hospital",
+        "Every 30 minutes while she is stable"
+      ],
+      "answer": 1,
+      "explanation": "A stable patient's vital signs are repeated every 15 minutes; if there is any sign the condition is getting worse, they should be done every 5 minutes.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Phases of the call and care en route",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient's SAMPLE history shows she is allergic to sulfa and erythromycin, takes only daily vitamins, has a history of asthma and stomach ulcers, and last ate a salad about 2 hours before the crash. Why does this history matter even if it does not change BLS care?",
+      "choices": [
+        "It does not matter — SAMPLE is only useful to BLS providers",
+        "Her allergies, medications, and conditions can modify the treatments the hospital gives, her last meal matters if she needs surgery, and her memory of the crash helps evaluate her mental status",
+        "It is needed only so the hospital can bill her insurance correctly",
+        "SAMPLE history is only gathered for medical patients, never trauma patients"
+      ],
+      "answer": 1,
+      "explanation": "Past history, medications, and allergies may modify hospital treatments, the last oral intake matters because surgery requires an empty stomach, and her memory of being asleep during the crash helps evaluate mental status and possible brain injury.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Phases of the call and care en route",
+      "topic_n": 4
+    },
+    {
+      "question": "As you are arriving at the hospital with your patient, you notify dispatch of your location. Why is this important?",
+      "choices": [
+        "It lets dispatch know you have arrived safely with your patient and what your status is within the call sequence",
+        "It is how the hospital decides which room to assign",
+        "It officially ends your shift for the day",
+        "It transfers legal responsibility for the patient to the dispatcher"
+      ],
+      "answer": 0,
+      "explanation": "Notifying dispatch on arrival lets them know you arrived safely with your patient and records your status within the call sequence.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Phases of the call and care en route",
+      "topic_n": 4
+    },
+    {
+      "question": "Your patient has numerous abrasions and a possible fracture of the right arm, and she keeps saying the arm pain is her only real problem. Why can that focus be dangerous?",
+      "choices": [
+        "Arm fractures always cause a rapid drop in blood pressure",
+        "It means her vital signs cannot be trusted at all",
+        "A painful injury like the fracture can distract her, so she may fail to notice or report other, potentially more serious internal or spinal injuries",
+        "It shows she is refusing transport to the trauma center"
+      ],
+      "answer": 2,
+      "explanation": "The abrasions and fracture are distracting injuries: focused on the arm pain, the patient may not realize she has other, more serious internal or spinal injuries.",
+      "source": "Case Study — Chapter 38",
+      "topic": "Phases of the call and care en route",
+      "topic_n": 4
+    },
+    {
+      "question": "Your supervisor has requested a helicopter for an entrapped, unresponsive crash patient, and you are asked to prepare the landing zone. What size should the area be?",
+      "choices": [
+        "40 feet by 40 feet is the recommended minimum",
+        "100 feet by 100 feet is recommended, and no less than 60 feet by 60 feet, on a hard or grassy level surface",
+        "Any open field works, regardless of its size or slope",
+        "200 feet by 200 feet is required in all cases"
+      ],
+      "answer": 1,
+      "explanation": "A landing zone should be a hard or grassy level surface measuring 100 feet by 100 feet (recommended) and no less than 60 feet by 60 feet.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Air medical transport and landing zones",
+      "topic_n": 5
+    },
+    {
+      "question": "While setting up that landing zone, which approach follows the correct procedure?",
+      "choices": [
+        "Clear loose debris, survey for overhead hazards such as power lines and report them to the flight crew, and mark the corners with weighted cones or emergency vehicles with headlights facing inward to form an X",
+        "Ring the site with road flares and caution tape so it is easy to see",
+        "Have several bystanders stand at the corners to mark the site",
+        "Park all responding vehicles inside the zone to block the wind"
+      ],
+      "answer": 0,
+      "explanation": "The zone must be cleared of loose debris, overhead hazards must be relayed to the flight crew, and the site is marked with weighted cones or vehicles at the corners with headlights facing inward; caution tape, people, and flares must never be used to mark it.",
+      "source": "Assessment in Action — Chapter 38",
+      "topic": "Air medical transport and landing zones",
+      "topic_n": 5
+    },
+    {
+      "question": "A remote crash leaves a patient with life-threatening injuries hours from a trauma center by road. Dispatch sends both a helicopter and a fixed-wing aircraft on different legs of the trip, each fitted out with medical equipment and a care crew inside. What are aircraft modified and used this way called?",
+      "choices": [
+        "Medevacs",
+        "First-responder vehicles",
+        "Jump kits",
+        "Air ambulances"
+      ],
+      "answer": 3,
+      "explanation": "Air ambulances are fixed-wing and rotary-wing (helicopter) aircraft that have been modified for medical care and are used to evacuate and transport patients with life-threatening injuries. The aircraft itself is the air ambulance; the evacuation flight is the medevac.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Air medical transport and landing zones",
+      "topic_n": 5
+    },
+    {
+      "question": "Ground transport from a mountain crash will take over two hours, and the trauma surgeon wants the unresponsive patient flown out instead. Your crew prepares a landing zone and hands the patient to the helicopter crew for the flight to the trauma center. What is that helicopter evacuation of the patient itself called?",
+      "choices": [
+        "Air ambulance",
+        "Cushion of safety",
+        "High-level disinfection",
+        "Medevac"
+      ],
+      "answer": 3,
+      "explanation": "A medevac is the medical evacuation of a patient by helicopter — the flight and evacuation itself. That is different from the air ambulance, which is the aircraft used to carry the patient.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Air medical transport and landing zones",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "After a call, the stretcher mattress and side rails are smeared with dried blood and dirt you can see. Your partner handles two different jobs on those surfaces. For each task, decide: three are cleaning, and three are disinfection.",
+      "columns": [
+        "Cleaning",
+        "Disinfection"
+      ],
+      "rows": [
+        {
+          "text": "Wiping the surfaces down to remove the visible blood and dirt",
+          "answer": 0
+        },
+        {
+          "text": "Spraying the cleaned surfaces with a chemical agent that kills pathogens",
+          "answer": 1
+        },
+        {
+          "text": "Scrubbing off dried debris with detergent and water",
+          "answer": 0
+        },
+        {
+          "text": "Treating a reusable device that touched mucous membranes with a potent chemical agent",
+          "answer": 1
+        },
+        {
+          "text": "Washing equipment with soap and water to remove soil",
+          "answer": 0
+        },
+        {
+          "text": "Applying a germicide to the surfaces after the visible soil is gone",
+          "answer": 1
+        }
+      ],
+      "explanation": "Cleaning comes first and means physically removing soil — wiping, scrubbing, washing with soap or detergent. Disinfection is the chemical step that follows: germicides applied to the cleaned surface, or a potent chemical process for equipment that contacted mucous membranes. Disinfectant sprayed onto visible dirt does not do its job, which is why the order matters.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Cleaning, disinfection, and decontamination",
+      "topic_n": 6
+    },
+    {
+      "question": "The stretcher surfaces have already been wiped free of visible blood and dirt. Now your partner sprays them with a chemical agent and lets it sit for the contact time listed on the bottle, with the goal of killing the germs that cause disease still on the surface. What is this step called?",
+      "choices": [
+        "Disinfection",
+        "Cleaning",
+        "Sterilization",
+        "Decontaminate"
+      ],
+      "answer": 0,
+      "explanation": "Disinfection is the killing of pathogenic agents by direct application of chemicals. The visible material was already removed by cleaning; this chemical step targets the disease-causing agents left behind on the surface.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Cleaning, disinfection, and decontamination",
+      "topic_n": 6
+    },
+    {
+      "question": "A reusable device that contacted a patient's mucous membranes cannot be heat-treated, so the supervisor directs a more potent chemical process than the routine spray used on stretcher rails — one strong enough to kill nearly all disease-causing agents on the device. What is this stronger process called?",
+      "choices": [
+        "High-level disinfection",
+        "Disinfection",
+        "Cleaning",
+        "Sterilization"
+      ],
+      "answer": 0,
+      "explanation": "High-level disinfection is the killing of pathogenic agents by using potent means of disinfection — stronger than the routine chemical disinfection used on ordinary surfaces, and chosen here because the device contacted mucous membranes and cannot be heat-treated.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Cleaning, disinfection, and decontamination",
+      "topic_n": 6
+    },
+    {
+      "question": "Some equipment must be completely free of all microbial life before it is used again, so it is sent for a heat-based process that eliminates that contamination entirely, rather than just lowering the germ count on the surface. What is this process called?",
+      "choices": [
+        "Cleaning",
+        "Disinfection",
+        "Sterilization",
+        "Decontamination"
+      ],
+      "answer": 2,
+      "explanation": "Sterilization is a process, such as heating, that removes microbial contamination entirely. It goes beyond disinfection, which kills pathogenic agents on a surface but is not aimed at eliminating all microbial life.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Cleaning, disinfection, and decontamination",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient was sprayed with an unknown chemical at a farm, and the chemical is on his clothes and skin and now on your gloves and the stretcher. Before your crew or vehicle can go back in service, that hazardous chemical has to be removed or neutralized from the clothing, equipment, vehicle, and everyone exposed. What is that removal process called?",
+      "choices": [
+        "Cleaning",
+        "Disinfection",
+        "Decontaminate",
+        "Sterilization"
+      ],
+      "answer": 2,
+      "explanation": "To decontaminate is to remove or neutralize radiation, chemical, or other hazardous material from clothing, equipment, vehicles, and personnel. The target here is a hazardous chemical — not ordinary dirt or germs — so the crew and vehicle cannot return to service until that removal is done.",
+      "source": "Flashcards — Chapter 38",
+      "topic": "Cleaning, disinfection, and decontamination",
+      "topic_n": 6
+    }
+  ]
+}

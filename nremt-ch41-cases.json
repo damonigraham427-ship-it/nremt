@@ -1,0 +1,1247 @@
+{
+  "questions": [
+    {
+      "question": "Your unit is staged for a suspected WMD incident after an IED exploded in a packed courthouse. Where should your staging area be positioned relative to the incident?",
+      "choices": [
+        "Downwind and downhill from the incident",
+        "Upwind and downhill from the incident",
+        "Downwind and uphill from the incident",
+        "Upwind and uphill from the incident"
+      ],
+      "answer": 3,
+      "explanation": "Staging upwind and uphill keeps your crew clear of airborne agents and contaminated runoff while you wait to be cleared in.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Scene safety, staging, and incident command",
+      "topic_n": 1
+    },
+    {
+      "question": "Incident command is promptly established at the courthouse bombing and you are assigned to the treatment area. Why is it important to follow the incident commander's requests?",
+      "choices": [
+        "The incident commander best understands the incident needs",
+        "The incident commander leads the fire department, not EMS",
+        "It is federal law to follow the ICS structure for patient care",
+        "The incident commander represents a higher level of care"
+      ],
+      "answer": 0,
+      "explanation": "The incident commander has the overall picture of the incident, so following those requests matches your work to what the incident actually needs.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Scene safety, staging, and incident command",
+      "topic_n": 1
+    },
+    {
+      "question": "You are dispatched to a mall for a patient having a seizure. En route, dispatch relays numerous 9-1-1 calls from inside the mall: a large number of people are vomiting, having seizures, and many appear unconscious. What is your first priority in this situation?",
+      "choices": [
+        "Set up a treatment area just inside the mall entrance",
+        "Begin treating the first patient you find inside the mall",
+        "Your own safety and that of your crew — evaluate the hazards and decide whether to stage at a safe distance before entering",
+        "Start decontaminating patients as they come out"
+      ],
+      "answer": 2,
+      "explanation": "Many people suddenly ill with the same symptoms points to a hazard in the environment, so crew safety and situational awareness come before entry; in this case staging is the prudent move.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Scene safety, staging, and incident command",
+      "topic_n": 1
+    },
+    {
+      "question": "Based on that dispatch information — many patients with similar sudden symptoms suggesting toxins in the environment — which resources should be requested?",
+      "choices": [
+        "A second alarm for a working structure fire",
+        "A hazmat team and fire department response, law enforcement to set a perimeter, and establishment of incident command",
+        "Additional ambulances only",
+        "A hospital decontamination team only"
+      ],
+      "answer": 1,
+      "explanation": "A possible toxin-related mass-casualty incident calls for hazmat (who carry SCBA), fire department support, law enforcement to keep unprotected people out, and incident command to run the scene.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Scene safety, staging, and incident command",
+      "topic_n": 1
+    },
+    {
+      "question": "Prior to your arrival, mall security reports a high-pitched whistling sound, much like a gas leak. The hazmat team is 4 minutes out and all units are to hold off until hazmat secures the scene. What precautions best protect your crew?",
+      "choices": [
+        "Park at the main entrance so patients can find your unit quickly",
+        "Walk the perimeter on foot to look for the source of the sound",
+        "Enter with the first fire crew so treatment can start sooner",
+        "Park upwind and uphill a safe distance from the entrance, stay alert for other dangers, and remain at your vehicle until the scene is declared safe or patients are brought out to you"
+      ],
+      "answer": 3,
+      "explanation": "With a possible pressurized toxic release, distance, wind position, and waiting for hazmat to declare the scene safe are what keep the crew from becoming patients.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Scene safety, staging, and incident command",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Dispatch information is coming in from the mall incident. For each report, mark whether it points to a toxic exposure or to an ordinary cause. Three reports point to a toxic exposure and two point to an ordinary cause.",
+      "columns": [
+        "Points to a toxic exposure",
+        "Points to an ordinary cause"
+      ],
+      "rows": [
+        {
+          "text": "Many people throughout the mall fall ill at the same time with similar sudden symptoms",
+          "answer": 0
+        },
+        {
+          "text": "A high-pitched whistling, like a gas leak, is coming from a container on scene",
+          "answer": 0
+        },
+        {
+          "text": "One shopper with a known seizure disorder has had a single seizure",
+          "answer": 1
+        },
+        {
+          "text": "Patients keep coming out drooling, vomiting, and twitching",
+          "answer": 0
+        },
+        {
+          "text": "A worker twisted an ankle fleeing the food court and has no other complaints",
+          "answer": 1
+        }
+      ],
+      "explanation": "The whistling suggests a pressurized container that could still explode, and many people sickened at once with the same sudden symptoms fits a toxic exposure — possibly a deliberate, terrorist release. A single patient with a known condition, or a lone mechanical injury, does not fit that pattern. Pattern recognition is what raises your index of suspicion before anyone confirms an agent.",
+      "topic": "Scene safety, staging, and incident command",
+      "topic_n": 1,
+      "source": "Case Study — Chapter 41"
+    },
+    {
+      "question": "At the courthouse scene, a 35-year-old patient is holding his ear and moaning. Of the following, what is your most serious concern for this patient?",
+      "choices": [
+        "Possibility of hearing loss",
+        "Blood in the ear canal",
+        "Possibility of associated pulmonary injury",
+        "Ringing or pain in the ears"
+      ],
+      "answer": 0,
+      "explanation": "Per the source key, of the listed concerns the lasting one to identify in a blast patient clutching his ear is the possibility of hearing loss.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "A 67-year-old patient from the blast reports tightness in his chest, is coughing up blood, and is in respiratory distress. During your physical assessment you notice subcutaneous emphysema. What condition is most likely?",
+      "choices": [
+        "Myocardial infarction",
+        "Pulmonary blast injury",
+        "Exacerbation of asthma",
+        "Pulmonary embolism"
+      ],
+      "answer": 1,
+      "explanation": "Chest tightness, hemoptysis, respiratory distress, and subcutaneous emphysema after an explosion point to pulmonary blast injury from the pressure wave.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "A 50-year-old patient is lying on the grass with petechiae (pinpoint hemorrhages on the skin) after the explosion. This patient may have:",
+      "choices": [
+        "Neurologic injury",
+        "Solid organ injury",
+        "Psychological injury",
+        "Hollow organ injury"
+      ],
+      "answer": 3,
+      "explanation": "Petechiae after a blast are associated with primary blast effects on the hollow organs of the body.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "You continue assessing the 50-year-old patient. Assessing for traumatic impact from flying debris is most important in the:",
+      "choices": [
+        "Head and neck",
+        "Back",
+        "Buttocks",
+        "Extremities"
+      ],
+      "answer": 0,
+      "explanation": "When checking a blast patient for debris impact, the head and neck are the most important area to assess.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "Continuing the assessment, you find flying debris in the patient's lower back, leading you to suspect that there may be internal damage to the:",
+      "choices": [
+        "Extremities",
+        "Hollow organs",
+        "Solid organs",
+        "Head"
+      ],
+      "answer": 2,
+      "explanation": "Debris penetrating the lower back puts the solid organs in that region at risk for internal damage.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "A bomb has gone off at the courthouse. Put the blast injury categories in the order the explosion produces them, from the first effect to the last.",
+      "options": [
+        "Tertiary — the blast wind throws the patient into objects",
+        "Primary — the pressure wave itself strikes, injuring hollow organs such as the lungs, intestines, and inner ears",
+        "Quaternary — burns, crush injuries, and toxic inhalation from the fires and collapse that follow",
+        "Secondary — flying debris and fragments strike the patient"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "The explosion unfolds in order: first the pressure wave itself (primary — acting mainly on hollow organs; lung injury causes the greatest morbidity and mortality), then flying debris strikes (secondary), then the blast wind throws the body into objects (tertiary), and finally the aftermath — burns, crush injuries, toxic inhalation, and medical and mental health problems (quaternary).",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2,
+      "source": "Assessment in Action — Chapter 41"
+    },
+    {
+      "question": "Other than the specific effects of blast injury, what else should you assess for in a patient involved in a WMD blast incident?",
+      "choices": [
+        "Only the patient's visible external wounds",
+        "How close the patient was to the blast and what happened — including possible structural collapse and crush injury, toxic effects from inhaled combustion gases, the patient's age and baseline mentation or communication problems, and psychological effects",
+        "The patient's insurance status and next of kin before anything else",
+        "A complete head-to-toe survey before taking any history"
+      ],
+      "answer": 1,
+      "explanation": "Proximity to the blast helps sort out primary, secondary, and tertiary trauma, and good care also accounts for collapse/crush injury, inhaled combustion gases, baseline problems, age, and the psychological effects of the event.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "A blast victim's injuries from the explosion include burns, a crush injury, toxic inhalation, and a stress-related mental health problem. Burns, crush injuries, toxic inhalation, medical emergencies, and mental health disorders from a blast fall into which category?",
+      "choices": [
+        "Secondary blast injury",
+        "Tertiary blast injury",
+        "Quaternary blast injury",
+        "Primary blast injury"
+      ],
+      "answer": 2,
+      "explanation": "Quaternary blast injury is the category that covers burns, crush injuries, toxic inhalation, medical emergencies, and mental health disorders resulting from an explosion.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Blast injuries and patient assessment",
+      "topic_n": 2
+    },
+    {
+      "question": "Hazmat has decontaminated your patient, a 29-year-old woman who was working in the mall. She is conscious and alert but complaining of nausea and vomiting, appears diaphoretic, and is experiencing excessive tearing (lacrimation). What could these signs and symptoms represent?",
+      "choices": [
+        "Exposure to a nerve agent",
+        "Heat stroke",
+        "A vesicant (blister agent) exposure",
+        "Exposure to a pulmonary agent"
+      ],
+      "answer": 0,
+      "explanation": "Lacrimation, diaphoresis, and vomiting in this setting are the classic picture the instructor notes tie to nerve agent exposure.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "Your nerve agent patient has been decontaminated and brought out of the mall. Put your care in the order you would deliver it, from first contact to handoff.",
+      "options": [
+        "Give the nerve agent antidote auto-injector (atropine and pralidoxime) if protocols allow and one is available",
+        "Support the airway and breathing, with oxygen and ventilation as needed",
+        "Confirm the patient has been decontaminated before hands-on care",
+        "If she seizes, give another antidote dose if authorized, protect the airway, and request ALS backup",
+        "Notify the receiving facility early about her condition, the suspected cause, and any change"
+      ],
+      "order": [
+        2,
+        1,
+        0,
+        3,
+        4
+      ],
+      "explanation": "Care starts with a decontaminated patient — that is what keeps the crew from becoming patients. From there it is supportive care to maintain the airway and breathing, plus the antidote auto-injector (atropine and pralidoxime chloride, 2-PAM) when protocols allow and one is available; which kit is used — DuoDote or ATNAA — varies with local protocol. A seizing, deteriorating patient gets another antidote dose when authorized, airway protection, ventilation support, and ALS backup, and the receiving facility needs early word of her condition and any change.",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3,
+      "source": "Case Study — Chapter 41"
+    },
+    {
+      "question": "The report from the hazmat team indicates a nerve agent antidote kit was used on your patient before you received her. What does that kit contain?",
+      "choices": [
+        "An auto-injector containing epinephrine and diphenhydramine",
+        "Naloxone and atropine in two separate injectors",
+        "A single auto-injector containing atropine and pralidoxime chloride (2-PAM)",
+        "Activated charcoal and oxygen"
+      ],
+      "answer": 2,
+      "explanation": "The DuoDote Auto-Injector and the ATNAA kits each deliver atropine and pralidoxime chloride (2-PAM) as a single dose through one needle.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "Which statement about nerve agent antidote kits and protocol is correct?",
+      "choices": [
+        "Federal law requires every ambulance to carry the identical kit",
+        "Antidote kits are given only after hospital arrival",
+        "Which kit is used — the DuoDote Auto-Injector or the Antidote Treatment Nerve Agent Auto-Injectors (ATNAAs) — varies with local protocol",
+        "The antidote kit replaces the need for supportive airway care"
+      ],
+      "answer": 2,
+      "explanation": "Per the instructor notes, antidote kit use varies by where you work and may include the DuoDote Auto-Injector or the ATNAAs.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "En route, your patient says she does not feel right, becomes disoriented, and suddenly begins to seize; you pad around her to keep her from injuring herself and she becomes incontinent. What is your next step in treatment?",
+      "choices": [
+        "Stop the ambulance and wait for the seizure to pass before doing anything",
+        "Give another dose of the antidote kit if you have one and are authorized, protect her airway (oropharyngeal or nasopharyngeal airway if needed), ventilate if breathing is inadequate, and request an ALS rendezvous if ALS is not already on board",
+        "Restrain her tightly and continue transport without further treatment",
+        "Give her something to drink to calm her"
+      ],
+      "answer": 1,
+      "explanation": "A seizing nerve-agent patient who is deteriorating gets another antidote dose when authorized, airway protection, ventilation support as needed, and ALS backup requested en route.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "Your patient stops seizing and is postictal; you have inserted a nasopharyngeal airway, she is breathing 16 times per minute, and you have placed her in the recovery position. She now responds only to verbal stimuli. Who should you notify about this sudden change in her condition?",
+      "choices": [
+        "The receiving facility — that her condition has deteriorated, what you expect the cause is, and what treatment is being given",
+        "Mall security, so they can update their log",
+        "The patient's family, before anyone else",
+        "No one; it can wait until you arrive"
+      ],
+      "answer": 0,
+      "explanation": "The receiving facility needs early word that the patient has deteriorated and is now unresponsive, along with the suspected cause and the treatment underway.",
+      "source": "Case Study — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "Crews arrive at a transit station where several people are drooling, vomiting, twitching, and seizing, with pinpoint pupils. The chemical behind it works by blocking the enzyme that normally breaks down acetylcholine, so the nervous system over-fires until the organs burn out. Chemicals in this class are:",
+      "choices": [
+        "Vesicants",
+        "Pulmonary agents",
+        "Neurotoxins",
+        "Nerve agents"
+      ],
+      "answer": 3,
+      "explanation": "Nerve agents are organophosphates that block acetylcholinesterase. Acetylcholine builds up, organs overstimulate, and the patient shows the classic SLUDGE picture with twitching and seizures.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "Two patients come out of the same nerve agent release. One man's pupils are widely dilated from a stimulant he took earlier; the other man's pupils are pinpoint — about 1 mm — in both eyes, a classic effect of the agent blocking acetylcholinesterase. The second man's pupil finding is documented as:",
+      "choices": [
+        "Mydriasis",
+        "Nystagmus",
+        "Miosis",
+        "Anisocoria"
+      ],
+      "answer": 2,
+      "explanation": "Miosis is excessive constriction of the pupils, often in both eyes. After a nerve agent exposure it is one of the muscarinic effects of acetylcholine buildup — the opposite of mydriasis, which is dilation.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient was exposed to a nerve agent several hours before your crew makes contact, and the oxime antidote is having little effect. The medical officer explains that with time, the agent's temporary bond to acetylcholinesterase becomes a permanent covalent bond that the antidote can no longer break. That time-dependent process — the reason antidotes must go in early — is called:",
+      "choices": [
+        "Aging",
+        "Weaponization",
+        "Off-gassing",
+        "Decay"
+      ],
+      "answer": 0,
+      "explanation": "Aging is the process by which the organophosphate–acetylcholinesterase bond becomes permanent. Once aging has occurred, oximes can no longer free the enzyme, which is why nerve agent antidotes are most effective when given early.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "An intelligence briefing describes three nerve agents from the same family — sarin, soman, and tabun — all developed in Germany in the years around World War II. Asked which family these three belong to, you answer:",
+      "choices": [
+        "V agents",
+        "G agents",
+        "Vesicants",
+        "B-NICE agents"
+      ],
+      "answer": 1,
+      "explanation": "Sarin, soman, and tabun are the G agents, the early German-developed nerve agents. The V agents came later and are a separate, more persistent family.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "At a summer incident, a spilled liquid nerve agent flashes almost immediately into vapor — witnesses describe a cloud that formed within seconds to minutes at room temperature, and most patients were overcome by inhalation rather than skin contact. The agent behaving this way — colorless, odorless, and highly volatile — is:",
+      "choices": [
+        "Sulfur mustard",
+        "Soman",
+        "Tabun",
+        "Sarin"
+      ],
+      "answer": 3,
+      "explanation": "Sarin is the highly volatile G agent: a colorless, odorless liquid that vaporizes within seconds to minutes at room temperature, making inhalation the main danger.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "format": "dd-sort",
+      "question": "Hazmat intelligence is comparing the three G agents. Sort each description to the agent it fits.",
+      "targets": [
+        "Sarin",
+        "Soman",
+        "Tabun"
+      ],
+      "items": [
+        {
+          "text": "Colorless and odorless, it vaporizes within seconds to minutes at room temperature, so inhalation is the main danger",
+          "target": 0
+        },
+        {
+          "text": "Fruity odor, about twice as persistent and five times as lethal as sarin, and it can enter through both the skin and the lungs",
+          "target": 1
+        },
+        {
+          "text": "About half as lethal as sarin but persists about 36 times longer, and the easiest of the three to make",
+          "target": 2
+        },
+        {
+          "text": "Smells fruity, and stands out because its ingredients are easy to obtain",
+          "target": 2
+        },
+        {
+          "text": "The most volatile of the three — a spilled liquid flashes into a vapor cloud almost at once",
+          "target": 0
+        }
+      ],
+      "explanation": "Sarin, soman, and tabun are the G agents, the early German-developed nerve agents. Sarin is the highly volatile one — colorless, odorless, vaporizing in seconds to minutes. Soman matches the serious contact-hazard profile: about twice as persistent and five times as lethal as sarin, with a fruity odor. Tabun is about half as lethal as sarin but far more persistent and fruity-smelling, and it stands out because its components are easy to acquire and it is easy to manufacture.",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3,
+      "source": "Flashcards — Chapter 41"
+    },
+    {
+      "question": "An analyst notes that one G agent worries investigators for a different reason: although it is only about half as lethal as sarin, it persists about 36 times longer, smells fruity, and — uniquely — its ingredients are easy to obtain and the agent itself is easy to make. That agent is:",
+      "choices": [
+        "Soman",
+        "Sarin",
+        "Tabun",
+        "Lewisite"
+      ],
+      "answer": 2,
+      "explanation": "Tabun is the G agent described as far more persistent than sarin but about half as lethal, with a fruity smell — and it stands out because its components are easy to acquire and it is easy to manufacture.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "Days after a release, an oily, clear liquid with no odor is still sitting on surfaces at the scene, looking almost like baby oil. It remains a deadly contact hazard — more than 100 times as lethal as sarin and extremely persistent. This describes:",
+      "choices": [
+        "Sarin",
+        "Tabun",
+        "Chlorine",
+        "The V agent"
+      ],
+      "answer": 3,
+      "explanation": "The V agent is the clear, odorless, oily nerve agent that resembles baby oil. It is over 100 times more lethal than sarin and extremely persistent, so contaminated surfaces stay dangerous for a long time.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Nerve agents and chemical agent care",
+      "topic_n": 3
+    },
+    {
+      "question": "How do pulmonary WMD agents such as chlorine and phosgene inflict damage, and how do exposed patients present?",
+      "choices": [
+        "They are inhaled and damage lung tissue so fluid can enter, causing acute onset of pulmonary edema; patients present with increased work of breathing — tachypnea, tachycardia, and anxiety",
+        "They enter through the skin and raise blisters hours later",
+        "They block acetylcholinesterase and overstimulate the organs",
+        "They prevent the blood from clotting, causing internal bleeding"
+      ],
+      "answer": 0,
+      "explanation": "Pulmonary agents injure the lungs on inhalation, letting fluid enter and producing acute pulmonary edema with tachypnea, tachycardia, and anxiety.",
+      "source": "Assessment in Action — Chapter 41",
+      "topic": "Pulmonary, blister, and metabolic chemical agents",
+      "topic_n": 4
+    },
+    {
+      "question": "A tank rupture at a water treatment plant releases a greenish haze. Patients streaming out are coughing and choking with burning upper airways, and several mention a strong bleach smell. This agent — the first chemical agent ever used in warfare — is:",
+      "choices": [
+        "Sulfur mustard",
+        "Cyanide",
+        "Phosgene",
+        "Chlorine"
+      ],
+      "answer": 3,
+      "explanation": "Chlorine is recognized by its bleach odor, the green haze it forms as a gas, and the choking upper-airway irritation it causes. It was the first chemical agent used in warfare.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Pulmonary, blister, and metabolic chemical agents",
+      "topic_n": 4
+    },
+    {
+      "question": "A welder who was burning Freon — and two firefighters from a textile factory fire — felt only mild irritation at the scene and refused transport. Hours later all three are in worsening respiratory distress with fluid building in their lungs. The combustion product known for this delayed onset is:",
+      "choices": [
+        "Phosgene",
+        "Lewisite",
+        "Chlorine",
+        "Ricin"
+      ],
+      "answer": 0,
+      "explanation": "Phosgene is a potent pulmonary agent produced by combustion — fires, metalwork, burning Freon — and its symptoms are typically delayed for hours, which is why exposed patients who 'feel fine' still need evaluation and observation.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Pulmonary, blister, and metabolic chemical agents",
+      "topic_n": 4
+    },
+    {
+      "question": "A worker pulled from a burning plastics plant is deteriorating within minutes despite a clear airway and good oxygen saturation. A faint almond odor is noted, and the medical team suspects his cells simply cannot use the oxygen being delivered to them. The agent that shuts down oxygen use at the cellular level is:",
+      "choices": [
+        "Phosgene",
+        "Chlorine",
+        "Botulinum",
+        "Cyanide"
+      ],
+      "answer": 3,
+      "explanation": "Cyanide is the colorless, almond-smelling agent that attacks the body's ability to use oxygen. Because the block is at the cellular level, effects show up very rapidly at the organ and system levels even when oxygen delivery looks adequate.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Pulmonary, blister, and metabolic chemical agents",
+      "topic_n": 4
+    },
+    {
+      "question": "Patients from an incident are developing painful blisters and burns on exposed skin hours after contact with an oily agent whose main route into the body is through the skin itself. Agents in this blister-producing class are called:",
+      "choices": [
+        "Nerve agents",
+        "Neurotoxins",
+        "Vesicants",
+        "Pulmonary agents"
+      ],
+      "answer": 2,
+      "explanation": "Vesicants are the blister agents. Their primary route of entry is through the skin, and the blistering they produce is their signature injury.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Pulmonary, blister, and metabolic chemical agents",
+      "topic_n": 4
+    },
+    {
+      "question": "At a scene, responders note brown-yellow oily droplets with a garlic-like smell on the ground and equipment. The liquid is soaking through clothing onto skin, where it starts irreversibly damaging cells — and it will still be there, still dangerous, for a long time. This agent is:",
+      "choices": [
+        "Sarin",
+        "Chlorine",
+        "Sulfur mustard",
+        "Lewisite"
+      ],
+      "answer": 2,
+      "explanation": "Sulfur mustard is the persistent, garlic- or mustard-smelling oily vesicant — also called mustard gas. It is absorbed through skin and mucous membranes and begins an irreversible process of cell damage, and its persistence makes the scene hazardous long after release.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Pulmonary, blister, and metabolic chemical agents",
+      "topic_n": 4
+    },
+    {
+      "question": "A lab grows the suspect organism on ordinary nutrient plates — no living host cells needed. Under the microscope the single-celled organisms are splitting in two to reproduce, rapidly, and some have walled themselves off into tough spores to survive the dry conditions outside a host. Organisms like these are:",
+      "choices": [
+        "Neurotoxins",
+        "Disease vectors",
+        "Viruses",
+        "Bacteria"
+      ],
+      "answer": 3,
+      "explanation": "Bacteria are single-celled microorganisms that reproduce by binary fission and can multiply on their own, without a host. Some form spores — encysted variants — to survive harsh environmental conditions.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "The lab is sorting out what kind of germ it is dealing with. For each finding, mark whether it describes bacteria or viruses. Three findings describe bacteria and two describe viruses.",
+      "columns": [
+        "Bacteria",
+        "Viruses"
+      ],
+      "rows": [
+        {
+          "text": "Grows on ordinary nutrient plates in the lab — no living host cells needed",
+          "answer": 0
+        },
+        {
+          "text": "Sits inert outside a living cell and only multiplies once it gets inside a host's cells",
+          "answer": 1
+        },
+        {
+          "text": "Single-celled organisms that can multiply on their own",
+          "answer": 0
+        },
+        {
+          "text": "Requires a living host to survive and reproduce",
+          "answer": 1
+        },
+        {
+          "text": "Can grow independently, outside any host",
+          "answer": 0
+        }
+      ],
+      "explanation": "Viruses cannot multiply on their own — they require a living host to survive and reproduce. That dependence on a host is the key difference from bacteria, which are single-celled organisms that can grow independently, even on nutrient plates in a lab.",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5,
+      "source": "Flashcards — Chapter 41"
+    },
+    {
+      "question": "A worker at a facility where an envelope of white powder was opened develops a worsening flu-like illness. The suspect germ is a bacterium that survives for years lying dormant in a tough spore, then activates when temperature and moisture are right; it can enter by inhalation, through the skin, or through the gut. The disease it causes is:",
+      "choices": [
+        "Bubonic plague",
+        "Botulism",
+        "Smallpox",
+        "Anthrax"
+      ],
+      "answer": 3,
+      "explanation": "Anthrax is caused by Bacillus anthracis, a spore-forming bacterium. The germ lies dormant in the spore and is released under the right temperature and moisture; routes of entry are inhalation, cutaneous, and gastrointestinal.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient from a rural area with a recent die-off of prairie dogs has fever, chills, and is feeling terrible, with hot, swollen, exquisitely tender lymph nodes in his groin. The infection reached him through fleas from infected rodents and has settled in his lymphatic system — the same disease once called the Black Death. This is:",
+      "choices": [
+        "Bubonic plague",
+        "Pneumonic plague",
+        "Smallpox",
+        "Anthrax"
+      ],
+      "answer": 0,
+      "explanation": "Bubonic plague is the rodent- and flea-transmitted form of plague that attacks the lymphatic system, producing acute malaise, fever, and tender, enlarged, inflamed lymph nodes — the disease historically called the Black Death.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "A household contact of a plague patient is now coughing up bloody sputum and crashing fast. Unlike the flea-borne form, this one started when plague bacteria were inhaled straight into the lungs, and it can pass to others in aerosol droplets — untreated, it runs to shock and respiratory failure within 2 to 4 days. This form is:",
+      "choices": [
+        "Anthrax",
+        "Viral hemorrhagic fever",
+        "Bubonic plague",
+        "Pneumonic plague"
+      ],
+      "answer": 3,
+      "explanation": "Pneumonic plague is direct infection of the lung tissue — plague pneumonia — and it is the most serious form of plague. It spreads from person to person through aerosol droplets and can progress to shock and respiratory failure in 2 to 4 days.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "While assessing the febrile plague patient, you palpate the swollen lymph nodes in his groin — they are huge, some nearly the size of a tennis ball, and exquisitely tender. Those markedly enlarged nodes, the hallmark finding of the bubonic form, are charted as:",
+      "choices": [
+        "Lymph",
+        "Buboes",
+        "Vesicants",
+        "Points of distribution"
+      ],
+      "answer": 1,
+      "explanation": "Buboes are the markedly enlarged lymph nodes — up to the size of a tennis ball — that are characteristic of bubonic plague.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient with a badly infected hand wound has tender swelling up the arm and a lump in his armpit. His body is filtering the lymph draining from that arm through a chain of small, oval structures positioned along the lymph vessels, and they have swollen as they trap the germs. Those filtering structures are the:",
+      "choices": [
+        "Buboes",
+        "Spores",
+        "Disease vectors",
+        "Lymph nodes"
+      ],
+      "answer": 3,
+      "explanation": "Lymph nodes are the small oval structures located along the lymph vessels that filter lymph. When they trap infectious material draining from a limb, they commonly become enlarged and tender.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "After a cancer patient has lymph tissue removed, lymph — the thin, plasmalike fluid that bathes the body's tissues — pools in her arm instead of draining away, because the passive circulatory network that normally moves that fluid has been disrupted. That network is the:",
+      "choices": [
+        "Route of exposure",
+        "Lymphatic system",
+        "Dissemination system",
+        "Cardiovascular system"
+      ],
+      "answer": 1,
+      "explanation": "The lymphatic system is the passive circulatory system that transports lymph, the thin fluid that bathes the tissues of the body. When its drainage is disrupted, lymph accumulates in the tissues.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "Public health officials are alarmed by a patient whose rash has progressed to raised blisters and pustules, all at the same stage. The viral disease he carries is at its most contagious right now, as the blisters form — one reason it is treated as a top-tier biologic threat. The disease is:",
+      "choices": [
+        "Pneumonic plague",
+        "Smallpox",
+        "Viral hemorrhagic fever",
+        "Anthrax"
+      ],
+      "answer": 1,
+      "explanation": "Smallpox is the highly contagious viral disease that is most contagious when blisters begin to form.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "An aid worker flown home from an outbreak zone has high fever and is bleeding from her gums and IV sites — her blood is seeping out of her tissues and vessels. The family of viral diseases she belongs to — the same group as the Ebola, Rift Valley, and yellow fever viruses — is known as:",
+      "choices": [
+        "Neurotoxins",
+        "Viral hemorrhagic fevers",
+        "Smallpox",
+        "Bubonic plague"
+      ],
+      "answer": 1,
+      "explanation": "The viral hemorrhagic fevers — including Ebola, Rift Valley, and yellow fever — are the group of viral diseases in which blood seeps out from the tissues and blood vessels.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient who ate improperly home-canned food is developing a symmetric, descending paralysis — drooping eyelids, slurred speech, then weakening limbs — while staying alert. The poison at work is made by bacteria and is the most potent neurotoxin known. It is:",
+      "choices": [
+        "Sarin",
+        "Botulinum",
+        "Cyanide",
+        "Ricin"
+      ],
+      "answer": 1,
+      "explanation": "Botulinum toxin, produced by bacteria, is the most potent neurotoxin known. Introduced into the body, it disrupts the nervous system's ability to function and causes botulism, classically a descending flaccid paralysis.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "Investigators trace an exposure to the leftover mash from processing castor beans. The patient is sliding into pulmonary edema with failing respiration and circulation. The plant-derived neurotoxin responsible is:",
+      "choices": [
+        "Ricin",
+        "Botulinum",
+        "Phosgene",
+        "Lewisite"
+      ],
+      "answer": 0,
+      "explanation": "Ricin is the neurotoxin derived from the mash left over from the castor bean. It causes pulmonary edema and respiratory and circulatory failure leading to death.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "A classification question comes up in the briefing: botulinum toxin and ricin sit in the same biologic category — not because of where they come from, but because both attack the nervous system, and both rank among the deadliest substances known to humans. That category is:",
+      "choices": [
+        "Disease vectors",
+        "Mutagens",
+        "Neurotoxins",
+        "Vesicants"
+      ],
+      "answer": 2,
+      "explanation": "Botulinum toxin and ricin are classed as neurotoxins — biologic agents that attack the nervous system and are described as the deadliest substances known to humans.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "Unlike yesterday's chemical release, where only the people at the scene were at risk, this illness passes directly from person to person — so every new patient can infect family members and caregivers, and contacts have to be isolated. A disease that spreads from one human to another is described as:",
+      "choices": [
+        "Covert",
+        "Contagious",
+        "Persistent",
+        "Weaponized"
+      ],
+      "answer": 1,
+      "explanation": "A contagious disease is one that is communicable from one human to another, which is why isolation of patients and contacts matters with contagious diseases in a way it does not with a one-time chemical exposure.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "Several people were exposed at the same event on Monday, felt completely fine for days, and only started showing symptoms on Friday. That quiet gap between exposure and the first symptoms — the reason exposed people are monitored for days afterward — is called the:",
+      "choices": [
+        "Off-gassing",
+        "Aging",
+        "Dissemination",
+        "Incubation"
+      ],
+      "answer": 3,
+      "explanation": "Incubation is the period of time between a person being exposed to an agent and the time when symptoms appear. During incubation the patient feels well but is not yet in the clear.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "Investigators reconstruct how plague reached the town. Put the links of the transmission chain in order, from the animal reservoir to the human case.",
+      "options": [
+        "Fleas leave the dead rats and bite people",
+        "A person develops plague",
+        "The bacteria infect rats",
+        "Infected rats die off",
+        "Fleas feed on the infected rats"
+      ],
+      "order": [
+        2,
+        4,
+        3,
+        0,
+        1
+      ],
+      "explanation": "The chain runs: the bacteria infect rats, fleas feed on the rats and pick up the infection, the rats die off, and the fleas — needing a new host — bite people and pass the infection along. The flea is the disease vector: an animal that, once infected, spreads a disease to another animal.",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5,
+      "source": "Flashcards — Chapter 41"
+    },
+    {
+      "question": "Case counts for the new virus, once confined to one region, are now climbing on every continent, and the World Health Organization is describing an outbreak on a global scale. An outbreak of that scale is called a:",
+      "choices": [
+        "Pandemic",
+        "Epidemic",
+        "Covert attack",
+        "Endemic"
+      ],
+      "answer": 0,
+      "explanation": "A pandemic is an outbreak that occurs on a global scale — larger than an epidemic, which is regional, and different from an endemic disease, which is constantly present in an area.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "Before any lab has confirmed a single case, the health department is already suspicious: emergency departments are seeing a surge of flu-like patients, EMS call volume is up, and stores are selling out of over-the-counter flu medicine. This kind of early-warning monitoring by local and state health departments is called:",
+      "choices": [
+        "Syndromic surveillance",
+        "Weaponization",
+        "Cross-contamination",
+        "Dissemination"
+      ],
+      "answer": 0,
+      "explanation": "Syndromic surveillance is the monitoring — usually by local or state health departments — of patients presenting to emergency departments and alternative care facilities, EMS call volume, and over-the-counter medication sales, used to spot an outbreak before laboratory confirmation.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Biologic agents and diseases",
+      "topic_n": 5
+    },
+    {
+      "question": "Your survey meter picks up emissions from a source, but a single sheet of paper — or even a few inches of air — stops them completely, and they cannot penetrate the skin. Of the penetrating radiation types, the least harmful one, stopped this easily, is:",
+      "choices": [
+        "Gamma radiation",
+        "Alpha radiation",
+        "Neutron radiation",
+        "Beta radiation"
+      ],
+      "answer": 1,
+      "explanation": "Alpha radiation is the least harmful penetrating type: it travels only a few inches and cannot penetrate most objects, including skin — the danger comes if alpha-emitting material gets inside the body.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "A second source at the scene is a step up in penetrating power from alpha: its particles get through air easily but are stopped by something as simple as the layer of clothing you are wearing. That radiation type is:",
+      "choices": [
+        "Beta radiation",
+        "Neutron radiation",
+        "Alpha radiation",
+        "Gamma radiation"
+      ],
+      "answer": 0,
+      "explanation": "Beta radiation is slightly more penetrating than alpha radiation and requires only a layer of clothing to stop it.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient was standing near an industrial radiography source and was irradiated even though nothing touched him: these rays travel fast, carry more energy than alpha or beta, pass straight through the human body, and take lead or several inches of concrete to block. The radiation type is:",
+      "choices": [
+        "Gamma radiation",
+        "Neutron radiation",
+        "Alpha radiation",
+        "Beta radiation"
+      ],
+      "answer": 0,
+      "explanation": "Gamma radiation is the high-energy ray that travels faster and penetrates more than alpha and beta — it passes easily through the human body and requires lead or several inches of concrete to prevent penetration.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "format": "dd-label",
+      "question": "Radiation comes in two physical forms at this incident. Label each description with the form it takes; each label is used more than once.",
+      "labels": [
+        "Particle radiation",
+        "Ray radiation"
+      ],
+      "items": [
+        {
+          "text": "Alpha — stopped by a sheet of paper or even a few inches of air, and cannot penetrate the skin",
+          "label": 0
+        },
+        {
+          "text": "Gamma — high-energy emissions that pass straight through the body and take lead or several inches of concrete to block",
+          "label": 1
+        },
+        {
+          "text": "Beta — gets through air easily but is stopped by something as simple as a layer of clothing",
+          "label": 0
+        },
+        {
+          "text": "Neutron — among the most powerful forms; passes easily even through lead and takes several feet of concrete to stop",
+          "label": 0
+        },
+        {
+          "text": "The emissions from an industrial radiography source that irradiated a patient without anything touching him",
+          "label": 1
+        }
+      ],
+      "explanation": "Alpha, beta, and neutron radiation are particles; gamma radiation is a ray. Alpha is the least penetrating — stopped by paper or a few inches of air — and beta is a step up, stopped by a layer of clothing. Gamma rays pass easily through the human body and require lead or several inches of concrete. Neutron particles are among the most powerful forms: they penetrate lead and require several feet of concrete to stop them.",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6,
+      "source": "Flashcards — Chapter 41"
+    },
+    {
+      "question": "The sealed radioactive source in an old industrial gauge is weaker than when it was manufactured, and it will keep weakening: its unstable atoms are steadily changing their structure, throwing off radiation as they work toward becoming stable. That natural process is called:",
+      "choices": [
+        "Decay",
+        "Weaponization",
+        "Aging",
+        "Off-gassing"
+      ],
+      "answer": 0,
+      "explanation": "Decay is the natural process in which a material that is unstable attempts to stabilize itself by changing its structure — emitting radiation as it does so.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "What makes the emissions from a radioactive source dangerous to tissue is that they carry enough energy to knock electrons off atoms in the body's cells. Energy emitted in the form of rays or particles like this is called:",
+      "choices": [
+        "Dissemination",
+        "Ionizing radiation",
+        "A mutagen",
+        "Radioactive material"
+      ],
+      "answer": 1,
+      "explanation": "Ionizing radiation is energy emitted in the form of rays or particles — energy capable of ionizing atoms, which is what damages living tissue.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "Cleanup crews treat every fragment of debris from the device as a hazard in its own right, because each piece is still giving off radiation. Any material that emits radiation is described as:",
+      "choices": [
+        "A radiologic dispersal device",
+        "Ionizing radiation",
+        "Radioactive material",
+        "A disease vector"
+      ],
+      "answer": 2,
+      "explanation": "Radioactive material is any material that emits radiation — which is why debris and contaminated objects at a radiologic scene are handled as hazards themselves.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "A conventional explosive detonates in a parking garage and spreads radioactive material across several blocks. There is no nuclear yield — the blast itself is ordinary — but the area is now contaminated and the public is panicking. An explosive radiologic dispersal device like this is commonly known as a:",
+      "choices": [
+        "Special Atomic Demolition Munition",
+        "Secondary device",
+        "Point of distribution",
+        "Dirty bomb"
+      ],
+      "answer": 3,
+      "explanation": "A dirty bomb is an explosive radiologic dispersal device — a conventional explosive designed to disperse radioactive material. Its main effects are contamination and fear rather than nuclear destruction.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "An intelligence report describes a man-portable nuclear weapon, small enough to fit in a suitcase, built to be carried to and used against a single specific target — a bridge, a tunnel, a building, or a large ship. That weapon is a:",
+      "choices": [
+        "Secondary devices",
+        "V agents",
+        "Radiologic dispersal devices",
+        "Special Atomic Demolition Munitions"
+      ],
+      "answer": 3,
+      "explanation": "Special Atomic Demolition Munitions are the small, suitcase-sized nuclear weapons designed to destroy individual targets such as important buildings, bridges, tunnels, and large ships.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "Long after the incident, the concern about one agent is genetic: it gets into cells and mutates, damages, and changes the structure of the DNA itself. A substance that does that is called a:",
+      "choices": [
+        "Neurotoxin",
+        "Disease vector",
+        "Vesicant",
+        "Mutagen"
+      ],
+      "answer": 3,
+      "explanation": "A mutagen is a substance that mutates, damages, and changes the structures of DNA in the body's cells.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Radiation and nuclear devices",
+      "topic_n": 6
+    },
+    {
+      "question": "The device described in the threat briefing was not built for a single victim: it was designed to bring about mass death and casualties and massive damage to property and infrastructure — bridges, tunnels, airports, seaports. By definition, an agent designed for that scale of harm is known as a:",
+      "choices": [
+        "Weaponization",
+        "Weapon of mass destruction",
+        "Radiologic dispersal device",
+        "Secondary device"
+      ],
+      "answer": 1,
+      "explanation": "An agent designed to bring about mass death, casualties, and massive damage to property and infrastructure is a weapon of mass destruction (WMD) — the same definition is also given for a weapon of mass casualty.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "The memory device used to recall the types of weapons of mass destruction — biologic, nuclear, incendiary, chemical, and explosive — is:",
+      "choices": [
+        "START",
+        "DCAP-BTLS",
+        "B-NICE",
+        "SAMPLE"
+      ],
+      "answer": 2,
+      "explanation": "B-NICE stands for biologic, nuclear, incendiary, chemical, and explosive — the types of weapons of mass destruction.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "Dispatch reports are still coming in: a gunman is moving through a building and continuing to fire on multiple people, and the attack is ongoing as units respond. An act of terror in which firearms are used in an ongoing assault like this is an:",
+      "choices": [
+        "Active shooter event",
+        "Secondary device",
+        "Lone wolf terrorist attack",
+        "Covert attack"
+      ],
+      "answer": 0,
+      "explanation": "An active shooter event is an act of terror in which firearms are used in an ongoing assault of multiple people — the 'ongoing' part is what drives the response.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Investigators are classifying attacks for the briefing. For each description, mark whether it fits a lone wolf attack or domestic terrorism. Three descriptions fit a lone wolf attack and two fit domestic terrorism.",
+      "columns": [
+        "Lone wolf attack",
+        "Domestic terrorism"
+      ],
+      "rows": [
+        {
+          "text": "The attacker planned and carried out the bombing entirely alone — no cell, no handlers",
+          "answer": 0
+        },
+        {
+          "text": "The attackers are citizens striking targets inside their own country; they never crossed a border",
+          "answer": 1
+        },
+        {
+          "text": "A single person acts to further an ideological goal, with no direction from any group",
+          "answer": 0
+        },
+        {
+          "text": "The attackers were born and live in the country they attacked",
+          "answer": 1
+        },
+        {
+          "text": "Investigators find no organization behind the bomber — just his own reading of an extremist ideology",
+          "answer": 0
+        }
+      ],
+      "explanation": "A lone wolf terrorist attack is an act of terror carried out by a single person to further an ideological goal, without direction from a group. Domestic terrorism is defined by who the attackers are and where they strike: citizens attacking targets inside their own country.",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 41"
+    },
+    {
+      "question": "The cell that carried out the attack traveled from their home country to strike targets in a foreign nation — an operation also known as cross-border terrorism. Terrorism carried out by people in a country other than their own is:",
+      "choices": [
+        "State-sponsored terrorism",
+        "Domestic terrorism",
+        "International terrorism",
+        "A lone wolf attack"
+      ],
+      "answer": 2,
+      "explanation": "International terrorism — also known as cross-border terrorism — is carried out by people in a country other than their own.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "This time the attackers never crossed a border: they are citizens attacking targets inside their own country, motivated by a homegrown grievance. Terrorism carried out by people in their own country is:",
+      "choices": [
+        "State-sponsored terrorism",
+        "International terrorism",
+        "Domestic terrorism",
+        "A covert attack"
+      ],
+      "answer": 2,
+      "explanation": "Domestic terrorism is carried out by people in their own country, against their own country's targets.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "Follow the money, investigators say: the group's weapons, training, and funding all trace back to a national government that keeps close ties with it. Terrorism funded and supported by a nation in this way is:",
+      "choices": [
+        "Domestic terrorism",
+        "State-sponsored terrorism",
+        "International terrorism",
+        "A lone wolf attack"
+      ],
+      "answer": 1,
+      "explanation": "State-sponsored terrorism is funded and/or supported by nations that hold close ties with terrorist groups.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "The attack came with no warning at all — no chatter, no claim, nothing: the public safety community had no prior knowledge of its time, its location, or even what kind of attack it would be. An act like that is described as:",
+      "choices": [
+        "Contagious",
+        "Domestic",
+        "Covert",
+        "Persistent"
+      ],
+      "answer": 2,
+      "explanation": "A covert attack is one in which the public safety community generally has no prior knowledge of the time, location, or nature of the attack.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "Command holds all crews back after the first explosion — experience says the scene itself may be the trap, with a second explosive timed to go off after responders arrive and aimed at them. That follow-up explosive is called a:",
+      "choices": [
+        "Special Atomic Demolition Munition",
+        "Secondary device",
+        "Dirty bomb",
+        "Point of distribution"
+      ],
+      "answer": 1,
+      "explanation": "A secondary device is an explosive used by terrorists that is set to explode after the initial bomb — often targeting the responders drawn to the first scene.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "The plot, as investigators reconstruct it, hinged on how the agent would be spread: poisoning the water supply, or aerosolizing the agent into a building's ventilation system so everyone inside breathes it. The means by which a terrorist spreads an agent in this way is called:",
+      "choices": [
+        "Incubation",
+        "Dissemination",
+        "Off-gassing",
+        "Weaponization"
+      ],
+      "answer": 1,
+      "explanation": "Dissemination is the means by which a terrorist will spread an agent — for example, poisoning the water supply or aerosolizing the agent into the air or ventilation system of a building.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "The hazmat officer's report has to state, for each patient, exactly how the toxic substance got into the body — inhaled, absorbed through skin, ingested, or injected. The manner by which a toxic substance enters the body is called the:",
+      "choices": [
+        "Incubation",
+        "Vapor hazard",
+        "Route of exposure",
+        "Dissemination"
+      ],
+      "answer": 2,
+      "explanation": "Route of exposure is the manner by which a toxic substance enters the body.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "Two agents were released in training scenarios. One evaporated off the pavement in minutes; the other is still sitting on the surface hours later, still a contact hazard. The property that describes how long a chemical agent stays on a surface before it evaporates is its:",
+      "choices": [
+        "Persistency",
+        "Route of exposure",
+        "Volatility",
+        "Vapor hazard"
+      ],
+      "answer": 0,
+      "explanation": "Persistency describes how long a chemical agent will stay on a surface before it evaporates — the longer it persists, the longer the surface remains a contact hazard.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "For this agent, the danger isn't touching it — it's breathing it. The warning on the board describes the danger posed by an agent that enters the body through the respiratory tract. That danger is termed a:",
+      "choices": [
+        "Contact hazard",
+        "Cross-contamination",
+        "Vapor hazard",
+        "Route of exposure"
+      ],
+      "answer": 2,
+      "explanation": "A vapor hazard is the danger posed by an agent that enters the body through the respiratory tract.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "This agent gives off little or no vapor, so breathing is not the main worry — the danger is getting it on your skin, since the skin is its primary route into the body. That skin-entry danger, also called a skin hazard, is a:",
+      "choices": [
+        "Dissemination",
+        "Off-gassing",
+        "Vapor hazard",
+        "Contact hazard"
+      ],
+      "answer": 3,
+      "explanation": "A contact hazard is the danger posed by a chemical whose primary route of entry into the body is through the skin — posed by an agent that gives off very little or no vapors.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "In the decon corridor, a monitor alarms near a patient who is already out of the hot zone: his contaminated clothing is still releasing agent into the air around him. That release of an agent after exposure — for example, from an exposed person's clothes — is called:",
+      "choices": [
+        "Cross-contamination",
+        "Aging",
+        "Off-gassing",
+        "Decay"
+      ],
+      "answer": 2,
+      "explanation": "Off-gassing is the release of an agent after exposure, such as from a person's clothes that have been exposed to the agent — one reason patients are decontaminated before entering treatment areas.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "A firefighter who helped carry a contaminated patient — without touching the agent itself — now tests positive for contamination, picked up purely from contact with the patient. Contamination transferred from one person to another like this is called:",
+      "choices": [
+        "Cross-contamination",
+        "Dissemination",
+        "Incubation",
+        "Off-gassing"
+      ],
+      "answer": 0,
+      "explanation": "Cross-contamination occurs when a person is contaminated by an agent as a result of coming in contact with another contaminated person.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "After the incident, the county opens schools and fire stations across town — existing facilities, pressed into service — where residents line up to receive antibiotics, antidotes, and vaccinations. Mass distribution sites of this kind are called:",
+      "choices": [
+        "Syndromic surveillance sites",
+        "Points of distribution",
+        "Secondary devices",
+        "Staging areas"
+      ],
+      "answer": 1,
+      "explanation": "Points of distribution are existing facilities used as mass distribution sites for antibiotics, antidotes, vaccinations, and other medications and supplies during an emergency.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    },
+    {
+      "question": "The lab work in the seized facility tells the story: a germ that normally causes disease in nature had been cultivated, grown in bulk, and altered to maximize how much of the target population it would infect. Turning a naturally occurring biologic agent into a weapon in this way is called:",
+      "choices": [
+        "Syndromic surveillance",
+        "Dissemination",
+        "A weapon of mass destruction",
+        "Weaponization"
+      ],
+      "answer": 3,
+      "explanation": "Weaponization is the creation of a weapon from a biologic agent that is generally found in nature — the agent is cultivated, synthesized, and/or mutated to maximize the target population's exposure to the germ.",
+      "source": "Flashcards — Chapter 41",
+      "topic": "Terrorism and WMD concepts",
+      "topic_n": 7
+    }
+  ]
+}

@@ -1,0 +1,1080 @@
+{
+  "questions": [
+    {
+      "question": "At an industrial explosion scene, the hazmat team is working in the hot zone and visually examining the containers stored there. Corrosives such as acids, bases, or oxidizers are stored in which type of drum?",
+      "choices": [
+        "Polyethylene",
+        "Steel",
+        "Cardboard",
+        "Nickel"
+      ],
+      "answer": 0,
+      "explanation": "Corrosive materials such as acids, bases, and oxidizers are stored in polyethylene drums.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "Continuing their visual examination of the containers at the facility, the hazmat team notes the stored oxygen. Oxygen is stored in which type of container?",
+      "choices": [
+        "Drum",
+        "Cylinder",
+        "Intermodal tank",
+        "Carboy"
+      ],
+      "answer": 1,
+      "explanation": "Oxygen is a compressed gas, and compressed gases are stored in cylinders.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "After lifting a patient in the hot zone, the hazmat team finds a small pesticide bag underneath him. Which of the following is a requirement when labeling pesticide bags?",
+      "choices": [
+        "Permissible exposure limits",
+        "Routes of entry",
+        "The EPA establishment number",
+        "Contact information for the responsible party"
+      ],
+      "answer": 2,
+      "explanation": "Pesticide bag labels are required to carry the EPA establishment number.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "The incident commander arrives with a notebook containing basic information about a substance's chemical makeup, the potential hazard it presents, appropriate first aid for an exposure, and other data for safe handling. This information is found in which resource?",
+      "choices": [
+        "Placards",
+        "Labels",
+        "Emergency Response Guidebook (ERG)",
+        "Material Safety Data Sheet (MSDS)"
+      ],
+      "answer": 3,
+      "explanation": "The MSDS (also called a safety data sheet) is the manufacturer's form that carries a chemical's composition, hazards, emergency response, and safe-handling information.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "You arrive at a rollover involving a semitrailer showing a red placard numbered 1202, which the Emergency Response Guidebook identifies as diesel fuel. Before you rely on that, how can you verify what the tanker actually contains?",
+      "choices": [
+        "Rely on the four-digit placard number by itself",
+        "Check the shipping papers in the cab of the truck",
+        "Ask bystanders what the truck was carrying",
+        "Judge the contents by the color of the placard alone"
+      ],
+      "answer": 1,
+      "explanation": "The placard number gives only a general idea of the contents; the specific information is on the shipping papers in the cab, also called bills of lading or freight bills.",
+      "source": "Case Study — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "At a hazmat scene you have to call containers by the right class. Three of these are bulk storage containers, and three are nonbulk storage vessels. Sort each one.",
+      "columns": [
+        "Bulk storage container",
+        "Nonbulk storage vessel"
+      ],
+      "rows": [
+        {
+          "text": "A fixed tank holding 5,000 gallons of solvent",
+          "answer": 0
+        },
+        {
+          "text": "A rail tank car",
+          "answer": 0
+        },
+        {
+          "text": "An intermodal tank",
+          "answer": 0
+        },
+        {
+          "text": "A drum of industrial cleaner on a loading dock",
+          "answer": 1
+        },
+        {
+          "text": "A compressed gas cylinder",
+          "answer": 1
+        },
+        {
+          "text": "A glass carboy of acid",
+          "answer": 1
+        }
+      ],
+      "explanation": "Bulk storage containers are the large vessels: fixed tanks, highway cargo tanks, rail tank cars, totes, and intermodal tanks. Nonbulk storage vessels are the ordinary commercial packaging — drums, bags, cylinders, carboys, and cryogenic containers. Both classes count as containers; the class tells the crew the scale of what they are dealing with.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "In a storeroom you find a row of glass jugs of acid, each holding about 10 gallons, with narrow necks and handles for carrying. You radio in the spill report and describe those jugs as:",
+      "choices": [
+        "Carboys",
+        "Drums",
+        "Cylinders",
+        "Intermodal tanks"
+      ],
+      "answer": 0,
+      "explanation": "Carboys are glass, plastic, or steel containers holding from 5 to 15 gallons (19 to 57 L) — the handled jugs commonly used for acids and other chemicals in smaller quantities.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "At the port, a sealed tank is lifted off a ship and set straight onto a truck chassis, and later onto a rail car, without the product inside ever being transferred. A tank built to travel that way between ship, rail, and truck is an:",
+      "choices": [
+        "Carboy",
+        "Drum",
+        "Intermodal tank",
+        "Cylinder"
+      ],
+      "answer": 2,
+      "explanation": "Intermodal tanks are shipping and storage vessels built to move between transport modes — ship, rail, and highway — without the product being transferred, and they may be pressurized or nonpressurized.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "The plant's fixed tank holds 5,000 gallons of solvent, and it sits in the same class as the highway cargo tanks and rail tank cars that serve the site. For your report, vessels of that scale are classed as:",
+      "choices": [
+        "Nonbulk storage vessels",
+        "Carboys",
+        "Drums",
+        "Bulk storage containers"
+      ],
+      "answer": 3,
+      "explanation": "Bulk storage containers are the large containers other than nonbulk storage containers — fixed tanks, highway cargo tanks, rail tank cars, totes, and intermodal tanks.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "On the loading dock, the day's chemicals sit in drums, bags, compressed gas cylinders, and a cryogenic container — ordinary commercial packaging of solvents and industrial cleaners. Containers of that class are:",
+      "choices": [
+        "Bulk storage containers",
+        "Intermodal tanks",
+        "Nonbulk storage vessels",
+        "Secondary containment"
+      ],
+      "answer": 2,
+      "explanation": "Nonbulk storage vessels are any containers other than bulk storage containers, such as drums, bags, compressed gas cylinders, and cryogenic containers holding common commercial chemicals.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "A storage tank springs a leak at a facility, but the product never reaches the storm drain: the engineered berm wall built around the tank catches and holds the entire spill. That backup system is the tank's:",
+      "choices": [
+        "Decontamination",
+        "Secondary containment",
+        "A control zone",
+        "A staging area"
+      ],
+      "answer": 1,
+      "explanation": "Secondary containment is an engineered method — a berm, dike, or enclosure — built to control a spilled or released product if the main containment vessel fails.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "A cylinder is leaking a gas that is toxic enough to kill with a short exposure. Because of what the substance itself can do to anyone who contacts it, that gas is classified as a:",
+      "choices": [
+        "Hazardous material",
+        "Container",
+        "Placard",
+        "Drum"
+      ],
+      "answer": 0,
+      "explanation": "A hazardous material is any substance that is toxic, poisonous, radioactive, flammable, or explosive and causes injury or death with exposure. The cylinder is only the container; the gas inside is the hazardous material.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat containers and identification",
+      "topic_n": 1
+    },
+    {
+      "question": "Patients from the industrial explosion have been decontaminated by the hazmat team and brought to you in the staging area. How should you continue their care?",
+      "choices": [
+        "Begin as if they have not received any treatment",
+        "Treat the airway only",
+        "Apply splints and bandages",
+        "Take vital signs and provide transport"
+      ],
+      "answer": 0,
+      "explanation": "Once decontaminated patients reach you, you begin care as if they have not received any treatment, rather than assuming the hazmat team's initial care was complete.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "Which control zone at a hazmat incident includes the area immediately surrounding the release — the most contaminated area, and the area the hazmat team works in?",
+      "choices": [
+        "Warm zone",
+        "Hot zone",
+        "Contamination zone",
+        "Outer perimeter"
+      ],
+      "answer": 1,
+      "explanation": "The hot zone is the area immediately surrounding a hazardous materials spill or incident site; it is the most contaminated area and entry requires appropriate protective clothing and approval.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "At this hazmat incident, in which control zone would you find the staging area for EMS?",
+      "choices": [
+        "Hot zone",
+        "Contamination zone",
+        "Cold zone",
+        "Outer perimeter"
+      ],
+      "answer": 2,
+      "explanation": "The cold zone is the safe area where the incident commander, the command post, EMS providers, and other support functions are located.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "Put these materials in order by their toxicity level, from the least hazardous to health to the most hazardous.",
+      "options": [
+        "A material that is highly hazardous to health",
+        "A material that poses a minimal health risk",
+        "A material that is extremely hazardous to health — contact requires full protective gear with no skin exposed",
+        "A material that is mildly hazardous to health"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "Toxicity levels run from Level 0, a minimal health risk, through Level 1 (mildly hazardous) and Level 2 (highly hazardous), up to Level 3 — extremely hazardous, where contact requires full protective gear with no skin surface exposed. The level describes what the material itself can do to you, which is what drives the protective equipment decision.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "You may need to call CHEMTREC for more information about a potential exposure. Which set of information should you have ready for that call?",
+      "choices": [
+        "Only the patient's name, age, and chief complaint",
+        "The chemical name if known, your name and callback number, the incident location, and the container type",
+        "The receiving hospital's bed availability",
+        "The truck driver's insurance and license information"
+      ],
+      "answer": 1,
+      "explanation": "CHEMTREC needs the chemical(s) involved if known, the caller's name and callback number, the location of the incident, the container type, vehicle markings, the shipper or manufacturer, the carrier, the recipient, and the local conditions.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "As an EMT at a hazmat incident, what is your role?",
+      "choices": [
+        "Enter the hot zone and begin patient care alongside the hazmat team",
+        "Decontaminate patients inside the warm zone",
+        "Approach the containers yourself to identify the chemicals",
+        "Report to a designated area outside the hot and warm zones and provide triage, treatment, transport, or rehabilitation when the hazmat team brings patients to you"
+      ],
+      "answer": 3,
+      "explanation": "The EMT's job at a hazmat incident is to stay outside the hot and warm zones and provide triage, treatment, transport, or rehabilitation for patients the hazmat team brings out.",
+      "source": "Assessment in Action — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "You finish running patients through the decontamination corridor and step out toward the command post and the waiting ambulances. The zone you have been working in — between the contaminated area and the clean support area — is the:",
+      "choices": [
+        "Warm zone",
+        "Hot zone",
+        "Cold zone",
+        "Rehabilitation area"
+      ],
+      "answer": 0,
+      "explanation": "The warm zone is the area between the hot zone and the cold zone, and it is where the decontamination corridor is set up. The hot zone is the contaminated area; the cold zone holds command and support.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "Two references sit open on the hood of the command vehicle. One tells you how much of a health risk the spilled chemical itself poses. The other — the one you are reading — tells you how much protective equipment a responder needs to work around that chemical safely. The reference you are reading gives the:",
+      "choices": [
+        "Toxicity levels",
+        "Control zones",
+        "Personal protective equipment levels",
+        "Secondary containment"
+      ],
+      "answer": 2,
+      "explanation": "Personal protective equipment levels indicate the amount and type of protective equipment an individual needs to avoid injury during contact with a hazardous material. Toxicity levels — the other reference — describe the health risk posed by the material itself.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "A valve fails at a chemical plant and chlorine gas escapes the tank and drifts beyond the fence line — it is no longer contained or isolated. At that point, the call has become a:",
+      "choices": [
+        "Closed incident",
+        "Open incident",
+        "Mass-casualty incident",
+        "Hazardous materials incident"
+      ],
+      "answer": 3,
+      "explanation": "A hazardous materials incident is an incident in which a hazardous material is no longer properly contained and isolated. Open or closed describes the incident's status; what makes it a hazmat incident is the escaped material.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Hazmat zones, toxicity, and the EMT's role",
+      "topic_n": 2
+    },
+    {
+      "question": "You arrive at a disaster and are told to take your assignment from Operations. Operations, Planning, Logistics, and Finance/Administration each have a section chief, and all four chiefs report to one incident commander. The management system organizing the response this way is the:",
+      "choices": [
+        "National Incident Management System",
+        "START triage",
+        "Incident command system",
+        "Unified command system"
+      ],
+      "answer": 2,
+      "explanation": "The incident command system is the system used to manage disasters and mass-casualty incidents, in which the section chiefs — finance/administration, logistics, operations, and planning — report to the incident commander. NIMS is the broader national framework that the system operates inside.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "A flood response brings together city crews, a state task force, a federal team, and private contractors, and all of them have to prepare, respond, and recover inside one common framework so they can work together. That Department of Homeland Security framework is the:",
+      "choices": [
+        "Incident command system",
+        "National Incident Management System",
+        "Unified command system",
+        "Single command system"
+      ],
+      "answer": 1,
+      "explanation": "The National Incident Management System (NIMS) is the Department of Homeland Security system designed so that federal, state, and local governments, along with private-sector and nongovernmental organizations, can prepare for, prevent, respond to, and recover from domestic incidents regardless of cause, size, or complexity.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "A small warehouse fire involves one fire department in one jurisdiction, and the battalion chief alone is placed in charge of the whole response. Because only one agency and one jurisdiction are involved, this arrangement is a:",
+      "choices": [
+        "Single command system",
+        "Unified command system",
+        "Span of control",
+        "Incident command system"
+      ],
+      "answer": 0,
+      "explanation": "A single command system is a command system in which one person is in charge, generally used with small incidents involving only one agency or jurisdiction. When several agencies or jurisdictions share an incident, command becomes unified instead.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each incident by the command system running it: one person in charge for a single agency or jurisdiction, or the chiefs of several agencies and jurisdictions managing it together.",
+      "targets": [
+        "Single command",
+        "Unified command"
+      ],
+      "items": [
+        {
+          "text": "One fire department handles a small warehouse fire in its own jurisdiction, with the battalion chief in charge",
+          "target": 0
+        },
+        {
+          "text": "A plant explosion on a county line is managed jointly by fire, police, and hazmat chiefs from both counties",
+          "target": 1
+        },
+        {
+          "text": "A single agency runs a minor incident with one person in charge",
+          "target": 0
+        },
+        {
+          "text": "City, county, and state agencies share command of a large flood response",
+          "target": 1
+        },
+        {
+          "text": "One jurisdiction's chief alone directs a small response",
+          "target": 0
+        },
+        {
+          "text": "The responsible agencies jointly run a multi-jurisdiction hazmat incident",
+          "target": 1
+        }
+      ],
+      "explanation": "A single command system puts one person in charge and fits small incidents involving one agency or jurisdiction. A unified command system is used when several agencies or jurisdictions share a larger incident, so the responsible chiefs manage it together instead of competing for control.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Chief Alvarez arrives at the incident, takes charge, announces the objectives and priorities for the response, and has a plan developed to carry them out. In the NIMS structure, the position she is filling is:",
+      "choices": [
+        "Operations",
+        "Command",
+        "Planning",
+        "Logistics"
+      ],
+      "answer": 1,
+      "explanation": "In NIMS, command is the position that oversees the incident, establishes the objectives and priorities, and develops a response plan. The other sections work underneath those objectives — command is where they are set.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "The objectives are set and the plan is approved. Now one section has to take those orders out to the field and put crews to work actually resolving the incident. That section is:",
+      "choices": [
+        "Planning",
+        "Logistics",
+        "Operations",
+        "Finance/administration"
+      ],
+      "answer": 2,
+      "explanation": "Operations is the incident command position that carries out the orders of the commander to help resolve the incident — the section doing the hands-on work the plan calls for.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Situation reports keep flowing in, and one section has to turn them into the written plan that will resolve the incident over the next operational period. That section is:",
+      "choices": [
+        "Operations",
+        "Logistics",
+        "Command",
+        "Planning"
+      ],
+      "answer": 3,
+      "explanation": "Planning is the incident command position that ultimately produces the plan to resolve an incident, building it from the situation information gathered as the incident develops.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Ten hours into a wildfire response, crews are running low on foam, fuel, and food, and spare radios are needed at the line. The section responsible for procuring and stockpiling the equipment and supplies to keep the response going is:",
+      "choices": [
+        "Finance/administration",
+        "Logistics",
+        "Planning",
+        "Operations"
+      ],
+      "answer": 1,
+      "explanation": "Logistics is the incident command position that helps procure and stockpile equipment and supplies during an incident — the section that keeps the operation fed, fueled, and equipped.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Every overtime hour, equipment rental, and supply purchase at a long incident has to be tracked so the agency can account for the money and seek reimbursement afterward. The section keeping that accounting is:",
+      "choices": [
+        "Logistics",
+        "Planning",
+        "Operations",
+        "Finance/administration"
+      ],
+      "answer": 3,
+      "explanation": "Finance/administration is the incident command position responsible for accounting of all expenditures during an incident — the cost record that lets the agency recover what it spent.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "At the morning briefing, command hands every section chief a document stating the general objectives for the next operational period and the overall strategy for managing the incident. That document is the:",
+      "choices": [
+        "Incident action plan",
+        "Incident command system",
+        "Span of control",
+        "Termination of command"
+      ],
+      "answer": 0,
+      "explanation": "An incident action plan is an oral or written plan stating the general objectives that reflect the overall strategy for managing an incident — the document each operational period is run from.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "The incident is over, the objectives are met, and the incident command structure itself is formally stood down and dissolved. That closing of the command structure is called:",
+      "choices": [
+        "Demobilization",
+        "Freelancing",
+        "Termination of command",
+        "Unified command system"
+      ],
+      "answer": 2,
+      "explanation": "Termination of command is the end of the incident command structure when an incident draws to a close. Demobilization is the related process of sending the responders themselves back to their facilities.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "A supervisor at a structure fire is trying to direct twelve subordinates at once and is losing track of who is doing what. Command splits his group in two and assigns a second supervisor, because no supervisor should have that many people reporting directly to him. The principle behind the fix is:",
+      "choices": [
+        "Freelancing",
+        "Unified command system",
+        "Incident action plan",
+        "Span of control"
+      ],
+      "answer": 3,
+      "explanation": "Span of control describes the number of subordinate positions under a supervisor; the ideal ratio is about one supervisor for five subordinates. Twelve people reporting to one supervisor breaks that principle, which is why command split the group.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "question": "Two engine companies at a fire pick their own assignments without checking with command. Both end up at the same hydrant while an entire sector goes uncovered, and the response turns inefficient. Command has a name for this breakdown:",
+      "choices": [
+        "Span of control",
+        "Demobilization",
+        "Freelancing",
+        "Secondary triage"
+      ],
+      "answer": 2,
+      "explanation": "Freelancing occurs when individual units or organizations make independent — and often inefficient — decisions about the next appropriate action instead of working through command. It breaks accountability and leaves gaps, like the uncovered sector here.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command structure",
+      "topic_n": 3
+    },
+    {
+      "format": "options-table",
+      "question": "Two supervisors at a mass-casualty incident divide the work between them. Three of these duties belong to the extrication supervisor, and two belong to the staging supervisor. Sort each duty.",
+      "columns": [
+        "Extrication supervisor",
+        "Staging supervisor"
+      ],
+      "rows": [
+        {
+          "text": "Works out which hydraulic tools and how much cribbing a rescue will need",
+          "answer": 0
+        },
+        {
+          "text": "Decides whether a second rescue company is needed for the extrication",
+          "answer": 0
+        },
+        {
+          "text": "Determines the equipment and resources a special rescue requires before it starts",
+          "answer": 0
+        },
+        {
+          "text": "Logs each arriving unit in and sends units forward only as command calls for them",
+          "answer": 1
+        },
+        {
+          "text": "Picks out the lot where incoming apparatus waits",
+          "answer": 1
+        }
+      ],
+      "explanation": "The extrication supervisor — the rescue officer — determines the type of equipment and resources an extrication or special rescue needs. The staging supervisor runs the staging area: choosing where units wait, logging them in, and sending them forward only when command calls.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Fire crews are coming off the line hot, dehydrated, and due for medical checks before they can work again. One supervisor is assigned to set up the shaded rest area where they will recover, get fluids, and be monitored. That supervisor is the:",
+      "choices": [
+        "Rehabilitation supervisor",
+        "Staging supervisor",
+        "Treatment supervisor",
+        "Morgue supervisor"
+      ],
+      "answer": 0,
+      "explanation": "The rehabilitation supervisor establishes the rehabilitation area, which provides protection for responders from the elements and the situation, along with rest, fluids, and medical monitoring between work cycles.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Patients from a bus crash are arriving at the collection point faster than anyone is sorting them. Command puts one person in charge of the sorting operation itself — directing the crews who assign each patient a triage category. That person is the:",
+      "choices": [
+        "Triage supervisor",
+        "Treatment supervisor",
+        "Transportation supervisor",
+        "Staging supervisor"
+      ],
+      "answer": 0,
+      "explanation": "The triage supervisor is in charge of the incident command triage sector in a mass-casualty incident and directs the sorting of patients into triage categories, so the sorting runs as one organized operation rather than crew by crew.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Apparatus keep arriving at a fire with nowhere to go. A supervisor picks out a lot two blocks away, logs each unit in as it arrives, and sends units forward to the scene only as command calls for them. That supervisor is the:",
+      "choices": [
+        "Rehabilitation supervisor",
+        "Staging supervisor",
+        "Liaison officer",
+        "Treatment supervisor"
+      ],
+      "answer": 1,
+      "explanation": "The staging supervisor locates the staging area and tracks unit arrival and deployment from it, holding resources ready until command calls them forward.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Under the treatment-area tent, tagged patients are accumulating and the EMTs and paramedics working there need direction. A physician takes charge of the area and directs the providers caring for those patients. She is serving as the:",
+      "choices": [
+        "Triage supervisor",
+        "Staging supervisor",
+        "Treatment supervisor",
+        "Morgue supervisor"
+      ],
+      "answer": 2,
+      "explanation": "The treatment supervisor, usually a physician, is in charge of and directs the EMS providers working at the treatment area in a mass-casualty incident.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Patients in the treatment area are packaged and ready, ambulances are lined up, and someone has to match each patient to an ambulance and keep the flow to the hospitals organized. The person in charge of that sector is the:",
+      "choices": [
+        "Staging supervisor",
+        "Treatment supervisor",
+        "Triage supervisor",
+        "Transportation supervisor"
+      ],
+      "answer": 3,
+      "explanation": "The transportation supervisor is in charge of the transportation sector and assigns patients from the treatment area to waiting ambulances, matching patients to units and destinations.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "A television crew at the tape line is pressing your crew for details about the incident. You send them to the one person designated to speak for the incident — the role that keeps the public informed and handles the media. That role is the:",
+      "choices": [
+        "Liaison officer",
+        "Public information officer",
+        "Safety officer",
+        "Incident commander"
+      ],
+      "answer": 1,
+      "explanation": "The public information officer is the person who keeps the public informed and relates information to the media. Crews refer reporters to the public information officer so the public gets one accurate account instead of fragments.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "A crew starts to enter a building whose roof is visibly sagging. One official on scene has the authority to halt that entry on the spot — over the crew's objections — purely because of the danger to responders. That official is the:",
+      "choices": [
+        "Liaison officer",
+        "Staging supervisor",
+        "Public information officer",
+        "Safety officer"
+      ],
+      "answer": 3,
+      "explanation": "The safety officer monitors the scene for conditions or operations that may present a hazard to responders and may stop an operation when responder safety is an issue — the one role that carries that stop authority.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Fire, police, EMS, and the utility company are all working the same incident, and their requests and updates keep getting lost in side conversations. Command designates one person as the point of contact who relays information, concerns, and requests among all the responding agencies. That role is the:",
+      "choices": [
+        "Liaison officer",
+        "Public information officer",
+        "Safety officer",
+        "Staging supervisor"
+      ],
+      "answer": 0,
+      "explanation": "The liaison officer relays information, concerns, and requests among the responding agencies, giving each agency one point of contact instead of a tangle of side conversations. The public information officer faces outward, toward the public and the media.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "Every section chief at the plant fire — operations, planning, logistics, finance — ultimately answers to one individual in the field who holds overall command of the incident. That individual is the:",
+      "choices": [
+        "Operations section chief",
+        "Command post",
+        "Incident commander",
+        "Triage supervisor"
+      ],
+      "answer": 2,
+      "explanation": "The incident commander is the individual who has overall command of the incident in the field. The command post is the place he works from; the commander is the person.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "A building collapse has left multiple victims dead, and the bodies have to be identified, documented, and released in coordination with the medical examiner, the coroner, and law enforcement. The incident command role assigned to coordinate that work is the:",
+      "choices": [
+        "Treatment supervisor",
+        "Rehabilitation supervisor",
+        "Transportation supervisor",
+        "Morgue supervisor"
+      ],
+      "answer": 3,
+      "explanation": "The morgue supervisor works with area medical examiners, coroners, and law enforcement agencies to coordinate the disposition of the dead victims of an incident.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Incident command roles",
+      "topic_n": 4
+    },
+    {
+      "question": "After two air bottles, firefighters rotate out of the work area to a designated spot where they rest, take fluids, and are medically monitored before going back in — and are checked again as they leave the scene. That area is the:",
+      "choices": [
+        "Treatment area",
+        "Transportation area",
+        "Rehabilitation area",
+        "Casualty collection area"
+      ],
+      "answer": 2,
+      "explanation": "The rehabilitation area provides protection and treatment to firefighters and other responders, who are medically monitored there as they enter and leave the scene. It serves the responders; the treatment area serves the patients.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI areas and facilities",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "A patient at a mass-casualty incident passes through a set of areas on the way to definitive care. Put the areas in the order the patient moves through them, from first to last.",
+      "options": [
+        "Transportation area — the patient is matched to an ambulance for the trip in",
+        "Receiving hospital",
+        "Triage area — the patient is sorted and tagged",
+        "Treatment area — the patient is reassessed, treated, and monitored"
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "explanation": "The flow never changes: patients are sorted and tagged in the triage area, reassessed and treated in the treatment area, matched to ambulances in the transportation area, and delivered to a receiving hospital. Each supervisor in the chain — triage, treatment, transportation — owns one step of that flow.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI areas and facilities",
+      "topic_n": 5
+    },
+    {
+      "question": "Patients who have been triaged and tagged are gathered under one tent, where they are reassessed, treated, and monitored while they wait for transport to a hospital. That tent area is the:",
+      "choices": [
+        "Treatment area",
+        "Transportation area",
+        "Casualty collection area",
+        "Rehabilitation area"
+      ],
+      "answer": 0,
+      "explanation": "The treatment area is where patients, after triage and priority assignment, are reassessed, treated, and monitored until transport to the hospital.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI areas and facilities",
+      "topic_n": 5
+    },
+    {
+      "question": "The city's, the county's, and the railroad's spokespersons are giving out conflicting numbers, so the incident commander designates one room where all of them will work together and put out a single, consistent account of the incident. That designated area is the:",
+      "choices": [
+        "Joint information center",
+        "Command post",
+        "Casualty collection area",
+        "Staging area"
+      ],
+      "answer": 0,
+      "explanation": "A joint information center is the area designated by the incident commander or a designee where public information officers from multiple agencies distribute information about the incident — one place, so the agencies speak with one voice.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI areas and facilities",
+      "topic_n": 5
+    },
+    {
+      "question": "Physicians, nurses, and other hospital staff drive out to the disaster and set up their own area near the scene, where patients can receive further triage and medical care beyond what the field treatment area provides. That area is a:",
+      "choices": [
+        "Treatment area",
+        "Casualty collection area",
+        "Joint information center",
+        "Rehabilitation area"
+      ],
+      "answer": 1,
+      "explanation": "A casualty collection area is set up by physicians, nurses, and other hospital staff near a major disaster scene, where patients can receive further triage and medical care.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI areas and facilities",
+      "topic_n": 5
+    },
+    {
+      "question": "You are sent to find the incident commander and are directed to the designated field headquarters where he and his support staff are running the incident. That location is the:",
+      "choices": [
+        "Joint information center",
+        "Staging area",
+        "Command post",
+        "Cold zone"
+      ],
+      "answer": 2,
+      "explanation": "The command post is the designated field command center where the incident commander and support staff are located — the fixed place to find command at an incident.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI areas and facilities",
+      "topic_n": 5
+    },
+    {
+      "question": "You and your partner are the first crew at a multivehicle collision with at least two patients and limited personnel on hand. What is your first step in patient care?",
+      "choices": [
+        "Complete a full secondary assessment of the semi driver before checking anyone else",
+        "Transport the first patient you reach, then return for the others",
+        "Wait for backup to arrive before touching any patient",
+        "Triage the patients — rapidly assess the ABCs on each patient, treat any immediate life threat, and set priorities using triage principles"
+      ],
+      "answer": 3,
+      "explanation": "With at least two patients and limited resources, triage is needed: rapidly assess the ABCs on each patient, treat immediate life threats if there are adequate providers, and otherwise use triage principles to decide who is treated and who is not salvageable.",
+      "source": "Case Study — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "The semi driver is conscious, alert, and oriented, reports no major pain, and has a patent airway, breathing, and circulation. You leave him lying at a safe distance from the truck while you help with the van's six passengers. Which triage tag do you assign him?",
+      "choices": [
+        "Red tag",
+        "Green tag",
+        "Yellow tag",
+        "Black tag"
+      ],
+      "answer": 1,
+      "explanation": "Green is the 'walking wounded' category — patients with minor injuries and no immediate need for treatment, a third priority who may not even need transport.",
+      "source": "Case Study — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "format": "dd-label",
+      "question": "At this mass-casualty incident, label each patient: red tag — immediate, a critical or unstable patient who needs treatment and transport first — or not red tag.",
+      "labels": [
+        "Red tag — immediate",
+        "Not red tag"
+      ],
+      "items": [
+        {
+          "text": "A patient with an open chest injury and compromised breathing",
+          "label": 0
+        },
+        {
+          "text": "An adult breathing 36 times a minute",
+          "label": 0
+        },
+        {
+          "text": "A patient with uncontrolled bleeding and no radial pulse",
+          "label": 0
+        },
+        {
+          "text": "A patient with a minor fracture and no other complaints",
+          "label": 1
+        },
+        {
+          "text": "A walking patient with a sprained ankle",
+          "label": 1
+        },
+        {
+          "text": "A patient who is dead on arrival",
+          "label": 1
+        }
+      ],
+      "explanation": "Red marks the critical or unstable patient — compromised airway, breathing, or circulation, like the open chest injury, the respiratory rate of 36, or the absent radial pulse with uncontrolled bleeding. Minor injuries and the walking wounded are lower priorities, and a patient dead on arrival is tagged black, not red.",
+      "source": "Case Study — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following patients fits the yellow triage category?",
+      "choices": [
+        "A patient with significant orthopaedic injuries and no airway compromise, whose care can be delayed",
+        "A patient with severe burns and a compromised airway",
+        "A patient with minor soft-tissue injuries who can walk",
+        "A patient in cardiac arrest"
+      ],
+      "answer": 0,
+      "explanation": "Yellow indicates a patient whose need for treatment is less urgent, so care can be delayed until the red patients are treated; examples include significant or multiple orthopaedic injuries and less significant burns without airway compromise.",
+      "source": "Case Study — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "In what order should the triage categories be treated and transported at a mass-casualty incident?",
+      "choices": [
+        "Green first, because those patients can be cleared fastest",
+        "Black first, because those patients are the most seriously injured",
+        "Red first, then yellow, then green; black patients are treated only if resources allow without compromising the care of others",
+        "Yellow first, then red, then green"
+      ],
+      "answer": 2,
+      "explanation": "Red patients are always the first priority, followed by yellow, then green; black patients — dead or expectant — are treated only if there are sufficient resources to do so without compromising the care of others.",
+      "source": "Case Study — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "At a bus crash, you sort the adult patients with one rapid system: those who can walk are set aside as delayed, and for the rest you check respirations, perfusion, and mental status to assign each a category. A non-walking adult breathing 34 times a minute comes out as immediate under that system, which is:",
+      "choices": [
+        "JumpSTART triage",
+        "Secondary triage",
+        "Primary triage",
+        "START triage"
+      ],
+      "answer": 3,
+      "explanation": "START — Simple Triage And Rapid Treatment — sorts patients using a limited assessment of the ability to walk, respiratory status, hemodynamic status, and neurologic status. A respiratory rate over 30 is one of its immediate (red-tag) criteria.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "Among the patients at the crash is a 5-year-old who cannot walk. You sort him with the pediatric version of the adult system — the one made for children under 8 years or under 100 pounds (45 kg), with a modification for infants, who cannot ambulate on their own. That system is:",
+      "choices": [
+        "START triage",
+        "Primary triage",
+        "JumpSTART triage",
+        "Secondary triage"
+      ],
+      "answer": 2,
+      "explanation": "JumpSTART triage is the sorting system for pediatric patients younger than 8 years or weighing less than 100 pounds (45 kg), adapted from START with a minor modification for infants, who cannot walk on their own.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "In the first minutes at a mass-casualty scene, you move quickly from patient to patient, doing only the fastest checks and tagging each person with an initial priority, leaving detailed care for later. This first rapid sorting is:",
+      "choices": [
+        "Secondary triage",
+        "Primary triage",
+        "START triage",
+        "JumpSTART triage"
+      ],
+      "answer": 1,
+      "explanation": "Primary triage is the rapid categorization of patients used to locate all patients and determine an initial priority for each, with the focus on speed. Detailed reassessment and re-sorting come later, in the treatment area.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "An hour into the incident, a patient tagged as delayed in the treatment area starts to deteriorate. You reassess him and re-sort him into a higher-priority category. That re-sorting of patients as they are reassessed is:",
+      "choices": [
+        "Secondary triage",
+        "Primary triage",
+        "START triage",
+        "JumpSTART triage"
+      ],
+      "answer": 0,
+      "explanation": "Secondary triage is the type of patient sorting used in the treatment area, involving retriage of patients as they are reassessed and their priorities are updated — a patient's category can move in either direction.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "Triage systems and categories",
+      "topic_n": 6
+    },
+    {
+      "question": "You are approaching a highway collision where an 18-wheeler is on its side and a passenger van has rolled over. What is your first step on this scene?",
+      "choices": [
+        "Do a 360-degree scene size-up and maintain situational awareness, watching for hazards such as the truck's contents, spilled fluids, glass and twisted metal, downed wires, traffic, and the possibility of fire or explosion",
+        "Exit the ambulance and begin treating the closest patient",
+        "Walk up to the semitrailer to check its cargo before anything else",
+        "Direct traffic until the fire engine arrives"
+      ],
+      "answer": 0,
+      "explanation": "Scene safety comes first: a 360-degree scene size-up with situational awareness is essential because of hazards such as the truck's contents, spilled fluids, glass and twisted metal, downed electrical wires, traffic, and the possibility of fire or explosion.",
+      "source": "Case Study — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "question": "As the first crew on a scene where the number of patients outnumbers your resources, what should you do?",
+      "choices": [
+        "Treat patients in the order you happen to find them and hope help arrives",
+        "Consider it a mass-casualty incident, call for backup early, and initiate triage — extra resources can be sent back if they turn out not to be needed",
+        "Hold off on calling for help until a supervisor arrives and declares an incident",
+        "Load the first two patients and leave the rest for later-arriving units"
+      ],
+      "answer": 1,
+      "explanation": "Anytime the number of patients outnumbers your resources, consider the scene a mass-casualty incident and react accordingly; it is better to call for backup and have units return than to call too late.",
+      "source": "Case Study — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "question": "A van rollover leaves five people injured and ties up every ambulance in the county; mutual aid is called before the last patient even leaves the scene. Because of the number of patients and the demand placed on the equipment and personnel of the EMS system, the incident is declared a:",
+      "choices": [
+        "Disaster",
+        "Open incident",
+        "Mass-casualty incident",
+        "Hazardous materials incident"
+      ],
+      "answer": 2,
+      "explanation": "A mass-casualty incident is an emergency situation involving three or more patients, or one that can place great demand on the equipment or personnel of the EMS system or has the potential to produce multiple casualties.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "Three of these events are disasters, and two are mass-casualty incidents. Sort each event.",
+      "columns": [
+        "Disaster",
+        "Mass-casualty incident"
+      ],
+      "rows": [
+        {
+          "text": "A tornado knocks out the hospital's power, blocks the main roads, and leaves neighborhoods without water",
+          "answer": 0
+        },
+        {
+          "text": "Flooding disrupts a community's water supply and public functions for days",
+          "answer": 0
+        },
+        {
+          "text": "An earthquake damages infrastructure across a region, threatening public safety, lives, and property",
+          "answer": 0
+        },
+        {
+          "text": "A bus crash injures 25 people and ties up every ambulance in the county",
+          "answer": 1
+        },
+        {
+          "text": "A van rollover injures five people and demands mutual aid before the last patient leaves the scene",
+          "answer": 1
+        }
+      ],
+      "explanation": "A disaster is defined by disruption: a widespread event that breaks a community's resources and functions and threatens public safety, lives, and property. A mass-casualty incident is defined by patient load — three or more patients, or a demand that overwhelms the equipment and personnel of the EMS system. An incident can be either, or both; the label follows what defines it.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "question": "Every ambulance in your county is committed when a second serious crash is reported. Under a standing agreement, the neighboring county sends two of its ambulances into your region to cover the call. That agreement provides a:",
+      "choices": [
+        "Unified command system",
+        "Mutual aid response",
+        "Demobilization",
+        "Span of control"
+      ],
+      "answer": 1,
+      "explanation": "A mutual aid response is an agreement between neighboring EMS systems to respond to mass-casualty incidents or disasters in each other's regions when local resources are insufficient to handle the response.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "question": "Your crew's work at the disaster is finished, and command formally releases you to return to your own facility while other crews continue working. That process of sending responders back is called:",
+      "choices": [
+        "Termination of command",
+        "Freelancing",
+        "Secondary containment",
+        "Demobilization"
+      ],
+      "answer": 3,
+      "explanation": "Demobilization is the process of directing responders to return to their facilities when work at a disaster or mass-casualty incident has finished for those responders. Termination of command ends the command structure itself; demobilization sends the people home.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "question": "The fire is out, the collapsed section has been searched twice, and every occupant of the building is accounted for. The incident is contained, with no one left to find. Command can now describe it as a:",
+      "choices": [
+        "Closed incident",
+        "Open incident",
+        "Disaster",
+        "Mass-casualty incident"
+      ],
+      "answer": 0,
+      "explanation": "A closed incident is an incident that is contained, with all casualties accounted for. Until both of those things are true, the incident is still open.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    },
+    {
+      "question": "Rescue crews at a building collapse are still finding patients, parts of the structure are still coming down, and no one can yet say how many people were inside. The incident is not contained and is still producing patients. It is described as an:",
+      "choices": [
+        "Closed incident",
+        "Disaster",
+        "Open incident",
+        "Hazardous materials incident"
+      ],
+      "answer": 2,
+      "explanation": "An open incident is an incident that is not yet contained; there may be patients still to be located, and the situation may be ongoing, producing more patients.",
+      "source": "Flashcards — Chapter 40",
+      "topic": "MCI concepts and scene management",
+      "topic_n": 7
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "questions": [
+    {
+      "question": "You are treating a 56-year-old man with crushing substernal chest pain. He is ashen and sweating, breathing 28 times a minute, and you hear crackles when you listen to his lungs. His heart is failing to pump effectively, so blood is backing up instead of moving forward. That backup is what is flooding his lungs and making it so hard for him to breathe — the blood is backing up into which part of the body?",
+      "choices": [
+        "The systemic arteries",
+        "The veins of the legs",
+        "The heart",
+        "The lungs"
+      ],
+      "answer": 3,
+      "explanation": "When the heart cannot keep up, blood backs up into the lungs and fluid is forced into the air spaces — that backup is the crackles and the shortness of breath.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Cardiogenic shock and heart failure",
+      "topic_n": 1
+    },
+    {
+      "question": "The same 56-year-old man has a pulse of 140 and irregular, a blood pressure of 90/50, crackles in his lungs, and a history of a heart attack two years ago. His tissues are not getting enough oxygen because his heart's output has fallen so low. Which type of shock is he in?",
+      "choices": [
+        "Hypovolemic shock",
+        "Vasogenic shock",
+        "Neurogenic shock",
+        "Cardiogenic shock"
+      ],
+      "answer": 3,
+      "explanation": "His blood volume is not the problem — the pump itself is failing. Shock caused by low output of blood from the heart is cardiogenic shock.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Cardiogenic shock and heart failure",
+      "topic_n": 1
+    },
+    {
+      "question": "A patient whose heart muscle has been badly damaged cannot pump enough blood forward. His blood volume is normal, but because so little blood is moving, his tissues are starved of oxygen. This state — not enough oxygen delivered to the tissues because the heart's output is too low — is called:",
+      "choices": [
+        "Cardiogenic shock",
+        "Acute coronary syndrome",
+        "Pulmonary edema",
+        "Congestive heart failure"
+      ],
+      "answer": 0,
+      "explanation": "Cardiogenic shock is a state in which not enough oxygen is delivered to the tissues of the body, caused by low output of blood from the heart.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Cardiogenic shock and heart failure",
+      "topic_n": 1
+    },
+    {
+      "question": "Your patient has a failing heart, crackles in his lungs, and a blood pressure of 90/50. Which of these is the appropriate treatment for him at the EMT level?",
+      "choices": [
+        "Oxygen and transport in a position of comfort",
+        "Oxygen with his legs raised high",
+        "Oxygen and a diuretic to remove the fluid",
+        "Oxygen and nitroglycerin under the tongue"
+      ],
+      "answer": 0,
+      "explanation": "Raising his legs would push even more fluid toward his lungs, nitroglycerin would drop his already-low blood pressure further, and diuretics are not his EMT-level treatment here — oxygen and a position of comfort are.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Cardiogenic shock and heart failure",
+      "topic_n": 1
+    },
+    {
+      "question": "An older patient whose heart muscle was damaged by an earlier heart attack tells you her heart just cannot keep up the way it used to. She is short of breath, and you can hear crackles as fluid collects in her lungs. Why is fluid backing up into her lungs?",
+      "choices": [
+        "Her weakened heart cannot move blood forward fast enough, so pressure backs up and fluid is pushed into the lungs",
+        "Her lungs are producing extra fluid because of an infection in the airways",
+        "A coronary artery has suddenly blocked and is starving part of the heart muscle",
+        "Her airways have narrowed, trapping air and squeezing fluid out of the lung tissue"
+      ],
+      "answer": 0,
+      "explanation": "This is congestive heart failure: the heart loses part of its ability to pump effectively, usually because the heart muscle has been damaged, so blood backs up and fluid collects in the lungs. The pump itself is the problem — not an infection, a sudden blockage, or narrowed airways.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiogenic shock and heart failure",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "Two failing hearts, two different backup problems. For each finding, mark whether it belongs to left-sided heart failure or right-sided heart failure. Three findings belong to each.",
+      "columns": [
+        "Left-sided heart failure",
+        "Right-sided heart failure"
+      ],
+      "rows": [
+        {
+          "text": "Blood backs up into the lungs, producing crackles and shortness of breath",
+          "answer": 0
+        },
+        {
+          "text": "Blood backs up into the body's veins, producing swollen feet and ankles in a patient who sits up all day",
+          "answer": 1
+        },
+        {
+          "text": "Fluid floods the lungs, and the patient struggles to breathe lying flat",
+          "answer": 0
+        },
+        {
+          "text": "Swelling collects over the lower back in a patient who stays flat in bed all day",
+          "answer": 1
+        },
+        {
+          "text": "Pulmonary edema — fluid collecting in the air spaces of the lungs",
+          "answer": 0
+        },
+        {
+          "text": "Dependent edema — fluid collecting in whichever tissues are lowest, pulled there by gravity",
+          "answer": 1
+        }
+      ],
+      "explanation": "When the left side fails, blood backs up into the lungs: crackles, shortness of breath, and pulmonary edema. When the right side fails, blood backs up into the body's veins and fluid collects in the tissues — as dependent edema, gathering wherever gravity pulls it: feet and ankles in a patient who sits up, the lower back in a patient lying flat. It is a late sign of congestive heart failure.",
+      "topic": "Cardiogenic shock and heart failure",
+      "topic_n": 1,
+      "source": "Flashcards — Chapter 17"
+    },
+    {
+      "question": "A 65-year-old man is clutching his chest and tells you, \"This is the worst pain I've ever had in my life!\" Besides crushing chest pain, which of these findings would also fit a heart attack?",
+      "choices": [
+        "Pain that is only in his right leg",
+        "A sharp pain he can point to with one fingertip",
+        "Pain spreading into his jaw and left arm, along with nausea and sweating",
+        "Pain that gets worse every time he takes a deep breath"
+      ],
+      "answer": 2,
+      "explanation": "Heart attack pain commonly radiates to the lower jaw, arms (especially the left), back, abdomen, or neck, and often comes with nausea, vomiting, shortness of breath, sweating, irregular heartbeats, or fainting.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "A 56-year-old man with chest pain has a pulse of 140, respirations of 28, and a blood pressure of 90/50. His history includes angina, high cholesterol, and hypertension. Which pairing of a finding with his history gives the best clue about how serious his condition is?",
+      "choices": [
+        "The blood pressure of 90/50 with a history of hypertension",
+        "The pulse of 140 with a history of high cholesterol",
+        "The pulse of 140 with a history of angina",
+        "The respiratory rate of 28 with a history of angina"
+      ],
+      "answer": 0,
+      "explanation": "A man whose blood pressure normally runs high is now at 90/50 — that drop tells you his heart is failing to maintain pressure, which is the most ominous pairing here.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "Before you treat this 56-year-old chest pain patient, what other information would be most helpful in determining what treatment you can safely give him?",
+      "choices": [
+        "A detailed description of his heart attack two years ago and how it was treated",
+        "Who his doctor is and which hospital he would prefer",
+        "Whether or not he has an implanted pacemaker or an internal defibrillator",
+        "A pulse oximetry measurement and a list of his medication allergies"
+      ],
+      "answer": 3,
+      "explanation": "Oxygen saturation guides his oxygen needs, and his allergy list tells you what you can safely give — those two drive your immediate treatment decisions.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "You have worked through OPQRST on a chest pain patient — onset, provocation, quality, radiation, severity, and time. You still need his allergies, the medications he takes, his past medical history, when he last ate or drank, and what was happening when the pain began. Which mnemonic covers that part of the history?",
+      "choices": [
+        "AVPU",
+        "SAMPLE",
+        "OPQRST",
+        "DCAP-BTLS"
+      ],
+      "answer": 1,
+      "explanation": "SAMPLE is the mnemonic for the rest of the history — including medications taken today, which can change what treatment you are able to provide.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "On one shift you run two chest pain calls. The first patient's pain comes on when he climbs stairs and fades when he rests, and no heart muscle is damaged. The second patient's pain struck at rest and part of her heart muscle is dying. Different as they are, both presentations belong to a single group of problems caused by the heart muscle not getting enough blood. That group is called:",
+      "choices": [
+        "Angina pectoris",
+        "Acute myocardial infarction",
+        "Acute coronary syndrome",
+        "Cardiogenic shock"
+      ],
+      "answer": 2,
+      "explanation": "Acute coronary syndrome is the umbrella term for the group of symptoms caused by myocardial ischemia — the heart muscle not getting enough blood. It covers both ends of the range: temporary angina pain with no muscle death, and a full myocardial infarction where muscle dies.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "A man tells you that for months he has gotten a squeezing discomfort in his chest whenever he climbs the stairs, and it always fades within a few minutes once he sits down. Today the same discomfort started while he was sitting in a chair and has not faded after ten minutes of rest. Why is today's episode more concerning than his usual ones?",
+      "choices": [
+        "Pain that no longer eases with rest suggests the blockage may no longer be temporary, and heart muscle may now be dying",
+        "Pain at rest is a normal part of this condition and is actually less serious than pain with exertion",
+        "The change means the blockage has finally cleared and the heart is recovering",
+        "Pain that starts at rest means the problem is in the lungs rather than the heart"
+      ],
+      "answer": 0,
+      "explanation": "His usual episodes are angina pectoris: transient chest discomfort from a partial or temporary blockage of blood flow to the heart muscle. Angina eases with rest and no muscle dies. Pain that starts at rest and does not fade breaks that pattern and raises the concern that the blockage has become complete and muscle is dying — a heart attack.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient's coronary artery has blocked completely and stayed blocked, cutting off the blood supply to the part of the heart beyond it. Why does every minute of delay in reopening that artery matter so much?",
+      "choices": [
+        "The heart muscle beyond the blockage is dying from lack of blood, and the longer the blockage lasts, the more muscle is lost",
+        "The muscle beyond the blockage is simply resting and will recover fully whenever the blockage clears",
+        "The blocked artery slowly stretches wider, so waiting actually improves blood flow",
+        "The pain comes from the artery wall itself, and the muscle downstream is unharmed"
+      ],
+      "answer": 0,
+      "explanation": "This event is an acute myocardial infarction — a heart attack happening right now. When a coronary artery is obstructed, the heart muscle it supplies dies. 'Acute' means new and in progress, so the amount of muscle lost grows with every minute the blockage remains.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "question": "A blocked coronary artery is reopened at the hospital, but an ultrasound of the heart shows that one section of the heart wall barely moves with the rest and has thinned — that tissue died while it was starved of blood. The tissue that died is part of the:",
+      "choices": [
+        "Myocardium",
+        "Ventricle",
+        "Atrium",
+        "Aorta"
+      ],
+      "answer": 0,
+      "explanation": "The myocardium is the heart muscle — the layer of the heart wall that does the pumping work. It is the tissue that dies when its blood supply is cut off in a heart attack, which is why the affected section of wall no longer squeezes with the rest.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Recognizing a heart attack",
+      "topic_n": 2
+    },
+    {
+      "format": "build-list",
+      "question": "Before you assist any patient with any medication, you work through the safety checks in a set order. Put the checks in the order you would run them, from first to last.",
+      "options": [
+        "Right route — confirm how the medication is given",
+        "Right patient — confirm the medication is prescribed for this patient",
+        "Right time — confirm what he has already taken for this event, and when",
+        "Right medication — confirm it is the correct drug, not expired and in good condition",
+        "Right dose — confirm the correct dose and any dose limit"
+      ],
+      "order": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ],
+      "explanation": "Before assisting with any medication you must confirm it is the patient's own prescription, the dose, the route, how often it can be taken and any dose limit, whether it is expired or damaged, and what he has already taken for this event — plus the indications and any contraindications. The checks run in the same order every time: patient, medication, dose, route, time.",
+      "topic": "Nitroglycerin and medication safety",
+      "topic_n": 3,
+      "source": "Case Study — Chapter 17"
+    },
+    {
+      "question": "Specifically for nitroglycerin, one measurement is critical before you assist this chest pain patient with a dose. What must that measurement show?",
+      "choices": [
+        "His pulse is below 100 beats/min",
+        "He has not eaten anything in the last hour",
+        "His oxygen saturation is above 95%",
+        "His systolic blood pressure is adequate — above roughly 100 to 120 mm Hg, depending on local protocols"
+      ],
+      "answer": 3,
+      "explanation": "For nitroglycerin, the patient's systolic blood pressure must be above 100–120 mm Hg depending on local protocols — and you should also check for a nitroglycerin patch that may need to come off.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Nitroglycerin and medication safety",
+      "topic_n": 3
+    },
+    {
+      "question": "A chest pain patient with a blood pressure of 90/50 asks you to help him take his nitroglycerin. Why would nitroglycerin be contraindicated for this patient?",
+      "choices": [
+        "He may have taken Viagra in the last 24 hours",
+        "His blood pressure is too low",
+        "He may have already taken it three times",
+        "He may be allergic to it"
+      ],
+      "answer": 1,
+      "explanation": "At 90/50 his pressure is already too low, and nitroglycerin's vessel-widening effect would push it lower still — so the dose is held.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Nitroglycerin and medication safety",
+      "topic_n": 3
+    },
+    {
+      "question": "En route to the hospital, a chest pain patient's systolic blood pressure remains greater than 100 mm Hg, and he has already received two nitroglycerin tablets. How many total doses of nitroglycerin can generally be given?",
+      "choices": [
+        "Three total doses, unless medical control or ALS protocols authorize more",
+        "One dose — repeats are never allowed",
+        "Unlimited doses, as long as the pain continues",
+        "Six total doses as a standard rule"
+      ],
+      "answer": 0,
+      "explanation": "Generally a patient is given three total doses; paramedics in some agencies, or medical control, may authorize additional doses, especially on long transports.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Nitroglycerin and medication safety",
+      "topic_n": 3
+    },
+    {
+      "question": "You are handed a patient's nitroglycerin tablets that were poured into an unlabeled pill container some time ago and kept where light and dampness could reach them. Why is using this medication a problem?",
+      "choices": [
+        "The tablets stop working once a patient has touched them",
+        "Tablets only work if they are kept in a metal tin",
+        "Light and dampness make nitroglycerin stronger and more dangerous",
+        "Nitroglycerin loses potency over time, especially with light or dampness, and medication transferred to another container cannot be verified as the right drug, the right potency, or even his prescription"
+      ],
+      "answer": 3,
+      "explanation": "Nitroglycerin also comes as a spray EMTs may use and as paste or a patch from ALS — but tablets of unknown identity and potency, in a container that is not theirs, should never be given.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Nitroglycerin and medication safety",
+      "topic_n": 3
+    },
+    {
+      "question": "A 56-year-old man with crushing chest pain has a blood pressure of 90/50, so nitroglycerin is off the table. What is your most important initial treatment for him?",
+      "choices": [
+        "Transport only, because all other treatment is contraindicated",
+        "Administer aspirin if he is not allergic to it",
+        "Apply the AED in case he goes into cardiac arrest",
+        "Give him nitroglycerin if he denies using Viagra"
+      ],
+      "answer": 1,
+      "explanation": "Even with nitroglycerin contraindicated by his low pressure, aspirin can still be given — as long as he is not allergic to it.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Aspirin, oxygen, and ALS handoff",
+      "topic_n": 4
+    },
+    {
+      "question": "You are a first-arriving EMT with a heart attack patient, and ALS is still 10 to 15 minutes away. Besides assisting with his nitroglycerin, what else can you do for him?",
+      "choices": [
+        "Give oxygen titrated to keep his saturation between 94% and 99%, give low-dose aspirin if protocols allow and he is not allergic, keep him calm in a position of comfort, and aim for a hospital that can treat a heart attack quickly, with advance notification",
+        "Give him a full meal so he keeps his strength up",
+        "Have him walk out to the ambulance to save time",
+        "Sit back and do nothing until the paramedics arrive"
+      ],
+      "answer": 0,
+      "explanation": "Oxygen titrated to 94–99%, aspirin to keep clots from forming or enlarging, a calm patient in a position of comfort, ECG monitoring if available, ALS met en route, and early notification of a capable hospital — because many heart attack treatments are time-sensitive.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Aspirin, oxygen, and ALS handoff",
+      "topic_n": 4
+    },
+    {
+      "question": "The paramedics will arrive in a few minutes to take over your chest pain patient. What can you do to prepare for their arrival?",
+      "choices": [
+        "Continue monitoring his vital signs, his condition, and his response to treatments, and gather his demographic information, medication bottles, and anything he will need at the hospital, like eyeglasses",
+        "Remove his oxygen so the paramedics can start their own assessment fresh",
+        "Stop taking vital signs, since ALS will just retake them anyway",
+        "Move him into your personal vehicle to shorten the wait"
+      ],
+      "answer": 0,
+      "explanation": "Trends in his vitals and his response to treatment help the paramedics build their plan of care, and having his information and medication bottles ready makes the handoff seamless.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Aspirin, oxygen, and ALS handoff",
+      "topic_n": 4
+    },
+    {
+      "question": "Throughout a chest pain call you keep retaking the patient's blood pressure, pulse, and respirations. Why is it so important that every one of those vital sign readings is accurate?",
+      "choices": [
+        "The readings only really matter for the written report after the call",
+        "The hospital will not accept a patient unless three sets of vitals were taken",
+        "Vital signs show his cardiovascular and respiratory status, trending them shows whether he is improving, stable, or deteriorating and whether treatments are working — and each nitroglycerin decision depends on an accurate blood pressure",
+        "It gives the crew something productive to do while waiting for ALS"
+      ],
+      "answer": 2,
+      "explanation": "Never estimate a reading — with nitroglycerin especially, an accurate blood pressure is essential to deciding whether each dose can be given at all.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Aspirin, oxygen, and ALS handoff",
+      "topic_n": 4
+    },
+    {
+      "question": "Suppose a blood pressure is read inaccurately — it looks adequate for another nitroglycerin dose when the patient's pressure is actually too low — and the dose is given. How can that inaccurate reading harm the patient?",
+      "choices": [
+        "The aspirin he was given will stop working",
+        "It cannot harm him — an extra dose of nitroglycerin is harmless",
+        "Nitroglycerin widens blood vessels, so his pressure can fall into hypotension and his condition can worsen",
+        "His blood pressure will climb dangerously high instead"
+      ],
+      "answer": 2,
+      "explanation": "Inaccurate measurements change treatment decisions: a dose given on a falsely adequate reading can cause hypotension from nitroglycerin's vasodilatory effects, and may come with tachycardia or bradycardia signaling a worsening condition.",
+      "source": "Case Study — Chapter 17",
+      "topic": "Aspirin, oxygen, and ALS handoff",
+      "topic_n": 4
+    },
+    {
+      "question": "Halfway to the hospital, your chest pain patient loses consciousness. You check and cannot feel a pulse. You are alone in the back of the moving ambulance while your partner drives. What should you do?",
+      "choices": [
+        "Have your partner pull the ambulance over and come back to help you with CPR and the AED",
+        "Begin CPR, and after 2 minutes stop to apply the AED while your partner continues driving",
+        "Tell your partner to drive faster while you begin CPR on your own",
+        "Immediately apply the AED and wait for it to analyze the rhythm before taking any other action"
+      ],
+      "answer": 0,
+      "explanation": "Effective CPR and defibrillation take both providers — the ambulance stops so your partner can come back and help you with CPR and the AED.",
+      "source": "Assessment in Action — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "You are working a cardiac arrest and the AED keeps analyzing. Sort each rhythm into whether it gets a shock or not.",
+      "targets": [
+        "Shockable",
+        "Not shockable"
+      ],
+      "items": [
+        {
+          "text": "A chaotic, disorganized tracing with no recognizable beats in a pulseless patient — ventricular fibrillation",
+          "target": 0
+        },
+        {
+          "text": "An organized electrical rhythm on the monitor, but no pulse at all — pulseless electrical activity",
+          "target": 1
+        },
+        {
+          "text": "A very rapid, wide, regular rhythm at about 180 beats/min in a patient with no pulse — pulseless ventricular tachycardia",
+          "target": 0
+        },
+        {
+          "text": "A flat line, confirmed in another lead, in a patient with no pulse — asystole",
+          "target": 1
+        }
+      ],
+      "explanation": "Ventricular fibrillation and pulseless ventricular tachycardia are the shockable arrest rhythms — the AED advises a shock for the chaotic quivering of VF. Pulseless electrical activity and asystole are not shockable: PEA can show an organized rhythm while the heart generates no detectable blood flow, so the treatment is compressions, not a shock — electrical activity on the monitor is not the same as pumping.",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5,
+      "source": "Flashcards — Chapter 17"
+    },
+    {
+      "question": "Your patient's monitor shows a chaotic, disorganized tracing with no recognizable beats, and the patient is pulseless and unresponsive — the ventricles are producing no effective pumping at all. This rhythm is:",
+      "choices": [
+        "Artifact",
+        "Ventricular fibrillation",
+        "Ventricular tachycardia",
+        "Asystole"
+      ],
+      "answer": 1,
+      "explanation": "Ventricular fibrillation is disorganized, ineffective quivering of the ventricles. The ventricles shake chaotically instead of pumping, so no blood flows and the patient is in cardiac arrest. Unlike asystole, there is plenty of electrical activity — it is just chaos, which is why this rhythm is treated with a shock.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "question": "Your AED analyzes a pulseless patient's rhythm — a chaotic quivering with no effective pumping — and advises a shock. Delivering that shock is intended to:",
+      "choices": [
+        "Stop the chaotic electrical activity so the heart's organized rhythm can take over again",
+        "Restart a heart that has no electrical activity of any kind",
+        "Physically squeeze blood out of the ventricles with electric pressure",
+        "Pace the heart beat by beat until a medic can take over"
+      ],
+      "answer": 0,
+      "explanation": "That shock is defibrillating the heart: delivering a specialized electric current to a fibrillating heart — one whose ventricles are quivering chaotically — in an attempt to stop the chaos and restore a normal, rhythmic beat. A shock is for a heart with disorganized activity, not for one with no activity at all.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "question": "The monitor on your unresponsive, pulseless patient shows a flat line, and you confirm the flat line in a second lead. A new EMT reaches for the defibrillator paddles. This rhythm — which a shock will not help — is:",
+      "choices": [
+        "Dysrhythmia",
+        "Asystole",
+        "Ventricular fibrillation",
+        "Artifact"
+      ],
+      "answer": 1,
+      "explanation": "Asystole is the complete absence of all electrical activity in the heart — a flat line, confirmed rather than assumed. Unlike fibrillation there is no chaotic activity for a shock to reset, so asystole is treated with CPR and medications, not defibrillation.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "question": "Your patient's monitor shows a very rapid, wide, regular rhythm at about 180 beats/min, driven from the ventricles rather than the atria. The patient is dizzy, and his blood pressure is falling because so little blood is moving. Left alone, this rhythm may deteriorate into cardiac arrest. It is:",
+      "choices": [
+        "Bradycardia",
+        "Ventricular tachycardia",
+        "Artifact",
+        "Asystole"
+      ],
+      "answer": 1,
+      "explanation": "Ventricular tachycardia is a rapid heart rhythm in which the electrical impulse begins in the ventricles instead of the atria. Because the ventricles are driving the heart too fast to fill properly, blood flow falls — and the rhythm can deteriorate into cardiac arrest.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "question": "After several minutes of CPR and a shock, you recheck a patient who was in cardiac arrest and now feel a strong pulse, with blood flowing effectively again on its own. The crew documents this turning point as:",
+      "choices": [
+        "Defibrillation",
+        "Return of spontaneous circulation",
+        "Automaticity",
+        "Perfusion"
+      ],
+      "answer": 1,
+      "explanation": "Return of spontaneous circulation is the return of a pulse and effective blood flow in a patient who previously was in cardiac arrest. It is the milestone the crew works toward with CPR and shocks — and once it happens, the focus shifts to supporting that circulation so it is not lost again.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "question": "Your chest pain patient is lying perfectly still, yet when you feel his pulse it does not beat in a steady, even pattern — it speeds up, slows down, and seems to skip. The ECG confirms the irregular pattern is real and not interference. An irregular or abnormal heart rhythm like this is documented as a:",
+      "choices": [
+        "Dysrhythmia",
+        "Artifact",
+        "Syncope",
+        "Occlusion"
+      ],
+      "answer": 0,
+      "explanation": "A dysrhythmia is any irregular or abnormal heart rhythm. Because this patient was lying still and the ECG confirmed the pattern, the irregularity is a true dysrhythmia — not an artifact, which is interference on the tracing rather than a real rhythm.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "question": "A donor heart, removed from the body and sitting in a basin with no connection to any nervous system, continues to beat on its own. This is possible because cardiac muscle cells can:",
+      "choices": [
+        "Generate their own electrical impulses and contract without stimulation from the nervous system",
+        "Store enough oxygen in advance to beat for hours without blood flow",
+        "Beat only when the brainstem sends a signal down the spinal cord",
+        "Contract in response to air pressure changes in the lungs"
+      ],
+      "answer": 0,
+      "explanation": "This ability is called automaticity: cardiac muscle cells can contract without stimulation from the nervous system. The heart carries its own built-in ability to beat, which is why it can keep firing even with no nerve signals arriving — and why heart tissue can beat outside the body.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "format": "options-table",
+      "question": "Monitor tracings keep fooling the crew. For each description, mark whether it is an artifact or a true cardiac rhythm. Three descriptions are artifacts and two are true rhythms.",
+      "columns": [
+        "Artifact",
+        "True cardiac rhythm"
+      ],
+      "rows": [
+        {
+          "text": "Wild, jagged interference while the patient shivers and shifts on the stretcher — it settles into a clean rhythm once he is warm and lying still",
+          "answer": 0
+        },
+        {
+          "text": "A chaotic, quivering tracing in a patient who has no pulse",
+          "answer": 1
+        },
+        {
+          "text": "A tracing that does not match how the patient looks and feels",
+          "answer": 0
+        },
+        {
+          "text": "A flat line, confirmed in a second lead, in a pulseless patient",
+          "answer": 1
+        },
+        {
+          "text": "Interference produced by patient movement rather than by the heart's own electrical activity",
+          "answer": 0
+        }
+      ],
+      "explanation": "An artifact is a tracing on an ECG produced by interference — such as patient movement or shivering — rather than by the heart's own electrical activity. The clue is that the tracing does not match the patient, and it vanishes once the interference stops. A chaotic tracing with no pulse is ventricular fibrillation, and a confirmed flat line is asystole — both are real, and both are treated, not explained away.",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5,
+      "source": "Flashcards — Chapter 17"
+    },
+    {
+      "question": "You count an elderly patient's resting pulse at 44 beats/min, steady and regular, and she tells you she has been feeling lightheaded. A heart rate this slow is classified as:",
+      "choices": [
+        "Asystole",
+        "Tachycardia",
+        "Dysrhythmia",
+        "Bradycardia"
+      ],
+      "answer": 3,
+      "explanation": "Bradycardia is a slow heart rate — less than 60 beats/min — and at 44 beats/min with lightheadedness, this patient's slow rate is producing symptoms. The opposite extreme, tachycardia, is a rapid rate of more than 100 beats/min.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Cardiac arrest and heart rhythms",
+      "topic_n": 5
+    },
+    {
+      "format": "build-list",
+      "question": "Trace a drop of blood as it returns from the body and passes through the heart and lungs. Put the stops in order, ending with the chamber that pumps blood out to the body.",
+      "options": [
+        "Pulmonary veins",
+        "Left ventricle",
+        "Right atrium",
+        "Pulmonary artery",
+        "Left atrium",
+        "Right ventricle"
+      ],
+      "order": [
+        2,
+        5,
+        3,
+        0,
+        4,
+        1
+      ],
+      "explanation": "Blood flows from the body to the right atrium, through the tricuspid valve to the right ventricle, through the pulmonic valve to the pulmonary artery and lungs, back through the pulmonary veins to the left atrium, through the mitral valve to the left ventricle, and through the aortic valve out the aorta to the body.",
+      "topic": "Blood flow and heart structures",
+      "topic_n": 6,
+      "source": "Assessment in Action — Chapter 17"
+    },
+    {
+      "question": "Blood has just been ejected from the left ventricle into the body's main artery, and the one-way valve between them snaps shut so the blood cannot wash back into the ventricle. At the hospital, a leak is found in exactly that valve. The leaking valve is the:",
+      "choices": [
+        "Tricuspid valve",
+        "Pulmonic valve",
+        "Mitral valve",
+        "Aortic valve"
+      ],
+      "answer": 3,
+      "explanation": "The aortic valve is the one-way valve between the left ventricle and the aorta. It opens to let blood be ejected into the aorta and snaps shut so blood cannot flow backward into the ventricle after ejection.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood flow and heart structures",
+      "topic_n": 6
+    },
+    {
+      "question": "Four vessels are involved in moving blood into and out of the heart. One of them carries freshly oxygenated blood from the left side of the heart out to the whole body. That vessel is the:",
+      "choices": [
+        "Pulmonary vein",
+        "Coronary artery",
+        "Aorta",
+        "Pulmonary artery"
+      ],
+      "answer": 2,
+      "explanation": "The aorta is the main artery leaving the left side of the heart, carrying freshly oxygenated blood to the body. The pulmonary artery also leaves the heart but carries oxygen-poor blood to the lungs, and the pulmonary vein carries oxygenated blood into the heart, not out of it — direction and oxygen content separate the three.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood flow and heart structures",
+      "topic_n": 6
+    },
+    {
+      "question": "The heart muscle is not fed by the blood passing through its chambers. It is fed by its own set of arteries, which branch off just as blood leaves the heart and run over the heart's surface — and when one of them blocks, the section of muscle it feeds is the tissue in trouble. Those arteries are the:",
+      "choices": [
+        "Aortic valve",
+        "Pulmonary artery",
+        "Coronary arteries",
+        "Lumen"
+      ],
+      "answer": 2,
+      "explanation": "The coronary arteries are the blood vessels that carry blood and nutrients to the heart muscle itself. That is why a blockage in one of them is so dangerous even though it is a small vessel: the heart's own muscle is what starves.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood flow and heart structures",
+      "topic_n": 6
+    },
+    {
+      "question": "You are writing your run report and need the standard directional term for the surface where you found the injury: the front of the patient's chest, the side facing you with the patient in the standard anatomic position. The correct term is:",
+      "choices": [
+        "Superior",
+        "Posterior",
+        "Anterior",
+        "Inferior"
+      ],
+      "answer": 2,
+      "explanation": "Anterior is the front surface of the body — the side facing you in the standard anatomic position. Posterior is the back surface. Using the standard terms keeps everyone who reads the report picturing the same location.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood flow and heart structures",
+      "topic_n": 6
+    },
+    {
+      "question": "In your report you describe a patient's scalp wound in relation to his shoulder wound: the scalp wound lies nearer to the head. The standard directional term for a body part that is above, or nearer to the head, is:",
+      "choices": [
+        "Inferior",
+        "Posterior",
+        "Anterior",
+        "Superior"
+      ],
+      "answer": 3,
+      "explanation": "Superior means above a body part or nearer to the head. Inferior is the opposite — below a body part or nearer to the feet. The scalp sits superior to the shoulders, and charting it that way is unambiguous.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood flow and heart structures",
+      "topic_n": 6
+    },
+    {
+      "question": "A 60-year-old smoker with high cholesterol describes years of slowly worsening exertional chest pain. His doctor explains that over those years, cholesterol and calcium built up inside the walls of his arteries, forming plaque that gradually narrowed them — a slow process, quite different from a clot suddenly lodging in a vessel. The long-term process that narrowed his arteries is:",
+      "choices": [
+        "Thromboembolism",
+        "Dissecting aneurysm",
+        "Atherosclerosis",
+        "Ischemia"
+      ],
+      "answer": 2,
+      "explanation": "Atherosclerosis is the disorder in which cholesterol and calcium build up inside the walls of blood vessels, forming plaque that narrows the vessel over years and eventually leads to partial or complete blockage of blood flow. A thromboembolism, by contrast, is a clot on the move — a sudden event, not a slow buildup.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "Two patients each have plaque narrowing a coronary artery, but one artery was much narrower to begin with. That patient gets chest pain with far less exertion than the other. Why does the same amount of plaque cause him symptoms sooner?",
+      "choices": [
+        "The open channel left for blood to flow through inside his vessel is smaller, so flow is restricted sooner",
+        "His plaque is made of a harder material than the other patient's plaque",
+        "His heart beats more slowly, so less blood reaches the muscle",
+        "His blood is thicker, so it cannot pass through any narrowed vessel"
+      ],
+      "answer": 0,
+      "explanation": "The open inside space of the vessel is its lumen — the inside diameter the blood actually flows through. Plaque shrinks the lumen, and in a vessel that started narrow, the same plaque leaves a much smaller opening, so blood flow is restricted with far less exertion.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A clot forms in a patient's coronary artery and grows until no blood at all can get past that point. The downstream tissue has not died yet — the problem at this moment is the blockage itself. That blockage is termed an:",
+      "choices": [
+        "Ischemia",
+        "Infarction",
+        "Dilation",
+        "Occlusion"
+      ],
+      "answer": 3,
+      "explanation": "An occlusion is a blockage, usually of a tubular structure such as a blood vessel. Keep the three linked ideas separate: the occlusion is the blockage itself, ischemia is the oxygen starvation it causes downstream, and infarction is the tissue death that follows if the blockage is not relieved.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A coronary artery is narrowed but not closed. During exertion, the heart tissue beyond the narrowing does not get enough oxygen to keep up — but the tissue is still alive, and it recovers when the patient rests. No permanent injury has occurred. This tissue is in a state called:",
+      "choices": [
+        "Syncope",
+        "Occlusion",
+        "Ischemia",
+        "Infarction"
+      ],
+      "answer": 2,
+      "explanation": "Ischemia is a lack of oxygen that deprives tissues of necessary nutrients, resulting from partial or complete blockage of blood flow. Because permanent injury has not yet occurred, ischemia is potentially reversible — which separates it from infarction, where the tissue has already died.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A section of heart tissue had its blood supply interrupted completely for hours, and imaging now shows that the tissue has died and will not recover. This death of body tissue is called:",
+      "choices": [
+        "Perfusion",
+        "Infarction",
+        "Dilation",
+        "Ischemia"
+      ],
+      "answer": 1,
+      "explanation": "Infarction is death of a body tissue, usually caused by interruption of its blood supply. It is the step beyond ischemia: ischemic tissue is starved but still alive and salvageable, while infarcted tissue is dead, and that injury is permanent.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "In the catheterization lab, a balloon catheter is threaded into a patient's narrowed coronary artery and inflated, stretching the vessel open so blood can flow freely through it again. In the procedure note, this stretching open of the vessel is recorded as:",
+      "choices": [
+        "Lumen",
+        "Dilation",
+        "Infarction",
+        "Occlusion"
+      ],
+      "answer": 1,
+      "explanation": "Dilation is the widening of a tubular structure such as a coronary artery. Inflating the balloon dilates the narrowed segment — the opposite problem from an occlusion, which is a blockage narrowing or closing the vessel.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "An older patient grabs his chest and describes a sudden tearing pain that runs straight through into his back. He is pale, sweating, and his blood pressure reads much higher in one arm than the other. The condition the crew should suspect first is a:",
+      "choices": [
+        "Hypertensive emergency",
+        "Aortic aneurysm",
+        "Dissecting aneurysm",
+        "Atherosclerosis"
+      ],
+      "answer": 2,
+      "explanation": "A dissecting aneurysm is a condition in which the inner layers of an artery, such as the aorta, become separated, allowing high-pressure blood to flow between the layers. Sudden tearing pain radiating into the back is its classic warning — very different from the slow, silent weakening of an ordinary aneurysm.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "An ultrasound done for another problem finds a section of an older patient's aorta whose wall has weakened and bulges outward. His doctor warns him that the danger is that the weakened spot could burst. This finding is an:",
+      "choices": [
+        "Thromboembolism",
+        "Aortic aneurysm",
+        "Dissecting aneurysm",
+        "Occlusion"
+      ],
+      "answer": 1,
+      "explanation": "An aortic aneurysm is a weakness in the wall of the aorta that makes it susceptible to rupture — a weakened, bulging wall. That sets it apart from a dissecting aneurysm, where the wall's layers have actually separated and blood is flowing between them.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient's blood pressure reads 238/132, and along with the number he complains of a severe headache and blurred vision — signs the pressure is already affecting his brain and eyes. This presentation is classified as a:",
+      "choices": [
+        "Cardiogenic shock",
+        "Syncope",
+        "Hypertensive emergency",
+        "Ischemia"
+      ],
+      "answer": 2,
+      "explanation": "A hypertensive emergency is an emergency situation created by excessively high blood pressure, which can lead to serious complications such as stroke or aneurysm. The very high reading alone is serious; the headache and blurred vision show the pressure is already doing damage, which is what makes it an emergency rather than just a high number.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient recovering from leg surgery suddenly becomes short of breath with sharp chest pain. The crew suspects a clot that formed in a vein in his leg broke loose, traveled through the bloodstream, and lodged in his lungs. A blood clot traveling through the bloodstream like this is called a:",
+      "choices": [
+        "Atherosclerosis",
+        "Infarction",
+        "Thromboembolism",
+        "Occlusion"
+      ],
+      "answer": 2,
+      "explanation": "A thromboembolism is a blood clot that has formed within a blood vessel and is floating within the bloodstream. Because it travels, the damage shows up somewhere else — a clot that formed quietly in the leg announces itself when it lodges in the lungs.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "format": "dd-label",
+      "question": "Cardiac output is stroke volume multiplied by heart rate. Label each change with what it does to the patient's cardiac output; each label is used more than once.",
+      "labels": [
+        "Cardiac output rises",
+        "Cardiac output falls"
+      ],
+      "items": [
+        {
+          "text": "Heart rate falls from 80 to 50 beats/min while the amount ejected with each beat stays at 70 mL",
+          "label": 1
+        },
+        {
+          "text": "Heart rate climbs from 70 to 100 beats/min while stroke volume stays the same",
+          "label": 0
+        },
+        {
+          "text": "Stroke volume rises from 60 to 80 mL with each beat while heart rate holds steady",
+          "label": 0
+        },
+        {
+          "text": "Stroke volume drops after significant blood loss while heart rate stays the same",
+          "label": 1
+        },
+        {
+          "text": "Both stroke volume and heart rate fall together",
+          "label": 1
+        }
+      ],
+      "explanation": "Cardiac output is the volume of blood circulated by the heart in 1 minute — stroke volume (the amount ejected with each beat) multiplied by heart rate. At 70 mL and 80 beats/min the heart moves about 5,600 mL each minute; drop the rate to 50 with the same stroke volume and the output falls with it. Raise either factor and output rises; lower either one and it falls.",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7,
+      "source": "Flashcards — Chapter 17"
+    },
+    {
+      "question": "A monitor shows that a patient's ventricles move about 5,600 mL of blood in one minute, and his heart rate is 80 beats/min. The crew works backward from those numbers to the amount of blood pumped forward in a single ventricular contraction — about 70 mL. That per-beat amount is called the:",
+      "choices": [
+        "Perfusion",
+        "Stroke volume",
+        "Lumen",
+        "Cardiac output"
+      ],
+      "answer": 1,
+      "explanation": "Stroke volume is the volume of blood pumped forward with each ventricular contraction — here, about 70 mL per beat. Multiply stroke volume by heart rate and you get the per-minute figure, cardiac output; the two terms separate the single beat from the whole minute.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient is startled by a loud crash on scene. Instantly his heart is pounding, his palms are sweating, his pupils widen, and his body is in full fight-or-flight mode. The part of the autonomic nervous system driving these active responses is the:",
+      "choices": [
+        "Aortic valve",
+        "Parasympathetic nervous system",
+        "Sympathetic nervous system",
+        "Ventricle"
+      ],
+      "answer": 2,
+      "explanation": "The sympathetic nervous system is the part of the autonomic nervous system that controls active functions such as responding to fear — the fight-or-flight system. Racing heart, sweating palms, and widened pupils are its signature; the parasympathetic system runs the opposite, quiet jobs.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "The excitement of the call is over, and your patient is settling down in the back of the ambulance. His heart rate has slowed to normal, and his body has shifted back to quiet jobs like digesting food and resting. The part of the autonomic nervous system in charge of those vegetative functions is the:",
+      "choices": [
+        "Automaticity",
+        "Perfusion",
+        "Sympathetic nervous system",
+        "Parasympathetic nervous system"
+      ],
+      "answer": 3,
+      "explanation": "The parasympathetic nervous system is the part of the autonomic nervous system that controls vegetative functions such as digestion of food and relaxation. It runs the body's rest-and-digest work, balancing the sympathetic system's fight-or-flight response.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    },
+    {
+      "question": "A man standing in a hot, crowded room starts to feel lightheaded and nauseated, then briefly loses consciousness and slumps to the floor. Within a minute he is awake on the floor, alert, and feeling back to normal, with unremarkable vital signs. This brief episode is best classified as:",
+      "choices": [
+        "Cardiac arrest",
+        "Syncope",
+        "Artifact",
+        "Asystole"
+      ],
+      "answer": 1,
+      "explanation": "Syncope is a fainting spell — a transient loss of consciousness. The pattern is what gives it away: a warning of lightheadedness, a brief collapse, and a quick, complete recovery. In cardiac arrest there is no pulse and no quick waking up; this patient fainted and recovered.",
+      "source": "Flashcards — Chapter 17",
+      "topic": "Blood vessel disease and blood pressure",
+      "topic_n": 7
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "questions": [
+    {
+      "question": "Your patient tells you he takes glimepiride. On his medication list the name is written in lowercase letters — it is not a capitalized brand name from a manufacturer. Which type of name is “glimepiride”?",
+      "choices": [
+        "Generic name",
+        "Official name",
+        "Chemical name",
+        "Trade name"
+      ],
+      "answer": 0,
+      "explanation": "A generic name is a medication's original, non-brand name. A trade name is the capitalized brand name a manufacturer gives the medication.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Medication names, forms, and documentation",
+      "topic_n": 1
+    },
+    {
+      "question": "You are finishing the patient care report for a man who started two new medications this morning. Which medication information belongs in your report?",
+      "choices": [
+        "Both the trade name and the generic name of every medication",
+        "The medication names and their expiration dates",
+        "The medication names and the dosages he takes",
+        "No medication names — the hospital will determine them"
+      ],
+      "answer": 2,
+      "explanation": "Your PCR should document the names of the patient's medications and their dosages, because that information shapes the care he receives next.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Medication names, forms, and documentation",
+      "topic_n": 1
+    },
+    {
+      "question": "A home-health patient shows you two liquid medications. The first stays perfectly mixed no matter how long it sits. The second looks clear right after shaking, but gritty particles settle to the bottom within the hour, and its label reads 'Shake well before each dose.' The second medication is a:",
+      "choices": [
+        "Gel",
+        "Suspension",
+        "Solution",
+        "Topical medication"
+      ],
+      "answer": 1,
+      "explanation": "In a suspension, solid particles are spread through a liquid but never dissolve, so they settle out and the medication must be shaken before use. A solution is mixed so completely it cannot be separated by filtering or standing, and never needs shaking.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Medication names, forms, and documentation",
+      "topic_n": 1
+    },
+    {
+      "question": "The patient was prescribed alprazolam (Xanax) specifically to treat his anxiety. In pharmacology terms, his anxiety — the condition the medication is meant to treat — is the medication's:",
+      "choices": [
+        "Adverse effect",
+        "Contraindication",
+        "Therapeutic effect",
+        "Indication"
+      ],
+      "answer": 3,
+      "explanation": "The indications for a medication are its therapeutic uses — the conditions it is given to treat. Anxiety is what alprazolam is being used for, so it is the indication.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Indications, contraindications, and medication effects",
+      "topic_n": 2
+    },
+    {
+      "question": "After taking his first doses of two new medications this morning, your patient feels weak and dizzy — effects he did not want and did not expect. Effects like these are classified as:",
+      "choices": [
+        "Contraindications",
+        "Indications",
+        "Adverse effects",
+        "Therapeutic effects"
+      ],
+      "answer": 2,
+      "explanation": "Adverse effects are any unwanted clinical results of a medication. Weakness and dizziness after a new medication are unwanted results, not the intended treatment effect.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Indications, contraindications, and medication effects",
+      "topic_n": 2
+    },
+    {
+      "format": "options-table",
+      "question": "You are sorting medication outcomes from today's calls. Three of them are therapeutic effects — the result the medication was ordered to produce — and two are unintended effects. Mark each outcome.",
+      "columns": [
+        "Therapeutic (intended) effect",
+        "Unintended effect"
+      ],
+      "rows": [
+        {
+          "text": "Nitroglycerin dilates a chest-pain patient's vessels and his pain eases — the outcome the drug was given to produce",
+          "answer": 0
+        },
+        {
+          "text": "The same patient develops a pounding headache after the nitroglycerin",
+          "answer": 1
+        },
+        {
+          "text": "Aspirin keeps platelets from clumping together in a patient with a possible heart attack",
+          "answer": 0
+        },
+        {
+          "text": "A patient feels weak and dizzy after his first doses of a new blood pressure medication",
+          "answer": 1
+        },
+        {
+          "text": "Oral glucose raises a confused, hypoglycemic patient's blood sugar back toward normal",
+          "answer": 0
+        }
+      ],
+      "explanation": "The therapeutic effect is the desired, intended result of a medication — nitroglycerin relieving pain, aspirin stopping platelets from clumping, glucose correcting low blood sugar. Effects nobody ordered — the nitro headache, the weakness and dizziness from a new medication — are unintended effects, even when they are expected and harmless.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Indications, contraindications, and medication effects",
+      "topic_n": 2
+    },
+    {
+      "question": "Two patients take the same medication. One mentions a mild dry mouth that bothers him a little but puts him in no danger. The other's blood pressure falls so far that he nearly passes out. The second patient's reaction — an undesirable effect that can actually harm him — is classified as a(n):",
+      "choices": [
+        "Therapeutic effect",
+        "Indication",
+        "Agonist effect",
+        "Untoward effect"
+      ],
+      "answer": 3,
+      "explanation": "Undesirable effects that pose little risk, like the dry mouth, are unintended effects. Untoward effects are the undesirable ones that can actually harm the patient, like the dangerous drop in blood pressure.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Indications, contraindications, and medication effects",
+      "topic_n": 2
+    },
+    {
+      "question": "An overdose patient is given naloxone. The naloxone molecules settle onto the opioid receptors and physically block the opioid from using them, so the opioid's effects shut off. A medication that works by occupying a receptor and blocking it is an:",
+      "choices": [
+        "Agonist",
+        "Antagonist",
+        "Antipyretic",
+        "Antiplatelet"
+      ],
+      "answer": 1,
+      "explanation": "An antagonist binds to a receptor and blocks other substances from acting there — exactly how naloxone shuts off opioids. An agonist does the opposite: it stimulates the receptor.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Indications, contraindications, and medication effects",
+      "topic_n": 2
+    },
+    {
+      "question": "A patient with failing kidneys stays drowsy far longer than expected after a sedative. Your instructor explains that predicting this means following the drug's whole journey: how it was absorbed, how it spread through the body, how it was chemically changed, and how slowly those kidneys could clear it. That whole set of processes — everything the body does to a medication — is called:",
+      "choices": [
+        "Pharmacokinetics",
+        "Pharmacology",
+        "Pharmacodynamics",
+        "Absorption alone"
+      ],
+      "answer": 0,
+      "explanation": "Pharmacokinetics covers the processes the body performs on a medication — absorption, distribution, change, and elimination. Failing kidneys slow the elimination step, which is why this drug's effects dragged on. Absorption is only the first step.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "How the body handles medications",
+      "topic_n": 3
+    },
+    {
+      "question": "The nitroglycerin has been absorbed and delivered. Now, at the vessel wall, it binds to receptors and triggers the chain of events that relaxes the muscle and widens the vessel. This side of the story — how the medication works in the body once it arrives — is:",
+      "choices": [
+        "Elimination",
+        "Pharmacokinetics",
+        "Duration",
+        "Pharmacodynamics"
+      ],
+      "answer": 3,
+      "explanation": "Pharmacodynamics is the process by which a medication works in the body. Pharmacokinetics is the other side of the story: what the body does to the medication through absorption, distribution, change, and elimination.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "How the body handles medications",
+      "topic_n": 3
+    },
+    {
+      "question": "You give a pain medication at 14:00. The patient first notices relief at 14:20, feels the strongest relief of the whole dose at about 15:00, and by 18:00 the effect has worn off. The 15:00 point, when the medication's clinical effect was at its maximum, is called its:",
+      "choices": [
+        "Absorption",
+        "Peak",
+        "Duration",
+        "Onset of action"
+      ],
+      "answer": 1,
+      "explanation": "The peak is the point or period when the maximum clinical effect of a drug is achieved — 15:00 in this case. The onset was 14:20, when relief began, and the duration was the roughly four hours the effect lasted.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "How the body handles medications",
+      "topic_n": 3
+    },
+    {
+      "question": "A medication's label spaces its doses four hours apart, because that is how long a single dose keeps working before it fades and the next dose is due. The property of the medication that sets that four-hour spacing is its:",
+      "choices": [
+        "Peak",
+        "Elimination",
+        "Duration",
+        "Onset of action"
+      ],
+      "answer": 2,
+      "explanation": "Duration is the length of time the clinical effects of a medication last. Dosing intervals are built around it: when the duration runs out, the effect fades and the next dose comes due.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "How the body handles medications",
+      "topic_n": 3
+    },
+    {
+      "question": "Generic versus brand names, forms and routes, how medications move through the body, and how they produce their effects — this whole medication chapter is an introduction to a single field of study, the study of the properties and effects of medications. That field is:",
+      "choices": [
+        "Pharmacokinetics",
+        "Pharmacology",
+        "Pharmacodynamics",
+        "Pharmacy practice"
+      ],
+      "answer": 1,
+      "explanation": "Pharmacology is the study of the properties and effects of medications. Pharmacokinetics and pharmacodynamics are two of the processes studied within it.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "How the body handles medications",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient with diabetes uses insulin every day to control his blood sugar. By which route is insulin administered?",
+      "choices": [
+        "Injection",
+        "Oral",
+        "Sublingual",
+        "Inhaled"
+      ],
+      "answer": 0,
+      "explanation": "Insulin is given by injection. It is not taken by mouth, under the tongue, or inhaled.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient with breathing difficulty uses a metered-dose inhaler (MDI) for her medication. Compared with a small-volume nebulizer (SVN), one advantage of the MDI is that it:",
+      "choices": [
+        "Never expires",
+        "Has no adverse effects",
+        "Does not require an external oxygen source",
+        "Can be used on an unconscious patient"
+      ],
+      "answer": 2,
+      "explanation": "An MDI is a self-contained spray canister, so it does not need an external oxygen source to drive it the way a nebulizer does.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "format": "build-list",
+      "question": "A medication has to reach the bloodstream before it can work, and the route decides how fast that happens. Put these routes in order from fastest onset of action to slowest.",
+      "options": [
+        "Oral — swallowed and absorbed through the digestive tract",
+        "Subcutaneous — injected into the fatty layer just beneath the skin",
+        "Intravenous — injected directly into a vein, straight into the bloodstream",
+        "Intramuscular — injected into a large muscle"
+      ],
+      "order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "explanation": "Intravenous is fastest because the medication is placed directly into the bloodstream — there is nothing to absorb. Muscle has a rich blood supply, so an intramuscular injection is absorbed faster than one sitting in the fatty subcutaneous layer. Oral is slowest: the medication must pass through the digestive tract and be absorbed from it before it can work.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "On one call you assist with a tablet the patient swallows. On the next, you assist with a medication drawn into a syringe and injected, reaching the tissues without ever passing through the digestive tract, the skin surface, or a mucous membrane. Medications given by that second kind of route are classified as:",
+      "choices": [
+        "Enteral medications",
+        "Parenteral medications",
+        "Oral medications",
+        "Topical medications"
+      ],
+      "answer": 1,
+      "explanation": "Parenteral medications enter the body by a route other than the digestive tract, skin, or mucous membranes — injections are the classic example. Anything swallowed and processed by the digestive system is enteral instead.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "You assisted a patient in swallowing her prescribed tablet with a sip of water, and now you are charting the call. The route entry that correctly documents a medication taken by mouth is:",
+      "choices": [
+        "Sublingual",
+        "Per rectum",
+        "Transcutaneous",
+        "Oral (per os)"
+      ],
+      "answer": 3,
+      "explanation": "Oral, or per os, means the medication was taken by mouth and swallowed. Sublingual would mean it dissolved under the tongue instead of being swallowed.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "A chest-pain patient is given a small tablet and told not to swallow it and not to drink anything. Instead he holds it under his tongue, where it melts into the rich blood supply there and enters his circulation quickly. The route you document for this tablet is:",
+      "choices": [
+        "Per rectum",
+        "Intranasal",
+        "Sublingual",
+        "Oral"
+      ],
+      "answer": 2,
+      "explanation": "Sublingual means under the tongue; the medication dissolves there and is absorbed into the bloodstream. It is not an oral dose, because the patient never swallows it.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient is vomiting repeatedly, cannot keep anything down, and cannot swallow safely. Medical control orders a medication administered through the rectum instead. The route you document is:",
+      "choices": [
+        "Per rectum",
+        "Intranasal",
+        "Per os",
+        "Sublingual"
+      ],
+      "answer": 0,
+      "explanation": "Per rectum means the medication was given through the rectum — the route chosen here because the patient cannot swallow. Per os means by mouth, which this patient cannot use.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "Two skin medications are used on the same shift. The first is a cream rubbed onto a rash, meant to work only on the skin it touches. The second is a patch designed to push its medication through the skin into the bloodstream for a body-wide effect. The cream, which acts only where it is applied, is classified as a:",
+      "choices": [
+        "Parenteral medication",
+        "Transcutaneous medication",
+        "Topical medication",
+        "Enteral medication"
+      ],
+      "answer": 2,
+      "explanation": "Topical medications — lotions, creams, and ointments — are applied to the surface of the skin and affect only that area. The patch is transcutaneous: through the skin, for a systemic effect.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "An asthma patient uses a nebulizer and draws the medication mist deep into her airways with each breath, so it lands in the lungs where it is needed. This route of delivery is:",
+      "choices": [
+        "Inhalation",
+        "Topical",
+        "Sublingual",
+        "Intranasal"
+      ],
+      "answer": 0,
+      "explanation": "Inhalation delivers medication into the airway and lungs along with the breath. Intranasal medication, by contrast, is sprayed into the nose and absorbed there rather than breathed down into the lungs.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "An unresponsive overdose patient has no IV access yet. Your partner fits a mucosal atomizer device to the syringe, sprays the medication into the patient's nostril as a fine mist, and the drug is absorbed across the nasal lining. The route used is:",
+      "choices": [
+        "Intramuscular",
+        "Intranasal",
+        "Intravenous",
+        "Inhalation"
+      ],
+      "answer": 1,
+      "explanation": "The intranasal route uses a mucosal atomizer device to spray medication into the naris, where it is absorbed through the nasal lining. It is neither injected nor breathed down into the lungs.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "format": "dd-sort",
+      "question": "Sort each medication administration by the injection route it describes. Every description is used, and each one matches exactly one route.",
+      "targets": [
+        "Subcutaneous injection",
+        "Intramuscular injection",
+        "Intravenous injection"
+      ],
+      "items": [
+        {
+          "text": "Insulin drawn up and injected with a short, fine needle into the fatty layer of the abdomen",
+          "target": 0
+        },
+        {
+          "text": "An epinephrine auto-injector pressed firmly into the middle of the outer thigh, driving the medication into the muscle",
+          "target": 1
+        },
+        {
+          "text": "Medication pushed through a catheter sitting directly in a vein",
+          "target": 2
+        },
+        {
+          "text": "Heparin injected into the fatty tissue of the abdomen, well short of the muscle",
+          "target": 0
+        },
+        {
+          "text": "A medication deposited deep into the large muscle of the thigh",
+          "target": 1
+        }
+      ],
+      "explanation": "Subcutaneous injections go into the fatty tissue between the skin and the muscle — the layer used for insulin. Intramuscular injections go deeper, into the muscle itself, which is where an epinephrine auto-injector delivers its dose. Intravenous medication skips tissue entirely and goes straight into a vein.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "A child having a severe allergic reaction gets epinephrine from an auto-injector pressed firmly into the middle of the outer thigh, driving the medication deep into the large muscle there. This route is a(n):",
+      "choices": [
+        "Intraosseous injection",
+        "Intramuscular injection",
+        "Subcutaneous injection",
+        "Intravenous injection"
+      ],
+      "answer": 1,
+      "explanation": "Intramuscular injections deliver medication into a muscle — here, the large muscle of the outer thigh. Subcutaneous injections stop in the fatty layer above the muscle.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "A toddler in cardiac arrest has no vein that can be found or kept open. The paramedic drives a powered needle through the flat of the upper tibia until it seats in the marrow, and medications and fluids run through it into the circulation. This route is a(n):",
+      "choices": [
+        "Subcutaneous injection",
+        "Intravenous injection",
+        "Intramuscular injection",
+        "Intraosseous injection"
+      ],
+      "answer": 3,
+      "explanation": "Intraosseous means into the bone: the needle enters the marrow, and medications reach the bloodstream from there. It is the fallback when a vein cannot be obtained in a critical patient.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Routes of administration",
+      "topic_n": 4
+    },
+    {
+      "question": "You place a weak, dizzy patient on supplemental oxygen yourself, without any help from him. Oxygen delivered this way is an example of:",
+      "choices": [
+        "EMT-administered medication",
+        "Self-administered medication",
+        "Patient-assisted medication",
+        "Peer-assisted medication"
+      ],
+      "answer": 0,
+      "explanation": "When the EMT administers a medication directly to the patient, it is EMT-administered. Patient-assisted would mean helping the patient take his own medication.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Who gives the medication and medication safety",
+      "topic_n": 5
+    },
+    {
+      "question": "Your patient is wheezing and reaches for the inhaler she was prescribed for herself. You check the medication, help her hold it, and coach her while she administers it to herself. Because the medication is the patient's own and you only helped her take it, this is documented as:",
+      "choices": [
+        "Peer-administered medication",
+        "Peer-assisted medication",
+        "Patient-assisted medication",
+        "EMT-administered medication"
+      ],
+      "answer": 2,
+      "explanation": "Patient-assisted medication is when the EMT assists a patient with administering his or her own prescribed medication. The medication belongs to the patient; you are helping, not giving one of your own.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Who gives the medication and medication safety",
+      "topic_n": 5
+    },
+    {
+      "question": "Midway through a long shift, your partner is stung by a bee and begins reacting to it. He hands you his own prescribed epinephrine auto-injector and asks you to give it because his hands are shaking. Administering a medication to a fellow EMT this way is classified as:",
+      "choices": [
+        "Patient-assisted medication",
+        "Self-administered medication",
+        "Peer-assisted medication",
+        "EMT-administered medication"
+      ],
+      "answer": 2,
+      "explanation": "Peer-assisted medication is when an EMT administers a medication to himself or herself or to a partner — a peer, not a patient. The receiver being a fellow EMT is what makes it peer-assisted.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Who gives the medication and medication safety",
+      "topic_n": 5
+    },
+    {
+      "question": "Two events are reviewed at the end of the shift. In the first, a patient received exactly the right medication and developed an expected but unwanted side effect. In the second, a crew member pulled the wrong medication from the cabinet for a patient — an inappropriate use that could have caused harm. The second event is classified as a(n):",
+      "choices": [
+        "Contraindication",
+        "Adverse effect",
+        "Untoward effect",
+        "Medication error"
+      ],
+      "answer": 3,
+      "explanation": "A medication error is the inappropriate use of a medication — wrong drug, wrong patient, wrong dose — that could lead to patient harm. The first event was an adverse effect: an unwanted result of a medication used correctly.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Who gives the medication and medication safety",
+      "topic_n": 5
+    },
+    {
+      "question": "Medical control orders epinephrine for two patients with the same condition: a full adult amount for the 90-kilogram man, and a much smaller amount, calculated from body weight, for the 15-kilogram child. The amount of medication each patient receives, figured from size and age, is the medication's:",
+      "choices": [
+        "Dose",
+        "Duration",
+        "Onset",
+        "Peak"
+      ],
+      "answer": 0,
+      "explanation": "The dose is the amount of medication given, based on the patient's size and age — which is why the child's amount is so much smaller than the adult's.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Who gives the medication and medication safety",
+      "topic_n": 5
+    },
+    {
+      "question": "Your patient tells you he takes eight different prescription and over-the-counter medications every day. Why is that number important information for you?",
+      "choices": [
+        "Patients are never prescribed medications that are not compatible",
+        "With that many medications, drug interactions are a concern",
+        "Patients who take multiple medications rarely have problems if the medications are taken as prescribed",
+        "It is unlikely that his chief complaint is related to the medications he takes"
+      ],
+      "answer": 1,
+      "explanation": "The more medications a patient takes, the greater the chance that some of them interact with each other — and an interaction may be behind the patient's complaint.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Medication history and polypharmacy",
+      "topic_n": 6
+    },
+    {
+      "format": "options-table",
+      "question": "You are taking a medication history from a patient who insists his vitamins and herbal supplements \"don't count.\" Four of these items belong in his medication history and two do not. Mark each item.",
+      "columns": [
+        "Belongs in the medication history",
+        "Not part of the medication history"
+      ],
+      "rows": [
+        {
+          "text": "His prescribed blood pressure medication",
+          "answer": 0
+        },
+        {
+          "text": "The herbal supplement he takes every morning",
+          "answer": 0
+        },
+        {
+          "text": "The over-the-counter pain reliever he uses daily",
+          "answer": 0
+        },
+        {
+          "text": "His daily multivitamin",
+          "answer": 0
+        },
+        {
+          "text": "The pharmacy where he fills his prescriptions",
+          "answer": 1
+        },
+        {
+          "text": "His neighbor's medications, which he has never taken",
+          "answer": 1
+        }
+      ],
+      "explanation": "Patients often skip over-the-counter medications, vitamins, and herbal supplements because no physician prescribed them — but those products frequently interact with prescription medications and may be causing or contributing to the patient's problem, so every one of them belongs in the history. What matters is what goes into his body, not where he buys it or what someone else takes.",
+      "source": "Assessment in Action — Chapter 12",
+      "topic": "Medication history and polypharmacy",
+      "topic_n": 6
+    },
+    {
+      "question": "At a golf course, your 62-year-old patient is clutching his chest with moderate respiratory distress, and his oxygen saturation reads 90%. Why is supplemental oxygen appropriate for him, and how should it be managed?",
+      "choices": [
+        "Oxygen treats chest pain itself, so give the highest flow no matter what the saturation reads",
+        "Oxygen should be withheld because it can make chest pain worse",
+        "His saturation is below 94%, so oxygen can improve his hypoxia; adjust the flow to keep his saturation between 94% and 99% and ease his distress",
+        "Oxygen is only appropriate once saturation falls below 85%"
+      ],
+      "answer": 2,
+      "explanation": "A saturation of 90% with respiratory distress means the patient is hypoxic. Oxygen is titrated to a saturation of 94% to 99%, moving from a nasal cannula to a nonrebreathing mask if the cannula is not enough.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "While your partner applies oxygen to this alert patient with crushing central chest pain, what is your next priority?",
+      "choices": [
+        "Obtain a thorough history — when the pain started, his risk factors, the medications he takes, and any allergies",
+        "Load him into the ambulance immediately without asking any questions",
+        "Give him something to eat, since his last meal was an hour ago",
+        "Wait quietly for ALS before gathering any information"
+      ],
+      "answer": 0,
+      "explanation": "A thorough history on a possible heart attack patient reveals risk factors, what may have triggered the symptoms, and — critically — when the symptoms started, which drives decisions in the field and at the hospital.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "The patient tells you the pain began about 10 minutes before you arrived, got worse walking back to the golf cart, has not eased while sitting, and feels different from the angina episodes he has had for three years. Why does this history matter for his management?",
+      "choices": [
+        "It means nitroglycerin is no longer indicated for him",
+        "It matters only for the written report, not for his care",
+        "It proves the pain is not coming from his heart",
+        "It shows this episode is different from his past angina, and the short time since onset is important for the hospital's treatment decisions and may even affect which hospital he goes to"
+      ],
+      "answer": 3,
+      "explanation": "Pain that is different from his usual angina and unrelieved by rest points away from a routine episode. The 10-minute onset time is an important piece of information for hospital treatment decisions and, in some regions, destination choice.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "Before anyone can consider another dose of nitroglycerin for this patient, which additional information is still needed?",
+      "choices": [
+        "His insurance information and his primary care physician's name",
+        "His vital signs — especially blood pressure — whether he has already taken aspirin or nitroglycerin for this episode, and whether he has taken an erectile dysfunction drug in the last 24 hours",
+        "His exact cholesterol numbers from his last physical",
+        "Whether he was winning his round of golf"
+      ],
+      "answer": 1,
+      "explanation": "Blood pressure decides whether nitroglycerin can be given safely, and the crew needs to know what he has already taken for this episode. A recent erectile dysfunction drug is a contraindication that must be asked about before more nitroglycerin.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "His vital signs come back: pulse 124, respirations 18, blood pressure 136/80 mm Hg. Nitroglycerin dilates blood vessels and therefore lowers blood pressure. Why does the 136/80 reading matter before a dose is given?",
+      "choices": [
+        "Blood pressure has no relationship to nitroglycerin",
+        "Only the diastolic number — the 80 — matters for this decision",
+        "A pressure of 136/80 is too low for nitroglycerin to be used",
+        "Nitroglycerin should only be given when the systolic pressure is above roughly 100 to 120 mm Hg; at 136 systolic, his pressure is high enough that the drop from the drug is not immediately dangerous"
+      ],
+      "answer": 3,
+      "explanation": "Because nitroglycerin dilates vessels and drops blood pressure, the systolic pressure must be greater than 100 to 120 mm Hg (per local protocol) before it is given. At 136 systolic, that requirement is met.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "The patient hands you a small silver pillbox with no prescription label or patient information on it and says the pills inside are his nitroglycerin. He took one when the pain began and felt no relief. Should your crew administer another dose from this container?",
+      "choices": [
+        "Yes — but only half a dose, to be safe",
+        "Yes — he identified the pills, and his blood pressure is adequate",
+        "No — there is no way to verify the pills are actually nitroglycerin or that they were prescribed for this patient",
+        "No — once a patient has taken one dose, nitroglycerin can never be repeated"
+      ],
+      "answer": 2,
+      "explanation": "His chest pain and blood pressure would otherwise support a dose, but medication in an unmarked container cannot be verified as the right medication or as his prescription, so the crew cannot administer it.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "format": "build-list",
+      "question": "Your crew does not carry nitroglycerin, so you called for ALS. The ALS unit has arrived and will give a dose to the chest-pain patient. Put these steps in the order they should happen.",
+      "options": [
+        "Give the dose under his tongue",
+        "Ask whether he has recently taken an erectile dysfunction medication",
+        "Confirm he still has the chest pain the nitroglycerin is meant to treat",
+        "Reassess his pain and blood pressure after the dose",
+        "Check that his blood pressure is high enough for the dose to be given safely"
+      ],
+      "order": [
+        2,
+        4,
+        1,
+        0,
+        3
+      ],
+      "explanation": "Before any dose: confirm the indication (he still has chest pain), confirm his blood pressure can tolerate a vessel-dilating drug, and screen for a recent erectile dysfunction medication — combining the two can drop his blood pressure dangerously. Only then is the dose given, and afterwards you reassess both the pain and the blood pressure to see what the drug did.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "Aspirin is given to a patient whose chest pain may be from a heart attack, and it should be chewed before it is swallowed. What does the aspirin do that helps this patient?",
+      "choices": [
+        "It dissolves the clot completely within a few minutes",
+        "It destroys red blood cells so the blood flows more freely",
+        "It dilates the coronary arteries the same way nitroglycerin does",
+        "It inhibits platelets from clumping together, keeping a blockage in a coronary vessel from growing larger; chewing speeds how fast it is absorbed"
+      ],
+      "answer": 3,
+      "explanation": "Aspirin inhibits the aggregation — the clumping — of platelets, so a coronary occlusion cannot keep growing and blocking blood flow to heart muscle. Chewing it speeds absorption from the stomach.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "Which finding would be a reason NOT to give this chest-pain patient aspirin?",
+      "choices": [
+        "He took nitroglycerin earlier without relief",
+        "His pain rates a 9 out of 10",
+        "He is allergic to aspirin",
+        "His blood pressure is 136/80 mm Hg"
+      ],
+      "answer": 2,
+      "explanation": "Aspirin should not be given to a patient allergic to it, or to one with preexisting liver disease; asthma and bleeding disorders are relative contraindications. His blood pressure and pain level are not reasons to withhold it.",
+      "source": "Case Study — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "A diabetic patient is sweaty, shaky, and confused, and testing shows an abnormally low blood glucose level — hypoglycemia. Which medication carried on the EMS unit is a simple sugar made to correct this?",
+      "choices": [
+        "Aspirin",
+        "Oral glucose",
+        "Epinephrine",
+        "Insulin"
+      ],
+      "answer": 1,
+      "explanation": "Oral glucose is a simple sugar that is readily absorbed by the bloodstream, and it is carried on the EMS unit for a low blood glucose level. Insulin would drive the glucose lower.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient having a severe allergic reaction has swelling, wheezing, and a falling blood pressure. Which medication is the drug of choice for anaphylaxis because it increases heart rate and blood pressure while easing breathing by relaxing the bronchiole tree?",
+      "choices": [
+        "Epinephrine",
+        "Aspirin",
+        "Oral glucose",
+        "Nitroglycerin"
+      ],
+      "answer": 0,
+      "explanation": "Epinephrine increases heart rate and blood pressure and decreases the muscle tone of the bronchiole tree, easing breathing — which is why it is the drug of choice for an anaphylactic reaction.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "A chest-pain patient tells you he takes aspirin every day because it keeps his platelets from clumping together. His wife takes a different daily medication that works further along in the process, impairing the blood's ability to form clots at all — which is why her bruises spread so wide and her cuts bleed so long. The wife's medication belongs to which class?",
+      "choices": [
+        "Antagonists",
+        "Antiplatelets",
+        "Antipyretics",
+        "Anticoagulants"
+      ],
+      "answer": 3,
+      "explanation": "An anticoagulant impairs the ability of blood to clot. That is different from an antiplatelet like aspirin, which only prevents platelets from clumping or sticking together.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    },
+    {
+      "question": "A patient is finishing a course of medication for a stubborn case of athlete's foot and a yeast infection — infections caused by fungi. Her brother, meanwhile, is taking an antibiotic for a bacterial chest infection. The class of medication prescribed for her infections is:",
+      "choices": [
+        "Antiplatelet",
+        "Antifungal",
+        "Antipyretic",
+        "Antibiotic"
+      ],
+      "answer": 1,
+      "explanation": "An antifungal treats infections caused by a fungus, like athlete's foot and yeast infections. An antibiotic is used for infections caused by bacteria instead — her brother's case.",
+      "source": "Flashcards — Chapter 12",
+      "topic": "Key medications and the chest pain case",
+      "topic_n": 7
+    }
+  ]
+}

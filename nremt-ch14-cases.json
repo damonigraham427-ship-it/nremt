@@ -1,0 +1,556 @@
+{
+  "questions": [
+    {
+      "question": "You are dispatched to 401 Oak Hill Road, where a 78-year-old man fell off the toilet and is now wedged, unresponsive, between the toilet and the wall. He does not answer when you call to him, and you hear only an occasional gasp. You move him to an open area and check for a carotid pulse. How long should that pulse check take?",
+      "choices": [
+        "Up to 30 seconds, so you can be completely sure there is no pulse",
+        "At least 20 seconds, because an elderly patient's pulse may be slow and weak",
+        "No more than 10 seconds, assessing his breathing at the same time",
+        "As long as it takes to feel a definite pulse before doing anything else"
+      ],
+      "answer": 2,
+      "explanation": "A carotid pulse check should take no more than 10 seconds, with breathing assessed at the same time; longer checks only delay compressions.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Recognizing cardiac arrest and first actions",
+      "topic_n": 1
+    },
+    {
+      "question": "The 78-year-old man has no carotid pulse. Your partner is finishing the radio call to request ALS and report a cardiac arrest. What should happen next?",
+      "choices": [
+        "Begin chest compressions right away; once the call is done, your partner opens the AED and applies the pads",
+        "Wait for the ALS crew before starting, so compressions are not interrupted later",
+        "Ventilate him with the bag-mask device for 2 full minutes before starting compressions",
+        "Get a blood pressure and blood glucose reading before starting CPR"
+      ],
+      "answer": 0,
+      "explanation": "With no pulse, compressions start immediately; the partner applies the AED pads as soon as he is free, because early defibrillation is the other priority.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Recognizing cardiac arrest and first actions",
+      "topic_n": 1
+    },
+    {
+      "question": "You are assessing an unresponsive child and need to decide whether she is breathing adequately. What is the maximum amount of time you should spend checking for spontaneous breathing?",
+      "choices": [
+        "5 seconds",
+        "15 seconds",
+        "20 seconds",
+        "10 seconds"
+      ],
+      "answer": 3,
+      "explanation": "Breathing in an unresponsive child should be checked for no more than 10 seconds; any longer delays treatment.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Recognizing cardiac arrest and first actions",
+      "topic_n": 1
+    },
+    {
+      "question": "An infant is unresponsive and you need to check for a pulse. Which artery should you palpate?",
+      "choices": [
+        "Carotid",
+        "Brachial",
+        "Femoral",
+        "Dorsalis pedis"
+      ],
+      "answer": 1,
+      "explanation": "The brachial artery, on the inside of the infant's upper arm, is the pulse site used for infants.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Recognizing cardiac arrest and first actions",
+      "topic_n": 1
+    },
+    {
+      "format": "options-table",
+      "question": "You are called to several patients who are not breathing and have no pulse. For each patient, decide whether the findings are definitive signs of death, meaning CPR should not be started, or whether CPR should begin. Three of these patients show definitive signs of death, and two should receive CPR.",
+      "columns": [
+        "Definitive sign of death — do not start CPR",
+        "Not definitive — begin CPR"
+      ],
+      "rows": [
+        {
+          "text": "Muscles stiffened throughout the body after the patient was down for many hours",
+          "answer": 0
+        },
+        {
+          "text": "Dark discoloration where blood has settled on the side of the body that was against the floor",
+          "answer": 0
+        },
+        {
+          "text": "Tissue decomposition is present",
+          "answer": 0
+        },
+        {
+          "text": "Occasional gasping breaths in a patient who collapsed a few minutes ago",
+          "answer": 1
+        },
+        {
+          "text": "No pulse and no breathing, found within minutes of a witnessed collapse",
+          "answer": 1
+        }
+      ],
+      "explanation": "Stiffening of the muscles (rigor mortis), blood settling to the lowest part of the body (dependent lividity), and decomposition are definitive signs of death — CPR is not started. Agonal gasps and a fresh witnessed arrest are not signs of death; those patients get CPR immediately.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Recognizing cardiac arrest and first actions",
+      "topic_n": 1
+    },
+    {
+      "question": "A 58-year-old man calls 911 with 40 minutes of heavy chest pressure, pale and sweaty skin, and nausea. Imaging at the hospital later shows a narrowed coronary artery that is letting some blood through, but not enough. The heart muscle beyond the narrowing has been starved of oxygen, but it has not died yet. Why is restoring full blood flow quickly so important for that muscle?",
+      "choices": [
+        "Blood has already settled in the lowest parts of the tissue, so the damage cannot be reversed no matter how fast flow returns",
+        "The muscle is receiving too much oxygen, and that extra oxygen is what is causing his chest pain",
+        "The oxygen-starved tissue is still salvageable, because reduced blood flow has injured it without yet causing permanent death of the muscle",
+        "The stomach has filled with air and is pressing up on the diaphragm, keeping the heart from filling properly"
+      ],
+      "answer": 2,
+      "explanation": "This is ischemia: tissues are deprived of oxygen because blood flow is partly blocked, but permanent injury has not yet occurred, so the state is potentially reversible if flow is restored in time. Settled blood is a sign seen after death, not in a living patient with chest pain.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Recognizing cardiac arrest and first actions",
+      "topic_n": 1
+    },
+    {
+      "question": "During a tabletop exercise, your supervisor asks for the adult compression targets. When performing CPR on an adult, you should compress the chest:",
+      "choices": [
+        "2 inches to 2.4 inches (5 cm to 6 cm) deep, at a rate of 100 to 120 per minute",
+        "1 inch to 1.4 inches (2.5 cm to 3.5 cm) deep, at a rate of 80 to 100 per minute",
+        "2 inches to 2.4 inches (5 cm to 6 cm) deep, at a rate of 80 to 100 per minute",
+        "1 inch to 1.4 inches (2.5 cm to 3.5 cm) deep, at a rate of 100 to 120 per minute"
+      ],
+      "answer": 0,
+      "explanation": "Adult compressions are 2 to 2.4 inches (5 to 6 cm) deep at 100 to 120 per minute.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Chest compression quality",
+      "topic_n": 2
+    },
+    {
+      "question": "What is the proper compression-to-ventilation ratio for adult two-rescuer CPR?",
+      "choices": [
+        "15:2",
+        "50:2",
+        "30:2",
+        "75:2"
+      ],
+      "answer": 2,
+      "explanation": "Adult CPR uses 30 compressions to 2 ventilations, whether there are one or two rescuers.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Chest compression quality",
+      "topic_n": 2
+    },
+    {
+      "question": "Back on the Oak Hill Road call, the AED pads are on and you and your partner settle into CPR: you compress while he ventilates with the bag-mask device. How should the work be divided between compressions and breaths?",
+      "choices": [
+        "30 compressions, then a pause for 2 breaths",
+        "15 compressions, then a pause for 2 breaths",
+        "100 compressions, then a pause for 4 breaths",
+        "Continuous compressions with no pauses for breaths at all"
+      ],
+      "answer": 0,
+      "explanation": "For an adult, the ratio is 30 compressions to 2 breaths.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Chest compression quality",
+      "topic_n": 2
+    },
+    {
+      "question": "While your partner takes a turn doing compressions on the 78-year-old, you notice he is compressing a little slowly and shallowly. What should you coach him to do?",
+      "choices": [
+        "Slow down to 80 to 100 per minute so the chest has more time to recoil",
+        "Push only about 1 inch deep so he does not injure the patient's ribs",
+        "Push harder and deeper — 2 to 2.4 inches — and pick the rate up to 100 to 120 per minute",
+        "Compress faster than 120 per minute to make up for the shallow depth"
+      ],
+      "answer": 2,
+      "explanation": "The sternum should be compressed 2 to 2.4 inches (5 to 6 cm) at 100 to 120 compressions per minute; shallow, slow compressions do not circulate enough blood.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Chest compression quality",
+      "topic_n": 2
+    },
+    {
+      "question": "On a 20-minute resuscitation, a review of the monitor data shows long pauses to check pulses, move the patient, and swap roles, so compressions were actually happening for only about half of the total time. Your supervisor says doing better on that share could help the next patient. Which change would raise that share most directly?",
+      "choices": [
+        "Keep every pause as brief as possible, resume compressions right after analysis or a shock, and plan role swaps so they take only a few seconds",
+        "Pause for a full minute after each analysis so the heart can rest between cycles of compressions",
+        "Stop compressions for a pulse check after every set of 30, so no time is ever spent on a patient who already has a pulse",
+        "Give breaths very slowly and wait for the chest to fall completely before starting compressions again each time"
+      ],
+      "answer": 0,
+      "explanation": "That share is the chest compression fraction — the percentage of the total resuscitation time during which compressions are actually being performed. It rises when interruptions are kept to a minimum and compressions resume immediately after analysis or a shock.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Chest compression quality",
+      "topic_n": 2
+    },
+    {
+      "question": "Your supervisor asks the crew which interventions would have the MOST positive impact on a cardiac arrest patient's outcome. The best answer is:",
+      "choices": [
+        "Advanced airway management",
+        "IV fluid administration",
+        "Cardiac medications",
+        "Early CPR and defibrillation"
+      ],
+      "answer": 3,
+      "explanation": "Of everything done for a cardiac arrest patient, early CPR and defibrillation have the most positive impact on outcome.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Defibrillation, the AED, and continuing resuscitation",
+      "topic_n": 3
+    },
+    {
+      "question": "The AED gives a 'no shock' message for a patient who is still in cardiac arrest. You should:",
+      "choices": [
+        "Check for a carotid pulse",
+        "Reanalyze the cardiac rhythm",
+        "Deliver two rescue breaths",
+        "Resume chest compressions"
+      ],
+      "answer": 3,
+      "explanation": "After a 'no shock' message, compressions resume right away; stopping to re-check or reanalyze only adds interruptions.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Defibrillation, the AED, and continuing resuscitation",
+      "topic_n": 3
+    },
+    {
+      "question": "When you are performing CPR on an adult or a child, approximately how often should you reassess the patient for a return of respirations and/or circulation?",
+      "choices": [
+        "Every 1 minute",
+        "Every 2 minutes",
+        "Every 3 minutes",
+        "Every 5 minutes"
+      ],
+      "answer": 1,
+      "explanation": "Reassessment for return of breathing or circulation happens about every 2 minutes, matching the AED analysis cycle.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Defibrillation, the AED, and continuing resuscitation",
+      "topic_n": 3
+    },
+    {
+      "format": "build-list",
+      "question": "After the AED delivers a shock on the Oak Hill Road call, put the crew's next steps in the order they should happen.",
+      "options": [
+        "The AED reanalyzes the rhythm at the end of the cycle",
+        "Immediately resume chest compressions, switching compressors to keep them fresh",
+        "Check for a pulse only if the analysis shows an organized rhythm or the patient shows signs of life",
+        "Continue CPR for a full 2-minute cycle"
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "explanation": "After a shock, compressions resume immediately — you never pause to check a pulse or wait quietly for the AED. CPR continues for a full 2-minute cycle, the AED reanalyzes, and a pulse check happens only if the rhythm looks organized or the patient shows signs of life. Switching compressors right after the shock keeps compressions deep.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Defibrillation, the AED, and continuing resuscitation",
+      "topic_n": 3
+    },
+    {
+      "question": "How often will the AED prompt you to hold off CPR for analysis, and how often should the compressor and the ventilator switch roles?",
+      "choices": [
+        "Every 2 minutes for both — and the compressor should ask to trade sooner if he is tiring before that",
+        "Every 5 minutes for both, to limit interruptions",
+        "Analysis every 2 minutes, but roles switch only every 10 minutes",
+        "Roles switch only when the compressor can no longer continue at all"
+      ],
+      "answer": 0,
+      "explanation": "The AED reanalyzes every 2 minutes and roles should switch then, because a tiring compressor's compressions become shallower and less effective; a compressor who tires early should trade sooner.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Defibrillation, the AED, and continuing resuscitation",
+      "topic_n": 3
+    },
+    {
+      "question": "You have started CPR in the field. Under which of these circumstances may you stop?",
+      "choices": [
+        "You have completed 20 minutes of CPR without any change",
+        "The patient regains spontaneous breathing and circulation",
+        "A family member on scene asks you to stop",
+        "Your partner is tired after the first 2 minutes of compressions"
+      ],
+      "answer": 1,
+      "explanation": "Once CPR is started in the field, you continue until the patient regains spontaneous breathing and circulation, care is transferred to another provider, you are physically too tired to continue, or medical direction tells you to stop. A tired partner is a reason to switch roles, not to stop.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Defibrillation, the AED, and continuing resuscitation",
+      "topic_n": 3
+    },
+    {
+      "question": "A 24-year-old man is unresponsive after falling from a ladder, and you suspect a neck injury. He is breathing, but he is snoring and his tongue seems to be blocking his airway. How should you open his airway while protecting his spine?",
+      "choices": [
+        "Tilt his forehead back with one hand while lifting his chin with the other",
+        "Place your fingers behind the angles of his jaw and lift the jaw forward, without tilting his head",
+        "Roll him onto his side and leave his head and neck wherever they settle",
+        "Press upward on his abdomen in quick thrusts until the snoring stops"
+      ],
+      "answer": 1,
+      "explanation": "That is the jaw-thrust maneuver: the jaw is brought forward to open the airway without tilting the head, which is why it is the technique used when a cervical spine injury is possible. Tilting the head back is avoided in that situation.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Airway maneuvers and positioning",
+      "topic_n": 4
+    },
+    {
+      "question": "A 46-year-old woman is found unresponsive on her couch. There is no sign of trauma and no reason to suspect a spine injury. She is breathing slowly and snoring. Which way of opening her airway fits her situation?",
+      "choices": [
+        "Place your fingers behind the angles of her jaw and lift the jaw forward, keeping her head perfectly still",
+        "Roll her onto her side and do nothing else to her airway, since she is still breathing",
+        "Tilt her forehead back with one hand while lifting her chin with the other",
+        "Leave her airway alone until she stops snoring on her own, then reassess her in 5 minutes"
+      ],
+      "answer": 2,
+      "explanation": "That combination is the head tilt–chin lift maneuver, the standard way to open the airway of an unresponsive medical patient with no suspected spine injury. The jaw-forward technique without a head tilt is reserved for patients who may have a cervical spine injury.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Airway maneuvers and positioning",
+      "topic_n": 4
+    },
+    {
+      "question": "An unresponsive patient is breathing adequately on her own, and you have no reason to suspect injuries to her spine, hips, or pelvis. To help keep her airway clear, you place her:",
+      "choices": [
+        "Flat on her back with her legs raised",
+        "Sitting upright in a chair",
+        "On her side, in the recovery position",
+        "Face down, so secretions drain forward"
+      ],
+      "answer": 2,
+      "explanation": "The recovery position is a side-lying position used to maintain a clear airway in unresponsive patients who are breathing adequately and have no suspected spine, hip, or pelvic injuries.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Airway maneuvers and positioning",
+      "topic_n": 4
+    },
+    {
+      "question": "A 4-year-old who was playing with small toys now leans forward, drools, and makes a harsh, high-pitched noise every time she breathes in. You can hear it without a stethoscope, and her cough sounds weak. What does that noise most likely tell you, and what should you do?",
+      "choices": [
+        "Her lower airways are tight and twitching, so the priority is to sit her down, calm her, and listen closely for wheezing in her chest",
+        "Her upper airway is partly blocked or narrowed, so keep her as calm as possible, do not put anything in her mouth, and get her to definitive care quickly",
+        "Her stomach has filled with air during crying, so lay her flat and press gently on her upper abdomen to push the air out",
+        "Blood has settled in the lowest parts of her body, so she has most likely been down too long for treatment to help"
+      ],
+      "answer": 1,
+      "explanation": "That harsh, high-pitched inspiratory sound is stridor, caused by partial blockage or narrowing of the upper airway. It points to an upper-airway problem — not a lower-airway wheeze — and anything placed in the mouth can make the blockage worse.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Airway maneuvers and positioning",
+      "topic_n": 4
+    },
+    {
+      "question": "After the third shock on the Oak Hill Road call, the patient seems to try to take a breath and his color improves. You finish your 2 minutes of CPR, the AED says to check for a pulse, and you find a carotid pulse — but he is breathing only about 4 times a minute on his own. What should you do now?",
+      "choices": [
+        "Stop all resuscitation, since a pulse means the resuscitation is over",
+        "Continue compressions, but at a slower rate, until ALS arrives",
+        "Remove the airway and let him breathe on his own, since he is making some effort",
+        "Stop compressions and continue ventilating him with the bag-mask device until he is breathing adequately"
+      ],
+      "answer": 3,
+      "explanation": "With a pulse back but breathing only about 4 times a minute, compressions stop and ventilations continue with the bag-mask device until the patient breathes adequately on his own.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Ventilation and post-resuscitation care",
+      "topic_n": 5
+    },
+    {
+      "format": "dd-sort",
+      "question": "Each of these patients has a pulse but is not breathing adequately. Sort each patient to the rescue-breathing rate he or she should receive.",
+      "targets": [
+        "10 to 12 breaths per minute (one every 5 to 6 seconds)",
+        "12 to 20 breaths per minute (one every 3 to 5 seconds)"
+      ],
+      "items": [
+        {
+          "text": "An adult with a pulse restored after arrest, breathing only 4 times a minute",
+          "target": 0
+        },
+        {
+          "text": "An adult with a pulse who is not breathing adequately",
+          "target": 0
+        },
+        {
+          "text": "A 6-year-old with a pulse who is not breathing adequately",
+          "target": 1
+        },
+        {
+          "text": "An infant with a pulse who is not breathing adequately",
+          "target": 1
+        }
+      ],
+      "explanation": "An adult with a pulse who still needs ventilatory support is ventilated at 10 to 12 breaths per minute — one breath every 5 to 6 seconds. Infants and children with a pulse are ventilated faster, 12 to 20 per minute — one breath every 3 to 5 seconds.",
+      "source": "Case Study — Chapter 14",
+      "topic": "Ventilation and post-resuscitation care",
+      "topic_n": 5
+    },
+    {
+      "question": "During ventilations, a rescuer breathes too fast and with too much force for the patient, and air is pushed into the patient's stomach. Why is gastric distention dangerous in a patient like this?",
+      "choices": [
+        "It raises the patient's blood pressure to dangerous levels",
+        "The air-filled stomach can make the patient vomit and presses up on the diaphragm, making it harder to deliver breaths",
+        "It pushes the AED pads off the chest so the device cannot analyze",
+        "It is uncomfortable but has no real effect on resuscitation"
+      ],
+      "answer": 1,
+      "explanation": "Gastric distention can be lethal in an unresponsive patient who needs artificial ventilation: the stomach full of air can cause vomiting during CPR and presses up on the diaphragm, making ventilations harder to deliver.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Ventilation and post-resuscitation care",
+      "topic_n": 5
+    },
+    {
+      "question": "Your partner is ventilating a patient who has a pulse but is not breathing adequately. He squeezes the bag hard every 3 seconds. After about a minute, the patient's blood pressure starts to fall. What is most likely going wrong, and how should you correct it?",
+      "choices": [
+        "He is moving too little air, so he should squeeze the bag faster and harder to get more oxygen into the lungs",
+        "Air is mainly filling the patient's stomach, so ventilations should stop completely until the stomach empties on its own",
+        "Her upper airway must be narrowed, so the head should be tilted farther back and the bag squeezed with more force",
+        "He is over-ventilating her: too much air raises pressure inside her chest, keeps blood from returning to her heart, and drives her carbon dioxide too low — slow to about one breath every 5 to 6 seconds, just enough to make her chest rise"
+      ],
+      "answer": 3,
+      "explanation": "That problem is hyperventilation — breathing too fast or too deeply, which lowers carbon dioxide below normal. With a bag-mask device it can raise intrathoracic pressure, decrease venous return to the heart, and cause hypotension, which is why ventilations are slowed and limited to visible chest rise.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Ventilation and post-resuscitation care",
+      "topic_n": 5
+    },
+    {
+      "question": "A patient with a strong pulse is barely breathing on his own. You seal the bag-mask device over his face and squeeze. His chest rises, and when you release the bag, air flows back out and his chest falls. A new EMT asks what you are supporting when air moves in and out of the lungs like that, and how you know it is working. What is the best answer?",
+      "choices": [
+        "The circulation of blood through the body, and you know it is working when his pulse feels stronger",
+        "The picking up of oxygen by the blood in the lungs, and you know it is working only when his skin color turns pink",
+        "The exchange of air between the lungs and the outside, and you know it is working when his chest rises and falls with each breath",
+        "The return of blood flow after an arrest, and you know it is working when he starts breathing entirely on his own"
+      ],
+      "answer": 2,
+      "explanation": "That exchange of air between the lungs and the environment is ventilation, whether it happens spontaneously or is assisted by an EMT with a bag-mask device. Visible chest rise and fall with each breath is the sign that air is actually moving.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Ventilation and post-resuscitation care",
+      "topic_n": 5
+    },
+    {
+      "question": "After a shock and another 2 minutes of CPR, you pause for the AED check and find a strong carotid pulse. The patient begins taking slow breaths on his own and his skin color improves. What has happened, and what should your crew do next?",
+      "choices": [
+        "He is fully recovered, so remove the AED pads, sit him up, and stop monitoring him during transport",
+        "His heart is beating effectively on its own again after the arrest, so stop compressions, support his airway and breathing as needed, and keep reassessing him during transport",
+        "Nothing has really changed, so keep compressing at full depth no matter what the pulse check shows",
+        "His tissues are still getting no blood flow at all, so restart compressions and deliver another shock right away without rechecking"
+      ],
+      "answer": 1,
+      "explanation": "A pulse and effective blood flow returning on their own in a patient who was in cardiac arrest is the return of spontaneous circulation (ROSC). Compressions stop, but the patient still needs airway and breathing support and close reassessment, because he can slip back into arrest.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Ventilation and post-resuscitation care",
+      "topic_n": 5
+    },
+    {
+      "question": "A child with a severe foreign body airway obstruction becomes unresponsive. What is the preferred method of trying to remove the foreign body?",
+      "choices": [
+        "Back blows",
+        "Chest compressions",
+        "Abdominal thrusts",
+        "Manual removal"
+      ],
+      "answer": 1,
+      "explanation": "For an unresponsive child, chest compressions are the preferred method of attempting to clear a severe foreign body airway obstruction.",
+      "source": "Assessment in Action — Chapter 14",
+      "topic": "Foreign body airway obstruction",
+      "topic_n": 6
+    },
+    {
+      "question": "An adult is choking on a piece of food. He cannot speak, his cough is weak and ineffective, and he is still conscious and standing. The preferred method to dislodge a severe airway obstruction in this patient is:",
+      "choices": [
+        "Chest compressions",
+        "A finger sweep to manually remove the food",
+        "The head tilt–chin lift maneuver",
+        "Abdominal thrusts"
+      ],
+      "answer": 3,
+      "explanation": "The abdominal thrust maneuver (the Heimlich maneuver) is the preferred method to dislodge a severe airway obstruction in adults and children who are still responsive; chest compressions are for the patient who becomes unresponsive.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "Foreign body airway obstruction",
+      "topic_n": 6
+    },
+    {
+      "question": "Your two-person crew has been doing CPR, using the AED, and ventilating a patient with a bag-mask device. A paramedic unit arrives and adds an IV line, cardiac medications, cardiac monitoring, and an advanced airway. Which statement best describes how the paramedics' care differs from the care you were giving?",
+      "choices": [
+        "Their care is the same basic care you were giving, just done by more people at the same time",
+        "Their care replaces yours completely, so your compressions and ventilations should stop as soon as they walk in",
+        "Their care adds advanced, invasive life-saving procedures on top of the basic airway, breathing, and circulation support you started",
+        "Their care is limited to driving and lifting help, while all medical decisions stay with the first crew on scene"
+      ],
+      "answer": 2,
+      "explanation": "The paramedics are providing advanced life support (ALS) — advanced life-saving procedures such as IV access, medications, and an advanced airway. Your crew's care was basic life support (BLS): the noninvasive airway, breathing, and CPR support that comes first and continues alongside ALS.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "CPR devices and levels of care",
+      "topic_n": 7
+    },
+    {
+      "question": "A bystander asks why you are both pressing on a pulseless, non-breathing man's chest and giving him breaths, instead of just doing one or the other. Which explanation is most accurate?",
+      "choices": [
+        "Breaths alone are enough, because air in the lungs automatically restarts the heart on its own",
+        "Compressions alone move plenty of new oxygen into the lungs, so the breaths are mostly there for comfort",
+        "The two actions take turns restarting the brain, and neither one has anything to do with moving blood",
+        "The breaths put oxygen into his lungs and the compressions circulate that oxygenated blood to his body; he needs both because he is neither breathing nor circulating blood on his own"
+      ],
+      "answer": 3,
+      "explanation": "That combination is cardiopulmonary resuscitation (CPR): chest compressions combined with rescue breathing to establish adequate ventilation and circulation in a patient who is not breathing and has no pulse. Ventilation without circulation, or circulation without oxygen, cannot sustain the body.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "CPR devices and levels of care",
+      "topic_n": 7
+    },
+    {
+      "format": "options-table",
+      "question": "These devices and techniques all come up during CPR. Sort each one by what it actually does: two of them perform the chest compressions themselves, and three do not compress the chest at all.",
+      "columns": [
+        "Performs chest compressions",
+        "Does not compress the chest"
+      ],
+      "rows": [
+        {
+          "text": "Mechanical piston device",
+          "answer": 0
+        },
+        {
+          "text": "Load-distributing band",
+          "answer": 0
+        },
+        {
+          "text": "Impedance threshold device",
+          "answer": 1
+        },
+        {
+          "text": "Automated external defibrillator",
+          "answer": 1
+        },
+        {
+          "text": "Jaw-thrust maneuver",
+          "answer": 1
+        }
+      ],
+      "explanation": "The mechanical piston device and the load-distributing band perform compressions — one drives a plunger down on the sternum, the other squeezes the whole chest with a band. The impedance threshold device only limits air rushing back into the lungs during chest recoil so more blood returns to the heart; the AED delivers shocks; the jaw thrust opens the airway. None of those three compresses the chest.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "CPR devices and levels of care",
+      "topic_n": 7
+    },
+    {
+      "question": "Your crew faces a long transport and a narrow stairway, and manual compressions keep getting interrupted every time the patient is moved. Your service carries a hands-free device, mounted on a backboard, that wraps around the whole chest and squeezes the entire thorax inward, driven electrically. Using it would let compressions continue while you move the patient. Which device is that?",
+      "choices": [
+        "Load-distributing band",
+        "Mechanical piston device",
+        "Impedance threshold device",
+        "Active compression-decompression CPR"
+      ],
+      "answer": 0,
+      "explanation": "A load-distributing band is a circumferential chest compression device — a constricting band and backboard, electrically or pneumatically driven — that compresses the heart by putting inward pressure on the whole thorax. A piston device, by contrast, presses on one spot on the sternum.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "CPR devices and levels of care",
+      "topic_n": 7
+    },
+    {
+      "question": "On another call, the crew instead wants a hands-free device that works more like manual compressions: a powered plunger, mounted on a backboard, that presses straight down on the sternum at one spot, at a set rate and depth. Which device should they set up?",
+      "choices": [
+        "Load-distributing band",
+        "Impedance threshold device",
+        "Chest compression fraction",
+        "Mechanical piston device"
+      ],
+      "answer": 3,
+      "explanation": "A mechanical piston device depresses the sternum via a compressed gas-powered or electric-powered plunger mounted on a backboard. That single-spot sternal pressure is what sets it apart from the band device, which squeezes the whole chest at once.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "CPR devices and levels of care",
+      "topic_n": 7
+    },
+    {
+      "question": "A trained crew is using a suction-cup handle on a patient's chest during CPR. After each downstroke, instead of just letting go and letting the chest spring back on its own, they actively pull the chest back up to its resting position. Why do they pull up instead of relying on passive recoil alone?",
+      "choices": [
+        "To give the compressor longer rests, so compressions can be spaced farther apart without losing quality",
+        "Pulling the chest back up can increase the amount of blood that returns to the heart, so more blood can be pushed out on the next compression",
+        "To push air down into the patient's stomach, which helps the diaphragm move more freely",
+        "To raise the share of total resuscitation time spent compressing by shortening every pause for analysis"
+      ],
+      "answer": 1,
+      "explanation": "That technique is active compression-decompression CPR: the chest is compressed and then actively pulled back up to its neutral position or beyond. The active pull may increase venous return to the heart and the amount of blood ejected during the next compression, beyond what passive recoil alone provides.",
+      "source": "Flashcards — Chapter 14",
+      "topic": "CPR devices and levels of care",
+      "topic_n": 7
+    }
+  ]
+}
