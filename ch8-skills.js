@@ -3,9 +3,10 @@
 // untouched, so every other chapter renders exactly as before. This file
 // adds one 'Skill Sheets' tab after the section tabs, showing the
 // transcribed Chapter 8 Skill Evaluation Sheets, a link to the Chapter 8
-// slides, and a 15-question MCQ. The MCQ keeps its answers in memory only:
-// it never writes to the 'nremt1-ch8' chapter state, the chapter header
-// count, or the Missed/Correct pages.
+// slides, and a 15-question MCQ. The MCQ keeps its answers in its own
+// sessionStorage key ('ch8-skills-mcq'): it never writes to the
+// 'nremt1-ch8' chapter state, the chapter header count, or the
+// Missed/Correct pages.
 (function () {
   'use strict';
   var params = new URLSearchParams(location.search);
@@ -108,9 +109,16 @@
     { q: 'In the power lift, how are your hands placed on the backboard?', choices: ['Palms down, behind you', 'Palms up, just in front of you', 'One up, one down', 'Fingers only, for a quicker release'], answer: 1, point: 'Palms up, in front, weight balanced and centered between your arms before your legs drive the lift.' }
   ];
 
-  // ---- State (in memory only; never localStorage) ----
+  // ---- State: MCQ answers live in their own sessionStorage key ----
   var skillActive = false;
   var skillMcqAnswered = {};
+  try {
+    var savedMcq = JSON.parse(sessionStorage.getItem('ch8-skills-mcq'));
+    if (savedMcq && typeof savedMcq === 'object') skillMcqAnswered = savedMcq;
+  } catch (e) {}
+  function saveMcq() {
+    try { sessionStorage.setItem('ch8-skills-mcq', JSON.stringify(skillMcqAnswered)); } catch (e) {}
+  }
   var skillSections = null;
   var skillSectionsPromise = null;
   var pendingReturn = null;
@@ -193,6 +201,7 @@
         btn.addEventListener('click', function () {
           if (skillMcqAnswered[qi] !== undefined) return;
           skillMcqAnswered[qi] = ci;
+          saveMcq();
           judgeMcq(choices, point, mcq, ci);
           counter.textContent = 'Answered: ' + Object.keys(skillMcqAnswered).length + ' of ' + SKILL_MCQ.length;
         });
@@ -234,7 +243,7 @@
   }
   function makeSkillTab(selected) {
     var b = makeTab('Skill Sheets', selected, function () {
-      if (skillActive) { skillActive = false; location.reload(); return; }
+      if (skillActive) return;
       skillActive = true;
       showSkillPane();
     });
@@ -266,8 +275,16 @@
       b.addEventListener('click', function () {
         skillActive = false;
         if (listEl.querySelector('[data-ch8-skill-pane]')) {
-          try { sessionStorage.setItem('ch8-skill-return', b.textContent); } catch (e) {}
-          location.reload();
+          // The shared script returned early because this section was
+          // already active: render another section first, then this
+          // one, so the questions come back without a reload.
+          var others = [];
+          tabsEl.querySelectorAll('.ml-tab').forEach(function (x) { if (x !== b && !x.hasAttribute('data-ch8-skill')) others.push(x); });
+          if (others.length) { others[0].click(); b.click(); }
+          else {
+            try { sessionStorage.setItem('ch8-skill-return', b.textContent); } catch (e) {}
+            location.reload();
+          }
         }
       });
     });
