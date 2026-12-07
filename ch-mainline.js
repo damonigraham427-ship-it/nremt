@@ -25,7 +25,7 @@
   var SET_RE = /-set\d+\.json$/;
 
 
-  var listEl = document.getElementById('ml-list');
+  var listEl = document.getElementById('ml-list'); var tabsEl = document.getElementById('ml-tabs'); var activeSection = null; var suppressScroll = false;
   var progressEl = document.getElementById('ml-progress');
   var titleEl = document.getElementById('ml-title');
   var allQuestions = [];
@@ -51,7 +51,7 @@
     '.ml-check{margin:10px 0 0;padding:.55rem 1rem;border-radius:8px;border:2px solid #111827;background:#fff;color:#0f172a;font-weight:600;font-size:1rem;cursor:pointer;}',
     '.ml-check:disabled{opacity:.45;cursor:default;}',
     '.ml-mini{margin:0 6px 8px 0;padding:.35rem .7rem;border-radius:8px;border:2px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:600;font-size:.9rem;cursor:pointer;}',
-    '.ml-mini:disabled{opacity:.45;cursor:default;}'
+    '.ml-mini:disabled{opacity:.45;cursor:default;}', '.ml-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0;}', '.ml-tab{padding:.55rem 1rem;border-radius:999px;border:2px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:600;font-size:1rem;cursor:pointer;}', '.ml-tab[aria-selected="true"]{border-color:#111827;background:#111827;color:#fff;}', '.ml-tab:focus-visible{outline:3px solid #2563eb;outline-offset:2px;}'
   ].join('\n');
   document.head.appendChild(fmtStyle);
 
@@ -506,7 +506,7 @@
     });
     expl.hidden = false;
   }
-  function render() {
+  function sectionLabel(q){var s=(q.source||'').trim();if(!s)return 'Questions';if(s.indexOf('Case Study \u2014')===0)return 'Case Study';if(s.indexOf('Assessment in Action \u2014')===0)return 'Assessment in Action';if(s.indexOf('Flashcards \u2014')===0)return 'Flashcards';return s;} function sectionRank(l){if(l==='Case Study'||l==='Case Studies')return 0;if(l==='Assessment in Action')return 1;if(l==='Flashcards'||l==='Flashcard Slides'||l==='Flashcard Case Studies')return 2;if(l==='Quiz-Style Slides')return 3;if(l==='Questions')return 4;return 5;} function orderedSections(list){var out=[];list.forEach(function(q){var l=sectionLabel(q);if(out.indexOf(l)===-1)out.push(l);});out.sort(function(a,b){return sectionRank(a)-sectionRank(b);});return out;} function render() {
     listEl.innerHTML = '';
     var toShow = allQuestions.filter(function (q) {
       var e = state.entries[q.qid];
@@ -514,12 +514,12 @@
       if (mode === 'missed') return e && !e.c;
       return e && e.c;
     });
-    if (!toShow.length) {
+    if (tabsEl) { tabsEl.innerHTML = ''; tabsEl.hidden = true; } if (!toShow.length) {
       listEl.textContent = mode === 'main' ? 'All questions answered — nice work.' : mode === 'missed' ? 'No missed questions.' : 'No correct answers yet.';
       updateProgress(allQuestions.length);
       return;
     }
-    toShow.forEach(function (q) {
+    if (mode === 'main' && tabsEl) { var sections = orderedSections(toShow); if (sections.length > 1) { if (!activeSection || sections.indexOf(activeSection) === -1) activeSection = sections[0]; tabsEl.innerHTML = ''; tabsEl.hidden = false; sections.forEach(function (label) { var b = document.createElement('button'); b.type = 'button'; b.className = 'ml-tab'; b.setAttribute('role', 'tab'); b.textContent = label; b.setAttribute('aria-selected', label === activeSection ? 'true' : 'false'); b.addEventListener('click', function () { if (activeSection === label) return; activeSection = label; suppressScroll = true; render(); var y = tabsEl.getBoundingClientRect().top + window.scrollY - 8; window.scrollTo(0, y); }); tabsEl.appendChild(b); }); toShow = toShow.filter(function (q) { return sectionLabel(q) === activeSection; }); } else { tabsEl.innerHTML = ''; tabsEl.hidden = true; activeSection = sections[0] || null; } } toShow.forEach(function (q) {
       var e = state.entries[q.qid];
       var locked = null;
       if (mode === 'correct') locked = e;
@@ -527,7 +527,7 @@
       listEl.appendChild(buildCard(q, locked));
     });
     updateProgress(allQuestions.length);
-    if (mode === 'main' && state.scroll) window.scrollTo(0, state.scroll);
+    if (mode === 'main' && state.scroll && !suppressScroll) window.scrollTo(0, state.scroll); suppressScroll = false;
   }
   function init() {
     var name = mode === 'main' ? 'Chapter ' + ch : mode === 'missed' ? 'Chapter ' + ch + ' — Missed' : 'Chapter ' + ch + ' — Correct';
