@@ -230,10 +230,19 @@ function buildSkillPane() {
 function showSkillPane() {
   if (!skillsWrapEl) buildSkillPane();
   if (!skillsWrapEl) return;
-  listEl.querySelectorAll('.tp-sec').forEach(function (sec) { sec.style.display = 'none'; });
+  Array.prototype.forEach.call(listEl.children, function (sec) {
+    if (sec !== skillsWrapEl) sec.style.display = 'none';
+  });
   skillsWrapEl.style.display = '';
-  tabsEl.querySelectorAll('.ml-tab').forEach(function (t) { t.classList.remove('active'); });
-  if (skillsTabEl) skillsTabEl.classList.add('active');
+  skillsWrapEl.querySelectorAll('.tp-sec').forEach(function (card) { card.style.display = ''; });
+  tabsEl.querySelectorAll('.ml-tab').forEach(function (t) {
+    t.classList.remove('active');
+    t.setAttribute('aria-selected', 'false');
+  });
+  if (skillsTabEl) {
+    skillsTabEl.classList.add('active');
+    skillsTabEl.setAttribute('aria-selected', 'true');
+  }
   window.scrollTo(0, 0);
 }
 
@@ -241,6 +250,8 @@ function makeTab(label, selected, onClick) {
   var b = document.createElement('button');
   b.type = 'button';
   b.className = 'ml-tab' + (selected ? ' active' : '');
+  b.setAttribute('role', 'tab');
+  b.setAttribute('aria-selected', selected ? 'true' : 'false');
   b.textContent = label;
   b.addEventListener('click', onClick);
   tabsEl.appendChild(b);
@@ -292,7 +303,10 @@ function bindRealTabs() {
     t.addEventListener('click', function () {
       skillActive = false;
       if (skillsWrapEl) skillsWrapEl.style.display = 'none';
-      if (skillsTabEl) skillsTabEl.classList.remove('active');
+      if (skillsTabEl) {
+        skillsTabEl.classList.remove('active');
+        skillsTabEl.setAttribute('aria-selected', 'false');
+      }
     });
   });
 }
