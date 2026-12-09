@@ -36,7 +36,7 @@ var SKILL_SHEETS = [
 ], evalSteps: [
 "Take standard precautions. Place the heel of one hand on the center of the chest (lower half of the sternum).",
 "Place the heel of your other hand over the first hand.",
-"With your arms straight, lock your elbows and position your shoulders directly over your hands. Depress the sternum at a rate of 100 to 120 compressions per minute, and to a depth of 2 to 2.4 inches (5 to 6 cm) using a downward movement. Allow the chest to return to its normal position; do not lean on the chest between compressions. Compression and relaxation should be of equal duration."
+"With your arms straight, lock your elbows and position your shoulders directly over your hands. Depress the sternum at a rate of 100 to 120 compressions per minute, and to a depth of 2 to 2.4 inches (5 to 6 cm) using a direct downward movement. Allow the chest to return to its normal position; do not lean on the chest between compressions. Compression and relaxation should be of equal duration."
 ] },
 { id: '14-2', title: 'Performing One-Rescuer Adult CPR', task: 'Perform one-rescuer adult CPR.', drill: [
 "Take standard precautions. Establish unresponsiveness and call for help. Use your mobile phone if needed.",
@@ -45,7 +45,7 @@ var SKILL_SHEETS = [
 "Open the airway according to your suspicion of spinal injury.",
 "Give two ventilations of 1 second each and observe for visible chest rise. Continue cycles of 30 chest compressions and two ventilations until additional personnel arrive or the patient starts to move."
 ], evalSteps: [
-"Take standard precautions. Establish unresponsiveness and call for help. Use your mobile phone if needed.",
+"Take standard precautions. Establish unresponsiveness and call for help. Use your mobile phone, if needed.",
 "Check for breathing and a carotid pulse for no more than 10 seconds.",
 "If breathing and pulse are absent, then perform CPR until an AED is available. Give 30 chest compressions at a rate of 100 to 120 per minute.",
 "Open the airway according to your suspicion of spinal injury.",
@@ -77,7 +77,7 @@ var SKILL_SHEETS = [
 ], evalSteps: [
 "Take standard precautions. Place the child on a firm surface. Identify the location for hand placement, as shown here. Place the heel of one or two hands in the center of the chest, in between the nipples, avoiding the xiphoid process.",
 "Compress the chest at least one-third the anterior-posterior diameter of the chest at a rate of 100 to 120 times/min. Coordinate compressions with ventilations in a 30:2 ratio (one rescuer) or 15:2 (two rescuers), pausing for two ventilations. Reassess for a pulse after 2 minutes. If there is no pulse and an AED is available, then resume CPR and apply the AED pads.",
-"If the child regains a pulse of greater than 60 beats/min and resumes effective breathing, then place him or her in a position that allows for frequent reassessment of the airway and vital signs during transport."
+"If the child regains a pulse of greater than 60 beats/min and resumes effective breathing, then place the child in a position that allows for frequent reassessment of the airway and vital signs during transport."
 ] },
 { id: '14-6', title: 'Removing a Foreign Body Airway Obstruction in an Unresponsive Child', task: 'Remove a foreign body airway obstruction in an unresponsive child.', drill: [
 "Take standard precautions. Position the child on a firm, flat surface.",
