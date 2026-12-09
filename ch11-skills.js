@@ -8,6 +8,9 @@
 // NO point values, totals, time limits, or critical criteria, so none are
 // shown. This file never writes to the 'nremt1-ch11' chapter state, the chapter
 // header count, or the Missed/Correct pages.
+// The tab machinery mirrors ch10-skills.js: the Skill Sheets pane replaces
+// the question list, and returning to a section re-renders that section
+// (the shared script returns early when the section is already active).
 (function () {
 'use strict';
 var params = new URLSearchParams(location.search);
@@ -107,9 +110,7 @@ var SKILL_SHEETS = [
 
 // ---- State ----
 var skillActive = false;
-var skillsWrapEl = null;
-var skillsTabEl = null;
-var skillSections = [];
+var skillSections = null;
 var skillSectionsPromise = null;
 var pendingReturn = null;
 try { pendingReturn = sessionStorage.getItem('ch11-skill-return'); } catch (e) { pendingReturn = null; }
@@ -169,7 +170,6 @@ function buildSkillPane() {
   var pane = document.createElement('div');
   pane.className = 'tp-sec';
   pane.dataset.ch11SkillPane = '';
-  pane.style.display = 'none';
   var h = document.createElement('h2');
   h.textContent = 'Skill Sheets \u2014 Chapter 11';
   pane.appendChild(h);
@@ -223,38 +223,25 @@ function buildSkillPane() {
     }
     pane.appendChild(card);
   });
-  listEl.appendChild(pane);
-  skillsWrapEl = pane;
+  return pane;
 }
 
 function showSkillPane() {
-  if (!skillsWrapEl) buildSkillPane();
-  if (!skillsWrapEl) return;
-  Array.prototype.forEach.call(listEl.children, function (sec) {
-    if (sec !== skillsWrapEl) sec.style.display = 'none';
-  });
-  skillsWrapEl.style.display = '';
-  skillsWrapEl.querySelectorAll('.tp-sec').forEach(function (card) { card.style.display = ''; });
-  tabsEl.querySelectorAll('.ml-tab').forEach(function (t) {
-    t.classList.remove('active');
-    t.setAttribute('aria-selected', 'false');
-  });
-  if (skillsTabEl) {
-    skillsTabEl.classList.add('active');
-    skillsTabEl.setAttribute('aria-selected', 'true');
-  }
-  window.scrollTo(0, 0);
+  ensureTabsForSkill();
+  listEl.innerHTML = '';
+  listEl.appendChild(buildSkillPane());
+  var y = tabsEl.getBoundingClientRect().top + window.scrollY - 8;
+  window.scrollTo(0, y);
 }
 
 function makeTab(label, selected, onClick) {
   var b = document.createElement('button');
   b.type = 'button';
-  b.className = 'ml-tab' + (selected ? ' active' : '');
+  b.className = 'ml-tab';
   b.setAttribute('role', 'tab');
-  b.setAttribute('aria-selected', selected ? 'true' : 'false');
   b.textContent = label;
+  b.setAttribute('aria-selected', selected ? 'true' : 'false');
   b.addEventListener('click', onClick);
-  tabsEl.appendChild(b);
   return b;
 }
 
@@ -263,85 +250,98 @@ function makeSkillTab(selected) {
     if (skillActive) return;
     skillActive = true;
     showSkillPane();
-    try {
-      pendingReturn = sessionStorage.getItem('ch11-skill-return');
-      if (pendingReturn) sessionStorage.removeItem('ch11-skill-return');
-    } catch (e) { pendingReturn = null; }
   });
-  b.dataset.ch11Tab = '';
+  b.setAttribute('data-ch11-skill', '1');
   return b;
 }
 
-function makeRealTab(label, selected, onClick) {
-  var b = makeTab(label, selected, onClick);
-  b.dataset.ch11Tab = '';
+function makeRealTab(label, selected) {
+  var b = makeTab(label, selected, function () {
+    if (listEl.querySelector('[data-ch11-skill-pane]')) {
+      try { sessionStorage.setItem('ch11-skill-return', label); } catch (e) {}
+      location.reload();
+    }
+  });
+  b.setAttribute('data-ch11-real', '1');
   return b;
 }
 
 function rebuildHiddenTabs() {
-  var realTabs = [];
-  tabsEl.querySelectorAll('.ml-tab:not([data-ch11-tab])').forEach(function (t) { realTabs.push(t); });
-  var desired = realTabs.slice().sort(function (a, b) {
-    return sectionRank(a.textContent.trim()) - sectionRank(b.textContent.trim());
-  });
-  var current = [];
-  tabsEl.querySelectorAll('.ml-tab').forEach(function (t) { current.push(t); });
-  var ordered = desired.concat(skillsTabEl ? [skillsTabEl] : []);
-  var same = current.length === ordered.length;
-  if (same) {
-    for (var i = 0; i < current.length; i++) { if (current[i] !== ordered[i]) { same = false; break; } }
+  tabsEl.innerHTML = '';
+  tabsEl.hidden = false;
+  if (skillSections && skillSections.length) {
+    skillSections.forEach(function (label) { tabsEl.appendChild(makeRealTab(label, false)); });
   }
-  if (!same) {
-    ordered.forEach(function (t) { tabsEl.appendChild(t); });
-  }
+  tabsEl.appendChild(makeSkillTab(skillActive));
 }
 
 function bindRealTabs() {
-  tabsEl.querySelectorAll('.ml-tab:not([data-ch11-tab])').forEach(function (t) {
-    if (t.dataset.ch11Bound) return;
-    t.dataset.ch11Bound = '1';
-    t.addEventListener('click', function () {
+  tabsEl.querySelectorAll('.ml-tab').forEach(function (b) {
+    if (b.hasAttribute('data-ch11-skill') || b.hasAttribute('data-ch11-bound')) return;
+    b.setAttribute('data-ch11-bound', '1');
+    b.addEventListener('click', function () {
       skillActive = false;
-      if (skillsWrapEl) skillsWrapEl.style.display = 'none';
-      if (skillsTabEl) {
-        skillsTabEl.classList.remove('active');
-        skillsTabEl.setAttribute('aria-selected', 'false');
+      if (listEl.querySelector('[data-ch11-skill-pane]')) {
+        // The shared script returns early because this section was
+        // already active; render another section first, then this
+        // one, so the questions come back without a reload.
+        var others = [];
+        tabsEl.querySelectorAll('.ml-tab').forEach(function (x) { if (x !== b && !x.hasAttribute('data-ch11-skill')) others.push(x); });
+        if (others.length) { others[0].click(); b.click(); }
+        else {
+          try { sessionStorage.setItem('ch11-skill-return', b.textContent); } catch (e) {}
+          location.reload();
+        }
       }
     });
   });
 }
 
 function ensureTabsForSkill() {
-  if (!skillsTabEl || !tabsEl.contains(skillsTabEl)) {
-    skillsTabEl = makeSkillTab(skillActive);
-  }
-  rebuildHiddenTabs();
+  if (tabsEl.hidden) rebuildHiddenTabs();
+  if (!tabsEl.querySelector('[data-ch11-skill]')) tabsEl.appendChild(makeSkillTab(true));
+  tabsEl.querySelectorAll('.ml-tab').forEach(function (b) {
+    b.setAttribute('aria-selected', b.hasAttribute('data-ch11-skill') ? 'true' : 'false');
+  });
   bindRealTabs();
-  if (skillActive) showSkillPane();
 }
 
 function sync() {
-  if (!tabsEl || !listEl) return;
-  ensureTabsForSkill();
-  loadSections().then(function () { ensureTabsForSkill(); });
-  var mo = new MutationObserver(function () { ensureTabsForSkill(); });
-  mo.observe(tabsEl, { childList: true });
-  mo.observe(listEl, { childList: true });
+  if (skillActive) {
+    ensureTabsForSkill();
+    if (!listEl.querySelector('[data-ch11-skill-pane]')) {
+      listEl.innerHTML = '';
+      listEl.appendChild(buildSkillPane());
+    }
+    return;
+  }
+  bindRealTabs();
+  if (tabsEl.hidden) {
+    rebuildHiddenTabs();
+  }
+  if (skillSections === null) loadSections().then(function () { sync(); });
+  else {
+    if (!tabsEl.querySelector('[data-ch11-skill]')) tabsEl.appendChild(makeSkillTab(false));
+    if (skillSections && skillSections.length) {
+      var hasReal = false;
+      tabsEl.querySelectorAll('.ml-tab').forEach(function (b) { if (!b.hasAttribute('data-ch11-skill')) hasReal = true; });
+      if (!hasReal) rebuildHiddenTabs();
+    }
+  }
   if (pendingReturn) {
-    try { sessionStorage.removeItem('ch11-skill-return'); } catch (e) {}
-    pendingReturn = null;
-    skillActive = true;
-    showSkillPane();
+    var btns = tabsEl.querySelectorAll('.ml-tab');
+    for (var i = 0; i < btns.length; i++) {
+      if (btns[i].textContent === pendingReturn && !btns[i].hasAttribute('data-ch11-skill')) {
+        pendingReturn = null;
+        btns[i].click();
+        break;
+      }
+    }
   }
 }
 
-function init() {
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', sync);
-  } else {
-    sync();
-  }
-}
-
-init();
+var observer = new MutationObserver(function () { sync(); });
+observer.observe(tabsEl, { childList: true });
+observer.observe(listEl, { childList: true });
+sync();
 })();
