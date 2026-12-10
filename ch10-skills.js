@@ -202,6 +202,143 @@ var SKILL_SHEETS = [
 }
 ];
 
+// ---- Transcribed Chapter 10 AAOS Skill Drills and Skill Evaluation Sheets
+// (AAOS 12e, Chapter 10 — Patient Assessment). Source: JBL Navigate, EMT
+// course 96E64F, "Skill Drills: Chapter 10" (9781284243796_SDRS_CH10.pptx)
+// and "Skill Evaluation Sheets: Chapter 10" (9781284243796_SESx_CH10.pdf).
+// Drill steps are transcribed from the skill drills; evaluation steps are
+// transcribed directly from the evaluation sheets. Where the evaluation
+// steps are identical to the drill, evalSteps is omitted and the pane notes
+// the evaluation sheet grades the same steps Pass/Fail. Evaluation sheets
+// grade each step Pass/Fail (First Test / Retest). No point values, totals,
+// time limits, or critical criteria. Skills 10-3 through 10-6 carry an
+// "Evaluator Instructions" line on the sheet in place of a Task line
+// (taskHead). ----
+var AAOS_SKILLS = [
+{ id: '10-1', title: 'Performing a Rapid Exam to Identify Life Threats', task: 'Perform a rapid exam to identify life threats.', drill: [
+"Assess the head. Have your partner maintain in-line spinal stabilization if indicated.",
+"Assess the neck.",
+"Assess the chest. Listen to breath sounds on both sides of the chest.",
+"Assess the abdomen.",
+"Assess the pelvis. If there is no pain, gently compress the pelvis downward and inward to look for tenderness and instability.",
+"Assess all four extremities. Assess the pulse and motor and sensory function.",
+"Assess the patient\u2019s back and buttocks. If spinal immobilization is indicated, do so with minimal movement to the patient\u2019s spine by log rolling the patient in one motion."
+], evalSteps: [
+"Assess the head. Have your partner maintain in-line spinal stabilization, if indicated.",
+"Assess the neck (anterior: trachea and jugular veins, posterior: deformity).",
+"Assess the chest. Listen to breath sounds on both sides of the chest.",
+"Assess the abdomen.",
+"Assess the pelvis. If there is no pain, gently compress the pelvis downward and inward to look for tenderness and instability.",
+"Assess all four extremities. Assess the pulse and motor and sensory function.",
+"Assess the patient\u2019s back. If spinal immobilization is indicated, do so with minimal movement to the patient\u2019s spine by log rolling the patient in one motion."
+] },
+{ id: '10-2', title: 'Performing the Secondary Assessment', task: 'Perform the secondary assessment.', drill: [
+"Observe the face.",
+"Inspect the area around the eyes and eyelids.",
+"Examine the eyes for redness and contact lenses. Check pupil function.",
+"Look behind the ears for Battle sign.",
+"Check the ears for drainage or blood.",
+"Observe and palpate the head.",
+"Palpate the zygomas.",
+"Palpate the maxillae.",
+"Check the nose for blood and drainage.",
+"Palpate the mandible.",
+"Assess the mouth and nose.",
+"Check for unusual breath odors.",
+"Inspect the neck. Observe for jugular vein distention.",
+"Palpate the front and back of the neck.",
+"Inspect the chest, and observe breathing motion.",
+"Gently palpate over the ribs.",
+"Listen to anterior breath sounds (midaxillary, midclavicular)",
+"Inspect the back. Listen to posterior breath sounds (bases, apices).",
+"Observe and then palpate the abdomen and pelvis.",
+"Gently compress the pelvis from the sides.",
+"Gently press the iliac crests.",
+"Inspect the extremities; assess distal circulation and motor and sensory function.",
+"Log roll the patient, and inspect the back for tenderness or deformities."
+], evalSteps: [
+"Observe the face.",
+"Inspect the area around the eyes and eyelids.",
+"Examine the eyes for redness and contact lenses. Check pupil function.",
+"Look behind the ears for Battle sign.",
+"Check the ears for drainage or blood.",
+"Observe and palpate the head.",
+"Palpate the zygomas.",
+"Palpate the maxillae.",
+"Check the nose for blood and drainage.",
+"Palpate the mandible.",
+"Assess the mouth and nose.",
+"Check for unusual breath odors.",
+"Inspect the neck. Observe for jugular vein distention.",
+"Palpate the front and back of the neck.",
+"Inspect the chest, and observe breathing motion.",
+"Gently palpate over the ribs.",
+"Listen to anterior breath sounds (midaxillary, midclavicular)",
+"Listen to posterior breath sounds (bases, apices).",
+"Observe and then palpate the abdomen and pelvis.",
+"Gently compress the pelvis from the sides.",
+"Gently press the iliac crests.",
+"Inspect the extremities; assess distal circulation and motor and sensory function.",
+"Log roll the patient, and inspect the back."
+], note: "Evaluation sheet footnote a: When performing a secondary assessment on a patient who has sustained significant trauma, maintain spinal motion restriction." },
+{ id: '10-3', title: 'Obtaining Blood Pressure by Auscultation', taskHead: 'Evaluator Instructions', task: 'Obtain blood pressure by auscultation.', drill: [
+"Follow standard precautions. Check for a dialysis fistula, central line, previous mastectomy, and injury to the arm. If any are present, use the brachial artery on the other arm. Apply the cuff snugly. The lower border of the cuff should be about 1 inch (2.5 cm) above the antecubital space.",
+"Support the exposed arm at the level of the heart. Palpate the brachial artery.",
+"Place the stethoscope over the brachial artery, and grasp the ball-pump and turn-valve.",
+"Close the valve, and pump to 30 mm Hg above the point at which you stop hearing pulse sounds. Note the systolic and diastolic pressures as you let air escape slowly.",
+"Open the valve, and quickly release remaining air."
+] },
+{ id: '10-4', title: 'Obtaining Blood Pressure by Palpation', taskHead: 'Evaluator Instructions', task: 'Obtain blood pressure by palpation.', drill: [
+"Follow standard precautions. Secure the appropriate-size cuff around the patient\u2019s upper arm.",
+"With your nondominant hand, palpate the patient\u2019s radial pulse on the same arm as the cuff. Once you have located it, do not move your fingertips until you have completed taking the blood pressure.",
+"While holding the ball-pump in your other hand, close the turn-valve and slowly inflate the cuff until the pulse disappears and then continue to inflate another 30 mm Hg. As the cuff inflates, you will no longer feel the pulse under your fingertips.",
+"Open the turn-valve so that air slowly escapes from the cuff, and carefully observe the gauge. When you can again feel the radial pulse under your fingertips, note the reading on the gauge as the patient\u2019s systolic blood pressure.",
+"Next, open the turn-valve further, and completely deflate the cuff. Document your findings, including the time, and note that the pressure was taken by palpation."
+], evalSteps: [
+"Secure the appropriately sized cuff around the patient\u2019s upper arm.",
+"With your nondominant hand, palpate the patient\u2019s radial pulse on the same arm as the cuff. Once you have located it, do not move your fingertips until you have completed taking the blood pressure.",
+"While holding the ball-pump in your other hand, close the turn-valve and slowly inflate the cuff until the pulse disappears and then continue to inflate another 30 mm Hg. As the cuff inflates, you will no longer feel the pulse under your fingertips.",
+"Open the turn-valve so that air slowly escapes from the cuff, and carefully observe the gauge. When you can again feel the radial pulse under your fingertips, note the reading on the gauge as the patient\u2019s systolic blood pressure.",
+"Next, open the turn-valve further, and completely deflate the cuff. Document your findings, including the time, and note that the pressure was taken by palpation."
+] },
+{ id: '10-5', title: 'Assessing Neurovascular Status', taskHead: 'Evaluator Instructions', task: 'Assess neurovascular status.', drill: [
+"Palpate the radial pulse in the upper extremity.",
+"Palpate the posterior tibial and dorsalis pedis pulses in the lower extremity.",
+"Assess capillary refill by blanching a fingernail or toenail.",
+"Assess sensation on the flesh near the tip of the index finger and thumb, as well as the little finger.",
+"On the foot, first check sensation on the flesh near the tip of the big toe.",
+"Also check sensation on the side of the foot.",
+"For an upper extremity injury, evaluate motor function by asking the patient to open the hand. (Perform motor tests only if the hand or foot is not injured. Stop a test if it causes pain.)",
+"Also ask the patient to make a fist.",
+"For a lower extremity injury, ask the patient to flex the foot and toes (ask the patient to \u201Cpush down on the gas\u201D).",
+"Also have the patient extend the foot and ankle and pull the toes and foot towards the nose."
+], evalSteps: [
+"Palpate the radial pulse in the upper extremity.",
+"Palpate the posterior tibial and dorsalis pedis pulses in the lower extremity.",
+"Assess capillary refill by blanching a fingernail or toenail.",
+"Assess sensation on the flesh near the tip of the index finger and thumb, as well as the little finger.",
+"On the foot, first check sensation on the flesh near the tip of the big toe.",
+"Also check sensation on the side of the foot.",
+"For an upper extremity injury, evaluate motor function by asking the patient to open the hand. (Perform motor tests only if the hand or foot is not injured. Stop a test if it causes pain.)",
+"Also ask the patient to make a fist.",
+"For a lower extremity injury, ask the patient to flex the foot and toes (ask the patient to \u201Cpush down on the gas\u201D).",
+"Also have the patient extend the foot and ankle and pull the toes and foot toward the nose."
+] },
+{ id: '10-6', title: 'Assessing Blood Glucose Level', taskHead: 'Evaluator Instructions', task: 'Assess the blood glucose level.', drill: [
+"Take standard precautions. Cleanse the site (finger) with antiseptic.",
+"Puncture the site with the lancet.",
+"Dispose of the needle in a sharps container.",
+"Obtain a drop of blood on the test strip. Insert the test strip into the glucometer and activate the device per the manufacturer\u2019s instructions.",
+"Place a bandage over the puncture site."
+], evalSteps: [
+"Take standard precautions. Cleanse the site (finger) with antiseptic.",
+"Puncture the site with the lancet needle.",
+"Dispose of the needle in a sharps container.",
+"Obtain a drop of blood on the test strip. Insert the test strip into the glucometer, and activate the device per manufacturer\u2019s instructions. Some manufacturers may require the test strip to be inserted before the blood sample is applied.",
+"Place a bandage over the puncture site."
+] }
+];
+
 // ---- State ----
 var skillActive = false;
 var skillSections = null;
@@ -301,6 +438,58 @@ var foot = document.createElement('p');
 foot.textContent = 'You must factually document your rationale for checking any of the above critical items on the reverse side of this form. \u00A9 2016 NREMT (' + sheet.form + ').';
 critCard.appendChild(foot);
 pane.appendChild(critCard);
+});
+var aaosH = document.createElement('h2');
+aaosH.textContent = 'AAOS Skill Drills and Skill Evaluation Sheets';
+pane.appendChild(aaosH);
+var aaosIntro = document.createElement('p');
+aaosIntro.textContent = 'Chapter 10 \u2014 Patient Assessment. Skill drills and skill evaluation sheets (AAOS 12e). Evaluation sheets grade each step Pass/Fail (First Test / Retest). No point values, totals, time limits, or critical criteria.';
+pane.appendChild(aaosIntro);
+AAOS_SKILLS.forEach(function (skill) {
+var card = document.createElement('div');
+card.className = 'tp-sec';
+card.setAttribute('data-ch10-aaos', skill.id);
+var t = document.createElement('h3');
+t.textContent = skill.id + ' ' + skill.title;
+card.appendChild(t);
+var task = document.createElement('p');
+task.textContent = (skill.taskHead || 'Task') + ': ' + skill.task;
+card.appendChild(task);
+var dh = document.createElement('h3');
+dh.textContent = 'Skill Drill';
+card.appendChild(dh);
+var dol = document.createElement('ol');
+skill.drill.forEach(function (step) {
+var li = document.createElement('li');
+li.textContent = step;
+dol.appendChild(li);
+});
+card.appendChild(dol);
+var eh = document.createElement('h3');
+eh.textContent = 'Skill Evaluation Sheet';
+card.appendChild(eh);
+if (skill.evalSteps) {
+var eol = document.createElement('ol');
+skill.evalSteps.forEach(function (step) {
+var li = document.createElement('li');
+li.textContent = step;
+eol.appendChild(li);
+});
+card.appendChild(eol);
+var en = document.createElement('p');
+en.textContent = 'Each step is graded Pass/Fail.';
+card.appendChild(en);
+} else {
+var same = document.createElement('p');
+same.textContent = 'Same steps as the Skill Drill above; each step is graded Pass/Fail.';
+card.appendChild(same);
+}
+if (skill.note) {
+var n = document.createElement('p');
+n.textContent = skill.note;
+card.appendChild(n);
+}
+pane.appendChild(card);
 });
 return pane;
 }

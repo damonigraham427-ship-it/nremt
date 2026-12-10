@@ -2,8 +2,10 @@
 // Loaded by ch-mainline.html after ch-mainline.js. The shared script is
 // untouched, so every other chapter renders exactly as before. This file
 // adds one 'Skill Sheets' tab after the section tabs, showing the
-// transcribed Chapter 8 Skill Evaluation Sheets, a link to the Chapter 8
-// slides, and a 15-question MCQ. The MCQ keeps its answers in its own
+// transcribed Chapter 8 Skill Evaluation Sheets (each with its Task,
+// Performance Observations and Directive lines, plus notes where the
+// Skill Drill slides' wording differs from the evaluation sheets), a
+// link to the Chapter 8 slides, and a 15-question MCQ. The MCQ keeps its answers in its own
 // sessionStorage key ('ch8-skills-mcq'): it never writes to the
 // 'nremt1-ch8' chapter state, the chapter header count, or the
 // Missed/Correct pages.
@@ -22,35 +24,35 @@
 
   // ---- Transcribed Chapter 8 Skill Evaluation Sheets (AAOS 12e) ----
   var SKILL_SHEETS = [
-    { n: '8-1', title: 'Performing the Power Lift', task: 'Perform the power lift.', steps: [
+    { n: '8-1', title: 'Performing the Power Lift', task: 'Perform the power lift.', po: 'The candidate shall be able to correctly perform the power lift.', directive: 'Properly perform the power lift.', steps: [
       'Lock your back in a slight curve. Spread and bend your legs. Grasp the backboard, palms up and just in front of you. Balance and center the weight between your arms.',
       'Position your feet, straddle the object, and distribute your weight evenly. Lift by straightening your legs, keeping your back locked in.'
     ]},
-    { n: '8-2', title: 'Performing the Diamond Carry', task: 'Perform the diamond carry.', steps: [
+    { n: '8-2', title: 'Performing the Diamond Carry', task: 'Perform the diamond carry.', po: 'The candidate shall be able to correctly perform the diamond carry.', directive: 'Properly perform the diamond carry.', steps: [
       'Position yourselves facing the patient.',
       'The providers at each side turn the head-end hand palm down and release the other hand.',
       'The providers at each side turn toward the foot end. The provider at the foot end turns to face forward.'
     ]},
-    { n: '8-3', title: 'Performing the One-Handed Carry', task: 'Perform the one-handed carry.', steps: [
+    { n: '8-3', title: 'Performing the One-Handed Carry', task: 'Perform the one-handed carry.', po: 'The candidate shall be able to correctly perform the one-handed carry.', directive: 'Properly perform the one-handed carry.', steps: [
       'Face each other and use both hands.',
       'Lift the backboard to carrying height.',
       'Turn in the direction you will walk, and switch to using one hand.'
     ]},
-    { n: '8-4', title: 'Using a Stair Chair', task: 'Use a stair chair.', steps: [
+    { n: '8-4', title: 'Using a Stair Chair', task: 'Use a stair chair.', po: 'The candidate shall be able to correctly use a stair chair.', directive: 'Properly use a stair chair.', steps: [
       'Position and secure the patient on the chair with straps. Take your places at the head and foot of the chair.',
       'Lower the chair to roll on landings and for transfer to the stretcher.'
     ]},
-    { n: '8-5', title: 'Carrying a Patient on Stairs', task: 'Carry a patient on stairs.', steps: [
+    { n: '8-5', title: 'Carrying a Patient on Stairs', task: 'Carry a patient on stairs.', po: 'The candidate shall be able to correctly carry a patient on stairs.', directive: 'Properly carry a patient on stairs.', note: 'Drill vs. evaluation sheet: the steps above follow the evaluation sheet. Eval step 1 adds "(without restricting breathing)" after "upper torso" and "(an alternative is to place a strap under the feet securing the strap to the handles)" after "under the arms," neither of which the drill step 1 has. Drill step 2 adds a sentence the eval sheet omits: "Unless the patient is completely conscious and cooperative, hands need to be secured for safety and to prevent the patient from grabbing onto the railing of the stairs or the patient\'s hands from falling off the side of the board." (The drill also writes "down stairs" as two words.)', steps: [
       'Strap the patient securely. Make sure one strap is tight across the upper torso (without restricting breathing), under the arms (an alternative is to place a strap under the feet securing the strap to the handles), and secured to the handles to prevent the patient from sliding.',
       'Carry a patient downstairs with the foot end first, always keeping the head elevated.'
     ]},
-    { n: '8-6', title: 'Loading a Stretcher Into an Ambulance', task: 'Load a stretcher into an ambulance.', steps: [
+    { n: '8-6', title: 'Loading a Stretcher Into an Ambulance', task: 'Load a stretcher into an ambulance.', po: 'The candidate shall be able to correctly load a stretcher into an ambulance.', directive: 'Properly load a stretcher into an ambulance.', note: 'Drill vs. evaluation sheet: eval step 2\'s second sentence reads "If this is a power lift unit, the second EMT should stand next to the patient for stabilization, if needed." where the drill reads "Some newer powered stretchers lift the undercarriage with the push of a button." Steps 1, 3-4 are identical.', steps: [
       'Lift the stretcher into the load position, and place it into the patient compartment with the wheels on the floor and the safety bar latched on the hook.',
       'The second EMT on the side of the stretcher releases the undercarriage lock and lifts the undercarriage. If this is a power lift unit, the second EMT should stand next to the patient for stabilization, if needed.',
       'Roll the stretcher into the back of the ambulance.',
       'Secure the stretcher to the clamps mounted in the ambulance.'
     ]},
-    { n: '8-7', title: 'Performing the Rapid Extrication Technique', task: 'Perform the rapid extrication technique.', steps: [
+    { n: '8-7', title: 'Performing the Rapid Extrication Technique', task: 'Perform the rapid extrication technique.', po: 'The candidate shall be able to correctly perform the rapid extrication technique.', directive: 'Properly perform the rapid extrication technique.', steps: [
       'The first provider provides in-line manual support of the head and cervical spine.',
       'The second provider gives commands, applies a cervical collar, and performs the primary assessment.',
       "The second provider supports the torso. The third provider frees the patient's legs from the pedals and moves the legs together, without moving the pelvis or spine.",
@@ -60,29 +62,29 @@
       'The third provider exits the vehicle, moves to the backboard opposite the second provider, and they continue to slide the patient until the patient is fully on the backboard.',
       'The first (or fourth) provider continues to stabilize the head and neck while the second and third providers carry the patient away from the vehicle and onto the prepared stretcher.'
     ]},
-    { n: '8-8', title: 'Performing the Direct Ground Lift', task: 'Perform the direct ground lift.', steps: [
+    { n: '8-8', title: 'Performing the Direct Ground Lift', task: 'Perform the direct ground lift.', po: 'The candidate shall be able to correctly perform the direct ground lift.', directive: 'Properly perform the direct ground lift.', note: 'Drill vs. evaluation sheet: drill step 1 adds a sentence the eval sheet omits: "Place a soft stretcher underneath the patient." Steps 2-3 are identical.', steps: [
       "Line up on one side of the patient, with one provider at the head, one at the waist, and one at the patient's knees. All providers should be kneeling. Place the patient's arms on his or her chest, if possible.",
       'On command, lift the patient to knee level.',
       'On command, roll the patient toward your chest, and then stand and carry the patient to the stretcher.'
     ]},
-    { n: '8-9', title: 'Performing the Extremity Lift', task: 'Perform the extremity lift.', steps: [
+    { n: '8-9', title: 'Performing the Extremity Lift', task: 'Perform the extremity lift.', po: 'The candidate shall be able to correctly perform the extremity lift.', directive: 'Properly perform the extremity lift.', steps: [
       "The patient's hands are crossed over the chest. Grasp the patient's wrists or forearms and pull the patient to a sitting position.",
       "Your partner moves to a position between the patient's legs, facing in the same direction as the patient, and places his or her hands under the knees.",
       'Rise to a crouching position. On command, lift and begin to move.'
     ]},
-    { n: '8-10', title: 'Performing the Direct Carry', task: 'Perform a direct carry.', steps: [
+    { n: '8-10', title: 'Performing the Direct Carry', task: 'Perform a direct carry.', po: 'The candidate shall be able to correctly perform a direct carry.', directive: 'Properly perform a direct carry.', steps: [
       "Position the stretcher parallel to the bed. Secure the stretcher to prevent movement. Face the patient while standing between the bed and the stretcher. Position your arms under the patient's neck and shoulders. Your partner should position his hands under the patient's knees.",
       'Lift the patient from the bed in a smooth, coordinated fashion.',
       'Slowly carry the patient to the stretcher.',
       'Gently lower the patient onto the stretcher and secure with straps.'
     ]},
-    { n: '8-11', title: 'Using a Scoop Stretcher', task: 'Use a scoop stretcher.', steps: [
+    { n: '8-11', title: 'Using a Scoop Stretcher', task: 'Use a scoop stretcher.', po: 'The candidate shall be able to correctly use a scoop stretcher.', directive: 'Properly use a scoop stretcher.', note: 'Drill vs. evaluation sheet: eval step 2 reads as the step above, where drill step 2 reads instead: "Lift the patient slightly and slide the stretcher into place, one side at a time." Steps 1, 3-4 are identical.', steps: [
       'Adjust the length of the stretcher.',
       'Slide the stretcher into place under the patient\'s sides, one side at a time. Slight movement of the patient may be needed to get the scoop stretcher under the patient.',
       'Lock the stretcher ends together, and avoid pinching both the patient and your fingers!',
       'Secure the patient to the scoop stretcher, and transfer it to the stretcher.'
     ]},
-    { n: '8-12', title: 'Logrolling a Patient on the Ground', task: 'Perform logrolling a patient on the ground (directive: using a blanket).', steps: [
+    { n: '8-12', title: 'Logrolling a Patient on the Ground', task: 'Perform logrolling a patient on the ground.', po: 'The candidate shall be able to correctly logroll a patient on the ground.', directive: 'Properly logroll a patient on the ground using a blanket.', note: 'The evaluation sheet heads this skill "Evaluator Instructions: Perform logrolling a patient on the ground." in place of a Task line. Drill vs. evaluation sheet: the same material is split differently: drill step 3 runs on to include "Lift the blanket and transfer the patient to the stretcher." and drill step 4 reads "Roll the patient back onto his or her back and roll up the ends of the blanket for lifting." where eval step 4 begins "Logroll the patient back onto his or her back" and ends with the lift-and-transfer sentence.', steps: [
       'Prepare the blanket by rolling it up by half.',
       'Logroll the patient.',
       'Position the blanket that has been rolled up halfway underneath the patient. Logroll the patient back onto the blanket and then in the opposite direction to unroll the blanket.',
@@ -166,9 +168,24 @@
       var task = document.createElement('p');
       task.textContent = 'Task: ' + d.task;
       card.appendChild(task);
+      if (d.po) {
+        var po = document.createElement('p');
+        po.textContent = 'Performance Observations: ' + d.po;
+        card.appendChild(po);
+      }
+      if (d.directive) {
+        var dir = document.createElement('p');
+        dir.textContent = 'Directive: ' + d.directive;
+        card.appendChild(dir);
+      }
       var ol = document.createElement('ol');
       d.steps.forEach(function (s) { var li = document.createElement('li'); li.textContent = s; ol.appendChild(li); });
       card.appendChild(ol);
+      if (d.note) {
+        var note = document.createElement('p');
+        note.textContent = d.note;
+        card.appendChild(note);
+      }
       pane.appendChild(card);
     });
     var linkP = document.createElement('p');
